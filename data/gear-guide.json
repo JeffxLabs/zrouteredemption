@@ -34,7 +34,11 @@
         "attack": 9421,
         "defense": 6114
       },
-      "head": "../assets/heroes/heads/10005.webp"
+      "head": "../assets/heroes/heads/10005.webp",
+      "family": 10005,
+      "counteredBy": "Tactical",
+      "skill": "Caliber Modification",
+      "tag": "attack"
     },
     {
       "id": 10006,
@@ -46,7 +50,11 @@
         "attack": 8157,
         "defense": 6338
       },
-      "head": "../assets/heroes/heads/10006.webp"
+      "head": "../assets/heroes/heads/10006.webp",
+      "family": 10006,
+      "counteredBy": "Tactical",
+      "skill": "Treasure Hunter",
+      "tag": "hunt"
     },
     {
       "id": 10007,
@@ -58,7 +66,11 @@
         "attack": 8157,
         "defense": 10522
       },
-      "head": "../assets/heroes/heads/10007.webp"
+      "head": "../assets/heroes/heads/10007.webp",
+      "family": 10007,
+      "counteredBy": "Tactical",
+      "skill": "Field Support",
+      "tag": "anchor"
     },
     {
       "id": 10008,
@@ -70,7 +82,11 @@
         "attack": 5438,
         "defense": 7014
       },
-      "head": "../assets/heroes/heads/10008.webp"
+      "head": "../assets/heroes/heads/10008.webp",
+      "family": 10008,
+      "counteredBy": "Tactical",
+      "skill": "Roar",
+      "tag": "hunt-anchor"
     },
     {
       "id": 20005,
@@ -82,7 +98,11 @@
         "attack": 7994,
         "defense": 6370
       },
-      "head": "../assets/heroes/heads/20005.webp"
+      "head": "../assets/heroes/heads/20005.webp",
+      "family": 20005,
+      "counteredBy": "Assault",
+      "skill": "Cheer Captain",
+      "tag": "hunt-anchor"
     },
     {
       "id": 20006,
@@ -94,7 +114,11 @@
         "attack": 5644,
         "defense": 6949
       },
-      "head": "../assets/heroes/heads/20006.webp"
+      "head": "../assets/heroes/heads/20006.webp",
+      "family": 20006,
+      "counteredBy": "Assault",
+      "skill": "Battle Anthem",
+      "tag": "anchor"
     },
     {
       "id": 20009,
@@ -106,7 +130,11 @@
         "attack": 9517,
         "defense": 6098
       },
-      "head": "../assets/heroes/heads/20009.webp"
+      "head": "../assets/heroes/heads/20009.webp",
+      "family": 20009,
+      "counteredBy": "Tactical",
+      "skill": "High Pressure Air Pump",
+      "tag": "attack"
     },
     {
       "id": 30001,
@@ -118,7 +146,11 @@
         "attack": 5493,
         "defense": 6997
       },
-      "head": "../assets/heroes/heads/30001.webp"
+      "head": "../assets/heroes/heads/30001.webp",
+      "family": 30001,
+      "counteredBy": "Tactical",
+      "skill": "Venom Burst",
+      "tag": "anchor"
     },
     {
       "id": 30003,
@@ -130,7 +162,11 @@
         "attack": 9469,
         "defense": 6106
       },
-      "head": "../assets/heroes/heads/30003.webp"
+      "head": "../assets/heroes/heads/30003.webp",
+      "family": 30003,
+      "counteredBy": "Tactical",
+      "skill": "Zombie Hunter",
+      "tag": "hunt-anchor"
     },
     {
       "id": 30004,
@@ -142,7 +178,11 @@
         "attack": 10898,
         "defense": 5895
       },
-      "head": "../assets/heroes/heads/30004.webp"
+      "head": "../assets/heroes/heads/30004.webp",
+      "family": 30004,
+      "counteredBy": "Warrior",
+      "skill": "Disciple",
+      "tag": "attack"
     },
     {
       "id": 30005,
@@ -154,7 +194,11 @@
         "attack": 9707,
         "defense": 6068
       },
-      "head": "../assets/heroes/heads/30005.webp"
+      "head": "../assets/heroes/heads/30005.webp",
+      "family": 30005,
+      "counteredBy": "Warrior",
+      "skill": "Martial Arts Family",
+      "tag": "hunt"
     },
     {
       "id": 30006,
@@ -166,7 +210,11 @@
         "attack": 14893,
         "defense": 9052
       },
-      "head": "../assets/heroes/heads/30006.webp"
+      "head": "../assets/heroes/heads/30006.webp",
+      "family": 30006,
+      "counteredBy": "Tactical",
+      "skill": "Scout",
+      "tag": "attack"
     },
     {
       "id": 30007,
@@ -178,7 +226,11 @@
         "attack": 5933,
         "defense": 6863
       },
-      "head": "../assets/heroes/heads/30007.webp"
+      "head": "../assets/heroes/heads/30007.webp",
+      "family": 30007,
+      "counteredBy": "Warrior",
+      "skill": "Zombie Nemesis",
+      "tag": "hunt-anchor"
     },
     {
       "id": 30011,
@@ -190,7 +242,11 @@
         "attack": 7539,
         "defense": 4986
       },
-      "head": "../assets/heroes/heads/30011.webp"
+      "head": "../assets/heroes/heads/30011.webp",
+      "family": 30011,
+      "counteredBy": "Assault",
+      "skill": "Survival Expert",
+      "tag": "neutral"
     },
     {
       "id": 31003,
@@ -202,7 +258,11 @@
         "attack": 14204,
         "defense": 9159
       },
-      "head": "../assets/heroes/heads/31003.webp"
+      "head": "../assets/heroes/heads/31003.webp",
+      "family": 30003,
+      "counteredBy": "Tactical",
+      "skill": "Zombie Terminator",
+      "tag": "hunt-anchor"
     },
     {
       "id": 40001,
@@ -214,7 +274,11 @@
         "attack": 7693,
         "defense": 4961
       },
-      "head": "../assets/heroes/heads/40001.webp"
+      "head": "../assets/heroes/heads/40001.webp",
+      "family": 40001,
+      "counteredBy": "Tactical",
+      "skill": "Survival Expert",
+      "tag": "neutral"
     },
     {
       "id": 40002,
@@ -226,7 +290,11 @@
         "attack": 4462,
         "defense": 5685
       },
-      "head": "../assets/heroes/heads/40002.webp"
+      "head": "../assets/heroes/heads/40002.webp",
+      "family": 40002,
+      "counteredBy": "Tactical",
+      "skill": "Survival Expert",
+      "tag": "neutral"
     },
     {
       "id": 40010,
@@ -238,7 +306,11 @@
         "attack": 9232,
         "defense": 6145
       },
-      "head": "../assets/heroes/heads/40010.webp"
+      "head": "../assets/heroes/heads/40010.webp",
+      "family": 40010,
+      "counteredBy": "Assault",
+      "skill": "Professional Hunter",
+      "tag": "hunt"
     },
     {
       "id": 50001,
@@ -250,7 +322,11 @@
         "attack": 8075,
         "defense": 10549
       },
-      "head": "../assets/heroes/heads/50001.webp"
+      "head": "../assets/heroes/heads/50001.webp",
+      "family": 50001,
+      "counteredBy": "Tactical",
+      "skill": "Heavy Armor",
+      "tag": "anchor"
     },
     {
       "id": 50002,
@@ -262,7 +338,11 @@
         "attack": 12958,
         "defense": 9372
       },
-      "head": "../assets/heroes/heads/50002.webp"
+      "head": "../assets/heroes/heads/50002.webp",
+      "family": 50002,
+      "counteredBy": "Tactical",
+      "skill": "Sheriff",
+      "tag": "anchor"
     },
     {
       "id": 50003,
@@ -274,7 +354,11 @@
         "attack": 15706,
         "defense": 8932
       },
-      "head": "../assets/heroes/heads/50003.webp"
+      "head": "../assets/heroes/heads/50003.webp",
+      "family": 50003,
+      "counteredBy": "Tactical",
+      "skill": "Frankenstein",
+      "tag": "attack"
     },
     {
       "id": 50004,
@@ -286,7 +370,11 @@
         "attack": 7834,
         "defense": 10629
       },
-      "head": "../assets/heroes/heads/50004.webp"
+      "head": "../assets/heroes/heads/50004.webp",
+      "family": 50004,
+      "counteredBy": "Assault",
+      "skill": "Ion Shield",
+      "tag": "neutral"
     },
     {
       "id": 50005,
@@ -298,7 +386,11 @@
         "attack": 8298,
         "defense": 10477
       },
-      "head": "../assets/heroes/heads/50005.webp"
+      "head": "../assets/heroes/heads/50005.webp",
+      "family": 50005,
+      "counteredBy": "Assault",
+      "skill": "Magnetic Coil",
+      "tag": "anchor"
     },
     {
       "id": 50006,
@@ -310,7 +402,11 @@
         "attack": 13850,
         "defense": 9217
       },
-      "head": "../assets/heroes/heads/50006.webp"
+      "head": "../assets/heroes/heads/50006.webp",
+      "family": 50006,
+      "counteredBy": "Assault",
+      "skill": "Box Breathing",
+      "tag": "attack"
     },
     {
       "id": 50007,
@@ -322,7 +418,11 @@
         "attack": 14521,
         "defense": 9109
       },
-      "head": "../assets/heroes/heads/50007.webp"
+      "head": "../assets/heroes/heads/50007.webp",
+      "family": 50007,
+      "counteredBy": "Assault",
+      "skill": "Overload",
+      "tag": "attack"
     },
     {
       "id": 50008,
@@ -334,7 +434,11 @@
         "attack": 13642,
         "defense": 9252
       },
-      "head": "../assets/heroes/heads/50008.webp"
+      "head": "../assets/heroes/heads/50008.webp",
+      "family": 50008,
+      "counteredBy": "Assault",
+      "skill": "War Machine",
+      "tag": "attack"
     },
     {
       "id": 50009,
@@ -346,7 +450,11 @@
         "attack": 9665,
         "defense": 10085
       },
-      "head": "../assets/heroes/heads/50009.webp"
+      "head": "../assets/heroes/heads/50009.webp",
+      "family": 50009,
+      "counteredBy": "Warrior",
+      "skill": "Portable Sentry",
+      "tag": "anchor"
     },
     {
       "id": 50010,
@@ -358,7 +466,11 @@
         "attack": 8488,
         "defense": 10418
       },
-      "head": "../assets/heroes/heads/50010.webp"
+      "head": "../assets/heroes/heads/50010.webp",
+      "family": 50010,
+      "counteredBy": "Warrior",
+      "skill": "Glaring Taunt",
+      "tag": "anchor"
     },
     {
       "id": 50011,
@@ -370,7 +482,11 @@
         "attack": 15191,
         "defense": 9007
       },
-      "head": "../assets/heroes/heads/50011.webp"
+      "head": "../assets/heroes/heads/50011.webp",
+      "family": 50011,
+      "counteredBy": "Warrior",
+      "skill": "Torture Specialist",
+      "tag": "attack"
     },
     {
       "id": 50012,
@@ -382,7 +498,11 @@
         "attack": 14487,
         "defense": 9114
       },
-      "head": "../assets/heroes/heads/50012.webp"
+      "head": "../assets/heroes/heads/50012.webp",
+      "family": 50012,
+      "counteredBy": "Warrior",
+      "skill": "Mechanic",
+      "tag": "attack"
     },
     {
       "id": 50013,
@@ -394,7 +514,11 @@
         "attack": 14705,
         "defense": 9080
       },
-      "head": "../assets/heroes/heads/50013.webp"
+      "head": "../assets/heroes/heads/50013.webp",
+      "family": 50013,
+      "counteredBy": "Warrior",
+      "skill": "Actuary",
+      "tag": "attack"
     }
   ]
 }

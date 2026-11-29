@@ -485,6 +485,7 @@
             <div class="board" id="board"></div>
             <div class="readout" id="readout"></div>
             <div class="m-actions" style="margin-top:10px">
+              <a class="btn" href="../gear/squad.html" id="sq-gear">Hero Gear Planner</a>
               <button class="btn" type="button" id="sq-share">Copy squad link</button>
               <button class="btn" type="button" id="sq-clear">Clear</button>
             </div>
@@ -1068,6 +1069,7 @@
       if (a >= 5) return 3; if (a >= 4) return 2; if (a >= 3 && b >= 2) return 1; if (a >= 3) return 0; return -1;
     }
     function renderSquadState() {
+      $('#sq-gear').href = '../gear/squad.html' + (squad.some(Boolean) ? '#squad=' + squadIds() : '');
       $('#board').innerHTML = `<div class="enemy">▲ Enemy side</div>
         <div class="srow front"><div class="rl"><img src="${roleRing('Frontline')}" alt=""><span>Front row</span></div><div class="slots">${slotHtml(0)}${slotHtml(1)}</div></div>
         <div class="srow back"><div class="rl"><img src="${roleRing('Backline')}" alt=""><span>Back row</span></div><div class="slots">${slotHtml(2)}${slotHtml(3)}${slotHtml(4)}</div></div>`;

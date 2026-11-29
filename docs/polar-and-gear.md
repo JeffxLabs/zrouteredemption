@@ -17,6 +17,8 @@ The position diagram plots consecutive `(x,y)` pairs from `WorldPlayerBirthS2.al
 - As a check: an owned UR rifle at Lv.0 costs 195,000 Refined Stones and 28,600,000 Oil to enhance to 40. Promotion from there to MR also costs 500,000 stones, 5,975 Conductive Crystals, 50 UR and 10 MR blueprints, and 740,000,000 Oil. These are total costs **before** subtracting your inventory.
 - Slot order is editorial advice for a typical deployed hero. Examples use actual directory roles, unmodified base ATK or HP and named skills, not a simulated DPS ranking. Account investment and incoming damage type change the best choice. Saved targets are per hero/slot and stay in browser storage.
 
+The [Squad Gear Allocator](../gear/squad.html) is separate from the materials budget: saved targets do not create owned equipment. [Allocation method, weights and limitations](gear-allocation.md).
+
 ## Rebuild and verify
 
 From the repository root with the verified private inputs linked as `.i18n-src`, run `python3 tools/build_gear_guide.py`. This is also part of `refresh362.py --site`. For artwork and the position schematic, set the private `ZR_TABLE_KEY` locally and run `uv run --with UnityPy==1.25.4 --with pycryptodome python tools/export_polar_gear.py /private/base_assets.apk`. The script checks the split hash, reads only selected bundles, and checks each lossless WebP against its extracted RGBA pixels. See [sprite and table hashes](../data/polar-gear-provenance.json). No APK, raw client tables, or full atlas is distributed. Run `node tools/check_gear_polar.mjs` for cost, stat, link, art and map checks.

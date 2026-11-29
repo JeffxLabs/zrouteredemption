@@ -45,5 +45,12 @@ function init(all,g){
   $('quality').addEventListener('change',()=>{bounds();paint();});for(const id of ['threat','hero'])$(id).addEventListener('change',paint);
   $('save').addEventListener('click',()=>{lines=storeLine(lines,selection(),all);const ok=saveState();drawBudget();$('notice').textContent=ok?'Target saved on this device.':'Target added for this visit; storage unavailable.';});
   $('lines').addEventListener('click',ev=>{const t=ev.target;if(t.dataset.edit!==undefined){const l=lines[+t.dataset.edit],e=gearFor(l.gear);$('hero').value=l.hero;$('quality').value=e.quality;slot=e.slot;bounds(l);paint();$('hero').focus();}else if(t.dataset.remove!==undefined){lines.splice(+t.dataset.remove,1);const ok=saveState();drawBudget();$('notice').textContent=ok?'Target removed.':'Removed for this visit; storage unavailable.';}});
-  bounds();paint();drawBudget();$('workshop').hidden=false;$('status').hidden=true;
+  let initial;
+  const assigned=location.hash.match(/^#piece=(\d+),(\d+),(\d+),(\d+)$/);
+  if(assigned){const [id,gid,lv,pi]=assigned.slice(1).map(Number),e=gearFor(gid);try{
+    validate(e,{from:lv,to:lv,start:pi,end:pi,craft:false});if(!heroFor(id))throw Error('Unknown hero');
+    $('hero').value=id;$('quality').value=e.quality;slot=e.slot;const cap=e.strengthen_levels.length-1;
+    initial={from:lv,to:Math.min(lv+1,cap),start:pi,end:lv===cap?Math.min(pi+1,Math.max(0,e.promotion_levels.length-1)):pi};
+  }catch{/* Ignore invalid share data; never change stored targets on arrival. */}}
+  bounds(initial);paint();drawBudget();$('workshop').hidden=false;$('status').hidden=true;
 }
