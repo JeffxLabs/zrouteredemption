@@ -197,7 +197,7 @@
     </div>
 
     <footer>
-      <p>Layout, names, icons and unlock rules: CollegeTechType and CollegeTech (client catalog V202610032200). Costs, times, Research Data, prerequisites and benefits: client tables 1.30.07 (data/progression.json). Research time shown = base time ÷ (1 + speed bonus).</p>
+      <p>Layout, names, icons and unlock rules: CollegeTechType and CollegeTech (client catalog V202611261500). Costs, times, Research Data, prerequisites and benefits: client tables 1.44.05 (data/progression.json). Research time shown = base time ÷ (1 + speed bonus).</p>
       <p>Your plan is saved in this browser only.</p>
     </footer>
   </main>
@@ -518,7 +518,7 @@
           <button class="btn sm" type="button" data-lv-max>Max</button>
         </div>
         <section class="note effect" aria-label="${esc(I18N.t('Upgrade effect'))}"><strong>${I18N.t('Upgrade effect')} · ${I18N.t('Lv {0}', [fmt(effect.level)])}</strong><p>${effect.effects.length ? effectList(effect.effects) : esc(x.description || I18N.t('Effect not available in the source data.'))}</p>${s.c > 0 && effect.level > s.c && effect.currentEffects.length ? `<p class="muted">${I18N.t('Current')} · ${I18N.t('Lv {0}', [fmt(s.c)])}: ${effectList(effect.currentEffects)}</p>` : ''}</section>
-        ${x.has_costs ? '' : '<div class="note warn">This tech is newer than the cost tables in this site (client 1.30.07), so its costs are not shown.</div>'}
+        ${x.has_costs ? '' : '<div class="note warn">This tech is newer than the cost tables in this site (client 1.44.05), so its costs are not shown.</div>'}
         ${s.t > s.c ? `<div class="chips" style="margin-bottom:8px">${RES.filter(([k]) => c[k]).map(([k, l, ic]) => `<span class="chip sm"><img src="${UI}${ic}.webp" alt="">${fmt(c[k])}</span>`).join('')}<span class="chip sm">${duration(effTime(c.time))}</span><span class="chip sm"><img src="${UI}power.webp" alt="">+${fmt(c.power)}</span></div>` : ''}
         ${reqs.size ? `<div class="reqs">${[...reqs].map(([id, lv]) => { const r = techById.get(id), rs = st(id), bad = unmet.has(id); return `<div class="req ${bad ? 'unmet' : ''}">${r ? `<img src="${esc(r.icon)}" alt="">` : ''}<span>Needs ${esc(r ? r.name : `Tech ${id}`)} Lv ${lv}${bad ? ' (not planned)' : ' ✓'}</span></div>`; }).join('')}${unmet.size ? `<button class="btn sm" type="button" id="fix-reqs" style="justify-self:start">Plan missing prerequisites</button>` : ''}</div>` : ''}
         <div class="table-wrap"><table class="data lvt"><thead><tr><th>Lv</th><th class="r">Time</th>${hasChips ? `<th class="r"><img class="th-ic" src="${UI}research_data.webp" alt="Research Data"></th>` : ''}<th class="r"><img class="th-ic" src="${UI}food.webp" alt="Food"></th><th class="r"><img class="th-ic" src="${UI}metal.webp" alt="Metal"></th><th class="r"><img class="th-ic" src="${UI}oil.webp" alt="Oil"></th></tr></thead><tbody>${x.levels.map(l => { const cls = l.level <= s.c ? 'done' : l.level <= s.t ? 'plan' : ''; return `<tr class="${cls} top"><td><b>${fmt(l.level)}</b></td><td class="r">${duration(effTime(l.time))}</td>${hasChips ? `<td class="r">${l.chips ? fmt(l.chips) : '—'}</td>` : ''}<td class="r">${short(l.food)}</td><td class="r">${short(l.metal)}</td><td class="r">${short(l.oil)}</td></tr><tr class="${cls} sub"><td></td><td colspan="${hasChips ? 5 : 4}" class="ben">${effectList(window.researchUpgradeEffect(x, 0, l.level).effects)}<span class="faint"> · ${I18N.t('Institute Lv {0}', [fmt(l.institute || 1)])} · Power +${fmt(l.power)}</span></td></tr>`; }).join('')}</tbody></table></div>`;

@@ -853,13 +853,13 @@
       "th": "ฉันสามารถเข้าสู่ เขตสงคราม ของฝ่ายตรงข้ามทันทีที่ S1 เปิดได้หรือไม่?"
     },
     "Cast on a City/Outpost/Capitol/Battery to add 2 γ Pathogen stacks to the target (up to 30).": {
-      "fr": "Ciblez une ville / un avant-poste / un Capitole / une batterie pour lui ajouter 2 charges de pathogène γ (jusqu'à 30).",
-      "ru": "Примените на город/аванпост/Капитолий/батарею, чтобы добавить 2 зар. γ-патогена на цель (до 30).",
-      "tr": "Şehir/Karakol/Başkent/Batarya üzerinde kullanarak hedefe 2 γ Patojen istifi ekle (maksimum 30).",
-      "pl": "Użyj na mieście, posterunku, kapitolu lub baterii, aby nałożyć na cel następującą liczbę kumulacji patogenu γ: 2 (maksymalnie 30).",
-      "es": "Usa esta habilidad en una ciudad, un puesto avanzado, el Capitolio o una batería para añadir 2 acumulaciones del patógeno γ al objetivo (hasta 30).",
-      "pt": "Utilizar em uma Cidade/Posto Avançado/Capitólio/Bateria para adicionar 2 acúmulos de Patógeno γ ao alvo (até 30).",
-      "de": "Wirke auf eine Stadt/Außenposten/Kapitol/Batterie, um 2 γ-Erreger-Stapel zum Ziel hinzuzufügen (bis zu 30).",
+      "fr": "Ciblez une ville / un avant-poste / un Capitole / une batterie pour lui ajouter 2 charges de pathogène γ (jusqu'à 30). Temps de recharge : 71,5 h.",
+      "ru": "Примените на город/аванпост/Капитолий/батарею, чтобы добавить 2 зар. γ-патогена на цель (до 30). Перезарядка: 71,5 ч.",
+      "tr": "Şehir/Karakol/Başkent/Batarya üzerinde kullanarak hedefe 2 γ Patojen istifi ekle (maksimum 30). Bekleme süresi: 71,5 sa.",
+      "pl": "Użyj na mieście, posterunku, kapitolu lub baterii, aby nałożyć na cel następującą liczbę kumulacji patogenu γ: 2 (maksymalnie 30). Czas odnowienia: 71,5 godz.",
+      "es": "Usa esta habilidad en una ciudad, un puesto avanzado, el Capitolio o una batería para añadir 2 acumulaciones del patógeno γ al objetivo (hasta 30). Enfriamiento: 71,5 h.",
+      "pt": "Utilizar em uma Cidade/Posto Avançado/Capitólio/Bateria para adicionar 2 acúmulos de Patógeno γ ao alvo (até 30). Recarga: 71,5h.",
+      "de": "Wirke auf eine Stadt/Außenposten/Kapitol/Batterie, um 2 γ-Erreger-Stapel zum Ziel hinzuzufügen (bis zu 30). Abklingzeit: 71,5h.",
       "ko": "도시/거점/의회/거포에 사용 시, 대상에게 γ 병원체를 2스택 부여한다(최대 30스택). 재사용 대기 시간 71.5시간.",
       "zh": "对城市/据点/国会/巨炮释放，使目标增加2层γ病原体（最大30层），冷却71.5小时。",
       "th": "ใช้กับเมือง/ฐานที่มั่น/รัฐสภา/ปืนใหญ่ยักษ์ เพิ่มสถานะเชื้อโรคแกมมาให้เป้าหมาย 2 ระดับ (สูงสุด 30 ระดับ) คูลดาวน์ 71.5 ชั่วโมง"
@@ -1933,13 +1933,13 @@
       "th": "งานศิลปะคลาส วิศวกร"
     },
     "Enter Stealth mode: Your personal information is hidden in Intel and Battle Reports. Lasts 30m.": {
-      "fr": "Activer le mode Furtivité : vos données personnelles sont dissimulées dans les renseignements et dans les rapports de combat. Durée : 30 min.",
-      "ru": "Режим скрытности: скрывает вашу личную информацию в разведданных и боевых отчетах. Длительность: 30 мин.",
-      "tr": "Gizlilik moduna gir: Kişisel bilgilerin İstihbarat ve Savaş Raporlarında gizlenir. 30 dk sürer.",
-      "pl": "Wejdź w tryb ukrycia, który sprawia, że twoje dane osobowe są ukryte w raportach wywiadu i raportach bitewnych. Czas trwania: 30 min.",
-      "es": "Entra en modo sigilo: Tu información personal se oculta en inteligencia e informes de batalla. Dura 30min.",
-      "pt": "Ativar modo Furtividade: Suas informações pessoais ficam ocultas em Relatórios de Inteligência e de Batalha. Duração: 30m.",
-      "de": "Tarnung-Modus aktivieren: Deine persönlichen Informationen werden in Aufklärung und Kampfberichten verborgen. Dauer 30m.",
+      "fr": "Activer le mode Furtivité : vos données personnelles sont dissimulées dans les renseignements et dans les rapports de combat. Durée : 30 min. Temps de recharge : 47,5 h.",
+      "ru": "Режим скрытности: скрывает вашу личную информацию в разведданных и боевых отчетах. Длительность: 30 мин. Перезарядка: 47,5 ч.",
+      "tr": "Gizlilik moduna gir: Kişisel bilgilerin İstihbarat ve Savaş Raporlarında gizlenir. 30 dk sürer. Bekleme süresi: 47,5 sa.",
+      "pl": "Wejdź w tryb ukrycia, który sprawia, że twoje dane osobowe są ukryte w raportach wywiadu i raportach bitewnych. Czas trwania: 30 min. Czas odnowienia: 47,5 godz.",
+      "es": "Entra en modo sigilo: Tu información personal se oculta en inteligencia e informes de batalla. Dura 30min. Enfriamiento: 47.5h.",
+      "pt": "Ativar modo Furtividade: Suas informações pessoais ficam ocultas em Relatórios de Inteligência e de Batalha. Duração: 30m. Recarga: 47,5h.",
+      "de": "Tarnung-Modus aktivieren: Deine persönlichen Informationen werden in Aufklärung und Kampfberichten verborgen. Dauer 30m. Abklingzeit: 47,5h.",
       "ko": "은닉 상태 활성화: 군사 정보 및 전투 보고서에서 개인 정보가 숨겨진다. 지속 시간 30분. 쿨타임 47.5시간.",
       "zh": "进入隐匿状态：军情和战报中的个人资讯将被隐藏。持续30分钟，冷却47.5小时。",
       "th": "เข้าสู่สถานะพรางตัว : ข้อมูลส่วนตัวในข่าวกรองและรายงานการรบจะถูกซ่อนไว้ เป็นระยะเวลาต่อเนื่อง 30 นาที คูลดาวน์ 47.5 ชั่วโมง"
@@ -2509,13 +2509,13 @@
       "th": "ให้ผู้เล่นที่มีความต้านทานสูงสุดเป็นผู้นำระดมพล"
     },
     "Heal up to 1000 untreated Soldiers in the Hospital.": {
-      "fr": "Soigne jusqu'à 1000 soldats non soignés à l'Hôpital.",
-      "ru": "Восстанавливает до 1000 раненых солдат в госпитале.",
-      "tr": "Hastanede tedavi edilmemiş 1000 Askeri iyileştir.",
-      "pl": "Wylecz do 1000 nieleczonych żołnierzy w szpitalu.",
-      "es": "Cura hasta 1000 soldados sin tratar en el hospital.",
-      "pt": "Cura até 1000 Soldados não tratados no Hospital.",
-      "de": "Heile bis zu 1000 unbehandelte Soldaten im Krankenhaus.",
+      "fr": "Soigne jusqu'à 1000 soldats non soignés à l'Hôpital. Temps de recharge : 71,5 h.",
+      "ru": "Восстанавливает до 1000 раненых солдат в госпитале. Перезарядка: 71,5 ч.",
+      "tr": "Hastanede tedavi edilmemiş 1000 Askeri iyileştir. Bekleme süresi: 71,5 sa.",
+      "pl": "Wylecz do 1000 nieleczonych żołnierzy w szpitalu. Czas odnowienia: 71,5 godz.",
+      "es": "Cura hasta 1000 soldados sin tratar en el hospital. Enfriamiento: 71.5h.",
+      "pt": "Cura até 1000 Soldados não tratados no Hospital. Recarga: 71,5h.",
+      "de": "Heile bis zu 1000 unbehandelte Soldaten im Krankenhaus. Abklingzeit: 71,5h.",
       "ko": "병원 내 치료 중이 아닌 병사 최대 1000명을 즉시 치료한다. 쿨타임 71.5시간.",
       "zh": "将医院内未在治疗的最多1000名士兵治疗好。冷却71.5小时。",
       "th": "ฟื้นฟูทหารในโรงพยาบาลทันทีสูงสุด 1000 นาย คูลดาวน์ 71.5 ชั่วโมง"
@@ -3024,18 +3024,6 @@
       "zh": "使用后，立即获得100个最高等级的士兵（无法超出校场容量），冷却23.5小时。",
       "th": "เมื่อใช้จะได้รับทหารระดับสูงสุด 100 ทันที (ไม่สามารถเกินความจุลานฝึก) คูลดาวน์ 23.5 ชั่วโมง"
     },
-    "Instantly gain 12h worth of Food, Metal and Oil from your Shelter. Cooldown: 23.5h.": {
-      "fr": "Gagnez instantanément 12 h de vivres, métal et pétrole de votre abri. Temps de recharge : 23,5 h.",
-      "ru": "Мгновенно получите еду, металл и нефть в объеме 12 ч из убежища. Перезарядка: 23,5 ч.",
-      "tr": "Sığınağından anında 12 saatlik Gıda, Metal ve Petrol kazan. Bekleme süresi: 23,5 sa.",
-      "pl": "Natychmiast otrzymaj równowartość 12 godz. produkcji żywności, metalu i ropy ze swojego schronienia. Czas odnowienia: 23,5 godz.",
-      "es": "Obtén al instante el equivalente a 12 h de comida, metal y petróleo de tu refugio. Enfriamiento: 23,5 h.",
-      "pt": "Obtenha instantaneamente 12h de Alimento, Metal e Petróleo do seu Abrigo. Recarga: 23,5h.",
-      "de": "Erhalte sofort 12h im Wert von Nahrung, Metall und Öl aus deinem Unterschlupf. Abklingzeit: 23,5h.",
-      "ko": "사용 시 피난소의 12시간 생산량에 해당하는 식량/금속/석유를 즉시 획득합니다. 쿨타임 23.5시간.",
-      "zh": "使用后，立刻获得避难所内12小时产量的食物/金属/石油。冷却23.5小时。",
-      "th": "เมื่อใช้จะได้รับผลผลิตเสบียง/โลหะ/น้ำมันจากที่หลบภัยเป็นเวลา 12 ชั่วโมงทันที คูลดาวน์ 23.5 ชั่วโมง"
-    },
     "Instantly gain 150 max-tier Soldiers (cannot exceed Drill Ground capacity). Cooldown: 23.5h.": {
       "fr": "Gagnez instantanément 150 soldats de rang maximal (ne peut pas dépasser la capacité du terrain d'entraînement). Temps de recharge : 23,5 h.",
       "ru": "Мгновенно получите 150 солдат высшей категории (не может превышать вместимость полигона). Перезарядка: 23,5 ч.",
@@ -3047,18 +3035,6 @@
       "ko": "사용 시 최고 레벨 병사 150명을 즉시 획득한다(연병장 수용량 초과 불가). 쿨타임 23.5시간.",
       "zh": "使用后，立即获得150个最高等级的士兵（无法超出校场容量），冷却23.5小时。",
       "th": "เมื่อใช้จะได้รับทหารระดับสูงสุด 150 ทันที (ไม่สามารถเกินความจุลานฝึก) คูลดาวน์ 23.5 ชั่วโมง"
-    },
-    "Instantly gain 16h worth of Food, Metal and Oil from your Shelter. Cooldown: 23.5h.": {
-      "fr": "Gagnez instantanément 16 h de vivres, métal et pétrole de votre abri. Temps de recharge : 23,5 h.",
-      "ru": "Мгновенно получите еду, металл и нефть в объеме 16 ч из убежища. Перезарядка: 23,5 ч.",
-      "tr": "Sığınağından anında 16 saatlik Gıda, Metal ve Petrol kazan. Bekleme süresi: 23,5 sa.",
-      "pl": "Natychmiast otrzymaj równowartość 16 godz. produkcji żywności, metalu i ropy ze swojego schronienia. Czas odnowienia: 23,5 godz.",
-      "es": "Obtén al instante el equivalente a 16 h de comida, metal y petróleo de tu refugio. Enfriamiento: 23,5 h.",
-      "pt": "Obtenha instantaneamente 16h de Alimento, Metal e Petróleo do seu Abrigo. Recarga: 23,5h.",
-      "de": "Erhalte sofort 16h im Wert von Nahrung, Metall und Öl aus deinem Unterschlupf. Abklingzeit: 23,5h.",
-      "ko": "사용 시 피난소의 16시간 생산량에 해당하는 식량/금속/석유를 즉시 획득합니다. 쿨타임 23.5시간.",
-      "zh": "使用后，立刻获得避难所内16小时产量的食物/金属/石油。冷却23.5小时。",
-      "th": "เมื่อใช้จะได้รับผลผลิตเสบียง/โลหะ/น้ำมันจากที่หลบภัยเป็นเวลา 16 ชั่วโมงทันที คูลดาวน์ 23.5 ชั่วโมง"
     },
     "Instantly gain 200 max-tier Soldiers (cannot exceed Drill Ground capacity). Cooldown: 23.5h.": {
       "fr": "Gagnez instantanément 200 soldats de rang maximal (ne peut pas dépasser la capacité du terrain d'entraînement). Temps de recharge : 23,5 h.",
@@ -3072,18 +3048,6 @@
       "zh": "使用后，立即获得200个最高等级的士兵（无法超出校场容量），冷却23.5小时。",
       "th": "เมื่อใช้จะได้รับทหารระดับสูงสุด 200 ทันที (ไม่สามารถเกินความจุลานฝึก) คูลดาวน์ 23.5 ชั่วโมง"
     },
-    "Instantly gain 24h worth of Food, Metal and Oil from your Shelter. Cooldown: 23.5h.": {
-      "fr": "Gagnez instantanément 24 h de vivres, métal et pétrole de votre abri. Temps de recharge : 23,5 h.",
-      "ru": "Мгновенно получите еду, металл и нефть в объеме 24 ч из убежища. Перезарядка: 23,5 ч.",
-      "tr": "Sığınağından anında 24 saatlik Gıda, Metal ve Petrol kazan. Bekleme süresi: 23,5 sa.",
-      "pl": "Natychmiast otrzymaj równowartość 24 godz. produkcji żywności, metalu i ropy ze swojego schronienia. Czas odnowienia: 23,5 godz.",
-      "es": "Obtén al instante el equivalente a 24 h de comida, metal y petróleo de tu refugio. Enfriamiento: 23,5 h.",
-      "pt": "Obtenha instantaneamente 24h de Alimento, Metal e Petróleo do seu Abrigo. Recarga: 23,5h.",
-      "de": "Erhalte sofort 24h im Wert von Nahrung, Metall und Öl aus deinem Unterschlupf. Abklingzeit: 23,5h.",
-      "ko": "사용 시 피난소의 24시간 생산량에 해당하는 식량/금속/석유를 즉시 획득합니다. 쿨타임 23.5시간.",
-      "zh": "使用后，立刻获得避难所内24小时产量的食物/金属/石油。冷却23.5小时。",
-      "th": "เมื่อใช้จะได้รับผลผลิตเสบียง/โลหะ/น้ำมันจากที่หลบภัยเป็นเวลา 24 ชั่วโมงทันที คูลดาวน์ 23.5 ชั่วโมง"
-    },
     "Instantly gain 250 max-tier Soldiers (cannot exceed Drill Ground capacity). Cooldown: 23.5h.": {
       "fr": "Gagnez instantanément 250 soldats de rang maximal (ne peut pas dépasser la capacité du terrain d'entraînement). Temps de recharge : 23,5 h.",
       "ru": "Мгновенно получите 250 солдат высшей категории (не может превышать вместимость полигона). Перезарядка: 23,5 ч.",
@@ -3096,38 +3060,14 @@
       "zh": "使用后，立即获得250个最高等级的士兵（无法超出校场容量），冷却23.5小时。",
       "th": "เมื่อใช้จะได้รับทหารระดับสูงสุด 250 ทันที (ไม่สามารถเกินความจุลานฝึก) คูลดาวน์ 23.5 ชั่วโมง"
     },
-    "Instantly gain 4h worth of Food, Metal and Oil from your Shelter.": {
-      "fr": "Gagnez instantanément 4 h de vivres, métal et pétrole de votre abri.",
-      "ru": "Мгновенно получите еду, металл и нефть в объеме 4 ч из убежища.",
-      "tr": "Sığınağından anında 4 saatlik Gıda, Metal ve Petrol kazan.",
-      "pl": "Natychmiast otrzymaj równowartość 4 godz. produkcji żywności, metalu i ropy ze swojego schronienia.",
-      "es": "Obtén al instante el equivalente a 4 h de comida, metal y petróleo de tu refugio.",
-      "pt": "Obtenha instantaneamente 4h de Alimento, Metal e Petróleo do seu Abrigo.",
-      "de": "Erhalte sofort 4h im Wert von Nahrung, Metall und Öl aus deinem Unterschlupf.",
-      "ko": "사용 시 피난소의 4시간 생산량에 해당하는 식량/금속/석유를 즉시 획득합니다. 쿨타임 23.5시간.",
-      "zh": "使用后，立刻获得避难所内4小时产量的食物/金属/石油。冷却23.5小时。",
-      "th": "เมื่อใช้จะได้รับผลผลิตเสบียง/โลหะ/น้ำมันจากที่หลบภัยเป็นเวลา 4 ชั่วโมงทันที คูลดาวน์ 23.5 ชั่วโมง"
-    },
-    "Instantly gain 4h worth of Food, Metal and Oil from your Shelter. Cooldown: 23.5h.": {
-      "fr": "Gagnez instantanément 4 h de vivres, métal et pétrole de votre abri. Temps de recharge : 23,5 h.",
-      "ru": "Мгновенно получите еду, металл и нефть в объеме 4 ч из убежища. Перезарядка: 23,5 ч.",
-      "tr": "Sığınağından anında 4 saatlik Gıda, Metal ve Petrol kazan. Bekleme süresi: 23,5 sa.",
-      "pl": "Natychmiast otrzymaj równowartość 4 godz. produkcji żywności, metalu i ropy ze swojego schronienia. Czas odnowienia: 23,5 godz.",
-      "es": "Obtén al instante el equivalente a 4 h de comida, metal y petróleo de tu refugio. Enfriamiento: 23,5 h.",
-      "pt": "Obtenha instantaneamente 4h de Alimento, Metal e Petróleo do seu Abrigo. Recarga: 23,5h.",
-      "de": "Erhalte sofort 4h im Wert von Nahrung, Metall und Öl aus deinem Unterschlupf. Abklingzeit: 23,5h.",
-      "ko": "사용 시 피난소의 4시간 생산량에 해당하는 식량/금속/석유를 즉시 획득합니다. 쿨타임 23.5시간.",
-      "zh": "使用后，立刻获得避难所内4小时产量的食物/金属/石油。冷却23.5小时。",
-      "th": "เมื่อใช้จะได้รับผลผลิตเสบียง/โลหะ/น้ำมันจากที่หลบภัยเป็นเวลา 4 ชั่วโมงทันที คูลดาวน์ 23.5 ชั่วโมง"
-    },
     "Instantly gain 50 max-tier Soldiers (cannot exceed Drill Ground capacity).": {
-      "fr": "Gagnez instantanément 50 soldats de rang maximal (ne peut pas dépasser la capacité du terrain d'entraînement).",
-      "ru": "Мгновенно получите 50 солдат высшей категории (не может превышать вместимость полигона).",
-      "tr": "Anında 50 maksimum kademe Asker kazan (Talim Alanı kapasitesini aşamaz).",
-      "pl": "Natychmiast zyskaj następującą liczbę żołnierzy maksymalnego poziomu: 50 (nadal obowiązuje limit pojemności placu ćwiczeń).",
-      "es": "Obtén instantáneamente 50 soldados de nivel máximo (no puede exceder la capacidad del campo de instrucción).",
-      "pt": "Obtenha instantaneamente 50 Soldados de classe máxima (não pode exceder a capacidade do Campo de Treinamento).",
-      "de": "Erhalte sofort 50 Soldaten der höchsten Stufe (kann Übungsplatz-Kapazität nicht überschreiten).",
+      "fr": "Gagnez instantanément 50 soldats de rang maximal (ne peut pas dépasser la capacité du terrain d'entraînement). Temps de recharge : 23,5 h.",
+      "ru": "Мгновенно получите 50 солдат высшей категории (не может превышать вместимость полигона). Перезарядка: 23,5 ч.",
+      "tr": "Anında 50 maksimum kademe Asker kazan (Talim Alanı kapasitesini aşamaz). Bekleme süresi: 23,5 sa.",
+      "pl": "Natychmiast zyskaj następującą liczbę żołnierzy maksymalnego poziomu: 50 (nadal obowiązuje limit pojemności placu ćwiczeń). Czas odnowienia: 23,5 godz.",
+      "es": "Obtén instantáneamente 50 soldados de nivel máximo (no puede exceder la capacidad del campo de instrucción). Enfriamiento: 23.5h.",
+      "pt": "Obtenha instantaneamente 50 Soldados de classe máxima (não pode exceder a capacidade do Campo de Treinamento). Recarga: 23,5h.",
+      "de": "Erhalte sofort 50 Soldaten der höchsten Stufe (kann Übungsplatz-Kapazität nicht überschreiten). Abklingzeit: 23,5h.",
       "ko": "사용 시 최고 레벨 병사 50명을 즉시 획득한다(연병장 수용량 초과 불가). 쿨타임 23.5시간.",
       "zh": "使用后，立即获得50个最高等级的士兵（无法超出校场容量），冷却23.5小时。",
       "th": "เมื่อใช้จะได้รับทหารระดับสูงสุด 50 ทันที (ไม่สามารถเกินความจุลานฝึก) คูลดาวน์ 23.5 ชั่วโมง"
@@ -3144,26 +3084,14 @@
       "zh": "使用后，立即获得50个最高等级的士兵（无法超出校场容量），冷却23.5小时。",
       "th": "เมื่อใช้จะได้รับทหารระดับสูงสุด 50 ทันที (ไม่สามารถเกินความจุลานฝึก) คูลดาวน์ 23.5 ชั่วโมง"
     },
-    "Instantly gain 8h worth of Food, Metal and Oil from your Shelter. Cooldown: 23.5h.": {
-      "fr": "Gagnez instantanément 8 h de vivres, métal et pétrole de votre abri. Temps de recharge : 23,5 h.",
-      "ru": "Мгновенно получите еду, металл и нефть в объеме 8 ч из убежища. Перезарядка: 23,5 ч.",
-      "tr": "Sığınağından anında 8 saatlik Gıda, Metal ve Petrol kazan. Bekleme süresi: 23,5 sa.",
-      "pl": "Natychmiast otrzymaj równowartość 8 godz. produkcji żywności, metalu i ropy ze swojego schronienia. Czas odnowienia: 23,5 godz.",
-      "es": "Obtén al instante el equivalente a 8 h de comida, metal y petróleo de tu refugio. Enfriamiento: 23,5 h.",
-      "pt": "Obtenha instantaneamente 8h de Alimento, Metal e Petróleo do seu Abrigo. Recarga: 23,5h.",
-      "de": "Erhalte sofort 8h im Wert von Nahrung, Metall und Öl aus deinem Unterschlupf. Abklingzeit: 23,5h.",
-      "ko": "사용 시 피난소의 8시간 생산량에 해당하는 식량/금속/석유를 즉시 획득합니다. 쿨타임 23.5시간.",
-      "zh": "使用后，立刻获得避难所内8小时产量的食物/金属/石油。冷却23.5小时。",
-      "th": "เมื่อใช้จะได้รับผลผลิตเสบียง/โลหะ/น้ำมันจากที่หลบภัยเป็นเวลา 8 ชั่วโมงทันที คูลดาวน์ 23.5 ชั่วโมง"
-    },
     "Instantly shorten all Building Queues by 120m.": {
-      "fr": "Raccourcit instantanément toutes les files d'attente de construction de 120 min.",
-      "ru": "Мгновенно сокращает время всех очередей строительства на 120 мин.",
-      "tr": "Tüm İnşaat Sıralarını anında 120 dk kısalt.",
-      "pl": "Natychmiast skróć budowę we wszystkich kolejkach budowy o 120 min.",
-      "es": "Reduce al instante todas las filas de construcción en 120 min.",
-      "pt": "Reduz instantaneamente todas as Filas de Construção em 120m.",
-      "de": "Verkürzt sofort alle Gebäude-Warteschlangen um 120m.",
+      "fr": "Raccourcit instantanément toutes les files d'attente de construction de 120 min. Temps de recharge : 47,5 h.",
+      "ru": "Мгновенно сокращает время всех очередей строительства на 120 мин. Перезарядка: 47,5 ч.",
+      "tr": "Tüm İnşaat Sıralarını anında 120 dk kısalt. Bekleme Süresi: 47,5 sa.",
+      "pl": "Natychmiast skróć budowę we wszystkich kolejkach budowy o 120 min. Czas odnowienia: 47,5 godz.",
+      "es": "Reduce al instante todas las filas de construcción en 120 min. Enfriamiento: 47,5 h.",
+      "pt": "Reduz instantaneamente todas as Filas de Construção em 120m. Recarga: 47,5h.",
+      "de": "Verkürzt sofort alle Gebäude-Warteschlangen um 120m. Abklingzeit: 47,5h.",
       "ko": "모든 건축 대기열 시간이 120분 단축된다. 쿨타임 47.5시간.",
       "zh": "立即减少所有建筑伫列的时间120分钟。冷却47.5小时。",
       "th": "ลดระยะเวลาในคิวการก่อสร้างทั้งหมด 120 นาที คูลดาวน์ 47.5 ชั่วโมง"
@@ -3241,13 +3169,13 @@
       "th": "ลดระยะเวลาในคิวการวิจัยทั้งหมด 1200 นาที คูลดาวน์ 47.5 ชั่วโมง"
     },
     "Instantly shorten all Research Queues by 240m.": {
-      "fr": "Raccourcit instantanément toutes les files d'attente de recherche de 240 min.",
-      "ru": "Мгновенно сокращает время всех очередей исследований на 240 мин.",
-      "tr": "Tüm Araştırma Sıralarını anında 240 dk kısalt.",
-      "pl": "Natychmiast skróć badania we wszystkich kolejkach badań o 240 min.",
-      "es": "Reduce al instante todas las filas de investigación en 240 min.",
-      "pt": "Reduz instantaneamente todas as Filas de Pesquisa em 240m.",
-      "de": "Verkürzt sofort alle Forschungs-Warteschlangen um 240m.",
+      "fr": "Raccourcit instantanément toutes les files d'attente de recherche de 240 min. Temps de recharge : 47,5 h.",
+      "ru": "Мгновенно сокращает время всех очередей исследований на 240 мин. Перезарядка: 47,5 ч.",
+      "tr": "Tüm Araştırma Sıralarını anında 240 dk kısalt. Bekleme Süresi: 47,5 sa.",
+      "pl": "Natychmiast skróć badania we wszystkich kolejkach badań o 240 min. Czas odnowienia: 47,5 godz.",
+      "es": "Reduce al instante todas las filas de investigación en 240 min. Enfriamiento: 47,5 h.",
+      "pt": "Reduz instantaneamente todas as Filas de Pesquisa em 240m. Recarga: 47,5h.",
+      "de": "Verkürzt sofort alle Forschungs-Warteschlangen um 240m. Abklingzeit: 47,5h.",
       "ko": "모든 연구 대기열 시간이 240분 단축된다. 쿨타임 47.5시간.",
       "zh": "立即减少所有研究伫列的时间240分钟。冷却47.5小时。",
       "th": "ลดระยะเวลาในคิวการวิจัยทั้งหมด 240 นาที คูลดาวน์ 47.5 ชั่วโมง"
@@ -3527,18 +3455,6 @@
       "ko": "먼로 전용 무기",
       "zh": "门罗的专属武器",
       "th": "อาวุธเฉพาะตัวของมอนโร"
-    },
-    "Monsters drop extra Mutant Shards. Daily limit: x5.": {
-      "fr": "Les monstres lâchent des Fragments mutants supplémentaires. Limite quotidienne : x5.",
-      "ru": "Монстры роняют дополнительные фрагменты мутантов. Ежедневный лимит: x5.",
-      "tr": "Canavarlar ekstra Mutant Parçası düşürür. Günlük sınır: x5.",
-      "pl": "Możesz zrobyć z potworów dodatkowe odłamki mutanta. Dzienny limit: ×5.",
-      "es": "Los monstruos sueltan Fragmentos mutantes adicionales. Límite diario: x5.",
-      "pt": "Monstros derrubam espólios de Fragmentos Mutantes extras. Limite diário: x5.",
-      "de": "Monster lassen zusätzliche Mutanten-Splitter fallen. Tageslimit: x5.",
-      "ko": "필드 몬스터 처치 시 돌연변이 조각이 추가로 드롭된다(일일 최대 5개)",
-      "zh": "击杀野怪时，额外掉落突变切片，每天上限5个。",
-      "th": "เมื่อกำจัดมอนสเตอร์ป่า จะดรอปชิ้นส่วนกลายพันธุ์เพิ่ม จำกัดสูงสุด 5 ชิ้นต่อวัน"
     },
     "More than 1,500,000 Influence": {
       "es": "Más de 1.500.000 Influencia",
@@ -3841,13 +3757,13 @@
       "th": "เลือกอาวุธที่ตรงกับทีมที่คุณใช้ เปิดรายการของฮีโร่แต่ละตัวเพื่อรับเอฟเฟกต์ทักษะทั้งหมดและค่าใช้จ่ายในการอัปเกรด"
     },
     "Place a [Battle Flag] on open ground. Allied troops within range gain Destruction +100 (stackable up to 5 times). Lasts 30m,": {
-      "fr": "Placez un [drapeau de guerre] sur un terrain vide. Les troupes alliées à portée obtiennent Destruction +100 (cumulable jusqu'à 5 fois). Durée : 30 min.",
-      "ru": "Установите [Боевой флаг] на пустой земле. Союзные войска в радиусе действия получают +100 к разрушению (суммируется до 5 раз). Длительность: 30 мин.",
-      "tr": "Boş zemine bir [Savaş Bayrağı] yerleştir. Menzil içindeki müttefik birlikler +100 İmha kazanır (5 kata kadar birikebilir). 30 dk sürer,",
-      "pl": "Umieść sztandar wojenny na otwartym terenie. Oddziały sojuszników w zasięgu otrzymują +100 do niszczycielskości (efekt kumuluje się do 5 razy). Czas trwania: 30 min.",
-      "es": "Coloca una [bandera de batalla] en terreno abierto. Las tropas aliadas dentro del alcance obtienen Destrucción +100 (se puede acumular hasta 5 veces). Dura 30 min.",
-      "pt": "Coloca uma [Bandeira de Batalha] no terreno livre. As tropas aliadas dentro do alcance ganham Destruição +100 (acumula até 5 vezes). Duração: 30m,",
-      "de": "Platziert eine [Kampfflagge] auf offenem Gelände. Verbündete Truppen in Reichweite erhalten Zerstörung +100 (stapelbar bis zu 5-mal). Hält 30m an,",
+      "fr": "Placez un [drapeau de guerre] sur un terrain vide. Les troupes alliées à portée obtiennent Destruction +100 (cumulable jusqu'à 5 fois). Durée : 30 min. Temps de recharge : 71,5 h.",
+      "ru": "Установите [Боевой флаг] на пустой земле. Союзные войска в радиусе действия получают +100 к разрушению (суммируется до 5 раз). Длительность: 30 мин. Перезарядка: 71,5 ч.",
+      "tr": "Boş zemine bir [Savaş Bayrağı] yerleştir. Menzil içindeki müttefik birlikler +100 İmha kazanır (5 kata kadar birikebilir). 30 dk sürer, Bekleme Süresi: 71,5 sa.",
+      "pl": "Umieść sztandar wojenny na otwartym terenie. Oddziały sojuszników w zasięgu otrzymują +100 do niszczycielskości (efekt kumuluje się do 5 razy). Czas trwania: 30 min. Czas odnowienia: 71,5 godz.",
+      "es": "Coloca una [bandera de batalla] en terreno abierto. Las tropas aliadas dentro del alcance obtienen Destrucción +100 (se puede acumular hasta 5 veces). Dura 30 min. Enfriamiento: 71,5 h.",
+      "pt": "Coloca uma [Bandeira de Batalha] no terreno livre. As tropas aliadas dentro do alcance ganham Destruição +100 (acumula até 5 vezes). Duração: 30m, Recarga: 71,5h.",
+      "de": "Platziert eine [Kampfflagge] auf offenem Gelände. Verbündete Truppen in Reichweite erhalten Zerstörung +100 (stapelbar bis zu 5-mal). Hält 30m an, Abklingzeit: 71,5h.",
       "ko": "공터에 [전투 깃발]을 설치하면 범위 내 아군 부대의 파괴력이 100 증가한다(최대 5스택 중첩). 지속 시간 30분. 재사용 대기 시간 71.5시간.",
       "zh": "在空地上设立【战旗】，战旗范围内友军部队的破坏值提升100（可叠加最多5次）。持续30分钟，冷却71.5小时。",
       "th": "ตั้ง [ธงรบ] บนพื้นที่ว่าง พลังทำลายล้างของกองกำลังฝ่ายเราในอาณาเขตเพิ่มขึ้น 100 (ซ้อนทับได้สูงสุด 5 ครั้ง) คงอยู่ 30 นาที คูลดาวน์ 71.5 ชั่วโมง"
@@ -3865,13 +3781,13 @@
       "th": "ตั้ง [ธงรบ] บนพื้นที่ว่าง พลังทำลายล้างของกองกำลังฝ่ายเราในอาณาเขตเพิ่มขึ้น 100 (ซ้อนทับได้สูงสุด 5 ครั้ง) คงอยู่ 30 นาที คูลดาวน์ 71.5 ชั่วโมง"
     },
     "Place a [War Flag] on the empty ground. Allied Bases within its range gain +2% ATK (stacks up to 5 times). Lasts 30m.": {
-      "fr": "Placez un [drapeau de guerre] sur un terrain vide. Les bases alliées à portée obtiennent +2% d'ATQ (cumulable jusqu'à 5 fois). Durée : 30 min.",
-      "ru": "Разместите [Боевое знамя] на свободной клетке. Союзные базы в радиусе действия получают +2% ед. к АТК (суммируется до 5 раз). Длительность: 30 мин.",
-      "tr": "Boş zemine bir [Savaş Bayrağı] yerleştir. Menzilindeki Müttefik Üsler +2% SAL kazanır (5 kata kadar birikir). 30 dk sürer.",
-      "pl": "Umieść sztandar wojenny na pustym terenie. Bazy sojuszników w jego zasięgu otrzymują +2% do ataku (efekt kumuluje się do 5 razy). Czas trwania: 30 min.",
-      "es": "Coloca una [Bandera de Guerra] en terreno vacío. Las bases aliadas dentro de su alcance obtienen +2% ATQ (se acumula hasta 5 veces). Dura 30min.",
-      "pt": "Coloca uma [Bandeira de Guerra] no terreno vazio. As Bases aliadas dentro do alcance ganham +2% de ATQ (acumula até 5 vezes). Duração: 30m.",
-      "de": "Platziere eine [Kriegsflagge] auf leerem Boden. Verbündete Basen in ihrer Reichweite erhalten +2% ANG (stapelt bis zu 5-mal). Dauer 30m.",
+      "fr": "Placez un [drapeau de guerre] sur un terrain vide. Les bases alliées à portée obtiennent +2% d'ATQ (cumulable jusqu'à 5 fois). Durée : 30 min. Temps de recharge : 71,5 h.",
+      "ru": "Разместите [Боевое знамя] на свободной клетке. Союзные базы в радиусе действия получают +2% ед. к АТК (суммируется до 5 раз). Длительность: 30 мин. Перезарядка: 71,5 ч.",
+      "tr": "Boş zemine bir [Savaş Bayrağı] yerleştir. Menzilindeki Müttefik Üsler +2% SAL kazanır (5 kata kadar birikir). 30 dk sürer. Bekleme süresi: 71,5 sa.",
+      "pl": "Umieść sztandar wojenny na pustym terenie. Bazy sojuszników w jego zasięgu otrzymują +2% do ataku (efekt kumuluje się do 5 razy). Czas trwania: 30 min. Czas odnowienia: 71,5 godz.",
+      "es": "Coloca una [Bandera de Guerra] en terreno vacío. Las bases aliadas dentro de su alcance obtienen +2% ATQ (se acumula hasta 5 veces). Dura 30min. Enfriamiento: 71.5h.",
+      "pt": "Coloca uma [Bandeira de Guerra] no terreno vazio. As Bases aliadas dentro do alcance ganham +2% de ATQ (acumula até 5 vezes). Duração: 30m. Recarga: 71,5h.",
+      "de": "Platziere eine [Kriegsflagge] auf leerem Boden. Verbündete Basen in ihrer Reichweite erhalten +2% ANG (stapelt bis zu 5-mal). Dauer 30m. Abklingzeit: 71,5h.",
       "ko": "빈 땅에 [전투 깃발]을 설치하여 범위 내에 기지가 있는 아군의 공격력을 2% 증가시킨다(최대 5회 스택 중첩). 지속 시간 30분. 쿨타임 71.5시간.",
       "zh": "在空地上设立【战旗】，基地在战旗范围内的友军的攻击提升2%（最多可叠加5次）。持续30分钟，冷却71.5小时。",
       "th": "ติดตั้ง [ธงรบ] บนพื้นที่ว่าง เพิ่มพลังโจมตี 2% ให้กับพันธมิตรที่ฐานอยู่ในระยะ (ซ้อนทับได้สูงสุด 5 ครั้ง) ต่อเนื่อง 30 นาที คูลดาวน์ 71.5 ชั่วโมง"
@@ -5605,13 +5521,13 @@
       "th": "การแสดงเมนูการสร้างโรงกลั่น ผลึกยูเรเนียม I–IV"
     },
     "Use on an ally to grant both of you +10% building speed (cannot stack). Lasts 60m.": {
-      "fr": "À utiliser sur un allié pour lui conférer, ainsi qu'à vous-même, +10% de vitesse de construction (non cumulable). Durée : 60 min.",
-      "ru": "Примените на союзника, чтобы дать вам обоим +10% к скорости строительства (не суммируется). Длительность: 60 мин.",
-      "tr": "Bir müttefik üzerinde kullanarak ikinize de +10% inşaat hızı kazandır (birikmez). 60 dk sürer.",
-      "pl": "Użyj na sojuszniku. Zwiększa o 10% szybkość budowy twoją i sojusznika (efekt nie kumuluje się). Czas trwania: 60 min.",
-      "es": "Úsalo en un aliado para que ambos obtengan +10% de velocidad de construcción (no se acumula). Dura 60 min.",
-      "pt": "Use em um aliado para conceder a ambos +10% de velocidade de construção (não acumulável). Duração: 60min.",
-      "de": "Bei einem Verbündeten anwenden, um euch beiden +10% Baugeschwindigkeit zu gewähren (nicht stapelbar). Hält 60m",
+      "fr": "À utiliser sur un allié pour lui conférer, ainsi qu'à vous-même, +10% de vitesse de construction (non cumulable). Durée : 60 min. Temps de recharge : 23,5 h.",
+      "ru": "Примените на союзника, чтобы дать вам обоим +10% к скорости строительства (не суммируется). Длительность: 60 мин. Перезарядка: 23,5 ч.",
+      "tr": "Bir müttefik üzerinde kullanarak ikinize de +10% inşaat hızı kazandır (birikmez). 60 dk sürer. Bekleme süresi: 23,5 sa.",
+      "pl": "Użyj na sojuszniku. Zwiększa o 10% szybkość budowy twoją i sojusznika (efekt nie kumuluje się). Czas trwania: 60 min. Czas odnowienia: 23,5 godz.",
+      "es": "Úsalo en un aliado para que ambos obtengan +10% de velocidad de construcción (no se acumula). Dura 60 min. Enfriamiento: 23,5 h.",
+      "pt": "Use em um aliado para conceder a ambos +10% de velocidade de construção (não acumulável). Duração: 60min. Recarga: 23,5h.",
+      "de": "Bei einem Verbündeten anwenden, um euch beiden +10% Baugeschwindigkeit zu gewähren (nicht stapelbar). Hält 60m Abklingzeit: 23,5 Std.",
       "ko": "연맹원 1명에게 사용 시 자신과 대상의 건물 건설 속도가 함께 10% 증가한다(중첩 불가). 지속 시간 60분. 쿨타임 23.5시간.",
       "zh": "对一名盟友使用，同时提升自己和盟友的建筑速度10%（不可叠加）。持续60分钟，冷却23.5小时。",
       "th": "ใช้กับพันธมิตร 1 คน เพิ่มความเร็วการก่อสร้างของตนเองและพันธมิตร 10% (ไม่สามารถซ้อนทับได้) เป็นเวลา 60 นาที คูลดาวน์ 23.5 ชั่วโมง"
@@ -5629,13 +5545,13 @@
       "th": "ใช้กับพันธมิตร 1 คน เพิ่มความเร็วการก่อสร้างของตนเองและพันธมิตร 10% (ไม่สามารถซ้อนทับได้) เป็นเวลา 60 นาที คูลดาวน์ 23.5 ชั่วโมง"
     },
     "Use on an ally to grant both of you +10% hospital capacity (cannot stack). Lasts 240m.": {
-      "fr": "À utiliser sur un allié pour lui conférer, ainsi qu'à vous-même, +10% de capacité hospitalière (non cumulable). Durée : 4 h.",
-      "ru": "Примените на союзника, чтобы дать вам обоим +10% к вместимости госпиталя (не суммируется). Длительность: 240 мин.",
-      "tr": "Bir müttefik üzerinde kullanarak ikinize de +10% hastane kapasitesi kazandır (birikmez). 240 dk sürer.",
-      "pl": "Użyj na sojuszniku. Zwiększa o 10% pojemność szpitala twoją i sojusznika (efekt nie kumuluje się). Czas trwania: 240 min.",
-      "es": "Úsalo en un aliado para que ambos obtengan +10% de capacidad hospitalaria (no se acumula). Dura 240 min.",
-      "pt": "Use em um aliado para conceder a ambos +10% de capacidade hospitalar (não acumulável). Duração: 240m.",
-      "de": "Verwende es bei einem Verbündeten, um euch beiden +10% Krankenhauskapazität zu gewähren (nicht stapelbar). Hält 240m an.",
+      "fr": "À utiliser sur un allié pour lui conférer, ainsi qu'à vous-même, +10% de capacité hospitalière (non cumulable). Durée : 4 h. Temps de recharge : 71,5 h.",
+      "ru": "Примените на союзника, чтобы дать вам обоим +10% к вместимости госпиталя (не суммируется). Длительность: 240 мин. Перезарядка: 71,5 ч.",
+      "tr": "Bir müttefik üzerinde kullanarak ikinize de +10% hastane kapasitesi kazandır (birikmez). 240 dk sürer. Bekleme süresi: 71 sa 30 dk.",
+      "pl": "Użyj na sojuszniku. Zwiększa o 10% pojemność szpitala twoją i sojusznika (efekt nie kumuluje się). Czas trwania: 240 min. Czas odnowienia: 71,5 godz.",
+      "es": "Úsalo en un aliado para que ambos obtengan +10% de capacidad hospitalaria (no se acumula). Dura 240 min. Enfriamiento: 71,5 h.",
+      "pt": "Use em um aliado para conceder a ambos +10% de capacidade hospitalar (não acumulável). Duração: 240m. Recarga: 71,5h.",
+      "de": "Verwende es bei einem Verbündeten, um euch beiden +10% Krankenhauskapazität zu gewähren (nicht stapelbar). Hält 240m an. Abklingzeit: 71,5h.",
       "ko": "연맹원 1명에게 사용 시 자신과 대상의 병원 수용량이 10% 증가한다(중첩 불가). 지속 시간 240분. 쿨타임 71.5시간.",
       "zh": "对一名盟友使用，同时提升自己和盟友的医院容量10%（不可叠加）。持续240分钟，冷却71.5小时。",
       "th": "ใช้กับพันธมิตร เพิ่มความจุโรงพยาบาล 10% ให้กับตัวเองและพันธมิตร (ไม่สามารถซ้อนทับได้) เป็นเวลา 240 นาที คูลดาวน์ 71.5 ชั่วโมง"
@@ -5653,13 +5569,13 @@
       "th": "ใช้กับพันธมิตร เพิ่มความจุโรงพยาบาล 10% ให้กับตัวเองและพันธมิตร (ไม่สามารถซ้อนทับได้) เป็นเวลา 240 นาที คูลดาวน์ 71.5 ชั่วโมง"
     },
     "Use on an ally to grant both of you +10% research speed (cannot stack). Lasts 60m.": {
-      "fr": "À utiliser sur un allié pour lui conférer, ainsi qu'à vous-même, +10% de vitesse de recherche (non cumulable). Durée : 60 min.",
-      "ru": "Примените на союзника, чтобы дать вам обоим +10% к скорости исследований (не суммируется). Длительность: 60 мин.",
-      "tr": "Bir müttefik üzerinde kullanarak ikinize de +10% araştırma hızı kazandır (birikmez). 60 dk sürer.",
-      "pl": "Użyj na sojuszniku. Zwiększa o 10% szybkość badań twoją i sojusznika (efekt nie kumuluje się). Czas trwania: 60 min.",
-      "es": "Úsalo en un aliado para que ambos obtengan +10% de velocidad de investigación (no se acumula). Dura 60 min.",
-      "pt": "Use em um aliado para conceder a ambos +10% de velocidade de pesquisa (não acumulável). Duração: 60min.",
-      "de": "Bei einem Verbündeten anwenden, um euch beiden +10% Forschungsgeschwindigkeit zu gewähren (nicht stapelbar). Hält 60m",
+      "fr": "À utiliser sur un allié pour lui conférer, ainsi qu'à vous-même, +10% de vitesse de recherche (non cumulable). Durée : 60 min. Temps de recharge : 23,5 h.",
+      "ru": "Примените на союзника, чтобы дать вам обоим +10% к скорости исследований (не суммируется). Длительность: 60 мин. Перезарядка: 23,5 ч.",
+      "tr": "Bir müttefik üzerinde kullanarak ikinize de +10% araştırma hızı kazandır (birikmez). 60 dk sürer. Bekleme süresi: 23,5 sa.",
+      "pl": "Użyj na sojuszniku. Zwiększa o 10% szybkość badań twoją i sojusznika (efekt nie kumuluje się). Czas trwania: 60 min. Czas odnowienia: 23,5 godz.",
+      "es": "Úsalo en un aliado para que ambos obtengan +10% de velocidad de investigación (no se acumula). Dura 60 min. Enfriamiento: 23,5 h.",
+      "pt": "Use em um aliado para conceder a ambos +10% de velocidade de pesquisa (não acumulável). Duração: 60min. Recarga: 23,5h.",
+      "de": "Bei einem Verbündeten anwenden, um euch beiden +10% Forschungsgeschwindigkeit zu gewähren (nicht stapelbar). Hält 60m Abklingzeit: 23,5 Std.",
       "ko": "연맹원 1명에게 사용 시 자신과 대상의 테크 연구 속도가 함께 10% 증가한다(중첩 불가). 지속 시간 60분. 쿨타임 23.5시간.",
       "zh": "对一名盟友使用，同时提升自己和盟友的研究速度10%（不可叠加）。持续60分钟，冷却23.5小时。",
       "th": "ใช้กับพันธมิตร 1 คน เพิ่มความเร็วการวิจัยของตนเองและพันธมิตร 10% (ไม่สามารถซ้อนทับได้) เป็นเวลา 60 นาที คูลดาวน์ 23.5 ชั่วโมง"
@@ -5749,13 +5665,13 @@
       "th": "ใช้กับพันธมิตร เพิ่มความจุโรงพยาบาล 50% ให้กับตัวเองและพันธมิตร (ไม่สามารถซ้อนทับได้) เป็นเวลา 240 นาที คูลดาวน์ 71.5 ชั่วโมง"
     },
     "Use on yourself or an ally to grant a 1h shield (cannot stack).": {
-      "fr": "À utiliser sur vous-même ou sur un allié pour octroyer un bouclier de 1 h (non cumulable).",
-      "ru": "Примените на себя или союзника, чтобы получить щит на 1 ч (не суммируется).",
-      "tr": "Kendin veya bir müttefik üzerinde kullanarak 1 sa kalkan kazandır (birikmez).",
-      "pl": "Użyj na sobie lub sojuszniku. Zapewnia celowi osłonę na 1 godz. (nie kumuluje się).",
-      "es": "Úsalo en ti o en un aliado para otorgar un escudo de 1 h (no se acumula).",
-      "pt": "Use em si mesmo ou em um aliado para conceder um escudo de 1h (não acumulável).",
-      "de": "Verwende es bei dir selbst oder einem Verbündeten, um einen 1h Schild zu gewähren (nicht stapelbar).",
+      "fr": "À utiliser sur vous-même ou sur un allié pour octroyer un bouclier de 1 h (non cumulable). Temps de recharge : 71,5 h.",
+      "ru": "Примените на себя или союзника, чтобы получить щит на 1 ч (не суммируется). Перезарядка: 71,5 ч.",
+      "tr": "Kendin veya bir müttefik üzerinde kullanarak 1 sa kalkan kazandır (birikmez). Bekleme süresi: 71 sa 30 dk.",
+      "pl": "Użyj na sobie lub sojuszniku. Zapewnia celowi osłonę na 1 godz. (nie kumuluje się). Czas odnowienia: 71,5 godz.",
+      "es": "Úsalo en ti o en un aliado para otorgar un escudo de 1 h (no se acumula). Enfriamiento: 71,5 h.",
+      "pt": "Use em si mesmo ou em um aliado para conceder um escudo de 1h (não acumulável). Recarga: 71,5h.",
+      "de": "Verwende es bei dir selbst oder einem Verbündeten, um einen 1h Schild zu gewähren (nicht stapelbar). Abklingzeit: 71,5h.",
       "ko": "자신 또는 연맹원 1명에게 1시간 동안 지속되는 실드를 부여한다(중첩 불가). 쿨타임 71.5시간.",
       "zh": "对自己或一名盟友使用，使目标获得1小时的护盾（不可叠加）。冷却71.5小时。",
       "th": "มอบโล่ป้องกันให้ตัวเองหรือพันธมิตร 1 คนนาน 1 ชั่วโมง (ไม่สามารถซ้อนทับได้) คูลดาวน์ 71.5 ชั่วโมง"
@@ -6492,66 +6408,6 @@
       "zh": "战争狂热状态下，伤害提升5%。",
       "th": "ในสถานะคลั่งสงคราม เพิ่มความเสียหาย 5%"
     },
-    "While reinforcing an ally's Base, reduce the death rate of soldies in the Drill Ground by 10% (does not stack).Reduce the death rate of soldiers in the Drill Ground by 10% (does not stack).": {
-      "fr": "Lors du renforcement d'une base alliée, réduit le taux de mortalité des soldats au Terrain d'entraînement de 10% (ne se cumule pas). Réduit le taux de mortalité des soldats au Terrain d'entraînement de 10% (ne se cumule pas).",
-      "ru": "При усилении базы союзника смертность солдат на полигоне снижается на 10% (не суммируется).",
-      "tr": "Bir müttefikin Üssünü güçlendirirken, Talim Alanındaki askerlerin ölüm oranını 10% azalt (birikmez).Talim Alanındaki askerlerin ölüm oranını 10% azalt (birikmez).",
-      "pl": "Podczas wspierania bazy sojusznika, zmniejsz śmiertelność żołnierzy z placu ćwiczeń o 10% (efekt nie kumuluje się). Zmniejsz śmiertelność żołnierzy z placu ćwiczeń o 10% (efekt nie kumuluje się).",
-      "es": "Al reforzar la Base de un aliado, reduce la tasa de mortalidad de soldados en el Campo de instrucción en 10% (no se acumula).Reduce la tasa de mortalidad de soldados en el Campo de instrucción en 10% (no se acumula).",
-      "pt": "Ao reforçar a Base de um aliado, reduz a taxa de morte de soldados no Campo de Treinamento em 10% (não acumula). Reduz a taxa de baixas de soldados no Campo de Treinamento em 10% (não acumula).",
-      "de": "Während der Verstärkung der Basis eines Verbündeten wird die Todesrate der Soldaten auf dem Übungsplatz um 10% reduziert. (stapelt sich nicht). Reduziert die Todesrate der Soldaten auf dem Übungsplatz um 10% (stapelt sich nicht).",
-      "ko": "연맹원 기지 증원 시, 해당 연병장 내의 병사 사망률이 10% 감소한다 (중첩 불가)",
-      "zh": "增援盟友基地时，盟友校场内的士兵的阵亡率降低10% （不可叠加）。",
-      "th": "เมื่อส่งกำลังเสริมให้ฐานพันธมิตร อัตราการตายของทหารในลานฝึกจะลดลง 10% (ไม่สามารถซ้อนทับได้)"
-    },
-    "While reinforcing an ally's Base, reduce the death rate of soldies in the Drill Ground by 15% (does not stack).Reduce the death rate of soldiers in the Drill Ground by 15% (does not stack).": {
-      "fr": "Lors du renforcement d'une base alliée, réduit le taux de mortalité des soldats au Terrain d'entraînement de 15% (ne se cumule pas). Réduit le taux de mortalité des soldats au Terrain d'entraînement de 15% (ne se cumule pas).",
-      "ru": "При усилении базы союзника смертность солдат на полигоне снижается на 15% (не суммируется).",
-      "tr": "Bir müttefikin Üssünü güçlendirirken, Talim Alanındaki askerlerin ölüm oranını 15% azalt (birikmez).Talim Alanındaki askerlerin ölüm oranını 15% azalt (birikmez).",
-      "pl": "Podczas wspierania bazy sojusznika, zmniejsz śmiertelność żołnierzy z placu ćwiczeń o 15% (efekt nie kumuluje się). Zmniejsz śmiertelność żołnierzy z placu ćwiczeń o 15% (efekt nie kumuluje się).",
-      "es": "Al reforzar la Base de un aliado, reduce la tasa de mortalidad de soldados en el Campo de instrucción en 15% (no se acumula).Reduce la tasa de mortalidad de soldados en el Campo de instrucción en 15% (no se acumula).",
-      "pt": "Ao reforçar a Base de um aliado, reduz a taxa de morte de soldados no Campo de Treinamento em 15% (não acumula). Reduz a taxa de baixas de soldados no Campo de Treinamento em 15% (não acumula).",
-      "de": "Während der Verstärkung der Basis eines Verbündeten wird die Todesrate der Soldaten auf dem Übungsplatz um 15% reduziert. (stapelt sich nicht). Reduziert die Todesrate der Soldaten auf dem Übungsplatz um 15% (stapelt sich nicht).",
-      "ko": "연맹원 기지 증원 시, 해당 연병장 내의 병사 사망률이 15% 감소한다 (중첩 불가)",
-      "zh": "增援盟友基地时，盟友校场内的士兵的阵亡率降低15% （不可叠加）。",
-      "th": "เมื่อส่งกำลังเสริมให้ฐานพันธมิตร อัตราการตายของทหารในลานฝึกจะลดลง 15% (ไม่สามารถซ้อนทับได้)"
-    },
-    "While reinforcing an ally's Base, reduce the death rate of soldies in the Drill Ground by 20% (does not stack).Reduce the death rate of soldiers in the Drill Ground by 20% (does not stack).": {
-      "fr": "Lors du renforcement d'une base alliée, réduit le taux de mortalité des soldats au Terrain d'entraînement de 20% (ne se cumule pas). Réduit le taux de mortalité des soldats au Terrain d'entraînement de 20% (ne se cumule pas).",
-      "ru": "При усилении базы союзника смертность солдат на полигоне снижается на 20% (не суммируется).",
-      "tr": "Bir müttefikin Üssünü güçlendirirken, Talim Alanındaki askerlerin ölüm oranını 20% azalt (birikmez).Talim Alanındaki askerlerin ölüm oranını 20% azalt (birikmez).",
-      "pl": "Podczas wspierania bazy sojusznika, zmniejsz śmiertelność żołnierzy z placu ćwiczeń o 20% (efekt nie kumuluje się). Zmniejsz śmiertelność żołnierzy z placu ćwiczeń o 20% (efekt nie kumuluje się).",
-      "es": "Al reforzar la Base de un aliado, reduce la tasa de mortalidad de soldados en el Campo de instrucción en 20% (no se acumula).Reduce la tasa de mortalidad de soldados en el Campo de instrucción en 20% (no se acumula).",
-      "pt": "Ao reforçar a Base de um aliado, reduz a taxa de morte de soldados no Campo de Treinamento em 20% (não acumula). Reduz a taxa de baixas de soldados no Campo de Treinamento em 20% (não acumula).",
-      "de": "Während der Verstärkung der Basis eines Verbündeten wird die Todesrate der Soldaten auf dem Übungsplatz um 20% reduziert. (stapelt sich nicht). Reduziert die Todesrate der Soldaten auf dem Übungsplatz um 20% (stapelt sich nicht).",
-      "ko": "연맹원 기지 증원 시, 해당 연병장 내의 병사 사망률이 20% 감소한다 (중첩 불가)",
-      "zh": "增援盟友基地时，盟友校场内的士兵的阵亡率降低20% （不可叠加）。",
-      "th": "เมื่อส่งกำลังเสริมให้ฐานพันธมิตร อัตราการตายของทหารในลานฝึกจะลดลง 20% (ไม่สามารถซ้อนทับได้)"
-    },
-    "While reinforcing an ally's Base, reduce the death rate of soldies in the Drill Ground by 25% (does not stack).Reduce the death rate of soldiers in the Drill Ground by 25% (does not stack).": {
-      "fr": "Lors du renforcement d'une base alliée, réduit le taux de mortalité des soldats au Terrain d'entraînement de 25% (ne se cumule pas). Réduit le taux de mortalité des soldats au Terrain d'entraînement de 25% (ne se cumule pas).",
-      "ru": "При усилении базы союзника смертность солдат на полигоне снижается на 25% (не суммируется).",
-      "tr": "Bir müttefikin Üssünü güçlendirirken, Talim Alanındaki askerlerin ölüm oranını 25% azalt (birikmez).Talim Alanındaki askerlerin ölüm oranını 25% azalt (birikmez).",
-      "pl": "Podczas wspierania bazy sojusznika, zmniejsz śmiertelność żołnierzy z placu ćwiczeń o 25% (efekt nie kumuluje się). Zmniejsz śmiertelność żołnierzy z placu ćwiczeń o 25% (efekt nie kumuluje się).",
-      "es": "Al reforzar la Base de un aliado, reduce la tasa de mortalidad de soldados en el Campo de instrucción en 25% (no se acumula).Reduce la tasa de mortalidad de soldados en el Campo de instrucción en 25% (no se acumula).",
-      "pt": "Ao reforçar a Base de um aliado, reduz a taxa de morte de soldados no Campo de Treinamento em 25% (não acumula). Reduz a taxa de baixas de soldados no Campo de Treinamento em 25% (não acumula).",
-      "de": "Während der Verstärkung der Basis eines Verbündeten wird die Todesrate der Soldaten auf dem Übungsplatz um 25% reduziert. (stapelt sich nicht). Reduziert die Todesrate der Soldaten auf dem Übungsplatz um 25% (stapelt sich nicht).",
-      "ko": "연맹원 기지 증원 시, 해당 연병장 내의 병사 사망률이 25% 감소한다 (중첩 불가)",
-      "zh": "增援盟友基地时，盟友校场内的士兵的阵亡率降低25% （不可叠加）。",
-      "th": "เมื่อส่งกำลังเสริมให้ฐานพันธมิตร อัตราการตายของทหารในลานฝึกจะลดลง 25% (ไม่สามารถซ้อนทับได้)"
-    },
-    "While reinforcing an ally's Base, reduce the death rate of soldies in the Drill Ground by 5% (does not stack).Reduce the death rate of soldiers in the Drill Ground by 5% (does not stack).": {
-      "fr": "Lors du renforcement d'une base alliée, réduit le taux de mortalité des soldats au Terrain d'entraînement de 5% (ne se cumule pas). Réduit le taux de mortalité des soldats au Terrain d'entraînement de 5% (ne se cumule pas).",
-      "ru": "При усилении базы союзника смертность солдат на полигоне снижается на 5% (не суммируется).",
-      "tr": "Bir müttefikin Üssünü güçlendirirken, Talim Alanındaki askerlerin ölüm oranını 5% azalt (birikmez).Talim Alanındaki askerlerin ölüm oranını 5% azalt (birikmez).",
-      "pl": "Podczas wspierania bazy sojusznika, zmniejsz śmiertelność żołnierzy z placu ćwiczeń o 5% (efekt nie kumuluje się). Zmniejsz śmiertelność żołnierzy z placu ćwiczeń o 5% (efekt nie kumuluje się).",
-      "es": "Al reforzar la Base de un aliado, reduce la tasa de mortalidad de soldados en el Campo de instrucción en 5% (no se acumula).Reduce la tasa de mortalidad de soldados en el Campo de instrucción en 5% (no se acumula).",
-      "pt": "Ao reforçar a Base de um aliado, reduz a taxa de morte de soldados no Campo de Treinamento em 5% (não acumula). Reduz a taxa de baixas de soldados no Campo de Treinamento em 5% (não acumula).",
-      "de": "Während der Verstärkung der Basis eines Verbündeten wird die Todesrate der Soldaten auf dem Übungsplatz um 5% reduziert. (stapelt sich nicht). Reduziert die Todesrate der Soldaten auf dem Übungsplatz um 5% (stapelt sich nicht).",
-      "ko": "연맹원 기지 증원 시, 해당 연병장 내의 병사 사망률이 5% 감소한다 (중첩 불가)",
-      "zh": "增援盟友基地时，盟友校场内的士兵的阵亡率降低5% （不可叠加）。",
-      "th": "เมื่อส่งกำลังเสริมให้ฐานพันธมิตร อัตราการตายของทหารในลานฝึกจะลดลง 5% (ไม่สามารถซ้อนทับได้)"
-    },
     "Why didn’t my Lab upgrade fix a march already outside?": {
       "es": "¿Por qué mi actualización de laboratorio no solucionó una marcha que ya estaba afuera?",
       "ru": "Почему мое обновление Лаборатории не исправило марш снаружи?",
@@ -7127,6 +6983,150 @@
       "ko": "← 시즌 1 가이드",
       "zh": "← 第一季指南",
       "th": "← คู่มือซีซัน 1"
+    },
+    "Instantly gain Food/Metal/oil equal to 4h of base production. Cooldown: 23.5h.": {
+      "fr": "Obtenez instantanément l'équivalent de 4 h de production de base en vivres / métal / pétrole. Temps de recharge : 23,5 h.",
+      "ru": "Мгновенно дает пищу/металл/нефть в объеме базового производства за 4 ч. Перезарядка: 23,5 ч.",
+      "tr": "Üssün 4 sa. üretimine eşit Gıda/Metal/Petrolü anında kazan. Bekleme Süresi: 23,5 sa.",
+      "pl": "Natychmiast zyskujesz żywność, metal, ropę w ilości odpowiadającej 4 godz. produkcji bazy. Czas odnowienia: 23,5 godz.",
+      "es": "Obtén al instante una cantidad de comida, metal o petróleo equivalente a 4 h de producción de la base. Enfriamiento: 23,5 h.",
+      "pt": "Obtenha instantaneamente Alimento/Metal/Petróleo equivalente a 4h de produção da base. Recarga: 23.5h.",
+      "de": "Erhalte sofort Nahrung/Metall/Öl in Höhe von 4h der Basisproduktion. Abklingzeit: 23.5h.",
+      "ko": "사용 시 기지의 4시간 생산량에 해당하는 음식/금속/석유를 즉시 획득한다. 쿨타임 23.5시간.",
+      "zh": "使用后，立刻获得基地内4小时产量的食物/金属/石油。冷却23.5小时。",
+      "th": "ใช้เพื่อรับผลผลิตเสบียง/โลหะ/น้ำมันจากฐานเป็นเวลา 4 ชั่วโมงทันที คูลดาวน์ 23.5 ชั่วโมง"
+    },
+    "Instantly gain Food/Metal/oil equal to 8h of base production. Cooldown: 23.5h.": {
+      "fr": "Obtenez instantanément l'équivalent de 8 h de production de base en vivres / métal / pétrole. Temps de recharge : 23,5 h.",
+      "ru": "Мгновенно дает пищу/металл/нефть в объеме базового производства за 8 ч. Перезарядка: 23,5 ч.",
+      "tr": "Üssün 8 sa. üretimine eşit Gıda/Metal/Petrolü anında kazan. Bekleme Süresi: 23,5 sa.",
+      "pl": "Natychmiast zyskujesz żywność, metal, ropę w ilości odpowiadającej 8 godz. produkcji bazy. Czas odnowienia: 23,5 godz.",
+      "es": "Obtén al instante una cantidad de comida, metal o petróleo equivalente a 8 h de producción de la base. Enfriamiento: 23,5 h.",
+      "pt": "Obtenha instantaneamente Alimento/Metal/Petróleo equivalente a 8h de produção da base. Recarga: 23.5h.",
+      "de": "Erhalte sofort Nahrung/Metall/Öl in Höhe von 8h der Basisproduktion. Abklingzeit: 23.5h.",
+      "ko": "사용 시 기지의 8시간 생산량에 해당하는 음식/금속/석유를 즉시 획득한다. 쿨타임 23.5시간.",
+      "zh": "使用后，立刻获得基地内8小时产量的食物/金属/石油。冷却23.5小时。",
+      "th": "ใช้เพื่อรับผลผลิตเสบียง/โลหะ/น้ำมันจากฐานเป็นเวลา 8 ชั่วโมงทันที คูลดาวน์ 23.5 ชั่วโมง"
+    },
+    "Instantly gain Food/Metal/oil equal to 12h of base production. Cooldown: 23.5h.": {
+      "fr": "Obtenez instantanément l'équivalent de 12 h de production de base en vivres / métal / pétrole. Temps de recharge : 23,5 h.",
+      "ru": "Мгновенно дает пищу/металл/нефть в объеме базового производства за 12 ч. Перезарядка: 23,5 ч.",
+      "tr": "Üssün 12 sa. üretimine eşit Gıda/Metal/Petrolü anında kazan. Bekleme Süresi: 23,5 sa.",
+      "pl": "Natychmiast zyskujesz żywność, metal, ropę w ilości odpowiadającej 12 godz. produkcji bazy. Czas odnowienia: 23,5 godz.",
+      "es": "Obtén al instante una cantidad de comida, metal o petróleo equivalente a 12 h de producción de la base. Enfriamiento: 23,5 h.",
+      "pt": "Obtenha instantaneamente Alimento/Metal/Petróleo equivalente a 12h de produção da base. Recarga: 23.5h.",
+      "de": "Erhalte sofort Nahrung/Metall/Öl in Höhe von 12h der Basisproduktion. Abklingzeit: 23.5h.",
+      "ko": "사용 시 기지의 12시간 생산량에 해당하는 음식/금속/석유를 즉시 획득한다. 쿨타임 23.5시간.",
+      "zh": "使用后，立刻获得基地内12小时产量的食物/金属/石油。冷却23.5小时。",
+      "th": "ใช้เพื่อรับผลผลิตเสบียง/โลหะ/น้ำมันจากฐานเป็นเวลา 12 ชั่วโมงทันที คูลดาวน์ 23.5 ชั่วโมง"
+    },
+    "Instantly gain Food/Metal/oil equal to 16h of base production. Cooldown: 23.5h.": {
+      "fr": "Obtenez instantanément l'équivalent de 16 h de production de base en vivres / métal / pétrole. Temps de recharge : 23,5 h.",
+      "ru": "Мгновенно дает пищу/металл/нефть в объеме базового производства за 16 ч. Перезарядка: 23,5 ч.",
+      "tr": "Üssün 16 sa. üretimine eşit Gıda/Metal/Petrolü anında kazan. Bekleme Süresi: 23,5 sa.",
+      "pl": "Natychmiast zyskujesz żywność, metal, ropę w ilości odpowiadającej 16 godz. produkcji bazy. Czas odnowienia: 23,5 godz.",
+      "es": "Obtén al instante una cantidad de comida, metal o petróleo equivalente a 16 h de producción de la base. Enfriamiento: 23,5 h.",
+      "pt": "Obtenha instantaneamente Alimento/Metal/Petróleo equivalente a 16h de produção da base. Recarga: 23.5h.",
+      "de": "Erhalte sofort Nahrung/Metall/Öl in Höhe von 16h der Basisproduktion. Abklingzeit: 23.5h.",
+      "ko": "사용 시 기지의 16시간 생산량에 해당하는 음식/금속/석유를 즉시 획득한다. 쿨타임 23.5시간.",
+      "zh": "使用后，立刻获得基地内16小时产量的食物/金属/石油。冷却23.5小时。",
+      "th": "ใช้เพื่อรับผลผลิตเสบียง/โลหะ/น้ำมันจากฐานเป็นเวลา 16 ชั่วโมงทันที คูลดาวน์ 23.5 ชั่วโมง"
+    },
+    "Instantly gain Food/Metal/oil equal to 24h of base production. Cooldown: 23.5h.": {
+      "fr": "Obtenez instantanément l'équivalent de 24 h de production de base en vivres / métal / pétrole. Temps de recharge : 23,5 h.",
+      "ru": "Мгновенно дает пищу/металл/нефть в объеме базового производства за 24 ч. Перезарядка: 23,5 ч.",
+      "tr": "Üssün 24 sa. üretimine eşit Gıda/Metal/Petrolü anında kazan. Bekleme Süresi: 23,5 sa.",
+      "pl": "Natychmiast zyskujesz żywność, metal, ropę w ilości odpowiadającej 24 godz. produkcji bazy. Czas odnowienia: 23,5 godz.",
+      "es": "Obtén al instante una cantidad de comida, metal o petróleo equivalente a 24 h de producción de la base. Enfriamiento: 23,5 h.",
+      "pt": "Obtenha instantaneamente Alimento/Metal/Petróleo equivalente a 24h de produção da base. Recarga: 23.5h.",
+      "de": "Erhalte sofort Nahrung/Metall/Öl in Höhe von 24h der Basisproduktion. Abklingzeit: 23.5h.",
+      "ko": "사용 시 기지의 24시간 생산량에 해당하는 음식/금속/석유를 즉시 획득한다. 쿨타임 23.5시간.",
+      "zh": "使用后，立刻获得基地内24小时产量的食物/金属/石油。冷却23.5小时。",
+      "th": "ใช้เพื่อรับผลผลิตเสบียง/โลหะ/น้ำมันจากฐานเป็นเวลา 24 ชั่วโมงทันที คูลดาวน์ 23.5 ชั่วโมง"
+    },
+    "Instantly gain Food/Metal/oil equal to 4h of base production.": {
+      "fr": "Obtenez instantanément l'équivalent de 4 h de production de base en vivres / métal / pétrole. Temps de recharge : 23,5 h.",
+      "ru": "Мгновенно дает пищу/металл/нефть в объеме базового производства за 4 ч. Перезарядка: 23,5 ч.",
+      "tr": "Üssün 4 sa. üretimine eşit Gıda/Metal/Petrolü anında kazan. Bekleme Süresi: 23,5 sa.",
+      "pl": "Natychmiast zyskujesz żywność, metal, ropę w ilości odpowiadającej 4 godz. produkcji bazy. Czas odnowienia: 23,5 godz.",
+      "es": "Obtén al instante una cantidad de comida, metal o petróleo equivalente a 4 h de producción de la base. Enfriamiento: 23,5 h.",
+      "pt": "Obtenha instantaneamente Alimento/Metal/Petróleo equivalente a 4h de produção da base. Recarga: 23.5h.",
+      "de": "Erhalte sofort Nahrung/Metall/Öl in Höhe von 4h der Basisproduktion. Abklingzeit: 23.5h.",
+      "ko": "사용 시 기지의 4시간 생산량에 해당하는 음식/금속/석유를 즉시 획득한다. 쿨타임 23.5시간.",
+      "zh": "使用后，立刻获得基地内4小时产量的食物/金属/石油。冷却23.5小时。",
+      "th": "ใช้เพื่อรับผลผลิตเสบียง/โลหะ/น้ำมันจากฐานเป็นเวลา 4 ชั่วโมงทันที คูลดาวน์ 23.5 ชั่วโมง"
+    },
+    "While reinforcing an ally's Base, reduce the death rate of soldiers in the Drill Ground by 5% (does not stack).": {
+      "fr": "Lors du renforcement d'une base alliée, réduit le taux de mortalité des soldats au Terrain d'entraînement de 5% (ne se cumule pas).",
+      "ru": "При усилении базы союзника смертность солдат на полигоне снижается на 5% (не суммируется).",
+      "tr": "Bir müttefikin Üssünü güçlendirirken, Talim Alanındaki askerlerin ölüm oranını 5% azalt (birikmez).",
+      "pl": "Podczas wspierania bazy sojusznika, zmniejsz śmiertelność żołnierzy z placu ćwiczeń o 5% (efekt nie kumuluje się).",
+      "es": "Al reforzar la Base de un aliado, reduce la tasa de mortalidad de soldados en el Campo de instrucción en 5% (no se acumula).",
+      "pt": "Ao reforçar a Base de um aliado, reduz a taxa de morte de soldados no Campo de Treinamento em 5% (não acumula).",
+      "de": "Während der Verstärkung der Basis eines Verbündeten wird die Todesrate der Soldaten auf dem Übungsplatz um 5% reduziert. (stapelt sich nicht).",
+      "ko": "연맹원 기지 증원 시, 해당 연병장 내의 병사 사망률이 5% 감소한다 (중첩 불가)",
+      "zh": "增援盟友基地时，盟友校场内的士兵的阵亡率降低5% （不可叠加）。",
+      "th": "เมื่อส่งกำลังเสริมให้ฐานพันธมิตร อัตราการตายของทหารในลานฝึกจะลดลง 5% (ไม่สามารถซ้อนทับได้)"
+    },
+    "While reinforcing an ally's Base, reduce the death rate of soldiers in the Drill Ground by 10% (does not stack).": {
+      "fr": "Lors du renforcement d'une base alliée, réduit le taux de mortalité des soldats au Terrain d'entraînement de 10% (ne se cumule pas).",
+      "ru": "При усилении базы союзника смертность солдат на полигоне снижается на 10% (не суммируется).",
+      "tr": "Bir müttefikin Üssünü güçlendirirken, Talim Alanındaki askerlerin ölüm oranını 10% azalt (birikmez).",
+      "pl": "Podczas wspierania bazy sojusznika, zmniejsz śmiertelność żołnierzy z placu ćwiczeń o 10% (efekt nie kumuluje się).",
+      "es": "Al reforzar la Base de un aliado, reduce la tasa de mortalidad de soldados en el Campo de instrucción en 10% (no se acumula).",
+      "pt": "Ao reforçar a Base de um aliado, reduz a taxa de morte de soldados no Campo de Treinamento em 10% (não acumula).",
+      "de": "Während der Verstärkung der Basis eines Verbündeten wird die Todesrate der Soldaten auf dem Übungsplatz um 10% reduziert. (stapelt sich nicht).",
+      "ko": "연맹원 기지 증원 시, 해당 연병장 내의 병사 사망률이 10% 감소한다 (중첩 불가)",
+      "zh": "增援盟友基地时，盟友校场内的士兵的阵亡率降低10% （不可叠加）。",
+      "th": "เมื่อส่งกำลังเสริมให้ฐานพันธมิตร อัตราการตายของทหารในลานฝึกจะลดลง 10% (ไม่สามารถซ้อนทับได้)"
+    },
+    "While reinforcing an ally's Base, reduce the death rate of soldiers in the Drill Ground by 15% (does not stack).": {
+      "fr": "Lors du renforcement d'une base alliée, réduit le taux de mortalité des soldats au Terrain d'entraînement de 15% (ne se cumule pas).",
+      "ru": "При усилении базы союзника смертность солдат на полигоне снижается на 15% (не суммируется).",
+      "tr": "Bir müttefikin Üssünü güçlendirirken, Talim Alanındaki askerlerin ölüm oranını 15% azalt (birikmez).",
+      "pl": "Podczas wspierania bazy sojusznika, zmniejsz śmiertelność żołnierzy z placu ćwiczeń o 15% (efekt nie kumuluje się).",
+      "es": "Al reforzar la Base de un aliado, reduce la tasa de mortalidad de soldados en el Campo de instrucción en 15% (no se acumula).",
+      "pt": "Ao reforçar a Base de um aliado, reduz a taxa de morte de soldados no Campo de Treinamento em 15% (não acumula).",
+      "de": "Während der Verstärkung der Basis eines Verbündeten wird die Todesrate der Soldaten auf dem Übungsplatz um 15% reduziert. (stapelt sich nicht).",
+      "ko": "연맹원 기지 증원 시, 해당 연병장 내의 병사 사망률이 15% 감소한다 (중첩 불가)",
+      "zh": "增援盟友基地时，盟友校场内的士兵的阵亡率降低15% （不可叠加）。",
+      "th": "เมื่อส่งกำลังเสริมให้ฐานพันธมิตร อัตราการตายของทหารในลานฝึกจะลดลง 15% (ไม่สามารถซ้อนทับได้)"
+    },
+    "While reinforcing an ally's Base, reduce the death rate of soldiers in the Drill Ground by 20% (does not stack).": {
+      "fr": "Lors du renforcement d'une base alliée, réduit le taux de mortalité des soldats au Terrain d'entraînement de 20% (ne se cumule pas).",
+      "ru": "При усилении базы союзника смертность солдат на полигоне снижается на 20% (не суммируется).",
+      "tr": "Bir müttefikin Üssünü güçlendirirken, Talim Alanındaki askerlerin ölüm oranını 20% azalt (birikmez).",
+      "pl": "Podczas wspierania bazy sojusznika, zmniejsz śmiertelność żołnierzy z placu ćwiczeń o 20% (efekt nie kumuluje się).",
+      "es": "Al reforzar la Base de un aliado, reduce la tasa de mortalidad de soldados en el Campo de instrucción en 20% (no se acumula).",
+      "pt": "Ao reforçar a Base de um aliado, reduz a taxa de morte de soldados no Campo de Treinamento em 20% (não acumula).",
+      "de": "Während der Verstärkung der Basis eines Verbündeten wird die Todesrate der Soldaten auf dem Übungsplatz um 20% reduziert. (stapelt sich nicht).",
+      "ko": "연맹원 기지 증원 시, 해당 연병장 내의 병사 사망률이 20% 감소한다 (중첩 불가)",
+      "zh": "增援盟友基地时，盟友校场内的士兵的阵亡率降低20% （不可叠加）。",
+      "th": "เมื่อส่งกำลังเสริมให้ฐานพันธมิตร อัตราการตายของทหารในลานฝึกจะลดลง 20% (ไม่สามารถซ้อนทับได้)"
+    },
+    "While reinforcing an ally's Base, reduce the death rate of soldiers in the Drill Ground by 25% (does not stack).": {
+      "fr": "Lors du renforcement d'une base alliée, réduit le taux de mortalité des soldats au Terrain d'entraînement de 25% (ne se cumule pas).",
+      "ru": "При усилении базы союзника смертность солдат на полигоне снижается на 25% (не суммируется).",
+      "tr": "Bir müttefikin Üssünü güçlendirirken, Talim Alanındaki askerlerin ölüm oranını 25% azalt (birikmez).",
+      "pl": "Podczas wspierania bazy sojusznika, zmniejsz śmiertelność żołnierzy z placu ćwiczeń o 25% (efekt nie kumuluje się).",
+      "es": "Al reforzar la Base de un aliado, reduce la tasa de mortalidad de soldados en el Campo de instrucción en 25% (no se acumula).",
+      "pt": "Ao reforçar a Base de um aliado, reduz a taxa de morte de soldados no Campo de Treinamento em 25% (não acumula).",
+      "de": "Während der Verstärkung der Basis eines Verbündeten wird die Todesrate der Soldaten auf dem Übungsplatz um 25% reduziert. (stapelt sich nicht).",
+      "ko": "연맹원 기지 증원 시, 해당 연병장 내의 병사 사망률이 25% 감소한다 (중첩 불가)",
+      "zh": "增援盟友基地时，盟友校场内的士兵的阵亡率降低25% （不可叠加）。",
+      "th": "เมื่อส่งกำลังเสริมให้ฐานพันธมิตร อัตราการตายของทหารในลานฝึกจะลดลง 25% (ไม่สามารถซ้อนทับได้)"
+    },
+    "Monsters drop extra Mutant Shards. Daily limit: 5.": {
+      "fr": "Les monstres lâchent des Fragments mutants supplémentaires. Limite quotidienne : 5.",
+      "ru": "Монстры роняют дополнительные фрагменты мутантов. Ежедневный лимит: 5.",
+      "tr": "Canavarlar ekstra Mutant Parçası düşürür. Günlük sınır: 5.",
+      "pl": "Możesz zrobyć z potworów dodatkowe odłamki mutanta. Dzienny limit: 5.",
+      "es": "Los monstruos sueltan Fragmentos mutantes adicionales. Límite diario: 5.",
+      "pt": "Monstros derrubam espólios de Fragmentos Mutantes extras. Limite diário: 5.",
+      "de": "Monster lassen zusätzliche Mutanten-Splitter fallen. Tageslimit: 5.",
+      "ko": "필드 몬스터 처치 시 돌연변이 조각이 추가로 드롭된다(일일 최대 5개)",
+      "zh": "击杀野怪时，额外掉落突变切片，每天上限5个。",
+      "th": "เมื่อกำจัดมอนสเตอร์ป่า จะดรอปชิ้นส่วนกลายพันธุ์เพิ่ม จำกัดสูงสุด 5 ชิ้นต่อวัน"
     }
   }
 }

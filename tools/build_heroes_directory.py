@@ -16,7 +16,8 @@ from copy import deepcopy
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LANG_CATALOG = "V202610032200"
+LANG_CATALOG = "V202611261500"
+ART_CATALOG = "V202610032200"
 
 QUALITY = {3: "SR", 4: "SSR", 5: "UR"}
 ROLE_KEY = {1: "hero_TYPE_02", 2: "hero_TYPE_03", 3: "hero_TYPE_04"}  # army_type -> client label key
@@ -317,9 +318,9 @@ def main():
 
     meta = {
         "sources": {
-            "tables": "client 1.30.07 (catalog V202608062022): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; skill values, icons and squad rules from HeroSkillDes, HeroInfo, HeroCamp and HeroCampAttr of catalog V202610032200",
+            "tables": "client 1.44.05 (catalog V202611261500): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; skill values, icons and squad rules from HeroSkillDes, HeroInfo, HeroCamp and HeroCampAttr of catalog V202611261500",
             "text": f"lang_hero_en.json from client catalog {LANG_CATALOG}",
-            "sprites": f"UI_HeroSkill, UI_HeroIcon and UI_Hero sprite atlases from client catalog {LANG_CATALOG}",
+            "sprites": f"UI_HeroSkill, UI_HeroIcon and UI_Hero sprite atlases from client catalog {ART_CATALOG}",
         },
         "level_curves": {
             cid: [{"level": r["level"], "hp": round(curve_val(r, "Hero HP")), "attack": round(curve_val(r, "Hero ATK")),
@@ -375,7 +376,7 @@ def main():
         suffix = "zh_tw" if code == "zh" else code
         tables = {}
         values = []
-        for table in ("hero", "hmi", "tips", "base", "building", "benefit"):
+        for table in ("hero", "hmi", "tips", "base", "building", "benefit", "hotUpdate"):
             rows = json.loads((ROOT / f".i18n-src/lang_{table}_{suffix}.json").read_text())["datas"]
             table_map = {row["id"]: row.get(suffix) for row in rows}
             tables[table] = table_map

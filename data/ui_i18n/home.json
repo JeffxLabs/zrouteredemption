@@ -408,17 +408,17 @@
       "zh": "源自游戏数据表",
       "th": "อ้างอิงข้อมูลในเกม"
     },
-    "Costs, times and stats come from the Android client (v1.30.07).": {
-      "fr": "Coûts, durées et statistiques proviennent du client Android (v1.30.07).",
-      "ru": "Стоимость, время и характеристики взяты из клиента Android (v1.30.07).",
-      "tr": "Maliyetler, süreler ve istatistikler Android istemcisinden alınır (v1.30.07).",
-      "pl": "Koszty, czasy i statystyki pochodzą z klienta Android (v1.30.07).",
-      "es": "Los costes, tiempos y estadísticas proceden del cliente de Android (v1.30.07).",
-      "pt": "Os custos, tempos e estatísticas vêm do cliente Android (v1.30.07).",
-      "de": "Kosten, Zeiten und Werte stammen aus dem Android-Client (v1.30.07).",
-      "ko": "비용, 시간, 능력치는 Android 클라이언트(v1.30.07)에서 가져왔습니다.",
-      "zh": "消耗、时间与属性均取自 Android 客户端（v1.30.07）。",
-      "th": "ค่าใช้จ่าย เวลา และค่าสถานะมาจากไคลเอนต์ Android (v1.30.07)"
+    "Costs, times and stats come from the Android client (v1.44.05).": {
+      "fr": "Coûts, durées et statistiques proviennent du client Android (v1.44.05).",
+      "ru": "Стоимость, время и характеристики взяты из клиента Android (v1.44.05).",
+      "tr": "Maliyetler, süreler ve istatistikler Android istemcisinden alınır (v1.44.05).",
+      "pl": "Koszty, czasy i statystyki pochodzą z klienta Android (v1.44.05).",
+      "es": "Los costes, tiempos y estadísticas proceden del cliente de Android (v1.44.05).",
+      "pt": "Os custos, tempos e estatísticas vêm do cliente Android (v1.44.05).",
+      "de": "Kosten, Zeiten und Werte stammen aus dem Android-Client (v1.44.05).",
+      "ko": "비용, 시간, 능력치는 Android 클라이언트(v1.44.05)에서 가져왔습니다.",
+      "zh": "消耗、时间与属性均取自 Android 客户端（v1.44.05）。",
+      "th": "ค่าใช้จ่าย เวลา และค่าสถานะมาจากไคลเอนต์ Android (v1.44.05)"
     },
     "Switch language at any time from the header.": {
       "fr": "Changez de langue à tout moment depuis l’en-tête.",

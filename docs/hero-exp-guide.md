@@ -1,13 +1,13 @@
 # Hero EXP guide
 
-Facts from the client tables (catalog V202610032200): `HeroLevel` (EXP per level), `BFCastleBase` (hero level cap per HQ level), `CastleBox` (Hero EXP chest contents), `Item`, and `PointSource`/`ActivityTarget` (Alliance Competition). Generated from [`data/hero_exp.json`](../data/hero_exp.json). Use the [Hero EXP calculator](https://jeffxlabs.github.io/zrouteredemption/hero-exp/) for any range.
+Facts from the client tables (catalog V202611261500): `HeroLevel` (EXP per level), `BFCastleBase` (hero level cap per HQ level), `CastleBox` (Hero EXP chest contents), `Item`, and `PointSource`/`ActivityTarget` (Alliance Competition). Generated from [`data/hero_exp.json`](../data/hero_exp.json). Use the [Hero EXP calculator](https://jeffxlabs.github.io/zrouteredemption/hero-exp/) for any range.
 
 ## Key numbers
 
 - Lv 1 → 150 costs **5,237,407,280** Hero EXP per hero (5.24B); a squad of 5 needs 26,187,036,400.
 - Hero level cap = HQ level × 5. HQ stops at 30, so heroes cap at **Lv 150**.
 - The EXP table continues to Lv 175 (15,287,407,030 from Lv 1), but no HQ level unlocks Lv 151–175 in the current client.
-- Alliance Competition, day 4 (hero day): **1 point per 650 Hero EXP used**, raised by the *Points Buff* research (+5% per level, up to +100%). Lv 1 → 150 for one hero is worth about 8,057,549 points before buffs.
+- Alliance Competition, day 4 (hero day): **1 point per 650 Hero EXP used**, raised by *Points Buff* (+5% per level, up to +100%) and *Points Buff II* (10 more levels, up to +50%) in Alliance Competition. Both use benefit 6004. Lv 1 → 150 for one hero is worth about 8,057,549 points before buffs.
 - 1K Battle EXP gives 1,000 EXP. Hero EXP chests scale with HQ level: at HQ 30 an R chest gives 108,210, SR 1,082,100, SSR 8,656,800 and UR 25,970,400 EXP. Open chests after upgrading HQ.
 
 ## HQ level caps

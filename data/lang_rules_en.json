@@ -1,5 +1,5 @@
 {
-  "catalog": "V202610032200",
+  "catalog": "V202611261500",
   "strings": {
     "lineup_benefit_condition_1": {
       "file": "lang_hmi_en.json",
@@ -90,20 +90,20 @@
       "en": "Takes less damage when attacked by a countered target. This effect calculates independently. Hero Faction Counters:\nWarrior counters Assault\nAssault counters Tactical\nTactical counters Warrior"
     },
     "heroSkillName_10006_3_chushi": {
-      "file": "lang_hotUpdate_en.json",
+      "file": "lang_hero_en.json",
       "en": "In combat, deals {0} more damage to monsters. After your squad defeats Metal Zombies, Food Zombies, Oil Zombies, and Zombie Elite Hordes, the resource acquisition of Oil, Food, and Iron Mine increases by {1}."
     },
     "heroSkillDes_10006_3_link1": {
-      "file": "lang_hotUpdate_en.json",
-      "en": "<color=#E3812F>【Treasure Tracking】</color>: After defeating Metal Zombies, Food Zombies, Oil Zombies, and Elite Zombie Hordes, the amount of Iron Ore, Food, and Oil obtained increases."
+      "file": "lang_hero_en.json",
+      "en": "<color=#E3812F>[Treasure Tracking]</color>: Defeating Metal Zombies, Food Zombies, Oil Zombies, and Zombie Elite Hordes increases Iron Mine, Food, and Oil yields"
     },
     "heroSkillDes_10006_3_link2": {
-      "file": "lang_hotUpdate_en.json",
-      "en": "<color=#E3812F>[Zombie Killer]</color>: Damage dealt to wild monsters and rally monsters +5%"
+      "file": "lang_hero_en.json",
+      "en": "<color=#E3812F>[Zombie Slayer]</color>: Damage to Monsters and Rally Monsters +5%"
     },
     "nora_awaken_skill_des": {
-      "file": "lang_hotUpdate_en.json",
-      "en": "Whether Nora is deployed or not, all squads gain a <color=#E3812F>+5% damage dealt to Wild Monsters and Rally Monsters</color> buff."
+      "file": "lang_hero_en.json",
+      "en": "[Zombie Slayer]: Grants all Squads <color=#E3812F>+5% damage against monsters and rally monsters</color>, whether Nora is deployed or not."
     }
   }
 }

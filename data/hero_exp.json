@@ -1,5 +1,5 @@
 {
- "source": "HeroLevel, BFCastleBase, CastleBox, Item, PointSource, ActivityTarget (catalog V202610032200)",
+ "source": "HeroLevel, BFCastleBase, CastleBox, Item, PointSource, ActivityTarget (catalog V202611261500)",
  "levels": [
   {
    "level": 1,
@@ -1618,6 +1618,52 @@
     {
      "level": 20,
      "bonus": 1
+    }
+   ]
+  },
+  "points_buff_ii": {
+   "research_id": 9014,
+   "name": "Points Buff II",
+   "levels": [
+    {
+     "level": 1,
+     "bonus": 0.05
+    },
+    {
+     "level": 2,
+     "bonus": 0.1
+    },
+    {
+     "level": 3,
+     "bonus": 0.15
+    },
+    {
+     "level": 4,
+     "bonus": 0.2
+    },
+    {
+     "level": 5,
+     "bonus": 0.25
+    },
+    {
+     "level": 6,
+     "bonus": 0.3
+    },
+    {
+     "level": 7,
+     "bonus": 0.35
+    },
+    {
+     "level": 8,
+     "bonus": 0.4
+    },
+    {
+     "level": 9,
+     "bonus": 0.45
+    },
+    {
+     "level": 10,
+     "bonus": 0.5
     }
    ]
   }

@@ -463,6 +463,6 @@
 <text x="45" y="2254" class="footer">Each row is incremental from the prior Base level. Total Resources includes that Base upgrade and every recursively required building upgrade; sum rows for any cumulative target.</text>
 <text x="45" y="2285" class="footer">Building Work shows each prerequisite building’s level range and its own sequential time. Different buildings may run in parallel when additional construction slots are available.</text>
 <text x="45" y="2316" class="footer">Base Time excludes prerequisite time. Actual elapsed time depends on slot count, scheduling, speed bonuses, alliance help, events, and server overrides. F Food · M Metal · O Oil.</text>
-<text x="45" y="2347" class="footer">Source: com.zroute.global v1.30.07 · catalog V202608062022</text>
+<text x="45" y="2347" class="footer">Source: com.zroute.global v1.44.05 · catalog V202611261500</text>
 <text x="3255" y="2347" class="footer" text-anchor="end">zroute-building-data</text>
 </svg>

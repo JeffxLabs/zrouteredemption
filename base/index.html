@@ -671,7 +671,7 @@
   </nav>
 
   <footer class="shell">
-    <p class="client-version">Client v1.30.07</p>
+    <p class="client-version">Client v1.44.05</p>
     <p>Costs and production are static Android-client values. Times apply the selected additive Building Speed and free-finish threshold; results cannot predict server overrides or alliance-help timing. Configuration files stay on your device—the planner does not upload or store account state.</p>
   </footer>
 
@@ -805,7 +805,7 @@
           || Math.abs(roiProductionFactor(2, 10, {2: 25}) - 1.35) > 1e-9
           || roiPlanBreakEven([{costValue: 50, previousOutput: 100, output: 200, buildSeconds: 3600}, {costValue: 100, previousOutput: 200, output: 300, buildSeconds: 3600}], {outputValue: 1, productionFactor: 1, utilization: 1}) !== 2.25
           || roiPlanProfit([{costValue: 50, previousOutput: 100, output: 200, buildSeconds: 7200}, {costValue: 100, previousOutput: 200, output: 300, buildSeconds: 7200}], {outputValue: 1, productionFactor: 1, utilization: 1}, 1) !== -50) {
-        throw new Error("Planner self-check failed for client v1.30.07");
+        throw new Error("Planner self-check failed for client v1.44.05");
       }
     }
 
@@ -1078,7 +1078,7 @@
       return {
         schema: "zroute-base-planner",
         version: 1,
-        clientVersion: "1.30.07",
+        clientVersion: "1.44.05",
         mode: advanced ? "building-levels" : "base-only",
         currentBase: Number($("current-base").value),
         targetBase: 30,
@@ -1099,7 +1099,7 @@
 
     function applyConfig(value) {
       if (!value || value.schema !== "zroute-base-planner" || value.version !== 1) throw new Error("Not a supported Z Route planner configuration");
-      if (value.clientVersion !== "1.30.07") throw new Error("Configuration client version must be 1.30.07");
+      if (!["1.30.07", "1.44.05"].includes(value.clientVersion)) throw new Error("Unsupported Base configuration version");
       if (!["base-only", "building-levels"].includes(value.mode)) throw new Error("Configuration mode is not supported");
       const currentBase = validInteger(value.currentBase, 0, 30, "Current Base");
       // Legacy targetBase is intentionally normalized to the fixed maximum, 30.
@@ -1249,7 +1249,7 @@
         $("roi-error").style.display = "none";
         $("roi-output-content").hidden = false;
         $("roi-title").innerHTML = `${buildingGlyph(producer.building_id)}<span>${escape(producer.building_name)} ${current} → ${target}</span>`;
-        $("roi-gate").textContent = `Requires Base ${gate || "—"} · Client v1.30.07`;
+        $("roi-gate").textContent = `Requires Base ${gate || "—"} · Client v1.44.05`;
         $("roi-payback").textContent = durationHours(cumulative.paybackHours);
         $("roi-total-time").textContent = durationHours(cumulative.totalHours);
         $("roi-output").textContent = `+${compact(Math.round(cumulative.addedPerHour))}/h`;

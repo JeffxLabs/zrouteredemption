@@ -1,5 +1,5 @@
 {
- "source": "CollegeTechType, CollegeTech (catalog V202610032200)",
+ "source": "CollegeTechType, CollegeTech (catalog V202611261500)",
  "trees": [
   {
    "id": 1,
@@ -932,7 +932,7 @@
     },
     {
      "id": 3008,
-     "name": "Tactical  HP I",
+     "name": "Tactical HP I",
      "row": 4,
      "col": 2,
      "pos": "1_4_2",
@@ -2981,7 +2981,7 @@
    "id": 6,
    "name": "Squad 2",
    "sort": 8,
-   "icon": "icon_technologyType_team1",
+   "icon": "icon_technologyType_team",
    "squad": 2,
    "recommended": true,
    "shown_when": [
@@ -3294,7 +3294,7 @@
    "id": 7,
    "name": "Squad 3",
    "sort": 9,
-   "icon": "icon_technologyType_team2",
+   "icon": "icon_technologyType_team",
    "squad": 3,
    "recommended": true,
    "shown_when": [
@@ -3607,7 +3607,7 @@
    "id": 8,
    "name": "Squad 4",
    "sort": 10,
-   "icon": "icon_technologyType_team3",
+   "icon": "icon_technologyType_team",
    "squad": 4,
    "recommended": true,
    "shown_when": [

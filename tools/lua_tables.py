@@ -57,6 +57,10 @@ def load_table(text, name):
         return v
     return value()
 def load(path,name):
+    with open(path, 'rb') as stream:
+        if stream.read(4) == b'\x1bLua':
+            from client362 import table
+            return table(path, name)
     text=open(path,encoding='utf-8').read()
     rows=load_table(text,name)
     m=re.search(r'Config\.%s\.keys2Index = (\{[^}]*\})'%name,text)

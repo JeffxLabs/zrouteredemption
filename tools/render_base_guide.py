@@ -242,7 +242,7 @@ def render(base_source, progression_source, output):
         text(45, 2254, "Each row is incremental from the prior Base level. Total Resources includes that Base upgrade and every recursively required building upgrade; sum rows for any cumulative target.", "footer"),
         text(45, 2285, "Building Work shows each prerequisite building’s level range and its own sequential time. Different buildings may run in parallel when additional construction slots are available.", "footer"),
         text(45, 2316, "Base Time excludes prerequisite time. Actual elapsed time depends on slot count, scheduling, speed bonuses, alliance help, events, and server overrides. F Food · M Metal · O Oil.", "footer"),
-        text(45, 2347, "Source: com.zroute.global v1.30.07 · catalog V202608062022", "footer"),
+        text(45, 2347, f"Source: com.zroute.global v{base_document['source']['app_version']} · catalog {base_document['source']['catalog_version']}", "footer"),
         text(3255, 2347, "zroute-building-data", "footer", "end"),
         "</svg>",
     ]

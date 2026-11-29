@@ -1515,7 +1515,7 @@
      "name_key": "heroSkillName_10006_3",
      "name": "Treasure Hunter",
      "desc_key": "heroSkillDes_10006_3",
-     "template": "In battle, own damage to monsters increases by {0};\nThe squad gains the <color=#E3812F><link=heroSkillDes_10006_3_link1><u>[Plunder]</u></link></color> buff {1}.\nRegardless of whether Nora is deployed, all squads gain the <color=#E3812F><link=heroSkillDes_10006_3_link2><u>[Pursuer]</u></link></color> buff.",
+     "template": "In combat, deal {0} more damage to monsters;\nCurrent Squad gains <color=#E3812F><link=heroSkillDes_10006_3_link1><u>[Treasure Tracking]</u></link></color> buff {1}.\nRegardless of whether Nora is deployed, grants all Squads the <color=#E3812F><link=heroSkillDes_10006_3_link2><u>[Zombie Slayer]</u></link></color> buff",
      "by_star": [
       {
        "star": 0,
@@ -1524,7 +1524,7 @@
         "5.06%",
         "25.9%"
        ],
-       "text": "In battle, own damage to monsters increases by 5.06%;\nThe squad gains the <color=#E3812F><link=heroSkillDes_10006_3_link1><u>[Plunder]</u></link></color> buff 25.9%.\nRegardless of whether Nora is deployed, all squads gain the <color=#E3812F><link=heroSkillDes_10006_3_link2><u>[Pursuer]</u></link></color> buff."
+       "text": "In combat, deal 5.06% more damage to monsters;\nCurrent Squad gains <color=#E3812F><link=heroSkillDes_10006_3_link1><u>[Treasure Tracking]</u></link></color> buff 25.9%.\nRegardless of whether Nora is deployed, grants all Squads the <color=#E3812F><link=heroSkillDes_10006_3_link2><u>[Zombie Slayer]</u></link></color> buff"
       },
       {
        "star": 1,
@@ -1533,7 +1533,7 @@
         "5.06%",
         "30.9%"
        ],
-       "text": "In battle, own damage to monsters increases by 5.06%;\nThe squad gains the <color=#E3812F><link=heroSkillDes_10006_3_link1><u>[Plunder]</u></link></color> buff 30.9%.\nRegardless of whether Nora is deployed, all squads gain the <color=#E3812F><link=heroSkillDes_10006_3_link2><u>[Pursuer]</u></link></color> buff."
+       "text": "In combat, deal 5.06% more damage to monsters;\nCurrent Squad gains <color=#E3812F><link=heroSkillDes_10006_3_link1><u>[Treasure Tracking]</u></link></color> buff 30.9%.\nRegardless of whether Nora is deployed, grants all Squads the <color=#E3812F><link=heroSkillDes_10006_3_link2><u>[Zombie Slayer]</u></link></color> buff"
       },
       {
        "star": 2,
@@ -1542,7 +1542,7 @@
         "6.49%",
         "39.5%"
        ],
-       "text": "In battle, own damage to monsters increases by 6.49%;\nThe squad gains the <color=#E3812F><link=heroSkillDes_10006_3_link1><u>[Plunder]</u></link></color> buff 39.5%.\nRegardless of whether Nora is deployed, all squads gain the <color=#E3812F><link=heroSkillDes_10006_3_link2><u>[Pursuer]</u></link></color> buff."
+       "text": "In combat, deal 6.49% more damage to monsters;\nCurrent Squad gains <color=#E3812F><link=heroSkillDes_10006_3_link1><u>[Treasure Tracking]</u></link></color> buff 39.5%.\nRegardless of whether Nora is deployed, grants all Squads the <color=#E3812F><link=heroSkillDes_10006_3_link2><u>[Zombie Slayer]</u></link></color> buff"
       },
       {
        "star": 3,
@@ -1551,7 +1551,7 @@
         "8.28%",
         "49%"
        ],
-       "text": "In battle, own damage to monsters increases by 8.28%;\nThe squad gains the <color=#E3812F><link=heroSkillDes_10006_3_link1><u>[Plunder]</u></link></color> buff 49%.\nRegardless of whether Nora is deployed, all squads gain the <color=#E3812F><link=heroSkillDes_10006_3_link2><u>[Pursuer]</u></link></color> buff."
+       "text": "In combat, deal 8.28% more damage to monsters;\nCurrent Squad gains <color=#E3812F><link=heroSkillDes_10006_3_link1><u>[Treasure Tracking]</u></link></color> buff 49%.\nRegardless of whether Nora is deployed, grants all Squads the <color=#E3812F><link=heroSkillDes_10006_3_link2><u>[Zombie Slayer]</u></link></color> buff"
       },
       {
        "star": 4,
@@ -1560,7 +1560,7 @@
         "11.85%",
         "63%"
        ],
-       "text": "In battle, own damage to monsters increases by 11.85%;\nThe squad gains the <color=#E3812F><link=heroSkillDes_10006_3_link1><u>[Plunder]</u></link></color> buff 63%.\nRegardless of whether Nora is deployed, all squads gain the <color=#E3812F><link=heroSkillDes_10006_3_link2><u>[Pursuer]</u></link></color> buff."
+       "text": "In combat, deal 11.85% more damage to monsters;\nCurrent Squad gains <color=#E3812F><link=heroSkillDes_10006_3_link1><u>[Treasure Tracking]</u></link></color> buff 63%.\nRegardless of whether Nora is deployed, grants all Squads the <color=#E3812F><link=heroSkillDes_10006_3_link2><u>[Zombie Slayer]</u></link></color> buff"
       },
       {
        "star": 5,
@@ -1569,7 +1569,7 @@
         "15.43%",
         "77%"
        ],
-       "text": "In battle, own damage to monsters increases by 15.43%;\nThe squad gains the <color=#E3812F><link=heroSkillDes_10006_3_link1><u>[Plunder]</u></link></color> buff 77%.\nRegardless of whether Nora is deployed, all squads gain the <color=#E3812F><link=heroSkillDes_10006_3_link2><u>[Pursuer]</u></link></color> buff."
+       "text": "In combat, deal 15.43% more damage to monsters;\nCurrent Squad gains <color=#E3812F><link=heroSkillDes_10006_3_link1><u>[Treasure Tracking]</u></link></color> buff 77%.\nRegardless of whether Nora is deployed, grants all Squads the <color=#E3812F><link=heroSkillDes_10006_3_link2><u>[Zombie Slayer]</u></link></color> buff"
       }
      ],
      "at_level_40": null,
@@ -6506,7 +6506,7 @@
      "name_key": "heroSkillName_50002_3",
      "name": "Sheriff",
      "desc_key": "heroSkillDes_50002_3",
-     "template": "In combat, increases Skill Cooldown Speed by {0} and reduces damage taken by the ally with the highest ATK by {1}.",
+     "template": "In combat: Skill Cooldown Speed +{0}, and Damage Taken by your highest-ATK ally -{1}",
      "by_star": [
       {
        "star": 0,
@@ -6515,7 +6515,7 @@
         "9.5%",
         "4.3%"
        ],
-       "text": "In combat, increases Skill Cooldown Speed by 9.5% and reduces damage taken by the ally with the highest ATK by 4.3%."
+       "text": "In combat: Skill Cooldown Speed +9.5%, and Damage Taken by your highest-ATK ally -4.3%"
       },
       {
        "star": 1,
@@ -6524,7 +6524,7 @@
         "12.5%",
         "5.3%"
        ],
-       "text": "In combat, increases Skill Cooldown Speed by 12.5% and reduces damage taken by the ally with the highest ATK by 5.3%."
+       "text": "In combat: Skill Cooldown Speed +12.5%, and Damage Taken by your highest-ATK ally -5.3%"
       },
       {
        "star": 2,
@@ -6533,7 +6533,7 @@
         "16.3%",
         "6.7%"
        ],
-       "text": "In combat, increases Skill Cooldown Speed by 16.3% and reduces damage taken by the ally with the highest ATK by 6.7%."
+       "text": "In combat: Skill Cooldown Speed +16.3%, and Damage Taken by your highest-ATK ally -6.7%"
       },
       {
        "star": 3,
@@ -6542,7 +6542,7 @@
         "20.3%",
         "8.2%"
        ],
-       "text": "In combat, increases Skill Cooldown Speed by 20.3% and reduces damage taken by the ally with the highest ATK by 8.2%."
+       "text": "In combat: Skill Cooldown Speed +20.3%, and Damage Taken by your highest-ATK ally -8.2%"
       },
       {
        "star": 4,
@@ -6551,7 +6551,7 @@
         "25.3%",
         "10.2%"
        ],
-       "text": "In combat, increases Skill Cooldown Speed by 25.3% and reduces damage taken by the ally with the highest ATK by 10.2%."
+       "text": "In combat: Skill Cooldown Speed +25.3%, and Damage Taken by your highest-ATK ally -10.2%"
       },
       {
        "star": 5,
@@ -6560,7 +6560,7 @@
         "30.3%",
         "12.2%"
        ],
-       "text": "In combat, increases Skill Cooldown Speed by 30.3% and reduces damage taken by the ally with the highest ATK by 12.2%."
+       "text": "In combat: Skill Cooldown Speed +30.3%, and Damage Taken by your highest-ATK ally -12.2%"
       }
      ],
      "at_level_40": null,
@@ -9698,7 +9698,7 @@
      "icon_sprite": "Hero_Yana_ExclusiveGear_Skill01",
      "skill_type": 1,
      "effect_type": "Radiation DMG",
-     "cooldown_s": 1.55,
+     "cooldown_s": 1.45,
      "name_key": "exclusiveSkillName_50011_1",
      "name": "Electromagnetic Gun II",
      "desc_key": "heroSkillDes_50011_1_pro",
@@ -9709,7 +9709,7 @@
        "skill_level": 1,
        "args": [
         "61.8%",
-        "1.55",
+        "1.45",
         "0%"
        ],
        "text": "Fire voltage bullets dealing 61.8% damage; apply 1 stack of <color=#E3812F><link=exclusiveSkillDes_50011_link01><u>[Overload Charge]</u></link></color> to targets, max stacks equal to your team's Assault Hero count*3"
@@ -9719,7 +9719,7 @@
        "skill_level": 1,
        "args": [
         "80.35%",
-        "1.55",
+        "1.45",
         "0%"
        ],
        "text": "Fire voltage bullets dealing 80.35% damage; apply 1 stack of <color=#E3812F><link=exclusiveSkillDes_50011_link01><u>[Overload Charge]</u></link></color> to targets, max stacks equal to your team's Assault Hero count*3"
@@ -9729,7 +9729,7 @@
        "skill_level": 5,
        "args": [
         "121.32%",
-        "1.55",
+        "1.45",
         "0%"
        ],
        "text": "Fire voltage bullets dealing 121.32% damage; apply 1 stack of <color=#E3812F><link=exclusiveSkillDes_50011_link01><u>[Overload Charge]</u></link></color> to targets, max stacks equal to your team's Assault Hero count*3"
@@ -9739,7 +9739,7 @@
        "skill_level": 10,
        "args": [
         "183.29%",
-        "1.55",
+        "1.45",
         "0%"
        ],
        "text": "Fire voltage bullets dealing 183.29% damage; apply 1 stack of <color=#E3812F><link=exclusiveSkillDes_50011_link01><u>[Overload Charge]</u></link></color> to targets, max stacks equal to your team's Assault Hero count*3"
@@ -9749,7 +9749,7 @@
        "skill_level": 20,
        "args": [
         "305.56%",
-        "1.55",
+        "1.45",
         "0%"
        ],
        "text": "Fire voltage bullets dealing 305.56% damage; apply 1 stack of <color=#E3812F><link=exclusiveSkillDes_50011_link01><u>[Overload Charge]</u></link></color> to targets, max stacks equal to your team's Assault Hero count*3"
@@ -9759,7 +9759,7 @@
        "skill_level": 30,
        "args": [
         "485.13%",
-        "1.55",
+        "1.45",
         "0%"
        ],
        "text": "Fire voltage bullets dealing 485.13% damage; apply 1 stack of <color=#E3812F><link=exclusiveSkillDes_50011_link01><u>[Overload Charge]</u></link></color> to targets, max stacks equal to your team's Assault Hero count*3"

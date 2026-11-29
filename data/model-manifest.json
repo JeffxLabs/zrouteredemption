@@ -1,137 +1,166 @@
 {
   "source": {
     "package": "com.zroute.global",
-    "app_version": "1.30.07",
-    "catalog_version": "V202608062022",
-    "client_build_time": "2026-08-06 20:26:03"
+    "app_version": "1.44.05",
+    "version_code": 362,
+    "catalog_version": "V202611261500",
+    "split_sha256": {
+      "base.apk": "bbb6bed4a4c840cd01bf6db37d3b7a81340af5d9ecd199a1126a7d79d07431a4",
+      "base_assets.apk": "537bf41d095ac9fea730688b7b84c3463efff4df23490df1b137bb12d5115dd8",
+      "config.arm64_v8a.apk": "326c6a7bb016873734fb99aa9716ad931f1649145c423674b2bc8b3bd303392e"
+    },
+    "catalog_sha256": "b7446e40a5dbe601d2cc3a03f2afea2f4522348a5001cca3d64114053bf70574"
   },
   "tables": {
     "Building": {
-      "bundle_guid": "0eb19f215674df0a721e8af4b6e38b27",
-      "plaintext_sha256": "626e8c94253acbc3d62e35a48995c1672224ae41ef77b16d2ef82a94e73ae9a8",
-      "rows": 99
+      "address": "Lua/Ability/Config/Building.lua.txt",
+      "bundle_guid": "b7c6c0746048b50874009214bd078f96",
+      "sha256": "0dcf190666a38ad4fd18c5641758d920be76624a4e2c030abe302b65a83ba124",
+      "rows": 116
     },
     "BuildingLevel": {
-      "bundle_guid": "fe3de944af769d3aed3c085028a01388",
-      "plaintext_sha256": "c011f412e2d8b3de100df0c4dd7605718950b30729adee240a9746a2f42208d9",
-      "rows": 1525
+      "address": "Lua/Ability/Config/BuildingLevel.lua.txt",
+      "bundle_guid": "930f97bd0c0d153d2455e6c3eb154ed9",
+      "sha256": "0646515d4cdc3e003a7b923dff7cdbbf7a30a6bbb51ff60815b3aa93df1957d7",
+      "rows": 1597
     },
     "BuildingUpgrade": {
-      "bundle_guid": "867eafd983c72fabb00169f6995b94ed",
-      "plaintext_sha256": "ec2855a231be5bc764f831c13abf44fc4814f6c04f53a040e2448856b95668ba",
-      "rows": 1313
+      "address": "Lua/Ability/Config/BuildingUpgrade.lua.txt",
+      "bundle_guid": "4d4ee882dc9952670aa266b6a2dcebb6",
+      "sha256": "356122b8e9aecc30bf661157ee630d8d36d5fe7983bb313289447b8a0dd112f4",
+      "rows": 1314
     },
     "BuildingCountLimit": {
-      "bundle_guid": "7c25bd166199f36643c1041952586c84",
-      "plaintext_sha256": "2c6b439c7f605e0970fa314f14b70c796febfcf6bad26ee57b59c789c6037709",
-      "rows": 114
+      "address": "Lua/Ability/Config/BuildingCountLimit.lua.txt",
+      "bundle_guid": "4b809f497ba5217bc7897e7e05b7f76f",
+      "sha256": "c68d3f60adac4dd57ba31b9185be118bef7adca99bb71d3cc43bfe637ae6847c",
+      "rows": 130
     },
     "DefineBenefit": {
-      "bundle_guid": "358872978fa5d6ea71cc3278941ba487",
-      "plaintext_sha256": "3778da5a3a5e623205f5cde728104d50a8c259ef203e5546025c8d7fe4d4d461",
-      "rows": 359
+      "address": "Lua/Ability/Config/DefineBenefit.lua.txt",
+      "bundle_guid": "9edff26184a66ab1b89f3dd7c87f23d6",
+      "sha256": "81d7a9e7caf8d459a59910d4767ed9781fbbe767dc73fa4d7fab183b81890cbd",
+      "rows": 360
     },
     "CollegeTech": {
-      "bundle_guid": "ca0eae5e4286e93f999b6e8907b47848",
-      "plaintext_sha256": "eb0e37e4607d3a7b14affa02c1ce6b1b2901c9e9197fcdf9d72e2912ac5d72dd",
-      "rows": 328
+      "address": "Lua/Ability/Config/CollegeTech.lua.txt",
+      "bundle_guid": "ec6a76c7315d2e05febd9b30d7af308f",
+      "sha256": "1dc027f79b014b2353ad2a859687b4b9d814867037891aed1ac4abb63ad4639e",
+      "rows": 332
     },
     "CollegeTechLevel": {
-      "bundle_guid": "97dd856dc66a18e377f248ccbe94279d",
-      "plaintext_sha256": "49b8322d773f80039bf671f2ea8bfeb8c6c30ad293e32644644e3d99defbe922",
-      "rows": 1644
+      "address": "Lua/Ability/Config/CollegeTechLevel.lua.txt",
+      "bundle_guid": "c7894c5ef6e595371cfecb292cfedbf6",
+      "sha256": "97466f7519a91a8ce669894f3f2928e55d2aefc9e245d3a8ac7c89f73e7e0e53",
+      "rows": 1684
     },
     "CollegeTechType": {
-      "bundle_guid": "dfff5d9d7248a7e30dabfe4216e3d53d",
-      "plaintext_sha256": "ecdc96ec072311f52e1453e3ab43e3831c083a393138e51c1efc8cac67abdbfa",
+      "address": "Lua/Ability/Config/CollegeTechType.lua.txt",
+      "bundle_guid": "37e0f229200e497a314bf4043eb41c14",
+      "sha256": "93426fd5e6557a897a8dded8a1328c77c7217e3cfcf27bb31970565e77609031",
       "rows": 15
     },
     "VipPrivilege": {
-      "bundle_guid": "557146594caa9ac60a1eb7fa8b53ee1f",
-      "plaintext_sha256": "99bfc9ed88d0f3ffaa14807c8302f4b947d4a3b64ed4b6444ae3ec920971383c",
+      "address": "Lua/Ability/Config/VipPrivilege.lua.txt",
+      "bundle_guid": "9ce0e8d955818e5d4dd611438d06300b",
+      "sha256": "06e81dd778505f5725a77fd3cefb3a2b2248622082c9f87fe8468aa4884c7497",
       "rows": 18
     },
     "ResourceInfo": {
-      "bundle_guid": "c5d9304dab5e8c3e4453db1b3893a33a",
-      "plaintext_sha256": "fc2f809074501b16e4f1398d057fdd14537e87cbd54c7b778806975a80838510",
+      "address": "Lua/Ability/Config/ResourceInfo.lua.txt",
+      "bundle_guid": "79d24486657a411451cd3e82507842ce",
+      "sha256": "f0f3738aabbe4f53bf821d1c5645e1af4e7ebad78d1c602fb460857fa4ce9c23",
       "rows": 190
     },
     "ResourceSearch": {
-      "bundle_guid": "8246abd36bcf6cc0676c32ca8ebc0bd8",
-      "plaintext_sha256": "3a8e0d4dda967e644d7e33aba6bf30ca96c8ecc2868c4d5c621bf631ae88148c",
-      "rows": 20
+      "address": "Lua/Ability/Config/ResourceSearch.lua.txt",
+      "bundle_guid": "86fd8f6416c8f46c884b4c02cefb71c5",
+      "sha256": "a441d197bfa415856877ebd0f809d0cfa766c7461ac48188c95bd204370ac4cb",
+      "rows": 22
     },
     "Item": {
-      "bundle_guid": "e8dc564c60c6da1a81c81e37f6d4f280",
-      "plaintext_sha256": "f468c2851ed4df7b47805865623587ef408251b4f3a7a6096203934945abe1eb",
-      "rows": 1522
+      "address": "Lua/Ability/Config/Item.lua.txt",
+      "bundle_guid": "407d942e7f922d109147d60d85059d24",
+      "sha256": "ac517306ecaacaa2afad5695ef9ebad654daf41a0c62c8c2725d991c28163e17",
+      "rows": 1708
     },
     "HeroInfo": {
-      "bundle_guid": "b65185a6afa3b72d0e0a0df03f573359",
-      "plaintext_sha256": "f88db0f3be6651eb99374c0401564984f2950bdaaa991ffe0c1c6db841317a2a",
-      "rows": 321
+      "address": "Lua/Ability/Config/HeroInfo.lua.txt",
+      "bundle_guid": "1deb339ae453c222557a85382c9f7013",
+      "sha256": "023f4309d09a8e1ffe313f0e8ebf00483c41c0c95e0fed77787cfb2ac5e4fb3e",
+      "rows": 351
     },
     "HeroLevel": {
-      "bundle_guid": "d43f6e1ad030a0e87c47d3ce9be66afd",
-      "plaintext_sha256": "dc2b14f759e1565267cf47db95a2c102aa451a87af595eaac490431c84e42f88",
+      "address": "Lua/Ability/Config/HeroLevel.lua.txt",
+      "bundle_guid": "bac905a6548df0a3b97ef214b7ed8266",
+      "sha256": "2b20aeaf3c9f9a8bbbaa9f4f5bddc22d1b4e0a7690428c0780e320152b692a9a",
       "rows": 350
     },
     "HeroStar": {
-      "bundle_guid": "3559a71b32ce86343518537a0dc09ae4",
-      "plaintext_sha256": "7489d811997332db8259c87b8b6a8b68fb4081b4f0bd880de8c298446150b97a",
+      "address": "Lua/Ability/Config/HeroStar.lua.txt",
+      "bundle_guid": "4b73afabbf56c6d78e2245e211b98d29",
+      "sha256": "12c6b0829a10effe2ed4985fac34540003209482e2287e72483d37a0772ef79a",
       "rows": 26
     },
     "NewHeroSkill": {
-      "bundle_guid": "82fa7b3ef945483bf6fa49d1514221af",
-      "plaintext_sha256": "1139271080d135aef30323561aa2b77f5fe23ff3124cb6fc23553216d14cb00b",
+      "address": "Lua/Ability/Config/NewHeroSkill.lua.txt",
+      "bundle_guid": "b3619119cc55eb2569b598f2f9617ce6",
+      "sha256": "33d65cac3fc83fc2362ba4ccd3f4f718f60f30ff761c00ae8175622b18c01199",
       "rows": 1446
     },
     "NewHeroSkillLevel": {
-      "bundle_guid": "e8ee42e676aac80f1602da0659b796c7",
-      "plaintext_sha256": "1647a1c9f093bf0e48b1c5c5decc9bfef63cbf43913ffd60d075f48c547f5d72",
+      "address": "Lua/Ability/Config/NewHeroSkillLevel.lua.txt",
+      "bundle_guid": "2f12cebd0a79811c1cc876d7ed2e8b9d",
+      "sha256": "dcec1b02a0a94c6ba6ee0fc0d5b76ac6e960304cbf5e89633f6316f6d0d7348e",
       "rows": 100
     },
     "HeroExclusive": {
-      "bundle_guid": "c6633163250278a05ba21285711dd313",
-      "plaintext_sha256": "80bd5f755ce606a971107a8ad0c51a97f067c65d09dbb19402e1a0ed2912a128",
+      "address": "Lua/Ability/Config/HeroExclusive.lua.txt",
+      "bundle_guid": "17d70c0ab58dea4042b4e454940e22d4",
+      "sha256": "704f1bc513db5b235f4c9831897ff48b6c1c0c2c094971ee403c350644b0ed31",
       "rows": 3
     },
     "HeroExclusiveGearLevel": {
-      "bundle_guid": "c521dbbe20397444b599cac16cde1dfb",
-      "plaintext_sha256": "d0b58344caf455e83bd0483bb61f1319ac9ec081cc3098986a1e43d305fd1e16",
+      "address": "Lua/Ability/Config/HeroExclusiveGearLevel.lua.txt",
+      "bundle_guid": "167211eb7c68ef48ed57cc9f5e673080",
+      "sha256": "470e422bcc34f57f37a78e3ae1bdd8ab26931517acf4adabc30b6c7e13665721",
       "rows": 30
     },
     "HeroExclusiveGearStrengthen": {
-      "bundle_guid": "7ed748f1a65f0de871e363df1b506418",
-      "plaintext_sha256": "3c0ff02cea3f7d7f0afcd6c75810fadefc87f3a7413fb6a347c72fa407c51d23",
-      "rows": 600
+      "address": "Lua/Ability/Config/HeroExclusiveGearStrengthen.lua.txt",
+      "bundle_guid": "ccedd485abb7390b60088fe83f937643",
+      "sha256": "448aff65241c7042ade02fc94670a612a40be1d028dd037a63ad0fa2742704fb",
+      "rows": 900
     },
     "EquipmentBase": {
-      "bundle_guid": "4f27bbaae33b1e27f2f3d027f12be7fc",
-      "plaintext_sha256": "8001b24bbe4e39b1db85d5297360b161ce6ad951cba71e97e6d399090576ca7c",
+      "address": "Lua/Ability/Config/EquipmentBase.lua.txt",
+      "bundle_guid": "ec2b545ab9356305fb312103c356183c",
+      "sha256": "e63720a9128a826129bfc1adeb7cbb7146b93bba3413f18039c70a654fb411a7",
       "rows": 16
     },
     "EquipmentStrengthen": {
-      "bundle_guid": "f55e78d377d3fe887ef3380310b78a3e",
-      "plaintext_sha256": "8ea442a0d0d6e817d457c4f1c65883515b51f4e76c64e0090921e35308c52421",
+      "address": "Lua/Ability/Config/EquipmentStrengthen.lua.txt",
+      "bundle_guid": "898660d8b3e30814ec15ad3b0c3985a1",
+      "sha256": "6c9318471779c23b56eee475245c732d1708a70d15a8b99791267ebdfec81c0d",
       "rows": 356
     },
     "EquipmentPromotion": {
-      "bundle_guid": "7243e13574084f2f4cfcbb51827cee00",
-      "plaintext_sha256": "e652a592060f386121ebd6c94b6d744da8b4734aefe53da7e3f0dffd80a5c30b",
+      "address": "Lua/Ability/Config/EquipmentPromotion.lua.txt",
+      "bundle_guid": "6e2c12102be2271739e56ce9c3cd358f",
+      "sha256": "d0cdcfa41b78360b837171958e562570b638f638716b588b28039fc73d951734",
       "rows": 104
     }
   },
   "localization_plaintext_sha256": {
-    "lang_base.json": "2ca5ca25d6b4da15c10fdbadea57b5b07744fb78261c436df47ab36c92742eb7",
-    "lang_benefit.json": "3ca8ef1e57431bc4f7e0b50c47690d223bd7fd811526bc4c6841df69aeda1b64",
-    "lang_building.json": "a2d6dc3657aaf825a5a163b0fac769bad78d212e1ffcd41ebda3d64291f0bc82",
-    "lang_hero.json": "2281040c8e5c3e390624ad54ced5a82631053ce25b8ceb2f330f01e1e109ff7e",
-    "lang_item.json": "7e7eb7bec2d9aea05e90d82deb05399134bebad1b5d1f65af810815c2ac3a053"
+    "lang_base_en.json": "ac31436cd0e38f640d2bfca34fd08558ea2825784b52cbfb3b5c1f4a2b9568f0",
+    "lang_building_en.json": "f87d10e82e8ee8ed96e572b096c7cf7af44b633ac2379db5bad6577b51785859",
+    "lang_benefit_en.json": "6599d2121a3439fbf5d6836a1033546f3e135c03998394823a0f0b36e84ef8fe",
+    "lang_item_en.json": "f59d1893ae6be2a35589e0c30e96a5e105ffd962235ee9dae57af4c2294f2001",
+    "lang_hero_en.json": "f3f44252e4551f41c4d270d9d537c9edb6af06dd8fed3a1d897c9e0dd71c4cbd"
   },
   "scope": "Static client facts for progression analysis; no player, alliance, event, or server state.",
   "coverage": {
-    "unmapped_building_condition_instances": 177,
+    "unmapped_building_condition_instances": 248,
     "unmapped_building_condition_ids": [
       0,
       10001,
@@ -158,10 +187,22 @@
       10031,
       10032,
       10033,
+      10034,
+      10035,
+      10036,
+      10037,
       20002,
-      20014
+      20014,
+      200901,
+      300002
     ],
     "buildings_with_incomplete_level_rows": [
+      10044,
+      10045,
+      10046,
+      10047,
+      10048,
+      10049,
       20002,
       20014
     ],
@@ -170,7 +211,7 @@
       52,
       53
     ],
-    "research_levels_requiring_external_or_unmapped_state": 779
+    "research_levels_requiring_external_or_unmapped_state": 819
   },
   "optimizer_joins": [
     "building level -> prerequisite conditions + time + costs",
@@ -182,7 +223,7 @@
     "speedup item -> category + duration minutes"
   ],
   "caveats": [
-    "BuildingProduction and BuildingEffect are empty in this client build; producer output uses BuildingLevel.ability where the UI labels it output per hour.",
+    "Producer output uses BuildingLevel.ability where the UI labels it output per hour.",
     "An action with static_optimizer_supported=false must not be planned without resolving its parent gate, missing row, or unmapped condition externally.",
     "Building max_level is the configured value; available_max_level and level_rows_complete expose whether matching level rows exist.",
     "ResourceInfo.speed units are not confirmed, so resources.json preserves speed_value without deriving gather duration.",

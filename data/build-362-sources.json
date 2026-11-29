@@ -1,0 +1,631 @@
+{
+  "source": {
+    "package": "com.zroute.global",
+    "app_version": "1.44.05",
+    "version_code": 362,
+    "catalog_version": "V202611261500",
+    "split_sha256": {
+      "base.apk": "bbb6bed4a4c840cd01bf6db37d3b7a81340af5d9ecd199a1126a7d79d07431a4",
+      "base_assets.apk": "537bf41d095ac9fea730688b7b84c3463efff4df23490df1b137bb12d5115dd8",
+      "config.arm64_v8a.apk": "326c6a7bb016873734fb99aa9716ad931f1649145c423674b2bc8b3bd303392e"
+    },
+    "catalog_sha256": "b7446e40a5dbe601d2cc3a03f2afea2f4522348a5001cca3d64114053bf70574"
+  },
+  "inputs": {
+    "ActivityTarget.lua": {
+      "address": "Lua/Ability/Config/ActivityTarget.lua.txt",
+      "bundle_guid": "ef1066fba7b3f65c486b8bdaa86a6b31",
+      "sha256": "37c675a481590bd579b1cc1bb8f8b9f6be9f3b1f7703c72b171d63b59f952cdc"
+    },
+    "BFCastleBase.lua": {
+      "address": "Lua/Ability/Config/BFCastleBase.lua.txt",
+      "bundle_guid": "fb70914b922737dd298e4cf75375e594",
+      "sha256": "2729e6769ab8914cb21b1822c4fa7a1e4d73e9d05e9796992a996287afa1059f"
+    },
+    "Building.lua": {
+      "address": "Lua/Ability/Config/Building.lua.txt",
+      "bundle_guid": "b7c6c0746048b50874009214bd078f96",
+      "sha256": "0dcf190666a38ad4fd18c5641758d920be76624a4e2c030abe302b65a83ba124"
+    },
+    "BuildingCountLimit.lua": {
+      "address": "Lua/Ability/Config/BuildingCountLimit.lua.txt",
+      "bundle_guid": "4b809f497ba5217bc7897e7e05b7f76f",
+      "sha256": "c68d3f60adac4dd57ba31b9185be118bef7adca99bb71d3cc43bfe637ae6847c"
+    },
+    "BuildingLevel.lua": {
+      "address": "Lua/Ability/Config/BuildingLevel.lua.txt",
+      "bundle_guid": "930f97bd0c0d153d2455e6c3eb154ed9",
+      "sha256": "0646515d4cdc3e003a7b923dff7cdbbf7a30a6bbb51ff60815b3aa93df1957d7"
+    },
+    "BuildingUpgrade.lua": {
+      "address": "Lua/Ability/Config/BuildingUpgrade.lua.txt",
+      "bundle_guid": "4d4ee882dc9952670aa266b6a2dcebb6",
+      "sha256": "356122b8e9aecc30bf661157ee630d8d36d5fe7983bb313289447b8a0dd112f4"
+    },
+    "CastleBox.lua": {
+      "address": "Lua/Ability/Config/CastleBox.lua.txt",
+      "bundle_guid": "65b1c77fe3157d0e95b615cbde0df677",
+      "sha256": "566fdbeac97fd9179d1480eb8af535e9e147729644299283686892e65059d1ad"
+    },
+    "CollegeTech.lua": {
+      "address": "Lua/Ability/Config/CollegeTech.lua.txt",
+      "bundle_guid": "ec6a76c7315d2e05febd9b30d7af308f",
+      "sha256": "1dc027f79b014b2353ad2a859687b4b9d814867037891aed1ac4abb63ad4639e"
+    },
+    "CollegeTechLevel.lua": {
+      "address": "Lua/Ability/Config/CollegeTechLevel.lua.txt",
+      "bundle_guid": "c7894c5ef6e595371cfecb292cfedbf6",
+      "sha256": "97466f7519a91a8ce669894f3f2928e55d2aefc9e245d3a8ac7c89f73e7e0e53"
+    },
+    "CollegeTechType.lua": {
+      "address": "Lua/Ability/Config/CollegeTechType.lua.txt",
+      "bundle_guid": "37e0f229200e497a314bf4043eb41c14",
+      "sha256": "93426fd5e6557a897a8dded8a1328c77c7217e3cfcf27bb31970565e77609031"
+    },
+    "DefineBenefit.lua": {
+      "address": "Lua/Ability/Config/DefineBenefit.lua.txt",
+      "bundle_guid": "9edff26184a66ab1b89f3dd7c87f23d6",
+      "sha256": "81d7a9e7caf8d459a59910d4767ed9781fbbe767dc73fa4d7fab183b81890cbd"
+    },
+    "EquipmentBase.lua": {
+      "address": "Lua/Ability/Config/EquipmentBase.lua.txt",
+      "bundle_guid": "ec2b545ab9356305fb312103c356183c",
+      "sha256": "e63720a9128a826129bfc1adeb7cbb7146b93bba3413f18039c70a654fb411a7"
+    },
+    "EquipmentPromotion.lua": {
+      "address": "Lua/Ability/Config/EquipmentPromotion.lua.txt",
+      "bundle_guid": "6e2c12102be2271739e56ce9c3cd358f",
+      "sha256": "d0cdcfa41b78360b837171958e562570b638f638716b588b28039fc73d951734"
+    },
+    "EquipmentStrengthen.lua": {
+      "address": "Lua/Ability/Config/EquipmentStrengthen.lua.txt",
+      "bundle_guid": "898660d8b3e30814ec15ad3b0c3985a1",
+      "sha256": "6c9318471779c23b56eee475245c732d1708a70d15a8b99791267ebdfec81c0d"
+    },
+    "HeroCamp.lua": {
+      "address": "Lua/Ability/Config/HeroCamp.lua.txt",
+      "bundle_guid": "c6ac281170950dc31b2efab1485b9ad4",
+      "sha256": "85f4bb3b76abee4d78bfc0e93b157489a903ae123107bd0134367c97a06c41bc"
+    },
+    "HeroCampAttr.lua": {
+      "address": "Lua/Ability/Config/HeroCampAttr.lua.txt",
+      "bundle_guid": "c6380c4596cc08eeb5b4e731b21ee3a8",
+      "sha256": "4a2ebc43066418e1e09c53f5407021f201cea658720db56ec4b394f608848494"
+    },
+    "HeroExclusive.lua": {
+      "address": "Lua/Ability/Config/HeroExclusive.lua.txt",
+      "bundle_guid": "17d70c0ab58dea4042b4e454940e22d4",
+      "sha256": "704f1bc513db5b235f4c9831897ff48b6c1c0c2c094971ee403c350644b0ed31"
+    },
+    "HeroExclusiveGearLevel.lua": {
+      "address": "Lua/Ability/Config/HeroExclusiveGearLevel.lua.txt",
+      "bundle_guid": "167211eb7c68ef48ed57cc9f5e673080",
+      "sha256": "470e422bcc34f57f37a78e3ae1bdd8ab26931517acf4adabc30b6c7e13665721"
+    },
+    "HeroExclusiveGearStrengthen.lua": {
+      "address": "Lua/Ability/Config/HeroExclusiveGearStrengthen.lua.txt",
+      "bundle_guid": "ccedd485abb7390b60088fe83f937643",
+      "sha256": "448aff65241c7042ade02fc94670a612a40be1d028dd037a63ad0fa2742704fb"
+    },
+    "HeroInfo.lua": {
+      "address": "Lua/Ability/Config/HeroInfo.lua.txt",
+      "bundle_guid": "1deb339ae453c222557a85382c9f7013",
+      "sha256": "023f4309d09a8e1ffe313f0e8ebf00483c41c0c95e0fed77787cfb2ac5e4fb3e"
+    },
+    "HeroLevel.lua": {
+      "address": "Lua/Ability/Config/HeroLevel.lua.txt",
+      "bundle_guid": "bac905a6548df0a3b97ef214b7ed8266",
+      "sha256": "2b20aeaf3c9f9a8bbbaa9f4f5bddc22d1b4e0a7690428c0780e320152b692a9a"
+    },
+    "HeroSkillDes.lua": {
+      "address": "Lua/Ability/Config/HeroSkillDes.lua.txt",
+      "bundle_guid": "8e13bc2263c9c5db35ec7700cafb19bd",
+      "sha256": "8a92674785de1a802aec3e44cd1e3a34363b56715272488a26c8c77abe26b949"
+    },
+    "HeroStar.lua": {
+      "address": "Lua/Ability/Config/HeroStar.lua.txt",
+      "bundle_guid": "4b73afabbf56c6d78e2245e211b98d29",
+      "sha256": "12c6b0829a10effe2ed4985fac34540003209482e2287e72483d37a0772ef79a"
+    },
+    "Item.lua": {
+      "address": "Lua/Ability/Config/Item.lua.txt",
+      "bundle_guid": "407d942e7f922d109147d60d85059d24",
+      "sha256": "ac517306ecaacaa2afad5695ef9ebad654daf41a0c62c8c2725d991c28163e17"
+    },
+    "NewHeroSkill.lua": {
+      "address": "Lua/Ability/Config/NewHeroSkill.lua.txt",
+      "bundle_guid": "b3619119cc55eb2569b598f2f9617ce6",
+      "sha256": "33d65cac3fc83fc2362ba4ccd3f4f718f60f30ff761c00ae8175622b18c01199"
+    },
+    "NewHeroSkillLevel.lua": {
+      "address": "Lua/Ability/Config/NewHeroSkillLevel.lua.txt",
+      "bundle_guid": "2f12cebd0a79811c1cc876d7ed2e8b9d",
+      "sha256": "dcec1b02a0a94c6ba6ee0fc0d5b76ac6e960304cbf5e89633f6316f6d0d7348e"
+    },
+    "PointSource.lua": {
+      "address": "Lua/Ability/Config/PointSource.lua.txt",
+      "bundle_guid": "54859584987ee5add025e4aa49e5ee6b",
+      "sha256": "cfa06967ade695342ea6beb4a2b69cf31bbed73d1714ec764cd24fb7413aa5fc"
+    },
+    "ProfessionSkill.lua": {
+      "address": "Lua/Ability/Config/ProfessionSkill.lua.txt",
+      "bundle_guid": "c9d7871b9fbe815d1e872f11956fb1c9",
+      "sha256": "5cc877e54c28c0421208c5c0ce180ec2de0d0f1a6abc8cb595a7f5446af00241"
+    },
+    "ProfessionSkillLevel.lua": {
+      "address": "Lua/Ability/Config/ProfessionSkillLevel.lua.txt",
+      "bundle_guid": "81e1daddcce05961bb2f9d12625b41a6",
+      "sha256": "c7b5b8572868eaa6d8fd3aebed3058732fe914cdb5fff7b4f1e45bbb57db9e0f"
+    },
+    "ResourceInfo.lua": {
+      "address": "Lua/Ability/Config/ResourceInfo.lua.txt",
+      "bundle_guid": "79d24486657a411451cd3e82507842ce",
+      "sha256": "f0f3738aabbe4f53bf821d1c5645e1af4e7ebad78d1c602fb460857fa4ce9c23"
+    },
+    "ResourceSearch.lua": {
+      "address": "Lua/Ability/Config/ResourceSearch.lua.txt",
+      "bundle_guid": "86fd8f6416c8f46c884b4c02cefb71c5",
+      "sha256": "a441d197bfa415856877ebd0f809d0cfa766c7461ac48188c95bd204370ac4cb"
+    },
+    "SeasonProfessionInfo.lua": {
+      "address": "Lua/Ability/Config/SeasonProfessionInfo.lua.txt",
+      "bundle_guid": "91faad593a25787111acba5b7757de1c",
+      "sha256": "09fe6a06e7c405ee87b27307a7932e912689de61c37758f0bb3336ca0278ecba"
+    },
+    "TrendWorld.lua": {
+      "address": "Lua/Ability/Config/TrendWorld.lua.txt",
+      "bundle_guid": "df745614e7b8fd0861e254180ac6daef",
+      "sha256": "6e91acd7bf0cdf5e0056097cf87d3513c23b2e9a2ffffbf257db52257f394468"
+    },
+    "UavAdvance.lua": {
+      "address": "Lua/Ability/Config/UavAdvance.lua.txt",
+      "bundle_guid": "a3d4291c16b79904ab0e35df4ffbddb3",
+      "sha256": "43c44764fb303c9dfe64143db00714f6a06cd430e4faf7a72dcfddbc3640bac9"
+    },
+    "UavAdvanceIncreaseSkill.lua": {
+      "address": "Lua/Ability/Config/UavAdvanceIncreaseSkill.lua.txt",
+      "bundle_guid": "52b6ab4fad0995ccf2dc2224e172b3ba",
+      "sha256": "a87304afe0861934cfe3ce3ca83db64f2f705486f58cc5afbb57c921cc95cc4b"
+    },
+    "UavComponent.lua": {
+      "address": "Lua/Ability/Config/UavComponent.lua.txt",
+      "bundle_guid": "14962dc1bd6662e61f48adb014776975",
+      "sha256": "baf2c6065909e6ee4ebb9bdef69642b16d5cb2211b0eb53c849463a0011b23b9"
+    },
+    "UavLevel.lua": {
+      "address": "Lua/Ability/Config/UavLevel.lua.txt",
+      "bundle_guid": "e3592573e6db1687d80b2f1ae00ee216",
+      "sha256": "5ea88105466f93503d7f4be79724102236f4181617e6ea7dea8ae69f8b884b3b"
+    },
+    "UavModuleStar.lua": {
+      "address": "Lua/Ability/Config/UavModuleStar.lua.txt",
+      "bundle_guid": "e40acb4ec76c04dc4efdbf7a40c51e34",
+      "sha256": "1cf350d9846ec25717f69b02eadcb3141f24bc0848e747cd60991f5ef3e0d841"
+    },
+    "UavModuleSynthesis.lua": {
+      "address": "Lua/Ability/Config/UavModuleSynthesis.lua.txt",
+      "bundle_guid": "d72ec3aba53886278dcdb14fc3bf9f3c",
+      "sha256": "fc8e87ae65c7a701f8a617b85ab891032a90d92cf256d14f2f72c1b6973bcf5c"
+    },
+    "VipPrivilege.lua": {
+      "address": "Lua/Ability/Config/VipPrivilege.lua.txt",
+      "bundle_guid": "9ce0e8d955818e5d4dd611438d06300b",
+      "sha256": "06e81dd778505f5725a77fd3cefb3a2b2248622082c9f87fe8468aa4884c7497"
+    },
+    "lang_base_de.json": {
+      "address": "Json/lang_base_de.json",
+      "bundle_guid": "5b8e101b99dbff19e4c2bdb0941a64f2",
+      "sha256": "36e47ea401befe182f1977b2f34c85c0e97418e59fa6756db1cdaf2a40bb41f1"
+    },
+    "lang_base_en.json": {
+      "address": "Json/lang_base_en.json",
+      "bundle_guid": "9c9860f11603d2013a234eba9b53f651",
+      "sha256": "ac31436cd0e38f640d2bfca34fd08558ea2825784b52cbfb3b5c1f4a2b9568f0"
+    },
+    "lang_base_es.json": {
+      "address": "Json/lang_base_es.json",
+      "bundle_guid": "c1bafe6b05ee840c83beb05e3276c196",
+      "sha256": "657e19b49e000e2a9602e769979b33af0b5f19a000ec1e5876d3907489c4cc97"
+    },
+    "lang_base_fr.json": {
+      "address": "Json/lang_base_fr.json",
+      "bundle_guid": "990eb163c9a29f5ca7ee41c951a9759d",
+      "sha256": "9654c3a08baa7a7caf2c1acf2c7680076da8f54bae411272217e090a87c002f0"
+    },
+    "lang_base_ko.json": {
+      "address": "Json/lang_base_ko.json",
+      "bundle_guid": "caf06b8b0d6eb96a048a429ba7c0b165",
+      "sha256": "4cc070721560d12e8b83d7fededc1d3f4e04fe1d7fee3735f17cae766f582fe0"
+    },
+    "lang_base_pl.json": {
+      "address": "Json/lang_base_pl.json",
+      "bundle_guid": "f34cf0d614593d65e1143a574247ccaa",
+      "sha256": "596d84bc52e4afc2491595d9a08fd98a7a5f3bb436339e678d44bf53608bd8a1"
+    },
+    "lang_base_pt.json": {
+      "address": "Json/lang_base_pt.json",
+      "bundle_guid": "f0234e2fcc9f701cb9672928b56f2f9d",
+      "sha256": "e42f49ef4ba2cdc5d9761eeee5804eb3cd64cb1048ab56596702ecd0ba47d514"
+    },
+    "lang_base_ru.json": {
+      "address": "Json/lang_base_ru.json",
+      "bundle_guid": "608e4621c7bfadb91815c9792221cedd",
+      "sha256": "69ae711a106e07a96687da39ad4941bf918055327254a54219152f87705930dd"
+    },
+    "lang_base_tr.json": {
+      "address": "Json/lang_base_tr.json",
+      "bundle_guid": "dba473a48abac168c5a8ae5dbfa994c5",
+      "sha256": "6db0dad56f484d3ada73fe55678a4113aa9e49e9133fb8974a88410b67dd06aa"
+    },
+    "lang_base_zh_tw.json": {
+      "address": "Json/lang_base_zh_tw.json",
+      "bundle_guid": "fdc8e50021d291c23678363ffa564983",
+      "sha256": "63f5d1592bb8ef522ebe1f61af924f387abaaf27329c75dc56aa2f725bcf2363"
+    },
+    "lang_battle_en.json": {
+      "address": "Json/lang_battle_en.json",
+      "bundle_guid": "9121da3716ad33cf08a7002fc504e7b1",
+      "sha256": "0046814bf39d3c8bc9a3abac5d6b32e5c98b9ca78ab4e66dd2e87b220d8b19ba"
+    },
+    "lang_benefit_de.json": {
+      "address": "Json/lang_benefit_de.json",
+      "bundle_guid": "ce078791104ff547aad06ab3ed11ff24",
+      "sha256": "fb6ccc80899885c5811fa872eb29f7525139f31b6a1ab887fba51fcc4e48b1e4"
+    },
+    "lang_benefit_en.json": {
+      "address": "Json/lang_benefit_en.json",
+      "bundle_guid": "51e38a3edc73412cec5bd30f5d764be0",
+      "sha256": "6599d2121a3439fbf5d6836a1033546f3e135c03998394823a0f0b36e84ef8fe"
+    },
+    "lang_benefit_es.json": {
+      "address": "Json/lang_benefit_es.json",
+      "bundle_guid": "877f37ac4d2fe3648f00b340d761398a",
+      "sha256": "4f5784c4ff79b1f5558e094db4cd7010bfd18a49ffe7b32fa5d5b3e865d63334"
+    },
+    "lang_benefit_fr.json": {
+      "address": "Json/lang_benefit_fr.json",
+      "bundle_guid": "e930abf150c169bd4c77046788e768a2",
+      "sha256": "afbd067999b6aa3a87a326266d997fd726996d52e225fa3440a1b3448d3c8d5c"
+    },
+    "lang_benefit_ko.json": {
+      "address": "Json/lang_benefit_ko.json",
+      "bundle_guid": "c808310c48087c6f06f7c4560b22895f",
+      "sha256": "f06a8f2795b1c5fe084f6f337fe18c8afadf50de9c156e0fc616708c0ff5375c"
+    },
+    "lang_benefit_pl.json": {
+      "address": "Json/lang_benefit_pl.json",
+      "bundle_guid": "b90c16fb1695050bf7542cedd305847c",
+      "sha256": "e0e61c1509534254be3207cf9e4bc0693b247b30110d31088b72d6e178ba5b32"
+    },
+    "lang_benefit_pt.json": {
+      "address": "Json/lang_benefit_pt.json",
+      "bundle_guid": "19eabe1b2479e08e75109634c33e7415",
+      "sha256": "9860e7ac1baf0783cdbdd4d7f9074adc240af663e3bbdae083779d78233f284b"
+    },
+    "lang_benefit_ru.json": {
+      "address": "Json/lang_benefit_ru.json",
+      "bundle_guid": "9598fa884e6e61a7c5b224e81d1dac8f",
+      "sha256": "c756d9a463e07ac76b062bb3662bbb3bd30c00ac3686f0b83d418590d062f539"
+    },
+    "lang_benefit_tr.json": {
+      "address": "Json/lang_benefit_tr.json",
+      "bundle_guid": "724152732f7b8d1ed570118f267235fe",
+      "sha256": "339c0cfc181b93e20414db574b6dc5730729061ea4b2b6e7f827f8b2763a41ac"
+    },
+    "lang_benefit_zh_tw.json": {
+      "address": "Json/lang_benefit_zh_tw.json",
+      "bundle_guid": "f290e327daa182ebd7380cd37feec270",
+      "sha256": "54ecabfac5e3c849a7efeb8fd439b2763a7c3ab1337af55fa7ecf500d72e630e"
+    },
+    "lang_building_de.json": {
+      "address": "Json/lang_building_de.json",
+      "bundle_guid": "31c63e292772b73f29a9ea237401cd2b",
+      "sha256": "ee1e342e2de536cea99541a3129036201513db62aecda8f30c4fda96d6e9e1d8"
+    },
+    "lang_building_en.json": {
+      "address": "Json/lang_building_en.json",
+      "bundle_guid": "246841a594564dd17517c27eb01ada25",
+      "sha256": "f87d10e82e8ee8ed96e572b096c7cf7af44b633ac2379db5bad6577b51785859"
+    },
+    "lang_building_es.json": {
+      "address": "Json/lang_building_es.json",
+      "bundle_guid": "33f2b139b0d6e809941fb73e907c3baf",
+      "sha256": "061bb2daf56de4f119777041db0b638843c308429ed154b396c994c61fe60517"
+    },
+    "lang_building_fr.json": {
+      "address": "Json/lang_building_fr.json",
+      "bundle_guid": "fd04ec33973f615aa550f45ae87a40ae",
+      "sha256": "54f853afa0569ffd128ac9c8d5109939a2fb7a7cc46cc79ab2b3f64789166dce"
+    },
+    "lang_building_ko.json": {
+      "address": "Json/lang_building_ko.json",
+      "bundle_guid": "c0b2b276076234caaebf6beb85d94034",
+      "sha256": "c438a3f8cb97d131c1cbfdf89862effeea8c8138552adc7fc02649ed36a9a544"
+    },
+    "lang_building_pl.json": {
+      "address": "Json/lang_building_pl.json",
+      "bundle_guid": "d5f866add69ed73a0f3d24c05d2358e1",
+      "sha256": "634f080abdb4a4dee43574cf6b4ed427267a8ce1fb64a662674814147714f45f"
+    },
+    "lang_building_pt.json": {
+      "address": "Json/lang_building_pt.json",
+      "bundle_guid": "94549c5659e4ab08debe7471d278599d",
+      "sha256": "bb5cf04c80f6dc768e57de00881a080fb0171fb9bd9bdddefef6baa9ffd681bc"
+    },
+    "lang_building_ru.json": {
+      "address": "Json/lang_building_ru.json",
+      "bundle_guid": "f723eb48acdb100c1d4e3fbecf7c0b97",
+      "sha256": "6b838d5de609a0ac3452efa83f9d52c7284d98bc6104a32bdc15efe61e8b00b8"
+    },
+    "lang_building_tr.json": {
+      "address": "Json/lang_building_tr.json",
+      "bundle_guid": "2eeb924fe31be17b79cf9e68d6eec967",
+      "sha256": "3fb75251e6cb92011d0411e35713f3d628314fd99657672760937b655e71d6a4"
+    },
+    "lang_building_zh_tw.json": {
+      "address": "Json/lang_building_zh_tw.json",
+      "bundle_guid": "13987cd8556ef702c2fe3a8c19d6bce2",
+      "sha256": "9f7f29183987824a57a08405035877ef804ee6215144c9a487de867ad496cfab"
+    },
+    "lang_hero_de.json": {
+      "address": "Json/lang_hero_de.json",
+      "bundle_guid": "bfbe806732640df69d86d45132af1456",
+      "sha256": "c8eb18646ed23e1ff1d3c224517b39ec076ab67553c457eefc7b1e2fe6b33163"
+    },
+    "lang_hero_en.json": {
+      "address": "Json/lang_hero_en.json",
+      "bundle_guid": "9a93792c10e50a69a0adf436f7b9b358",
+      "sha256": "f3f44252e4551f41c4d270d9d537c9edb6af06dd8fed3a1d897c9e0dd71c4cbd"
+    },
+    "lang_hero_es.json": {
+      "address": "Json/lang_hero_es.json",
+      "bundle_guid": "1e6c40f7cc1acb402ee1f48c9235616c",
+      "sha256": "f45e56f6259564d0e77944b4391a1e90e4c3a62edb706026664c75a9ee041d7d"
+    },
+    "lang_hero_fr.json": {
+      "address": "Json/lang_hero_fr.json",
+      "bundle_guid": "bef4a50c4358b0329c876b561b4baef2",
+      "sha256": "981f68a6830981205d0ef02d1d3ff547f634363cd67fc19b3eefe09edd11a2b0"
+    },
+    "lang_hero_ko.json": {
+      "address": "Json/lang_hero_ko.json",
+      "bundle_guid": "48e368a50f2220bd910f0c5afa737142",
+      "sha256": "5522d080d8e70d407df1640efca0557c7427009cadb29d91695f6ee1180b60c5"
+    },
+    "lang_hero_pl.json": {
+      "address": "Json/lang_hero_pl.json",
+      "bundle_guid": "fd902eae38e8fe8072589e81f871d357",
+      "sha256": "ae75257618ecaa6e530f5c6ff06f6244b0de316adf774a24d785c458d3e18c3e"
+    },
+    "lang_hero_pt.json": {
+      "address": "Json/lang_hero_pt.json",
+      "bundle_guid": "9133200311d00679c201210710cca054",
+      "sha256": "9e04ece3286b58a6ff8ba60df23c394a0461cbdbfca7142fb3e452337b9946e1"
+    },
+    "lang_hero_ru.json": {
+      "address": "Json/lang_hero_ru.json",
+      "bundle_guid": "9657801e23665e5f4816299b41f7e69c",
+      "sha256": "e5ac2b013f8b4e6d6d950246347d6ac1c9a61f9248239732a405c61b173cfdad"
+    },
+    "lang_hero_tr.json": {
+      "address": "Json/lang_hero_tr.json",
+      "bundle_guid": "2e692d6d4deff16fdbc0a87e511be8f3",
+      "sha256": "0e5bfcfe129d89ac45868746b9b99c4cc4ce8563e3e698d2ee2c209a0a9cc967"
+    },
+    "lang_hero_zh_tw.json": {
+      "address": "Json/lang_hero_zh_tw.json",
+      "bundle_guid": "37a3b26cf7643f0273aebbfd0539bde6",
+      "sha256": "3de845088f935c52a4441505de4a5e614c299f78949e1dd4d28f42df4ca0b2b7"
+    },
+    "lang_hmi_de.json": {
+      "address": "Json/lang_hmi_de.json",
+      "bundle_guid": "17a4b49c38f1201417e742f5d4007710",
+      "sha256": "a4f82ec6c0bc597d6052131069ee9ba6f5cda88ea5f4bb8a601bd9b64fc295d9"
+    },
+    "lang_hmi_en.json": {
+      "address": "Json/lang_hmi_en.json",
+      "bundle_guid": "127be6d7f53fd880110c72696fb88e5e",
+      "sha256": "96d9efa96f6846415864331ac252b323181c702e409c1f7dd9e4bdfdf9e986b9"
+    },
+    "lang_hmi_es.json": {
+      "address": "Json/lang_hmi_es.json",
+      "bundle_guid": "cb3ee80d43e4f82849341575548040f5",
+      "sha256": "5f9dd5513d6de2d75aa33974613d7c3bd815411791d4244b045fa5ed80bd2da2"
+    },
+    "lang_hmi_fr.json": {
+      "address": "Json/lang_hmi_fr.json",
+      "bundle_guid": "f4f8502432d00dc6595c20fbf764ab1d",
+      "sha256": "77831f3259fd43fda60cfaaa822548f5fefe1143e32c4447d43eaf4a795f0e9e"
+    },
+    "lang_hmi_ko.json": {
+      "address": "Json/lang_hmi_ko.json",
+      "bundle_guid": "a3464fe750d3c1ae27bafbded6c7e39f",
+      "sha256": "33a469f60ff410a1fbe976acebc7585297d0a3e1d7f770e48977a7b6e8e41d38"
+    },
+    "lang_hmi_pl.json": {
+      "address": "Json/lang_hmi_pl.json",
+      "bundle_guid": "0f8c74ee4b7186068438d05dc13a70da",
+      "sha256": "c6bd3c1bfeb1008fc40976f6c6fa79df2a3a0d9015f500216aa0ae8225093d53"
+    },
+    "lang_hmi_pt.json": {
+      "address": "Json/lang_hmi_pt.json",
+      "bundle_guid": "e9b61d716815809ce1fb28b3cf2458d0",
+      "sha256": "ee28ed30055805ba2233383f589a213188820f3dbfb804587cda36453c4fd611"
+    },
+    "lang_hmi_ru.json": {
+      "address": "Json/lang_hmi_ru.json",
+      "bundle_guid": "2171b43a4f96fb43da619a6ba88c62ae",
+      "sha256": "b6cac902512ba213cddb39a2c420fd207fa8fe14e3e0e6e6f78d899df1eccd65"
+    },
+    "lang_hmi_th.json": {
+      "address": "Json/lang_hmi_th.json",
+      "bundle_guid": "1f6aca8c3a5e2b8c1d932c1f2a0abced",
+      "sha256": "68ba7a220738d5d061db52e5d5ded2ab267415c6f15e76c49c0639f4f18983fa"
+    },
+    "lang_hmi_tr.json": {
+      "address": "Json/lang_hmi_tr.json",
+      "bundle_guid": "3971ab0082470f64ed5ed0ebdfae1653",
+      "sha256": "4923f73dc276ffec0e3e5353b581e2ccaa70b1358ae24b4d4b115e6138eb925d"
+    },
+    "lang_hmi_zh_tw.json": {
+      "address": "Json/lang_hmi_zh_tw.json",
+      "bundle_guid": "f09d1c57bc806fe48160d0dc581817bb",
+      "sha256": "287b9889982fd53b148d14b3d7ee04c535fe402ddb0f9403256523dfe20755cf"
+    },
+    "lang_hotUpdate_de.json": {
+      "address": "Json/lang_hotUpdate_de.json",
+      "bundle_guid": "dbb958a50d9954feeae4d2ef63ee7716",
+      "sha256": "2779e00d88343a4f0a9d85c94298bef88088bb4a51ab8c9b8d48bc7c280e7185"
+    },
+    "lang_hotUpdate_en.json": {
+      "address": "Json/lang_hotUpdate_en.json",
+      "bundle_guid": "2360b335b57466a857fdf57a0b5b572e",
+      "sha256": "a363d30b7931e70c40691c4f9d12626b4b8a03e50cb476bbaa9b78266ba9c76a"
+    },
+    "lang_hotUpdate_es.json": {
+      "address": "Json/lang_hotUpdate_es.json",
+      "bundle_guid": "93c39c0e1539922f4a316260615e69f8",
+      "sha256": "804610676303697c7dfde900b92581e45cea6733a1ea53f6c0250f9bcd948ab7"
+    },
+    "lang_hotUpdate_fr.json": {
+      "address": "Json/lang_hotUpdate_fr.json",
+      "bundle_guid": "dfaee6d8eb376e31f0993125c04e79cc",
+      "sha256": "3aa7010d959d9f78576a3f211a77c41614917578aa0cbd591369f74be52b1837"
+    },
+    "lang_hotUpdate_ko.json": {
+      "address": "Json/lang_hotUpdate_ko.json",
+      "bundle_guid": "7dfd5da6726d674ef94cb81ba2a86f1e",
+      "sha256": "e9654f1d5d4889c96735f23c1b1216048c5293861057b4c904d7d4344014130e"
+    },
+    "lang_hotUpdate_pl.json": {
+      "address": "Json/lang_hotUpdate_pl.json",
+      "bundle_guid": "ca7a77b13928ec2ce6750a5acf1f8f83",
+      "sha256": "48b7a1fa97a4c0412158a2664e6c53f097d8a4f44e020d969d087cd6803ddce0"
+    },
+    "lang_hotUpdate_pt.json": {
+      "address": "Json/lang_hotUpdate_pt.json",
+      "bundle_guid": "bbf6cab0a39e99fd350c258b04d5d2c4",
+      "sha256": "0564363917f508c60f9d375216f3df8bb4873668fef245eca71461decee90fa5"
+    },
+    "lang_hotUpdate_ru.json": {
+      "address": "Json/lang_hotUpdate_ru.json",
+      "bundle_guid": "8bbfc7f14dc46df1d41baabf582d29e9",
+      "sha256": "e4a44ebc6e5fadf5565b435af6c5e906971375f07a87b498185474adc59acc83"
+    },
+    "lang_hotUpdate_tr.json": {
+      "address": "Json/lang_hotUpdate_tr.json",
+      "bundle_guid": "e941e5207bfbd134a980ebb32e59ed78",
+      "sha256": "b1eac44f816b91fdd9805e814d0e1bb70bf743b124a037cd147b38782407af34"
+    },
+    "lang_hotUpdate_zh_tw.json": {
+      "address": "Json/lang_hotUpdate_zh_tw.json",
+      "bundle_guid": "730e2bd8c528b6d5f4d10e9c2b75b31d",
+      "sha256": "e55b807da9b5f011ad6df7bc20d24d5bf157540a7f3e7b88105a4b55838ad36d"
+    },
+    "lang_item_de.json": {
+      "address": "Json/lang_item_de.json",
+      "bundle_guid": "8a0aa587f5938e82b33dcbdda281aae1",
+      "sha256": "ceb83d0047bfadd7e149890d8a1855496ac40388dbc86ec716b8000c5191e601"
+    },
+    "lang_item_en.json": {
+      "address": "Json/lang_item_en.json",
+      "bundle_guid": "d054fd8548933e5baab028ed428f6f16",
+      "sha256": "f59d1893ae6be2a35589e0c30e96a5e105ffd962235ee9dae57af4c2294f2001"
+    },
+    "lang_item_es.json": {
+      "address": "Json/lang_item_es.json",
+      "bundle_guid": "436be2893f882b5445643f78acd7c43e",
+      "sha256": "568885ce8b80c8ac7ba477aa922cc43e084e41f2c28c48c8c31b46060b0beca8"
+    },
+    "lang_item_fr.json": {
+      "address": "Json/lang_item_fr.json",
+      "bundle_guid": "f0bac1ce540f26ccd248d75923751efd",
+      "sha256": "93e2191f513ea3f995ff5261ac9a40a7dff394b42278fd875c9fd7510ff242d3"
+    },
+    "lang_item_ko.json": {
+      "address": "Json/lang_item_ko.json",
+      "bundle_guid": "7ed5ee745a17441f1904e682ceb8ac7b",
+      "sha256": "78dddb6a93bc89ee91868d19a04457abdf1f82762ff98d8ec903c433e0913e3b"
+    },
+    "lang_item_pl.json": {
+      "address": "Json/lang_item_pl.json",
+      "bundle_guid": "3b2c34f1c681b910a046cff570384adf",
+      "sha256": "62373cafac321b33f5183a62ba9bcfdbb7bdc22f380b558ebd00f2843052102e"
+    },
+    "lang_item_pt.json": {
+      "address": "Json/lang_item_pt.json",
+      "bundle_guid": "72ce5704732c2ba5ce8037b20918c4ea",
+      "sha256": "1d1607bfb1a777e73b83c4fe031a6a61dfcc1bd3252c539c7d88679d69396440"
+    },
+    "lang_item_ru.json": {
+      "address": "Json/lang_item_ru.json",
+      "bundle_guid": "dde35f6b1c69c774ac0d3b190cfa5bf0",
+      "sha256": "e7016739a5462a1630c588a15d30b95c7813680b2e164bd3f5602a40f1b697f9"
+    },
+    "lang_item_tr.json": {
+      "address": "Json/lang_item_tr.json",
+      "bundle_guid": "2617153a21698bf069b95aa2e32e715c",
+      "sha256": "08ce8b0d0d6863737c36337bea13598195b9045dbff9f6c414883ed97c353021"
+    },
+    "lang_item_zh_tw.json": {
+      "address": "Json/lang_item_zh_tw.json",
+      "bundle_guid": "ccd122b48374d19c2cc4c816d2d19609",
+      "sha256": "0c0342139e7687f98e437439e64ab9cc4838222bba11e989210e7e41faf7ecb4"
+    },
+    "lang_pack_en.json": {
+      "address": "Json/lang_pack_en.json",
+      "bundle_guid": "f3d218ea7cf5b270c3498a4db104ff74",
+      "sha256": "8dfe724d856095e95f681be95e45f9ea64349adc42cfed39e86ae8a4ffba46f7"
+    },
+    "lang_tips_de.json": {
+      "address": "Json/lang_tips_de.json",
+      "bundle_guid": "e7bf55c69464983517200c46df66dd0c",
+      "sha256": "5c6f45d83e62edf2794b9492786a806af2c9d81f9f4d19df52f861237205258e"
+    },
+    "lang_tips_en.json": {
+      "address": "Json/lang_tips_en.json",
+      "bundle_guid": "f5e462e62b222033906998ca379bed6e",
+      "sha256": "0731e01ff583373eff3d660706c73de7ea5c09163c4499a486c9c3489ba9c14c"
+    },
+    "lang_tips_es.json": {
+      "address": "Json/lang_tips_es.json",
+      "bundle_guid": "4f5d9ae048f683719ac273a18f717c6c",
+      "sha256": "d40a074748029755d35bde1a731390df4d168a1ce9808eb2b8bf1ce292bc0852"
+    },
+    "lang_tips_fr.json": {
+      "address": "Json/lang_tips_fr.json",
+      "bundle_guid": "a2f87d86c6b62e5a949bda33f25dbdb1",
+      "sha256": "81081275a0e1ece89366bf7f5377910b775a88a796780a7088daa42e6a061b13"
+    },
+    "lang_tips_ko.json": {
+      "address": "Json/lang_tips_ko.json",
+      "bundle_guid": "2db88fd928e7e237b5fdb34f732121b4",
+      "sha256": "f263281166de6a551626f2e6f192121017724856f7d1f93e653c1aa356308725"
+    },
+    "lang_tips_pl.json": {
+      "address": "Json/lang_tips_pl.json",
+      "bundle_guid": "ecb90f47a00e7c3a9f54dfa63ef890c3",
+      "sha256": "7133d27bb7f3446a6a847babdb145a6a42d866068cee1b68a4f590e8dc704949"
+    },
+    "lang_tips_pt.json": {
+      "address": "Json/lang_tips_pt.json",
+      "bundle_guid": "9cec14a3d4c19903e0cd168d4c3fcd71",
+      "sha256": "7a3ad4192afdbe7e0301b788e5db62c057d3d42a7f1f9c4e775526584f0724c5"
+    },
+    "lang_tips_ru.json": {
+      "address": "Json/lang_tips_ru.json",
+      "bundle_guid": "73020f2eb9637644f55877a1a049d864",
+      "sha256": "178dc3b09f43d6e12e36594940708a33ae5bc78502feb9eac5245b4e353c7b2e"
+    },
+    "lang_tips_tr.json": {
+      "address": "Json/lang_tips_tr.json",
+      "bundle_guid": "6af49f5fa706f3b2afbf7284e27ccad4",
+      "sha256": "f7e80e8e7b40c106755e4f7c1232aebff7a463b342c015bd811bd7a855cbd7a9"
+    },
+    "lang_tips_zh_tw.json": {
+      "address": "Json/lang_tips_zh_tw.json",
+      "bundle_guid": "a6c4f855898a457866bf91aad70a0add",
+      "sha256": "3813284bce793f8041db61f657e550969d96ef58490d9553578356137e4bb8c0"
+    }
+  }
+}

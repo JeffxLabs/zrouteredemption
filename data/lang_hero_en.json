@@ -298,7 +298,7 @@
     },
     {
       "id": "hero_story_30004",
-      "en": "She doesn't have pointed long ears, yet the troops still call her Little Lynx. During the First Abyss War, she was sent from the rear to support the front lines. Her exceptional mobility and support coordination made her popular on any battlefield she joined.\n.So, although the Human Earth Alliance suffered heavy casualties, everyone loved Little Lynx."
+      "en": "She doesn't have pointed long ears, yet the troops still call her Little Lynx. During the First Abyss War, she was sent from the rear to support the front lines. Her exceptional mobility and support coordination made her popular on any battlefield she joined.\nSo, although the Human Earth Alliance suffered heavy casualties, everyone loved Little Lynx."
     },
     {
       "id": "hero_story_30005",
@@ -330,7 +330,7 @@
     },
     {
       "id": "hero_story_40003",
-      "en": "Theron, a brilliant scholar, refused when his enigmatic mentor urged him to submit to AI beings.\n.He stood firmly with humanity, persisting on the path of discovery despite AI's superior knowledge and technology."
+      "en": "Theron, a brilliant scholar, refused when his enigmatic mentor urged him to submit to AI beings.\nHe stood firmly with humanity, persisting on the path of discovery despite AI's superior knowledge and technology."
     },
     {
       "id": "hero_story_40004",
@@ -430,7 +430,7 @@
     },
     {
       "id": "hero_content_15",
-      "en": "Recruit Heroes x{0}"
+      "en": "Recruit Heroes {0}"
     },
     {
       "id": "hero_notice_levelMax",
@@ -462,7 +462,7 @@
     },
     {
       "id": "hero_fullExp_content",
-      "en": "<color=#eca625>Combat EXP</color> warehouse capacity insufficient! Unable to acquire more Hero combat EXP.\n<color=#eca625>Upgrade Hero</color> to free up some capacity, or <color=#eca625>upgrade warehouse</color> to increase capacity."
+      "en": "<color=#eca625>Combat EXP</color> warehouse is full! Unable to acquire more Hero combat EXP.\n<color=#eca625>Upgrade Hero</color> to free up some capacity, or <color=#eca625>upgrade warehouse</color> to increase capacity."
     },
     {
       "id": "hero_fullExp_button3",
@@ -1030,15 +1030,19 @@
     },
     {
       "id": "heroSkillDes_10006_3",
-      "en": "In battle, own damage to monsters increases by {0};\nThe squad gains the <color=#E3812F><link=heroSkillDes_10006_3_link1><u>[Plunder]</u></link></color> buff {1}.\nRegardless of whether Nora is deployed, all squads gain the <color=#E3812F><link=heroSkillDes_10006_3_link2><u>[Pursuer]</u></link></color> buff."
+      "en": "In combat, deal {0} more damage to monsters;\nCurrent Squad gains <color=#E3812F><link=heroSkillDes_10006_3_link1><u>[Treasure Tracking]</u></link></color> buff {1}.\nRegardless of whether Nora is deployed, grants all Squads the <color=#E3812F><link=heroSkillDes_10006_3_link2><u>[Zombie Slayer]</u></link></color> buff"
     },
     {
       "id": "heroSkillDes_10006_3_link1",
-      "en": "<color=#E3812F>[Plunder]</color>: Increases the amount of Iron Ore, Food, and Oil obtained after defeating Metal Zombies, Food Zombies, Oil Zombies, and Elite Zombie Hordes."
+      "en": "<color=#E3812F>[Treasure Tracking]</color>: Defeating Metal Zombies, Food Zombies, Oil Zombies, and Zombie Elite Hordes increases Iron Mine, Food, and Oil yields"
     },
     {
       "id": "heroSkillDes_10006_3_link2",
-      "en": "<color=#E3812F>[Pursuer]</color>: Damage dealt to Wild Monsters and Rally Monsters +5%."
+      "en": "<color=#E3812F>[Zombie Slayer]</color>: Damage to Monsters and Rally Monsters +5%"
+    },
+    {
+      "id": "heroSkillName_10006_3_chushi",
+      "en": "In combat, deals {0} more damage to monsters. After your squad defeats Metal Zombies, Food Zombies, Oil Zombies, and Zombie Elite Hordes, the resource acquisition of Oil, Food, and Iron Mine increases by {1}."
     },
     {
       "id": "heroSkillName_30003_1",
@@ -1498,7 +1502,7 @@
     },
     {
       "id": "heroSkillDes_50002_3",
-      "en": "In combat, increases Skill Cooldown Speed by {0} and reduces damage taken by the ally with the highest ATK by {1}."
+      "en": "In combat: Skill Cooldown Speed +{0}, and Damage Taken by your highest-ATK ally -{1}"
     },
     {
       "id": "heroSkillName_50003_1",
@@ -2159,6 +2163,10 @@
     {
       "id": "item_skin_exchangeCoin_des",
       "en": "Used to purchase Hero outfits"
+    },
+    {
+      "id": "nora_awaken_skill_des",
+      "en": "[Zombie Slayer]: Grants all Squads <color=#E3812F>+5% damage against monsters and rally monsters</color>, whether Nora is deployed or not."
     }
   ]
 }

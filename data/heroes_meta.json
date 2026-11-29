@@ -1,7 +1,7 @@
 {
   "sources": {
-    "tables": "client 1.30.07 (catalog V202608062022): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; skill values, icons and squad rules from HeroSkillDes, HeroInfo, HeroCamp and HeroCampAttr of catalog V202610032200",
-    "text": "lang_hero_en.json from client catalog V202610032200",
+    "tables": "client 1.44.05 (catalog V202611261500): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; skill values, icons and squad rules from HeroSkillDes, HeroInfo, HeroCamp and HeroCampAttr of catalog V202611261500",
+    "text": "lang_hero_en.json from client catalog V202611261500",
     "sprites": "UI_HeroSkill, UI_HeroIcon and UI_Hero sprite atlases from client catalog V202610032200"
   },
   "level_curves": {
@@ -576,13 +576,13 @@
       "source": "exclusiveSkillDes_50011_link01",
       "kind": "keyword"
     },
-    "Plunder": {
-      "text": "Increases the amount of Iron Ore, Food, and Oil obtained after defeating Metal Zombies, Food Zombies, Oil Zombies, and Elite Zombie Hordes.",
+    "Treasure Tracking": {
+      "text": "Defeating Metal Zombies, Food Zombies, Oil Zombies, and Zombie Elite Hordes increases Iron Mine, Food, and Oil yields",
       "source": "heroSkillDes_10006_3_link1",
       "kind": "keyword"
     },
-    "Pursuer": {
-      "text": "Damage dealt to Wild Monsters and Rally Monsters +5%.",
+    "Zombie Slayer": {
+      "text": "Damage to Monsters and Rally Monsters +5%",
       "source": "heroSkillDes_10006_3_link2",
       "kind": "keyword"
     },

@@ -87,6 +87,8 @@ def number(value):
 
 
 def integer_list(value):
+    if isinstance(value, list):
+        return [int(v) for v in value]
     return [int(item) for item in re.findall(r"-?\d+", value)]
 
 
@@ -125,8 +127,11 @@ def localized(value, names):
 
 
 def parse_resources(value, names):
-    matches = RESOURCE.findall(value)
-    if len(matches) != value.count("{type="):
+    if isinstance(value, list):
+        matches = [(r['type'], r.get('id', ''), str(r['count'])) for r in value]
+    else:
+        matches = RESOURCE.findall(value)
+    if isinstance(value, str) and len(matches) != value.count("{type="):
         raise ValueError(f"unparsed resource list: {value}")
     result = []
     for kind, item_id, count in matches:
@@ -140,8 +145,11 @@ def parse_resources(value, names):
 
 
 def parse_benefits(value, benefit_names):
-    matches = BENEFIT.findall(value)
-    if len(matches) != value.count("{Source="):
+    if isinstance(value, list):
+        matches = [(b['Source'], b['Type'], str(b['Value'])) for b in value]
+    else:
+        matches = BENEFIT.findall(value)
+    if isinstance(value, str) and len(matches) != value.count("{Source="):
         raise ValueError(f"unparsed benefit list: {value}")
     return [
         {"source": int(source), "type": int(kind), "name": benefit_names.get(int(kind)), "value": atom(amount)}
@@ -151,8 +159,8 @@ def parse_benefits(value, benefit_names):
 
 def parse_conditions(value):
     conditions = []
-    for raw in CONDITION.findall(value):
-        parsed = {key: atom(item) for key, item in FIELD.findall(raw)}
+    for raw in (value if isinstance(value, list) else CONDITION.findall(value)):
+        parsed = dict(raw) if isinstance(raw, dict) else {key: atom(item) for key, item in FIELD.findall(raw)}
         parsed["kind"] = CONDITION_TYPES.get(parsed["id"], "unmapped")
         if parsed["kind"] in ("building_level", "any_building_in_list_level"):
             parsed["building_ids"] = [int(item) for item in parsed["param1"].split(";")]
@@ -164,7 +172,7 @@ def parse_conditions(value):
             parsed["research_id"] = int(parsed["param1"])
             parsed["minimum_level"] = int(parsed["param2"])
         conditions.append(parsed)
-    if len(conditions) != value.count("{id="):
+    if isinstance(value, str) and len(conditions) != value.count("{id="):
         raise ValueError(f"unparsed condition list: {value}")
     return conditions
 
@@ -335,7 +343,10 @@ def build_resources(tables, names, building_names):
     producers = []
     for building_id, (kind, output_name, label_key) in output_kinds.items():
         source = tables["Building"][building_id]
-        if f'translate="{label_key}"' not in source["info"] or 'funtionKey="speed"' not in source["info"]:
+        info = source['info']
+        labeled = (any(r.get('translate') == label_key and r.get('funtionKey') == 'speed' for r in info)
+                   if isinstance(info, list) else f'translate="{label_key}"' in info and 'funtionKey="speed"' in info)
+        if not labeled:
             raise ValueError(f"building {building_id} is not labeled as an output producer")
         producers.append({
             "building_id": building_id,
@@ -399,7 +410,8 @@ def build_heroes(tables, names, benefit_names, building_names):
             "benefits": parse_benefits(row["levelBenefit"], benefit_names),
             "skill_slots": [
                 {"level_limit": int(level), "skill_star": int(star)}
-                for level, star in re.findall(r"\{levelLimit=(\d+), skillStar=(\d+)\}", row["skillSlot"])
+                for level, star in ([(s['levelLimit'], s['skillStar']) for s in row['skillSlot']] if isinstance(row['skillSlot'], list)
+                                    else re.findall(r"\{levelLimit=(\d+), skillStar=(\d+)\}", row["skillSlot"]))
             ],
         })
     skills = []
@@ -518,12 +530,23 @@ def build(source_dir, out_dir):
         tables[name] = load_table(path)
         manifest_tables[name] = {"bundle_guid": guid, "plaintext_sha256": actual_hash, "rows": len(tables[name])}
     names = load_localization(source_dir)
+    generate(tables, names, manifest_tables, LANG_HASHES,
+             {"package": "com.zroute.global", "app_version": "1.30.07", "catalog_version": "V202608062022", "client_build_time": "2026-08-06 20:26:03"}, out_dir)
+
+
+def generate(tables, names, manifest_tables, lang_hashes, source, out_dir):
     benefit_names = {key: localized(row["name"], names) for key, row in tables["DefineBenefit"].items()}
     building_names = {key: localized(row["name"], names) for key, row in tables["Building"].items()}
     progression = build_progression(tables, names, benefit_names)
     resources = build_resources(tables, names, building_names)
     heroes = build_heroes(tables, names, benefit_names, building_names)
     equipment = build_equipment(tables, names, benefit_names)
+    if source.get('version_code') == 362:
+        # The English equipment names explicitly start with the current rarity.
+        labels = {str(e['quality']): e['name'].split(' - ')[0] for e in equipment['equipment']}
+        if set(labels.values()) != {'R','SR','SSR','UR'} or any(not e['name'].startswith(labels[str(e['quality'])]+' - ') for e in equipment['equipment']):
+            raise ValueError('Unrecognized equipment quality labels')
+        equipment['quality_labels'] = labels
     unmapped_conditions = [
         condition
         for building in progression["buildings"]
@@ -539,9 +562,9 @@ def build(source_dir, out_dir):
     write_json(out_dir / "heroes.json", heroes)
     write_json(out_dir / "equipment.json", equipment)
     write_json(out_dir / "model-manifest.json", {
-        "source": {"package": "com.zroute.global", "app_version": "1.30.07", "catalog_version": "V202608062022", "client_build_time": "2026-08-06 20:26:03"},
+        "source": source,
         "tables": manifest_tables,
-        "localization_plaintext_sha256": LANG_HASHES,
+        "localization_plaintext_sha256": lang_hashes,
         "scope": "Static client facts for progression analysis; no player, alliance, event, or server state.",
         "coverage": {
             "unmapped_building_condition_instances": len(unmapped_conditions),
@@ -560,7 +583,7 @@ def build(source_dir, out_dir):
             "speedup item -> category + duration minutes",
         ],
         "caveats": [
-            "BuildingProduction and BuildingEffect are empty in this client build; producer output uses BuildingLevel.ability where the UI labels it output per hour.",
+            "Producer output uses BuildingLevel.ability where the UI labels it output per hour.",
             "An action with static_optimizer_supported=false must not be planned without resolving its parent gate, missing row, or unmapped condition externally.",
             "Building max_level is the configured value; available_max_level and level_rows_complete expose whether matching level rows exist.",
             "ResourceInfo.speed units are not confirmed, so resources.json preserves speed_value without deriving gather duration.",
@@ -581,9 +604,11 @@ def check(out_dir):
     heroes = json.loads((out_dir / "heroes.json").read_text(encoding="utf-8"))
     equipment = json.loads((out_dir / "equipment.json").read_text(encoding="utf-8"))
     manifest = json.loads((out_dir / "model-manifest.json").read_text(encoding="utf-8"))
-    assert len(progression["buildings"]) == 99 and len(progression["research"]) == 328 and len(progression["benefits"]) == 359
+    modern = manifest['source'].get('version_code') == 362
+    counts = tuple(len(progression[k]) for k in ('buildings', 'research', 'benefits'))
+    assert counts == ((116, 332, 360) if modern else (99, 328, 359)), counts
     assert progression["construction_modifiers"]["vip_building_speed_percent_by_level"] == [0, 0, 0, 10, 10, 20, 20, 30, 30, 40, 40, 50, 50, 50, 50, 50, 50, 50, 50]
-    assert len(resources["world_resource_nodes"]) == 190 and len(resources["world_search_categories"]) == 20
+    assert len(resources["world_resource_nodes"]) == 190 and len(resources["world_search_categories"]) == (22 if modern else 20)
     assert len(resources["producer_buildings"]) == 6 and len(resources["speedups"]) == 40
     assert len(heroes["playable_heroes"]) == 32 and len(heroes["star_curve"]) == 26 and len(heroes["exclusive_gear"]) == 3
     assert len(equipment["equipment"]) == 16
@@ -594,7 +619,7 @@ def check(out_dir):
     base = next(item for item in progression["buildings"] if item["id"] == 1001)
     assert base["name"] == "Base" and len(base["levels"]) == 30 and base["levels"][-1]["level"] == 30
     assert manifest["tables"]["EquipmentBase"]["rows"] == 16
-    assert manifest["coverage"]["buildings_with_incomplete_level_rows"] == [20002, 20014]
+    assert manifest["coverage"]["buildings_with_incomplete_level_rows"] == ([10044, 10045, 10046, 10047, 10048, 10049, 20002, 20014] if modern else [20002, 20014])
     assert manifest["coverage"]["unmapped_world_resource_type_ids"] == [51, 52, 53]
     assert all(
         not level["static_optimizer_supported"]
@@ -607,7 +632,7 @@ def check(out_dir):
         if level["requires_external_state"]
     )
     check_base(out_dir)
-    print("ok: 99 buildings, 328 research techs, 32 heroes, 16 equipment bases, 190 resource nodes")
+    print(f'ok: {counts[0]} buildings, {counts[1]} research techs, 32 heroes, 16 equipment bases, 190 resource nodes')
 
 
 def main():

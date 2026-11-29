@@ -184,6 +184,11 @@ def build(source_dir, lang_path, out_dir):
         "upgrades": records,
     }
 
+    write_base(document, out_dir)
+
+
+def write_base(document, out_dir):
+    records = document['upgrades']
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "base-upgrades.json").write_text(
         json.dumps(document, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"

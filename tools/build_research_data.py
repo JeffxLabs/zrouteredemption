@@ -72,7 +72,8 @@ def main():
         trees.append({k: tree[k] for k in ("id", "name", "sort", "squad", "recommended", "unlock")} |
                      {"icon": f"../assets/research/{tree['icon']}.png", "techs": techs,
                       "rows": max(t["row"] for t in techs), "cols": max(t["col"] for t in techs)})
-    out = {"source": "Layout: CollegeTechType/CollegeTech (catalog V202610032200). Costs, times, prerequisites and benefits: data/progression.json (client 1.30.07).",
+    version = json.loads((ROOT / "data/model-manifest.json").read_text())["source"]["app_version"]
+    out = {"source": f"Layout: {layout['source']}. Costs, times, prerequisites and benefits: data/progression.json (client {version}).",
            "trees": trees}
     (ROOT / "research/research_data.js").write_text("window.RESEARCH_DATA = " + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n")
     locale_dir = ROOT / "research/research_i18n"

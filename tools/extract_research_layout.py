@@ -65,7 +65,8 @@ def main(src, lang_building, lang_benefit, out):
             "unlock": [condition(c, type_names) for c in t["precondition"] or []],
             "techs": nodes,
         })
-    Path(out).write_text(json.dumps({"source": "CollegeTechType, CollegeTech (catalog V202610032200)", "trees": trees},
+    catalog = "V202611261500" if (src / "CollegeTech.lua").read_bytes().startswith(b'\x1bLua') else "V202610032200"
+    Path(out).write_text(json.dumps({"source": f"CollegeTechType, CollegeTech (catalog {catalog})", "trees": trees},
                                     indent=1, ensure_ascii=False) + "\n")
     print(len(trees), "trees", sum(len(t["techs"]) for t in trees), "techs")
 

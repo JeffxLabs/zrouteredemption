@@ -1,6 +1,8 @@
 # Season 1 source notes
 
-Unofficial player reference. APK build 344, asset catalog `V202611021100`.
+Build 362 (`V202611261500`) refresh: `ProfessionSkill`, `ProfessionSkillLevel`, `SeasonProfessionInfo` and `TrendWorld` have the same decoded rows as build 344. The 45 skill cards and all 152 ranks now use build-362 effect text and parameters, including localized effects. The English wording changed for Accelerate Production, Logistics Support and the extra Mutant Shards effect. The original guide, glossary and artwork provenance below stays on its own source build.
+
+Original guide and artwork: APK build 344, asset catalog `V202611021100`.
 Bundled catalog `.bytes` SHA-256: `855e10883a4a0f0ca8365861f95dac2a4e6e9ed2973fe628f1dda9d73ac34f95`.
 
 The guide uses the shipped English locale and statically decoded Lua configuration tables. The skill subset takes `validSeason` 0 or 1 at the S1 class cap (`SeasonProfessionInfo`, row 1); `ProfessionSkillLevel` joins on `skillID` and supplies the numbers interpolated into the corresponding English effect text. `TrendWorld` is filtered to group 1; day offsets are not shown because they are not proven absolute. Reward group 10001 is a client example. No activation date is inferred for Warzone 117.

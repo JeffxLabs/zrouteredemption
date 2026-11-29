@@ -50,8 +50,9 @@ def main(src, lang_item, out):
             exp_sources.append({"point_source": sid, "exp": int(bean["param3"]), "points": s["pointValue"], "boost_benefit": (s["benefitIds"] or [None])[0]})
     progression = json.loads((ROOT / "data/progression.json").read_text())
     buff = next(t for t in progression["research"] if t["id"] == 9005)
+    catalog = "V202611261500" if (src / "HeroLevel.lua").read_bytes().startswith(b'\x1bLua') else "V202610032200"
     result = {
-        "source": "HeroLevel, BFCastleBase, CastleBox, Item, PointSource, ActivityTarget (catalog V202610032200)",
+        "source": f"HeroLevel, BFCastleBase, CastleBox, Item, PointSource, ActivityTarget (catalog {catalog})",
         "levels": levels,
         "hq_caps": caps,
         "max_hq": max(c["hq"] for c in caps),
@@ -61,6 +62,10 @@ def main(src, lang_item, out):
                                  "points_buff": {"research_id": 9005, "name": buff["name"],
                                                  "levels": [{"level": l["level"], "bonus": next(b["value"] for b in l["benefits"] if b["type"] == 6004)} for l in buff["levels"]]}},
     }
+    extra = next((t for t in progression["research"] if t["id"] == 9014), None)
+    if extra:
+        result["alliance_competition"]["points_buff_ii"] = {"research_id": extra["id"], "name": extra["name"],
+            "levels": [{"level": lv["level"], "bonus": next(b["value"] for b in lv["benefits"] if b["type"] == 6004)} for lv in extra["levels"]]}
     Path(out).write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n")
     (ROOT / "hero-exp/hero_exp_data.js").write_text("window.HERO_EXP = " + json.dumps(result, ensure_ascii=False, separators=(",", ":")) + ";\n")
     print(len(levels), "levels; caps to HQ", result["max_hq"], "; duel", exp_sources)

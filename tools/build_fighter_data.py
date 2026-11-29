@@ -12,8 +12,13 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def main(src):
     src = Path(src)
-    lang = {r['id']: r['en'] for f in src.glob('lang_*_en.json')
-            for r in json.loads(f.read_text())['datas']}
+    modern = (src/'UavLevel.lua').read_bytes().startswith(b'\x1bLua')
+    if modern:
+        from client362 import checked
+        files = (src/f'lang_{name}_en.json' for name in ('benefit','item','battle','hmi','pack'))
+        lang = {r['id']:r['en'] for f in files for r in json.loads(checked(f))['datas']}
+    else:
+        lang = {r['id']:r['en'] for f in sorted(src.glob('lang_*_en.json')) for r in json.loads(f.read_text())['datas']}
     tables = {n: load(src / (n + '.lua'), n) for n in (
         'UavLevel', 'UavComponent', 'UavAdvance', 'UavModuleStar',
         'UavModuleSynthesis', 'UavAdvanceIncreaseSkill', 'DefineBenefit', 'Item')}
@@ -22,8 +27,9 @@ def main(src):
     def icon(name):
         return '../assets/fighter/' + name + '.webp'
     items = tables['Item']
-    data = {'source': {'client': 'v1.30.07', 'catalog': 'P1_V202609071132',
-        'tables': list(tables), 'validation': 'User screenshots dated 2026-10-05: Lv.95 Stage 3/5 and six components.',
+    version, catalog = ('v1.44.05','P1_V202611261500') if modern else ('v1.30.07','P1_V202609071132')
+    data = {'source': {'client': version, 'catalog': catalog,
+        'tables': list(tables), 'validation': 'Historical screenshot check (2026-10-05): Lv.95 Stage 3/5 and six components.',
         'rules': ['Stage shown = phase - 1 for key upgrades.',
                   'Costs belong to the current UavLevel row, not the destination.',
                   'Normal-level budget assumes no bonus progress and no cross-level carry.',

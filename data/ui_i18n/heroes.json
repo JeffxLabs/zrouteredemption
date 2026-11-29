@@ -1760,27 +1760,27 @@
       "ko": "출처: {0}. {1}. {2}.",
       "zh": "数据来源：{0}。{1}。{2}。"
     },
-    "client 1.30.07 (catalog V202608062022): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; skill values, icons and squad rules from HeroSkillDes, HeroInfo, HeroCamp and HeroCampAttr of catalog V202610032200": {
-      "fr": "Client 1.30.07 (catalogue V202608062022) : HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive* ; valeurs des compétences, icônes et règles d'escouade des tables HeroSkillDes, HeroInfo, HeroCamp et HeroCampAttr du catalogue V202610032200",
-      "ru": "Клиент 1.30.07 (каталог V202608062022): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; значения навыков, значки и правила отряда из HeroSkillDes, HeroInfo, HeroCamp и HeroCampAttr каталога V202610032200",
-      "tr": "1.30.07 istemcisi (V202608062022 kataloğu): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; yetenek değerleri, simgeler ve takım kuralları V202610032200 kataloğundaki HeroSkillDes, HeroInfo, HeroCamp ve HeroCampAttr tablolarından",
-      "pl": "Klient 1.30.07 (katalog V202608062022): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; wartości umiejętności, ikony i zasady drużyny z tabel HeroSkillDes, HeroInfo, HeroCamp i HeroCampAttr katalogu V202610032200",
-      "es": "Cliente 1.30.07 (catálogo V202608062022): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; valores de habilidades, iconos y reglas de escuadra de HeroSkillDes, HeroInfo, HeroCamp y HeroCampAttr del catálogo V202610032200",
-      "pt": "Cliente 1.30.07 (catálogo V202608062022): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; valores de habilidades, ícones e regras de esquadrão das tabelas HeroSkillDes, HeroInfo, HeroCamp e HeroCampAttr do catálogo V202610032200",
-      "de": "Client 1.30.07 (Katalog V202608062022): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; Fähigkeitswerte, Symbole und Truppregeln aus HeroSkillDes, HeroInfo, HeroCamp und HeroCampAttr des Katalogs V202610032200",
-      "ko": "클라이언트 1.30.07(카탈로그 V202608062022): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; 스킬 수치, 아이콘, 부대 규칙은 카탈로그 V202610032200의 HeroSkillDes, HeroInfo, HeroCamp, HeroCampAttr 표 기준",
-      "zh": "客户端1.30.07（目录V202608062022）：HeroInfo、HeroLevel、HeroStar、NewHeroSkill、HeroExclusive*；技能数值、图标和小队规则来自目录V202610032200中的HeroSkillDes、HeroInfo、HeroCamp和HeroCampAttr"
+    "client 1.44.05 (catalog V202611261500): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; skill values, icons and squad rules from HeroSkillDes, HeroInfo, HeroCamp and HeroCampAttr of catalog V202611261500": {
+      "fr": "Client 1.44.05 (catalogue V202611261500) : HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive* ; valeurs des compétences, icônes et règles d'escouade des tables HeroSkillDes, HeroInfo, HeroCamp et HeroCampAttr du catalogue V202611261500",
+      "ru": "Клиент 1.44.05 (каталог V202611261500): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; значения навыков, значки и правила отряда из HeroSkillDes, HeroInfo, HeroCamp и HeroCampAttr каталога V202611261500",
+      "tr": "1.44.05 istemcisi (V202611261500 kataloğu): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; yetenek değerleri, simgeler ve takım kuralları V202611261500 kataloğundaki HeroSkillDes, HeroInfo, HeroCamp ve HeroCampAttr tablolarından",
+      "pl": "Klient 1.44.05 (katalog V202611261500): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; wartości umiejętności, ikony i zasady drużyny z tabel HeroSkillDes, HeroInfo, HeroCamp i HeroCampAttr katalogu V202611261500",
+      "es": "Cliente 1.44.05 (catálogo V202611261500): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; valores de habilidades, iconos y reglas de escuadra de HeroSkillDes, HeroInfo, HeroCamp y HeroCampAttr del catálogo V202611261500",
+      "pt": "Cliente 1.44.05 (catálogo V202611261500): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; valores de habilidades, ícones e regras de esquadrão das tabelas HeroSkillDes, HeroInfo, HeroCamp e HeroCampAttr do catálogo V202611261500",
+      "de": "Client 1.44.05 (Katalog V202611261500): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; Fähigkeitswerte, Symbole und Truppregeln aus HeroSkillDes, HeroInfo, HeroCamp und HeroCampAttr des Katalogs V202611261500",
+      "ko": "클라이언트 1.44.05(카탈로그 V202611261500): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; 스킬 수치, 아이콘, 부대 규칙은 카탈로그 V202611261500의 HeroSkillDes, HeroInfo, HeroCamp, HeroCampAttr 표 기준",
+      "zh": "客户端1.44.05（目录V202611261500）：HeroInfo、HeroLevel、HeroStar、NewHeroSkill、HeroExclusive*；技能数值、图标和小队规则来自目录V202611261500中的HeroSkillDes、HeroInfo、HeroCamp和HeroCampAttr"
     },
-    "lang_hero_en.json from client catalog V202610032200": {
-      "fr": "lang_hero_en.json du catalogue client V202610032200",
-      "ru": "lang_hero_en.json из каталога клиента V202610032200",
-      "tr": "V202610032200 istemci kataloğundaki lang_hero_en.json",
-      "pl": "lang_hero_en.json z katalogu klienta V202610032200",
-      "es": "lang_hero_en.json del catálogo cliente V202610032200",
-      "pt": "lang_hero_en.json do catálogo do cliente V202610032200",
-      "de": "lang_hero_en.json aus dem Clientkatalog V202610032200",
-      "ko": "클라이언트 카탈로그 V202610032200의 lang_hero_en.json",
-      "zh": "客户端目录V202610032200中的lang_hero_en.json"
+    "lang_hero_en.json from client catalog V202611261500": {
+      "fr": "lang_hero_en.json du catalogue client V202611261500",
+      "ru": "lang_hero_en.json из каталога клиента V202611261500",
+      "tr": "V202611261500 istemci kataloğundaki lang_hero_en.json",
+      "pl": "lang_hero_en.json z katalogu klienta V202611261500",
+      "es": "lang_hero_en.json del catálogo cliente V202611261500",
+      "pt": "lang_hero_en.json do catálogo do cliente V202611261500",
+      "de": "lang_hero_en.json aus dem Clientkatalog V202611261500",
+      "ko": "클라이언트 카탈로그 V202611261500의 lang_hero_en.json",
+      "zh": "客户端目录V202611261500中的lang_hero_en.json"
     },
     "UI_HeroSkill, UI_HeroIcon and UI_Hero sprite atlases from client catalog V202610032200": {
       "fr": "Atlas de sprites UI_HeroSkill, UI_HeroIcon et UI_Hero du catalogue client V202610032200",

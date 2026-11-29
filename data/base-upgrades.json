@@ -1,15 +1,15 @@
 {
   "source": {
     "package": "com.zroute.global",
-    "app_version": "1.30.07",
-    "catalog_version": "V202608062022",
-    "client_build_time": "2026-08-06 20:26:03",
-    "table_plaintext_sha256": {
-      "Building.lua": "626e8c94253acbc3d62e35a48995c1672224ae41ef77b16d2ef82a94e73ae9a8",
-      "BuildingLevel.lua": "c011f412e2d8b3de100df0c4dd7605718950b30729adee240a9746a2f42208d9",
-      "BuildingUpgrade.lua": "ec2855a231be5bc764f831c13abf44fc4814f6c04f53a040e2448856b95668ba"
+    "app_version": "1.44.05",
+    "version_code": 362,
+    "catalog_version": "V202611261500",
+    "split_sha256": {
+      "base.apk": "bbb6bed4a4c840cd01bf6db37d3b7a81340af5d9ecd199a1126a7d79d07431a4",
+      "base_assets.apk": "537bf41d095ac9fea730688b7b84c3463efff4df23490df1b137bb12d5115dd8",
+      "config.arm64_v8a.apk": "326c6a7bb016873734fb99aa9716ad931f1649145c423674b2bc8b3bd303392e"
     },
-    "localization_plaintext_sha256": "a2d6dc3657aaf825a5a163b0fac769bad78d212e1ffcd41ebda3d64291f0bc82"
+    "catalog_sha256": "b7446e40a5dbe601d2cc3a03f2afea2f4522348a5001cca3d64114053bf70574"
   },
   "building": {
     "id": 1001,

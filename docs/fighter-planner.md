@@ -17,7 +17,7 @@ This is **not a battle simulator or combat optimizer**. Chip descriptions retain
 
 ## Source and extraction
 
-Curated facts in `data/fighter.json` come from the v1.30.07 APK's `P1_V202609071132` catalog:
+Curated facts in `data/fighter.json` come from the v1.44.05 APK's `P1_V202611261500` catalog:
 
 - `UavLevel`: 766 level/stage states, through Lv.250.
 - `UavComponent`: 2,448 component states, six slots, Lv.1–12.

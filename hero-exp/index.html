@@ -90,6 +90,7 @@
         <div class="field">
           <div class="field-head"><label for="buff-n">Points Buff research <span class="hint">Alliance Competition tree</span></label><div class="stepper"><button type="button" data-step="buff" data-d="-1" aria-label="Points Buff down">−</button><input id="buff-n" type="number" min="0" max="20" inputmode="numeric"><button type="button" data-step="buff" data-d="1" aria-label="Points Buff up">+</button></div></div>
         </div>
+        <div class="field"><div class="field-head"><label id="buff2-label" for="buff2-n">Points Buff II</label><div class="stepper"><input id="buff2-n" type="number" min="0" max="10" inputmode="numeric"></div></div></div>
       </section>
 
       <div class="stack">
@@ -128,7 +129,7 @@
     </section>
 
     <footer>
-      <p>Sources: HeroLevel (EXP per level), BFCastleBase (hero level cap per HQ), CastleBox (Hero EXP chest contents), Item, PointSource and ActivityTarget (Alliance Competition) from client catalog V202610032200.</p>
+      <p>Sources: HeroLevel (EXP per level), BFCastleBase (hero level cap per HQ), CastleBox (Hero EXP chest contents), Item, PointSource and ActivityTarget (Alliance Competition) from client catalog V202611261500.</p>
       <p>The EXP table goes to Lv 175, but HQ currently stops at 30, which caps heroes at Lv 150.</p>
       <p>Everything runs in your browser.</p>
     </footer>
@@ -178,6 +179,8 @@
     const QCOL = { 2: 'var(--r)', 3: 'var(--sr)', 4: 'var(--ssr)', 5: 'var(--ur)' };
     const duelSrc = D.alliance_competition.sources[0];
     const buffLv = D.alliance_competition.points_buff.levels;
+    const buff2 = D.alliance_competition.points_buff_ii;
+    $('#buff2-n').max = buff2.levels.length;
     const hqFor = lv => Math.ceil(lv / 5);
     const chestExp = (c, hq) => (c.exp_by_hq.find(x => x.hq === hq) || c.exp_by_hq[c.exp_by_hq.length - 1]).exp;
     const S = { from: 1, to: 150, heroes: 1, hq: 30, hqAuto: true, buff: 0, filter: 'milestones' };
@@ -187,6 +190,7 @@
     S.to = Math.min(MAXL, Math.max(S.from + 1, int('target', 150)));
     S.heroes = Math.min(5, Math.max(1, int('squad', 1)));
     S.buff = Math.min(buffLv.length, Math.max(0, int('buff', 0)));
+    S.buff2 = int('buff2', 0);
     if (q.has('hq')) { S.hq = Math.min(MAX_HQ, Math.max(1, int('hq', 30))); S.hqAuto = false; }
 
     const PRESETS = [
@@ -201,14 +205,17 @@
       S.to = Math.min(MAXL, Math.max(2, S.to | 0));
       if (S.from >= S.to) S.from = S.to - 1;
       S.buff = Math.min(buffLv.length, Math.max(0, S.buff | 0));
+      S.buff2 = Math.min(buff2.levels.length, Math.max(0, S.buff2 | 0));
       if (S.hqAuto) S.hq = Math.min(MAX_HQ, hqFor(S.to));
       S.hq = Math.min(MAX_HQ, Math.max(1, S.hq | 0));
     }
     function render() {
       clamp();
+      const buff2Name = localeNames?.points_buff_ii_name || buff2.name;
+      $('#buff2-label').textContent = buff2Name;
       $('#from-n').value = S.from; $('#from-r').value = S.from;
       $('#to-n').value = S.to; $('#to-r').value = S.to;
-      $('#hq-n').value = S.hq; $('#buff-n').value = S.buff;
+      $('#hq-n').value = S.hq; $('#buff-n').value = S.buff; $('#buff2-n').value = S.buff2;
       document.querySelectorAll('[data-heroes]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.heroes === S.heroes));
       document.querySelectorAll('[data-filter]').forEach(b => b.setAttribute('aria-pressed', b.dataset.filter === S.filter));
       document.querySelectorAll('[data-preset]').forEach(b => { const p = PRESETS[+b.dataset.preset]; b.setAttribute('aria-pressed', p[1] === S.from && p[2] === S.to && p[3] === S.heroes); });
@@ -236,9 +243,12 @@
         ...D.chests.slice().reverse().map(c => { const e = chestExp(c, S.hq); return `<div class="item" style="--q:${QCOL[c.quality]}"><span class="ico"><img src="../assets/ui/exp_chest.webp" alt=""></span><div><b>${fmt(Math.ceil(total / e))}</b><small>${esc(itemName(c.item_id))} (${esc(eachExp(short(e)))})</small></div></div>`; })
       ].join('');
 
-      const bonus = S.buff ? buffLv[S.buff - 1].bonus : 0;
+      const first = S.buff ? buffLv[S.buff - 1].bonus : 0;
+      const second = S.buff2 ? buff2.levels[S.buff2 - 1].bonus : 0;
+      const bonus = first + second;
       const pts = Math.floor(total / duelSrc.exp) * duelSrc.points * (1 + bonus);
-      const bonusLabel = bonus ? I18N.t(', +{0}% from Points Buff Lv {1}', [Math.round(bonus * 100), S.buff]) : '';
+      const bonusLabel = (first ? I18N.t(', +{0}% from Points Buff Lv {1}', [Math.round(first * 100), S.buff]) : '')
+        + (second ? `, +${Math.round(second * 100)}% (${esc(buff2Name)} ${S.buff2})` : '');
       $('#duel-text').innerHTML = I18N.t('Using this EXP on the hero day (day {0}) earns about {1} points: {2} point per {3} Hero EXP{4}.', [
         D.alliance_competition.day, `<b style="color:var(--text)">${fmt(pts)}</b>`, duelSrc.points, fmt(duelSrc.exp), bonusLabel
       ]);
@@ -250,6 +260,7 @@
       if (S.heroes !== 1) p.set('squad', S.heroes);
       if (!S.hqAuto) p.set('hq', S.hq);
       if (S.buff) p.set('buff', S.buff);
+      if (S.buff2) p.set('buff2', S.buff2);
       if (new URLSearchParams(location.search).has('lang')) p.set('lang', I18N.language);
       history.replaceState(null, '', location.pathname + (p.toString() ? `?${p}` : ''));
       I18N.apply(document.body);
@@ -260,7 +271,7 @@
       const el = $(id);
       el.addEventListener('input', () => { S[key] = parseInt(el.value, 10) || 0; if (key === 'hq') S.hqAuto = false; render(); });
     };
-    bind('#from-n', 'from'); bind('#from-r', 'from'); bind('#to-n', 'to'); bind('#to-r', 'to'); bind('#hq-n', 'hq'); bind('#buff-n', 'buff');
+    bind('#from-n', 'from'); bind('#from-r', 'from'); bind('#to-n', 'to'); bind('#to-r', 'to'); bind('#hq-n', 'hq'); bind('#buff-n', 'buff'); bind('#buff2-n', 'buff2');
     document.addEventListener('click', e => {
       const st = e.target.closest('[data-step]');
       if (st) { const k = st.dataset.step; S[k] += +st.dataset.d; if (k === 'hq') S.hqAuto = false; if (k === 'to' && S.to <= S.from) S.from = S.to - 1; render(); return; }

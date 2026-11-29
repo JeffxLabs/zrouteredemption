@@ -1262,5 +1262,13 @@
       "Base": "buildingname_01"
     },
     "editorial_translation_keys_corrected": 102
+  },
+  "rank_refresh": {
+    "source": "V202611261500",
+    "build": 362,
+    "skills": 45,
+    "rank_rows": 152,
+    "inputs": "../build-362-sources.json",
+    "scope": "Rank descriptions and previews, including all ten non-English locales. Original glossary and artwork provenance retained."
   }
 }

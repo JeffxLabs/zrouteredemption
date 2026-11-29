@@ -346,7 +346,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -468,7 +468,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -842,7 +842,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": true,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -965,7 +965,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -1339,7 +1339,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -1461,7 +1461,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -1835,7 +1835,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -1957,7 +1957,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -2331,7 +2331,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": true,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -2453,7 +2453,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -2827,7 +2827,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": true,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -2949,7 +2949,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -3323,7 +3323,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -3445,7 +3445,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -3820,7 +3820,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": true,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -3942,7 +3942,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -4316,7 +4316,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": true,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -4438,7 +4438,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -4543,7 +4543,7 @@ const HEROES_DATA = [
     "countered_by": "Warrior",
     "head": "../assets/heroes/heads/30004.webp",
     "head_sprite": "Icon_Hero_Celeste",
-    "story": "She doesn't have pointed long ears, yet the troops still call her Little Lynx. During the First Abyss War, she was sent from the rear to support the front lines. Her exceptional mobility and support coordination made her popular on any battlefield she joined. .So, although the Human Earth Alliance suffered heavy casualties, everyone loved Little Lynx.",
+    "story": "She doesn't have pointed long ears, yet the troops still call her Little Lynx. During the First Abyss War, she was sent from the rear to support the front lines. Her exceptional mobility and support coordination made her popular on any battlefield she joined. So, although the Human Earth Alliance suffered heavy casualties, everyone loved Little Lynx.",
     "skills": [
       {
         "slot": 1,
@@ -4813,7 +4813,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -4935,7 +4935,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -5309,7 +5309,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": true,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -5431,7 +5431,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -5816,7 +5816,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -5938,7 +5938,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -5957,8 +5957,8 @@ const HEROES_DATA = [
       "season_day": 3,
       "level_cap": 30,
       "shards_per_level_curve": 2830,
-      "strengthen_levels": 200,
-      "strengthen_shards": 6000,
+      "strengthen_levels": 300,
+      "strengthen_shards": 13500,
       "max_level_bonus": {
         "Hero HP": 702792.09,
         "Hero ATK": 8365.5,
@@ -5972,14 +5972,14 @@ const HEROES_DATA = [
         1
       ],
       "max_strengthen_personal": {
-        "Hero HP": 168000,
-        "Hero ATK": 7000,
-        "Hero DEF": 600
+        "Hero HP": 252000,
+        "Hero ATK": 10500,
+        "Hero DEF": 900
       },
       "max_strengthen_all_heroes": {
-        "Hero HP": 40000,
-        "Hero ATK": 800,
-        "Hero DEF": 200
+        "Hero HP": 90000,
+        "Hero ATK": 1800,
+        "Hero DEF": 450
       },
       "keywords": [
         {
@@ -6390,7 +6390,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": true,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -6512,7 +6512,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -6887,7 +6887,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -7260,7 +7260,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": true,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -7382,7 +7382,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -7757,7 +7757,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -8130,7 +8130,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -8504,7 +8504,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": true,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -8626,7 +8626,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -8998,7 +8998,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -9120,7 +9120,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -9494,7 +9494,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -9502,9 +9502,9 @@ const HEROES_DATA = [
         "icon": "../assets/heroes/skills/50002_3.webp",
         "icon_sprite": "Hero_Carter_skill_03",
         "gear_upgrades": [],
-        "description": "In combat, increases Skill Cooldown Speed by 30.3% and reduces damage taken by the ally with the highest ATK by 12.2%.",
+        "description": "In combat: Skill Cooldown Speed +30.3%, and Damage Taken by your highest-ATK ally -12.2%",
         "description_in_client": true,
-        "template": "In combat, increases Skill Cooldown Speed by {0} and reduces damage taken by the ally with the highest ATK by {1}.",
+        "template": "In combat: Skill Cooldown Speed +{0}, and Damage Taken by your highest-ATK ally -{1}",
         "by_star": [
           {
             "star": 0,
@@ -9513,7 +9513,7 @@ const HEROES_DATA = [
               "9.5%",
               "4.3%"
             ],
-            "text": "In combat, increases Skill Cooldown Speed by 9.5% and reduces damage taken by the ally with the highest ATK by 4.3%."
+            "text": "In combat: Skill Cooldown Speed +9.5%, and Damage Taken by your highest-ATK ally -4.3%"
           },
           {
             "star": 1,
@@ -9522,7 +9522,7 @@ const HEROES_DATA = [
               "12.5%",
               "5.3%"
             ],
-            "text": "In combat, increases Skill Cooldown Speed by 12.5% and reduces damage taken by the ally with the highest ATK by 5.3%."
+            "text": "In combat: Skill Cooldown Speed +12.5%, and Damage Taken by your highest-ATK ally -5.3%"
           },
           {
             "star": 2,
@@ -9531,7 +9531,7 @@ const HEROES_DATA = [
               "16.3%",
               "6.7%"
             ],
-            "text": "In combat, increases Skill Cooldown Speed by 16.3% and reduces damage taken by the ally with the highest ATK by 6.7%."
+            "text": "In combat: Skill Cooldown Speed +16.3%, and Damage Taken by your highest-ATK ally -6.7%"
           },
           {
             "star": 3,
@@ -9540,7 +9540,7 @@ const HEROES_DATA = [
               "20.3%",
               "8.2%"
             ],
-            "text": "In combat, increases Skill Cooldown Speed by 20.3% and reduces damage taken by the ally with the highest ATK by 8.2%."
+            "text": "In combat: Skill Cooldown Speed +20.3%, and Damage Taken by your highest-ATK ally -8.2%"
           },
           {
             "star": 4,
@@ -9549,7 +9549,7 @@ const HEROES_DATA = [
               "25.3%",
               "10.2%"
             ],
-            "text": "In combat, increases Skill Cooldown Speed by 25.3% and reduces damage taken by the ally with the highest ATK by 10.2%."
+            "text": "In combat: Skill Cooldown Speed +25.3%, and Damage Taken by your highest-ATK ally -10.2%"
           },
           {
             "star": 5,
@@ -9558,7 +9558,7 @@ const HEROES_DATA = [
               "30.3%",
               "12.2%"
             ],
-            "text": "In combat, increases Skill Cooldown Speed by 30.3% and reduces damage taken by the ally with the highest ATK by 12.2%."
+            "text": "In combat: Skill Cooldown Speed +30.3%, and Damage Taken by your highest-ATK ally -12.2%"
           }
         ],
         "star_upgrades": [
@@ -9617,7 +9617,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -9993,7 +9993,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -10115,7 +10115,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -10490,7 +10490,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -10612,7 +10612,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -10987,7 +10987,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -11109,7 +11109,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -11491,7 +11491,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -11613,7 +11613,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -11632,8 +11632,8 @@ const HEROES_DATA = [
       "season_day": 17,
       "level_cap": 30,
       "shards_per_level_curve": 2830,
-      "strengthen_levels": 200,
-      "strengthen_shards": 6000,
+      "strengthen_levels": 300,
+      "strengthen_shards": 13500,
       "max_level_bonus": {
         "Hero HP": 702792.09,
         "Hero ATK": 8365.5,
@@ -11647,14 +11647,14 @@ const HEROES_DATA = [
         1
       ],
       "max_strengthen_personal": {
-        "Hero HP": 168000,
-        "Hero ATK": 7000,
-        "Hero DEF": 600
+        "Hero HP": 252000,
+        "Hero ATK": 10500,
+        "Hero DEF": 900
       },
       "max_strengthen_all_heroes": {
-        "Hero HP": 40000,
-        "Hero ATK": 800,
-        "Hero DEF": 200
+        "Hero HP": 90000,
+        "Hero ATK": 1800,
+        "Hero DEF": 450
       },
       "keywords": [
         {
@@ -12071,7 +12071,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -12193,7 +12193,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -12569,7 +12569,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -12691,7 +12691,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -13068,7 +13068,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -13190,7 +13190,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -13564,7 +13564,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -13686,7 +13686,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -14071,7 +14071,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -14193,7 +14193,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -14212,8 +14212,8 @@ const HEROES_DATA = [
       "season_day": 38,
       "level_cap": 30,
       "shards_per_level_curve": 2830,
-      "strengthen_levels": 200,
-      "strengthen_shards": 6000,
+      "strengthen_levels": 300,
+      "strengthen_shards": 13500,
       "max_level_bonus": {
         "Hero HP": 702792.09,
         "Hero ATK": 8365.5,
@@ -14227,14 +14227,14 @@ const HEROES_DATA = [
         1
       ],
       "max_strengthen_personal": {
-        "Hero HP": 168000,
-        "Hero ATK": 7000,
-        "Hero DEF": 600
+        "Hero HP": 252000,
+        "Hero ATK": 10500,
+        "Hero DEF": 900
       },
       "max_strengthen_all_heroes": {
-        "Hero HP": 40000,
-        "Hero ATK": 800,
-        "Hero DEF": 200
+        "Hero HP": 90000,
+        "Hero ATK": 1800,
+        "Hero DEF": 450
       },
       "keywords": [
         {
@@ -14642,7 +14642,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -14764,7 +14764,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -15138,7 +15138,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 21",
         "unlock_level": 21,
@@ -15260,7 +15260,7 @@ const HEROES_DATA = [
         "effect_type_source": null,
         "is_pve_only": false,
         "cooldown_s": 0.0,
-        "cooldown_ms": null,
+        "cooldown_ms": 0,
         "cooldown": "Passive",
         "unlock": "Hero Lv. 31 · 4★",
         "unlock_level": 31,
@@ -15290,8 +15290,8 @@ const HEROES_DATA = [
 ];
 const HEROES_META = {
   "sources": {
-    "tables": "client 1.30.07 (catalog V202608062022): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; skill values, icons and squad rules from HeroSkillDes, HeroInfo, HeroCamp and HeroCampAttr of catalog V202610032200",
-    "text": "lang_hero_en.json from client catalog V202610032200",
+    "tables": "client 1.44.05 (catalog V202611261500): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; skill values, icons and squad rules from HeroSkillDes, HeroInfo, HeroCamp and HeroCampAttr of catalog V202611261500",
+    "text": "lang_hero_en.json from client catalog V202611261500",
     "sprites": "UI_HeroSkill, UI_HeroIcon and UI_Hero sprite atlases from client catalog V202610032200"
   },
   "level_curves": {
@@ -15866,13 +15866,13 @@ const HEROES_META = {
       "source": "exclusiveSkillDes_50011_link01",
       "kind": "keyword"
     },
-    "Plunder": {
-      "text": "Increases the amount of Iron Ore, Food, and Oil obtained after defeating Metal Zombies, Food Zombies, Oil Zombies, and Elite Zombie Hordes.",
+    "Treasure Tracking": {
+      "text": "Defeating Metal Zombies, Food Zombies, Oil Zombies, and Zombie Elite Hordes increases Iron Mine, Food, and Oil yields",
       "source": "heroSkillDes_10006_3_link1",
       "kind": "keyword"
     },
-    "Pursuer": {
-      "text": "Damage dealt to Wild Monsters and Rally Monsters +5%.",
+    "Zombie Slayer": {
+      "text": "Damage to Monsters and Rally Monsters +5%",
       "source": "heroSkillDes_10006_3_link2",
       "kind": "keyword"
     },
