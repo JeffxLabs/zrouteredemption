@@ -1,5 +1,75 @@
-const CACHE = "zroute-planner-v38";
+const CACHE = "zroute-planner-v39";
 const ASSETS = ["./","./index.html","./base/","./base/index.html","./i18n.js","./assets/app.css","./assets/app.js","./assets/buildings/icons.js","./assets/buildings/1001.webp","./assets/buildings/1002.webp","./assets/buildings/1004.webp","./assets/buildings/1006.webp","./assets/buildings/1007.webp","./assets/buildings/1010.webp","./assets/buildings/1016.webp","./assets/buildings/1017.webp","./assets/buildings/1019.webp","./assets/buildings/1020.webp","./assets/buildings/1027.webp","./assets/buildings/5006.webp","./assets/buildings/5013.webp","./assets/buildings/5031.webp","./assets/buildings/5042.webp","./assets/buildings/5043.webp","./assets/buildings/5044.webp","./assets/buildings/5045.webp","./assets/buildings/5046.webp","./assets/ui/food.webp","./assets/ui/metal.webp","./assets/ui/oil.webp","./manifest.webmanifest","./icon.svg","./data/progression.json","./data/resources.json","./fighter/","./fighter/index.html","./fighter/fighter.js?v=24","./fighter/fighter_model.js","./data/fighter.json","./assets/fighter/Icon_Item_drone01.webp","./assets/fighter/Icon_Item_drone02.webp","./assets/fighter/Icon_Item_drone03.webp","./assets/fighter/Icon_Item_drone04.webp","./assets/fighter/Icon_Item_drone05.webp","./assets/fighter/Icon_Item_drone06.webp","./assets/fighter/Icon_Item_drone07.webp","./assets/fighter/Icon_Item_drone08.webp","./assets/fighter/Icon_Item_drone09.webp","./assets/fighter/Icon_Item_drone10.webp","./assets/fighter/Icon_Item_drone11.webp","./assets/fighter/Icon_Item_drone12.webp","./assets/fighter/Icon_Item_drone13.webp","./assets/fighter/Icon_Item_drone14.webp","./assets/fighter/Icon_Item_drone15.webp","./assets/fighter/Icon_Item_drone16.webp","./assets/fighter/Icon_Item_drone17.webp","./assets/fighter/Icon_Item_drone18.webp","./assets/fighter/Icon_Item_drone19.webp","./assets/fighter/Icon_Item_drone20.webp","./assets/fighter/Icon_Item_drone21.webp","./assets/fighter/Icon_Item_drone22.webp","./assets/fighter/Icon_Item_drone23.webp","./assets/fighter/Icon_Item_drone24.webp","./assets/fighter/Icon_Item_drone25.webp","./assets/fighter/Icon_Item_drone26.webp","./assets/fighter/Icon_Item_drone27.webp","./assets/fighter/Icon_Item_drone28.webp","./assets/fighter/Icon_Item_drone29.webp","./assets/fighter/Icon_Item_drone30.webp","./assets/fighter/Icon_Item_drone31.webp","./assets/fighter/Icon_Item_drone32.webp","./assets/fighter/Icon_uav_armor_lv1.webp","./assets/fighter/Icon_uav_armor_lv2.webp","./assets/fighter/Icon_uav_armor_lv3.webp","./assets/fighter/Icon_uav_armor_lv4.webp","./assets/fighter/Icon_uav_battery_lv1.webp","./assets/fighter/Icon_uav_battery_lv2.webp","./assets/fighter/Icon_uav_battery_lv3.webp","./assets/fighter/Icon_uav_battery_lv4.webp","./assets/fighter/Icon_uav_missile_lv1.webp","./assets/fighter/Icon_uav_missile_lv2.webp","./assets/fighter/Icon_uav_missile_lv3.webp","./assets/fighter/Icon_uav_missile_lv4.webp","./assets/fighter/Icon_uav_radar_lv1.webp","./assets/fighter/Icon_uav_radar_lv2.webp","./assets/fighter/Icon_uav_radar_lv3.webp","./assets/fighter/Icon_uav_radar_lv4.webp","./assets/fighter/Icon_uav_thermal_lv1.webp","./assets/fighter/Icon_uav_thermal_lv2.webp","./assets/fighter/Icon_uav_thermal_lv3.webp","./assets/fighter/Icon_uav_thermal_lv4.webp","./assets/fighter/Icon_uav_turbine_lv1.webp","./assets/fighter/Icon_uav_turbine_lv2.webp","./assets/fighter/Icon_uav_turbine_lv3.webp","./assets/fighter/Icon_uav_turbine_lv4.webp","./assets/fighter/UVA_icon_skin_01.webp","./assets/fighter/icon_item_drone_data.webp","./assets/fighter/icon_item_drone_part.webp","./season-1/","./season-1/index.html","./season-1/skills/","./season-1/skills/index.html","./assets/season-1/guide.css","./assets/season-1/activities/warmup-virus.webp","./assets/season-1/activities/gamma-terminator.webp","./assets/season-1/activities/alliance-loot.webp","./assets/season-1/radiated-land.webp","./assets/season-1/engineer.webp","./assets/season-1/war-leader.webp","./assets/season-1/season-buildings.webp","./assets/season-1/virus.webp","./assets/season-1/expedition.webp","./assets/season-1/skills.js","./assets/season-1/icons/1101.webp","./assets/season-1/icons/1102.webp","./assets/season-1/icons/1103.webp","./assets/season-1/icons/1104.webp","./assets/season-1/icons/1105.webp","./assets/season-1/icons/1106.webp","./assets/season-1/icons/1107.webp","./assets/season-1/icons/1108.webp","./assets/season-1/icons/1109.webp","./assets/season-1/icons/1110.webp","./assets/season-1/icons/1111.webp","./assets/season-1/icons/1112.webp","./assets/season-1/icons/1113.webp","./assets/season-1/icons/1114.webp","./assets/season-1/icons/1115.webp","./assets/season-1/icons/1116.webp","./assets/season-1/icons/1117.webp","./assets/season-1/icons/1118.webp","./assets/season-1/icons/1201.webp","./assets/season-1/icons/1202.webp","./assets/season-1/icons/1203.webp","./assets/season-1/icons/1204.webp","./assets/season-1/icons/1205.webp","./assets/season-1/icons/1206.webp","./assets/season-1/icons/1207.webp","./assets/season-1/icons/1208.webp","./assets/season-1/icons/1209.webp","./assets/season-1/icons/2101.webp","./assets/season-1/icons/2102.webp","./assets/season-1/icons/2103.webp","./assets/season-1/icons/2104.webp","./assets/season-1/icons/2105.webp","./assets/season-1/icons/2106.webp","./assets/season-1/icons/2107.webp","./assets/season-1/icons/2108.webp","./assets/season-1/icons/2109.webp","./assets/season-1/icons/2110.webp","./assets/season-1/icons/2111.webp","./assets/season-1/icons/2112.webp","./assets/season-1/icons/2113.webp","./assets/season-1/icons/2114.webp","./assets/season-1/icons/2115.webp","./assets/season-1/icons/2116.webp","./assets/season-1/icons/2117.webp","./assets/season-1/icons/2118.webp","./assets/season-1/icons/class-engineer.webp","./assets/season-1/icons/class-exp.webp","./assets/season-1/icons/class-reset.webp","./assets/season-1/icons/class-shared.webp","./assets/season-1/icons/class-war-leader.webp","./assets/season-1/icons/promotion-medal.webp","./assets/season-1/icons/resistance.webp","./assets/season-1/icons/skill-point.webp","./assets/season-1/icons/skill-reset.webp","./assets/heroes/heads/30003.webp","./assets/heroes/heads/31003.webp","./assets/heroes/heads/30006.webp","./assets/heroes/heads/50006.webp","./assets/heroes/heads/50011.webp","./assets/heroes/ui/weapon_30006.webp","./assets/heroes/ui/weapon_50006.webp","./assets/heroes/ui/weapon_50011.webp","./assets/season-1/field-guide/assault-base.webp","./assets/season-1/field-guide/class-hall.webp","./assets/season-1/field-guide/emergency-center.webp","./assets/season-1/field-guide/radiation-shelter.webp","./assets/season-1/field-guide/refinery.webp","./assets/season-1/field-guide/tactical-base.webp","./assets/season-1/field-guide/unit-type-base.webp","./assets/season-1/field-guide/virus-lab.webp","./assets/season-1/field-guide/warrior-base.webp","./assets/season-1/field-guide/weapon-leah.webp","./assets/season-1/field-guide/weapon-monroe.webp","./assets/season-1/field-guide/weapon-yana.webp","./assets/season-1/field-guide/world-geographic.webp","./i18n/season-1.js","./assets/season-1/localize.js","./assets/app.css?v=26","./assets/app.js?v=26","./i18n.js?v=26","./i18n/home.js?v=26","./assets/season-1/home-banner.webp","./assets/editorial.css","./assets/fonts/noto-sans-thai.woff2","./assets/fonts/lora-latin.woff2","./assets/fonts/lora-latin-ext.woff2","./assets/fonts/lora-cyrillic.woff2"];
+ASSETS.push(
+  "./season-2/",
+  "./season-2/index.html",
+  "./gear/",
+  "./gear/index.html",
+  "./gear/planner.mjs",
+  "./gear/model.mjs",
+  "./assets/field-tools.css",
+  "./assets/field-offline.js",
+  "./assets/season-2/heat-loop.svg",
+  "./assets/season-2/birth-grid.svg",
+  "./data/gear-guide.json",
+  "./data/equipment.json",
+  "./assets/heroes/cards/30001.webp",
+  "./assets/season-2/titanium.webp",
+  "./assets/season-2/class-exp.webp",
+  "./assets/season-2/class-points.webp",
+  "./assets/gear/100201.webp",
+  "./assets/gear/100202.webp",
+  "./assets/gear/100203.webp",
+  "./assets/gear/100204.webp",
+  "./assets/gear/100301.webp",
+  "./assets/gear/100302.webp",
+  "./assets/gear/100303.webp",
+  "./assets/gear/100304.webp",
+  "./assets/gear/100401.webp",
+  "./assets/gear/100402.webp",
+  "./assets/gear/100403.webp",
+  "./assets/gear/100404.webp",
+  "./assets/gear/100501.webp",
+  "./assets/gear/100502.webp",
+  "./assets/gear/100503.webp",
+  "./assets/gear/100504.webp",
+  "./assets/gear/item_equipment_equipmentDrawing_mythology.webp",
+  "./assets/gear/item_equipment_enhanceStone.webp",
+  "./assets/gear/item_equip_produce_materials_03.webp",
+  "./assets/gear/item_equipment_equipmentDrawing_legendary.webp",
+  "./assets/gear/item_equip_produce_materials_04.webp",
+  "./assets/gear/item_equip_produce_materials_05.webp",
+  "./assets/season-2/recon.webp",
+  "./assets/season-2/crisis.webp",
+  "./assets/season-2/geographic-s2.webp",
+  "./assets/season-2/excavation.webp",
+  "./assets/heroes/heads/10005.webp",
+  "./assets/heroes/heads/10006.webp",
+  "./assets/heroes/heads/10007.webp",
+  "./assets/heroes/heads/10008.webp",
+  "./assets/heroes/heads/20005.webp",
+  "./assets/heroes/heads/20006.webp",
+  "./assets/heroes/heads/20009.webp",
+  "./assets/heroes/heads/30001.webp",
+  "./assets/heroes/heads/30004.webp",
+  "./assets/heroes/heads/30005.webp",
+  "./assets/heroes/heads/30007.webp",
+  "./assets/heroes/heads/30011.webp",
+  "./assets/heroes/heads/40001.webp",
+  "./assets/heroes/heads/40002.webp",
+  "./assets/heroes/heads/40010.webp",
+  "./assets/heroes/heads/50001.webp",
+  "./assets/heroes/heads/50002.webp",
+  "./assets/heroes/heads/50003.webp",
+  "./assets/heroes/heads/50004.webp",
+  "./assets/heroes/heads/50005.webp",
+  "./assets/heroes/heads/50007.webp",
+  "./assets/heroes/heads/50008.webp",
+  "./assets/heroes/heads/50009.webp",
+  "./assets/heroes/heads/50010.webp",
+  "./assets/heroes/heads/50012.webp",
+  "./assets/heroes/heads/50013.webp"
+);
 self.addEventListener("install", event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting())));
 self.addEventListener("activate", event => event.waitUntil((async () => {
   const old = (await caches.keys()).filter(key => key.startsWith("zroute-planner-") && key !== CACHE);
@@ -30,7 +100,7 @@ self.addEventListener("fetch", event => {
       let cached = await cache.match(event.request);
       if (!cached && event.request.mode === "navigate") {
         // Season 1 uses client-side locale queries over the same static pages.
-        for (const page of ["./season-1/", "./season-1/skills/"]) {
+        for (const page of ["./season-1/", "./season-1/skills/", "./season-2/", "./gear/"]) {
           const route = new URL(page, self.registration.scope);
           if (url.pathname === route.pathname || url.pathname === route.pathname + "index.html") {
             cached = await cache.match(route.href);

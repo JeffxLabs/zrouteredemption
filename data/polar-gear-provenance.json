@@ -1,0 +1,306 @@
+{
+  "catalog": "V202611261500",
+  "sprites": {
+    "assets/season-2/titanium.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "Icon_Item_mutationcrystal",
+      "size": [
+        101,
+        140
+      ],
+      "sha256": "aa89a6c27f5f8994d584089718ff7bc12039126b4cb379adc43974a790a7b6c2"
+    },
+    "assets/season-2/class-exp.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "Icon_Item_Class_ClassEXP_S2",
+      "size": [
+        146,
+        147
+      ],
+      "sha256": "e7c110daf4830bd54ed9d7a2c1ea52272b5dca1957e93c9f853c3a9b02292442"
+    },
+    "assets/season-2/class-points.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "Icon_Item_Class_ClassPoints_S2",
+      "size": [
+        149,
+        146
+      ],
+      "sha256": "cc9fe07e796a84e8276fec27185e1ccf618c0236d4c225df66cb4222de0f3636"
+    },
+    "assets/gear/100201.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "Icon_equip_weapon_lv1",
+      "size": [
+        147,
+        117
+      ],
+      "sha256": "40151b1ce5d31053e75bf6c085cc07ce56aca0940baef0b74a19c857e1708417"
+    },
+    "assets/gear/100202.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "Icon_equip_helmet_lv1",
+      "size": [
+        146,
+        102
+      ],
+      "sha256": "9e9d447b135884bf0b85b0da50e663f33464b8deca5f4ca699fb182b354c661f"
+    },
+    "assets/gear/100203.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "Icon_equip_lens_lv1",
+      "size": [
+        143,
+        113
+      ],
+      "sha256": "f2e8a221018403a7fb536cd3d9f644d2eddab71e7ee162d529fb0cfa7d14a1a2"
+    },
+    "assets/gear/100204.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "Icon_equip_garment_lv1",
+      "size": [
+        102,
+        111
+      ],
+      "sha256": "c28f9a6877a368f84eba508ccf3d8aca2ef27a797d922ae6b85bd2d626c7987e"
+    },
+    "assets/gear/100301.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "Icon_equip_weapon_lv2",
+      "size": [
+        146,
+        118
+      ],
+      "sha256": "16150805c28594e734fbd49e1c347dbef5229a084fe682ae4a5aa660ecdd2cde"
+    },
+    "assets/gear/100302.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "Icon_equip_helmet_lv2",
+      "size": [
+        133,
+        131
+      ],
+      "sha256": "f9f64cd3aa782a4aa176edfc60e4d792de41a41f1d6fea49f1d0638a024c8808"
+    },
+    "assets/gear/100303.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "Icon_equip_lens_lv2",
+      "size": [
+        148,
+        113
+      ],
+      "sha256": "d08f0fdfba19de520c873804cf8849595c351615ef444f74d009b7f6c425a140"
+    },
+    "assets/gear/100304.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "Icon_equip_garment_lv2",
+      "size": [
+        112,
+        120
+      ],
+      "sha256": "6e553091e5177a0bf9863c67ea0fe3816a30c8927eeb7669a8c01c4ffa6a6fd1"
+    },
+    "assets/gear/100401.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "Icon_equip_weapon_lv3",
+      "size": [
+        145,
+        111
+      ],
+      "sha256": "004ed11b2012364f58e3045943ced634417820940f3f397cb49d6a767805ea7b"
+    },
+    "assets/gear/100402.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "Icon_equip_helmet_lv3",
+      "size": [
+        135,
+        138
+      ],
+      "sha256": "e5480bf5e3c77ca24d6c8c6a5a9b0dc3de7c60287f55e6481db969fb0d904a8f"
+    },
+    "assets/gear/100403.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "Icon_equip_lens_lv3",
+      "size": [
+        148,
+        106
+      ],
+      "sha256": "ea584287679c80b487576e9590ba4fadd467a936ce0736751b9516d35ddc0a1c"
+    },
+    "assets/gear/100404.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "Icon_equip_garment_lv3",
+      "size": [
+        115,
+        129
+      ],
+      "sha256": "7b40ded02a8d7256b347a48026cb8e2827c0d1e12c0d9b63e66bfdf35a7af48a"
+    },
+    "assets/gear/100501.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "Icon_equip_weapon_lv4",
+      "size": [
+        146,
+        111
+      ],
+      "sha256": "34f8c8a9411b59c1a28ed67e510a396cccf8b79275ae4450c216bd289e35cabe"
+    },
+    "assets/gear/100502.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "Icon_equip_helmet_lv4",
+      "size": [
+        140,
+        133
+      ],
+      "sha256": "c3caa76cf227da02829a4c8d86d349b95ae37af9ebb9113c3f9eb5c09aaf1205"
+    },
+    "assets/gear/100503.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "Icon_equip_lens_lv4",
+      "size": [
+        144,
+        98
+      ],
+      "sha256": "6728e0a040b4c0408e285fa79c316489ed323a35d0251cb152c7d735bef042ad"
+    },
+    "assets/gear/100504.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "Icon_equip_garment_lv4",
+      "size": [
+        120,
+        122
+      ],
+      "sha256": "35697b4ac8a1bc97224e90793976058d056132be68f76fd2a02b41e5864a1dfd"
+    },
+    "assets/gear/item_equip_produce_materials_03.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "icon_item_equip_produce_materials_03",
+      "size": [
+        155,
+        136
+      ],
+      "sha256": "38e6a03a9249f1f3294a42a15241e5a8b33d02320eae920797533c4243b46a71"
+    },
+    "assets/gear/item_equip_produce_materials_04.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "icon_item_equip_produce_materials_04",
+      "size": [
+        137,
+        141
+      ],
+      "sha256": "99d7db5b893ede152a973bf928237bb5c34bd51e18f249bb09b6397e19a148ea"
+    },
+    "assets/gear/item_equip_produce_materials_05.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "icon_item_equip_produce_materials_05",
+      "size": [
+        144,
+        116
+      ],
+      "sha256": "fefab82362954075dd7210b495c38f6681fad89b689374c88056599cdcdf948e"
+    },
+    "assets/gear/item_equipment_enhanceStone.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "icon_item_equipment_enhanceStone",
+      "size": [
+        138,
+        142
+      ],
+      "sha256": "2485d9c02111041ebeeff512c819718d971fd6e0bbbdea7b6bce70fbbb635f7a"
+    },
+    "assets/gear/item_equipment_equipmentDrawing_legendary.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "icon_item_equipment_equipmentDrawing_legendary",
+      "size": [
+        144,
+        135
+      ],
+      "sha256": "c03ee4fffadd681367dc64081ed28095541885b9c0a59a4e1caa3db72e2c57fc"
+    },
+    "assets/gear/item_equipment_equipmentDrawing_mythology.webp": {
+      "atlas": "UI_Icon",
+      "bundle": "e8fec4f44e634bf0aa26b728e74245a9",
+      "sprite": "icon_item_equipment_equipmentDrawing_mythology",
+      "size": [
+        143,
+        134
+      ],
+      "sha256": "b3937c47b5116425fdc7b244f53af48f09b6ce6bd4b832ec8945d0c08757e572"
+    },
+    "assets/season-2/recon.webp": {
+      "atlas": "UI_Main",
+      "bundle": "4f51720964ac9565848d0a88b5ba735e",
+      "sprite": "Icon_UI_Main_Reconnaissance aircraft",
+      "size": [
+        137,
+        106
+      ],
+      "sha256": "38d4e350c0fc52e3da3de6c6b13e6c40a7a33de8d6f9ad1b1f57f7140fe013d8"
+    },
+    "assets/season-2/crisis.webp": {
+      "atlas": "UI_Main",
+      "bundle": "4f51720964ac9565848d0a88b5ba735e",
+      "sprite": "Main_btn_BehemothCrisis2",
+      "size": [
+        387,
+        140
+      ],
+      "sha256": "e8fc5d17cc0bfa46575c9478b55ee46c771845d889354f42474a8aa97fb19d55"
+    },
+    "assets/season-2/geographic-s2.webp": {
+      "atlas": "UI_Season",
+      "bundle": "50c1eb04fffb6fa830808e6a03eefb7f",
+      "sprite": "geographic_img_s2",
+      "size": [
+        99,
+        66
+      ],
+      "sha256": "c42b200595c6267a8154a8defc22803537ece292831bb2a71a043492bbc5a489"
+    },
+    "assets/season-2/excavation.webp": {
+      "atlas": "UI_BuildingIcon",
+      "bundle": "a03e2d6c2102589e4b3d6de748f0ffc8",
+      "sprite": "Icon_Radar_Excavate1",
+      "size": [
+        435,
+        451
+      ],
+      "sha256": "fc89a045e3ad5a46aeba037f14933e46357cf57e40b3b9b6500d25b0e114ea9e"
+    }
+  },
+  "tables": {
+    "WorldPlayerBirthS2": {
+      "bundle": "b6ad1f260b5e8385890d2a73bba6ed7c",
+      "sha256": "6cd97b0bf5a075addd3d5d38559d0aa00ee288d3d50fbde579093ec60d39d493"
+    },
+    "Parameter": {
+      "bundle": "78ff48093c6b5ef9b21184e3c14d0125",
+      "sha256": "d48bbe0b8f6f9eab15c4d5e08dc5097114d5185c326c0c2c42c17623f0b8b2d1"
+    }
+  },
+  "promotion_center_level": 20
+}

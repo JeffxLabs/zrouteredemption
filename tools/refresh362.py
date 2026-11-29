@@ -78,7 +78,8 @@ def site(src):
     fighter(src); exp(src,src/'lang_item_en.json',data/'hero_exp.json')
     from refresh_season_skills import build as season_skills
     from render_base_guide import render
-    research(); directory(); exp_locales(); season_skills(src); pages()
+    from build_gear_guide import build as gear_guide
+    research(); directory(); gear_guide(src); exp_locales(); season_skills(src); pages()
     render(data/'base-upgrades.json',data/'progression.json',ROOT/'docs/base-leveling-guide.svg')
 
 

@@ -1,5 +1,6 @@
 {
   "strings": {
+    "Hero Gear Planner": {"fr":"Planificateur d’équipement des héros","ru":"Планировщик снаряжения героев","tr":"Kahraman Ekipmanı Planlayıcısı","pl":"Planer wyposażenia bohaterów","es":"Planificador de equipo de héroes","pt":"Planejador de equipamentos de heróis","de":"Ausrüstungsplaner für Helden","ko":"영웅 장비 플래너","zh":"英雄装备规划器"},
   "Season 1": {
    "fr": "Saison 1",
    "ru": "Сезон 1",

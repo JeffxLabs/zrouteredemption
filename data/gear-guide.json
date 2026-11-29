@@ -1,0 +1,400 @@
+{
+  "center": 20,
+  "materials": {
+    "item_equip_produce_materials_03": "Heat-Resistant Gold",
+    "item_equip_produce_materials_04": "Composite Material",
+    "item_equip_produce_materials_05": "Conductive Crystal",
+    "item_equipment_enhanceStone": "Refined Stone",
+    "item_equipment_equipmentDrawing_legendary": "UR Gear Blueprint",
+    "item_equipment_equipmentDrawing_mythology": "MR Gear Blueprint"
+  },
+  "percent": [
+    10005,
+    10006,
+    10007,
+    10026,
+    10027,
+    10028,
+    10029,
+    10030,
+    10031,
+    10033,
+    10035,
+    10036,
+    10037
+  ],
+  "heroes": [
+    {
+      "id": 10005,
+      "name": "Rachel",
+      "role": "Backline",
+      "quality": "SSR",
+      "stats": {
+        "hp": 4165,
+        "attack": 9421,
+        "defense": 6114
+      },
+      "head": "../assets/heroes/heads/10005.webp"
+    },
+    {
+      "id": 10006,
+      "name": "Nora",
+      "role": "Backline",
+      "quality": "SSR",
+      "stats": {
+        "hp": 5043,
+        "attack": 8157,
+        "defense": 6338
+      },
+      "head": "../assets/heroes/heads/10006.webp"
+    },
+    {
+      "id": 10007,
+      "name": "Arnold",
+      "role": "Frontline",
+      "quality": "UR",
+      "stats": {
+        "hp": 13442,
+        "attack": 8157,
+        "defense": 10522
+      },
+      "head": "../assets/heroes/heads/10007.webp"
+    },
+    {
+      "id": 10008,
+      "name": "Zara",
+      "role": "Frontline",
+      "quality": "SSR",
+      "stats": {
+        "hp": 8961,
+        "attack": 5438,
+        "defense": 7014
+      },
+      "head": "../assets/heroes/heads/10008.webp"
+    },
+    {
+      "id": 20005,
+      "name": "Kim Mina",
+      "role": "Backline",
+      "quality": "SSR",
+      "stats": {
+        "hp": 5183,
+        "attack": 7994,
+        "defense": 6370
+      },
+      "head": "../assets/heroes/heads/20005.webp"
+    },
+    {
+      "id": 20006,
+      "name": "Conan",
+      "role": "Frontline",
+      "quality": "SSR",
+      "stats": {
+        "hp": 8480,
+        "attack": 5644,
+        "defense": 6949
+      },
+      "head": "../assets/heroes/heads/20006.webp"
+    },
+    {
+      "id": 20009,
+      "name": "Logan",
+      "role": "Backline",
+      "quality": "SSR",
+      "stats": {
+        "hp": 4110,
+        "attack": 9517,
+        "defense": 6098
+      },
+      "head": "../assets/heroes/heads/20009.webp"
+    },
+    {
+      "id": 30001,
+      "name": "Toxina",
+      "role": "Frontline",
+      "quality": "SSR",
+      "stats": {
+        "hp": 8828,
+        "attack": 5493,
+        "defense": 6997
+      },
+      "head": "../assets/heroes/heads/30001.webp"
+    },
+    {
+      "id": 30003,
+      "name": "Aria (SSR)",
+      "role": "Backline",
+      "quality": "SSR",
+      "stats": {
+        "hp": 4138,
+        "attack": 9469,
+        "defense": 6106
+      },
+      "head": "../assets/heroes/heads/30003.webp"
+    },
+    {
+      "id": 30004,
+      "name": "Celeste",
+      "role": "Backline",
+      "quality": "SSR",
+      "stats": {
+        "hp": 3454,
+        "attack": 10898,
+        "defense": 5895
+      },
+      "head": "../assets/heroes/heads/30004.webp"
+    },
+    {
+      "id": 30005,
+      "name": "Lee Yu",
+      "role": "Backline",
+      "quality": "SSR",
+      "stats": {
+        "hp": 4006,
+        "attack": 9707,
+        "defense": 6068
+      },
+      "head": "../assets/heroes/heads/30005.webp"
+    },
+    {
+      "id": 30006,
+      "name": "Monroe",
+      "role": "Backline",
+      "quality": "UR",
+      "stats": {
+        "hp": 5836,
+        "attack": 14893,
+        "defense": 9052
+      },
+      "head": "../assets/heroes/heads/30006.webp"
+    },
+    {
+      "id": 30007,
+      "name": "Jack",
+      "role": "Frontline",
+      "quality": "SSR",
+      "stats": {
+        "hp": 7880,
+        "attack": 5933,
+        "defense": 6863
+      },
+      "head": "../assets/heroes/heads/30007.webp"
+    },
+    {
+      "id": 30011,
+      "name": "Jackson",
+      "role": "Backline",
+      "quality": "SR",
+      "stats": {
+        "hp": 3452,
+        "attack": 7539,
+        "defense": 4986
+      },
+      "head": "../assets/heroes/heads/30011.webp"
+    },
+    {
+      "id": 31003,
+      "name": "Aria (UR)",
+      "role": "Backline",
+      "quality": "UR",
+      "stats": {
+        "hp": 6207,
+        "attack": 14204,
+        "defense": 9159
+      },
+      "head": "../assets/heroes/heads/31003.webp"
+    },
+    {
+      "id": 40001,
+      "name": "Jamal",
+      "role": "Frontline",
+      "quality": "SR",
+      "stats": {
+        "hp": 3362,
+        "attack": 7693,
+        "defense": 4961
+      },
+      "head": "../assets/heroes/heads/40001.webp"
+    },
+    {
+      "id": 40002,
+      "name": "Hank",
+      "role": "Frontline",
+      "quality": "SR",
+      "stats": {
+        "hp": 7174,
+        "attack": 4462,
+        "defense": 5685
+      },
+      "head": "../assets/heroes/heads/40002.webp"
+    },
+    {
+      "id": 40010,
+      "name": "Taylor",
+      "role": "Backline",
+      "quality": "SSR",
+      "stats": {
+        "hp": 4277,
+        "attack": 9232,
+        "defense": 6145
+      },
+      "head": "../assets/heroes/heads/40010.webp"
+    },
+    {
+      "id": 50001,
+      "name": "Dirk",
+      "role": "Frontline",
+      "quality": "UR",
+      "stats": {
+        "hp": 13648,
+        "attack": 8075,
+        "defense": 10549
+      },
+      "head": "../assets/heroes/heads/50001.webp"
+    },
+    {
+      "id": 50002,
+      "name": "Carter",
+      "role": "Support",
+      "quality": "UR",
+      "stats": {
+        "hp": 7004,
+        "attack": 12958,
+        "defense": 9372
+      },
+      "head": "../assets/heroes/heads/50002.webp"
+    },
+    {
+      "id": 50003,
+      "name": "Lucian",
+      "role": "Backline",
+      "quality": "UR",
+      "stats": {
+        "hp": 5451,
+        "attack": 15706,
+        "defense": 8932
+      },
+      "head": "../assets/heroes/heads/50003.webp"
+    },
+    {
+      "id": 50004,
+      "name": "Bekka",
+      "role": "Frontline",
+      "quality": "UR",
+      "stats": {
+        "hp": 14281,
+        "attack": 7834,
+        "defense": 10629
+      },
+      "head": "../assets/heroes/heads/50004.webp"
+    },
+    {
+      "id": 50005,
+      "name": "Virgilio",
+      "role": "Frontline",
+      "quality": "UR",
+      "stats": {
+        "hp": 13104,
+        "attack": 8298,
+        "defense": 10477
+      },
+      "head": "../assets/heroes/heads/50005.webp"
+    },
+    {
+      "id": 50006,
+      "name": "Leah",
+      "role": "Backline",
+      "quality": "UR",
+      "stats": {
+        "hp": 6415,
+        "attack": 13850,
+        "defense": 9217
+      },
+      "head": "../assets/heroes/heads/50006.webp"
+    },
+    {
+      "id": 50007,
+      "name": "Silas",
+      "role": "Backline",
+      "quality": "UR",
+      "stats": {
+        "hp": 6030,
+        "attack": 14521,
+        "defense": 9109
+      },
+      "head": "../assets/heroes/heads/50007.webp"
+    },
+    {
+      "id": 50008,
+      "name": "Katya",
+      "role": "Backline",
+      "quality": "UR",
+      "stats": {
+        "hp": 6543,
+        "attack": 13642,
+        "defense": 9252
+      },
+      "head": "../assets/heroes/heads/50008.webp"
+    },
+    {
+      "id": 50009,
+      "name": "Vera",
+      "role": "Frontline",
+      "quality": "UR",
+      "stats": {
+        "hp": 10495,
+        "attack": 9665,
+        "defense": 10085
+      },
+      "head": "../assets/heroes/heads/50009.webp"
+    },
+    {
+      "id": 50010,
+      "name": "Vince",
+      "role": "Frontline",
+      "quality": "UR",
+      "stats": {
+        "hp": 12672,
+        "attack": 8488,
+        "defense": 10418
+      },
+      "head": "../assets/heroes/heads/50010.webp"
+    },
+    {
+      "id": 50011,
+      "name": "Yana",
+      "role": "Backline",
+      "quality": "UR",
+      "stats": {
+        "hp": 5689,
+        "attack": 15191,
+        "defense": 9007
+      },
+      "head": "../assets/heroes/heads/50011.webp"
+    },
+    {
+      "id": 50012,
+      "name": "Victor",
+      "role": "Backline",
+      "quality": "UR",
+      "stats": {
+        "hp": 6049,
+        "attack": 14487,
+        "defense": 9114
+      },
+      "head": "../assets/heroes/heads/50012.webp"
+    },
+    {
+      "id": 50013,
+      "name": "Nicole",
+      "role": "Backline",
+      "quality": "UR",
+      "stats": {
+        "hp": 5933,
+        "attack": 14705,
+        "defense": 9080
+      },
+      "head": "../assets/heroes/heads/50013.webp"
+    }
+  ]
+}
