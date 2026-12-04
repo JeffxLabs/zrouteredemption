@@ -1,0 +1,386 @@
+{
+  "source": {
+    "package": "com.zroute.global",
+    "app_version": "1.44.05",
+    "version_code": 362,
+    "catalog_version": "V202611261500",
+    "split_sha256": {
+      "base.apk": "bbb6bed4a4c840cd01bf6db37d3b7a81340af5d9ecd199a1126a7d79d07431a4",
+      "base_assets.apk": "537bf41d095ac9fea730688b7b84c3463efff4df23490df1b137bb12d5115dd8",
+      "config.arm64_v8a.apk": "326c6a7bb016873734fb99aa9716ad931f1649145c423674b2bc8b3bd303392e"
+    },
+    "catalog_sha256": "b7446e40a5dbe601d2cc3a03f2afea2f4522348a5001cca3d64114053bf70574"
+  },
+  "inputs": {
+    "ActivityTarget.lua": {
+      "address": "Lua/Ability/Config/ActivityTarget.lua.txt",
+      "bundle_guid": "ef1066fba7b3f65c486b8bdaa86a6b31",
+      "sha256": "37c675a481590bd579b1cc1bb8f8b9f6be9f3b1f7703c72b171d63b59f952cdc"
+    },
+    "ActivityTempleBattleBuff.lua": {
+      "address": "Lua/Ability/Config/ActivityTempleBattleBuff.lua.txt",
+      "bundle_guid": "bf05202d8ebb8667894c3fe20950db86",
+      "sha256": "2337e8925c07f3b3e9bd918a93e19564cc80b1903afbf3d1b1789efa30d5ca08"
+    },
+    "ActivityTempleBattleKingDecree.lua": {
+      "address": "Lua/Ability/Config/ActivityTempleBattleKingDecree.lua.txt",
+      "bundle_guid": "ddf0820230b508481b5d7f59488e723b",
+      "sha256": "6dc034cbe5fb060cf4d8a2131b3dac5b16950b9641c84dfadb6a0355409ccff1"
+    },
+    "ActivityTempleBattleTitle.lua": {
+      "address": "Lua/Ability/Config/ActivityTempleBattleTitle.lua.txt",
+      "bundle_guid": "0f7e5b9e7dd4c82d093f007efb491320",
+      "sha256": "0bc3a2e1e080d9a1935a7cb5ac411008695c73d140fb757475e855a8d2fcadd7"
+    },
+    "AllianceCompetitionParameters.lua": {
+      "address": "Lua/Ability/Config/AllianceCompetitionParameters.lua.txt",
+      "bundle_guid": "e50544502693fe310547995595043e93",
+      "sha256": "f3fe24bd7acfd9936313af1b57f1ca19a0a9b946dbb2c60d1bcc6174d37dc765"
+    },
+    "AllianceCompetitionReward.lua": {
+      "address": "Lua/Ability/Config/AllianceCompetitionReward.lua.txt",
+      "bundle_guid": "d692528deb22f011317762e553577ea3",
+      "sha256": "45d9de5f56d66cccf19c09f6044210d37eb87c17658a6d92c44277b9498ccbfc"
+    },
+    "AllianceCompetitionStage.lua": {
+      "address": "Lua/Ability/Config/AllianceCompetitionStage.lua.txt",
+      "bundle_guid": "a7ecf38a460f489ee2d3de48f1600d5b",
+      "sha256": "7a0b316e0de8b56a601ec960fd041d56e103b9b52356d1193744e2bac9117180"
+    },
+    "ArmyTypeAttr.lua": {
+      "address": "Lua/Ability/Config/ArmyTypeAttr.lua.txt",
+      "bundle_guid": "0aa8af83aebd7b4f8457ff6420fca977",
+      "sha256": "a65788d7e1ec43eee6a71b8ad965f71dfe144b1d58236cb62305c6ff2e39b227"
+    },
+    "Building.lua": {
+      "address": "Lua/Ability/Config/Building.lua.txt",
+      "bundle_guid": "b7c6c0746048b50874009214bd078f96",
+      "sha256": "0dcf190666a38ad4fd18c5641758d920be76624a4e2c030abe302b65a83ba124"
+    },
+    "CollegeTech.lua": {
+      "address": "Lua/Ability/Config/CollegeTech.lua.txt",
+      "bundle_guid": "ec6a76c7315d2e05febd9b30d7af308f",
+      "sha256": "1dc027f79b014b2353ad2a859687b4b9d814867037891aed1ac4abb63ad4639e"
+    },
+    "DecorateBuy.lua": {
+      "address": "Lua/Ability/Config/DecorateBuy.lua.txt",
+      "bundle_guid": "21ed69a248cc6b4f7a2a97bf7d5502d2",
+      "sha256": "575cefe1914e22281d21b6dd6059981d425e184d5ab96473cf594b0eff925c0e"
+    },
+    "DecorateQuality.lua": {
+      "address": "Lua/Ability/Config/DecorateQuality.lua.txt",
+      "bundle_guid": "4dbd3ba0498196941efd96768f5880f6",
+      "sha256": "61fe23eaf2b149cf4ea67a02f5f69c39f01a3489dcd0682b7a1c5b75b9f1f6e9"
+    },
+    "DecorateUpgrade.lua": {
+      "address": "Lua/Ability/Config/DecorateUpgrade.lua.txt",
+      "bundle_guid": "8bce258a150c807203a3483e9207eb8b",
+      "sha256": "08c06b04ec24d726974efc84143ce53892b5b4aec9ae2101da9e0025cb87a535"
+    },
+    "DefineBenefit.lua": {
+      "address": "Lua/Ability/Config/DefineBenefit.lua.txt",
+      "bundle_guid": "9edff26184a66ab1b89f3dd7c87f23d6",
+      "sha256": "81d7a9e7caf8d459a59910d4767ed9781fbbe767dc73fa4d7fab183b81890cbd"
+    },
+    "HeroExclusive.lua": {
+      "address": "Lua/Ability/Config/HeroExclusive.lua.txt",
+      "bundle_guid": "17d70c0ab58dea4042b4e454940e22d4",
+      "sha256": "704f1bc513db5b235f4c9831897ff48b6c1c0c2c094971ee403c350644b0ed31"
+    },
+    "HeroExclusiveGearLevel.lua": {
+      "address": "Lua/Ability/Config/HeroExclusiveGearLevel.lua.txt",
+      "bundle_guid": "167211eb7c68ef48ed57cc9f5e673080",
+      "sha256": "470e422bcc34f57f37a78e3ae1bdd8ab26931517acf4adabc30b6c7e13665721"
+    },
+    "HeroExclusiveGearStrengthen.lua": {
+      "address": "Lua/Ability/Config/HeroExclusiveGearStrengthen.lua.txt",
+      "bundle_guid": "ccedd485abb7390b60088fe83f937643",
+      "sha256": "448aff65241c7042ade02fc94670a612a40be1d028dd037a63ad0fa2742704fb"
+    },
+    "HeroInfo.lua": {
+      "address": "Lua/Ability/Config/HeroInfo.lua.txt",
+      "bundle_guid": "1deb339ae453c222557a85382c9f7013",
+      "sha256": "023f4309d09a8e1ffe313f0e8ebf00483c41c0c95e0fed77787cfb2ac5e4fb3e"
+    },
+    "HeroSkillDes.lua": {
+      "address": "Lua/Ability/Config/HeroSkillDes.lua.txt",
+      "bundle_guid": "8e13bc2263c9c5db35ec7700cafb19bd",
+      "sha256": "8a92674785de1a802aec3e44cd1e3a34363b56715272488a26c8c77abe26b949"
+    },
+    "HonorWall.lua": {
+      "address": "Lua/Ability/Config/HonorWall.lua.txt",
+      "bundle_guid": "0dcaa6a36def62e81cb8f7dd1fd20e44",
+      "sha256": "b1a8b775cea3321c327763b7cbcd07d3031a43200d6e4a842806792b7d4b77ba"
+    },
+    "HqBenefitInfo.lua": {
+      "address": "Lua/Ability/Config/HqBenefitInfo.lua.txt",
+      "bundle_guid": "2f585cac64838d421b0bce6016ae7b45",
+      "sha256": "df56d83096663332647ca351d7f03e694c92c31795f01ea58162474a947ce049"
+    },
+    "Item.lua": {
+      "address": "Lua/Ability/Config/Item.lua.txt",
+      "bundle_guid": "407d942e7f922d109147d60d85059d24",
+      "sha256": "ac517306ecaacaa2afad5695ef9ebad654daf41a0c62c8c2725d991c28163e17"
+    },
+    "MechCity.lua": {
+      "address": "Lua/Ability/Config/MechCity.lua.txt",
+      "bundle_guid": "f1f0f256ba744cb301286005545eccfa",
+      "sha256": "c9fa7c8e991df93ddbd25868d654ba78baf61603bec15e64cf81c963c2747258"
+    },
+    "MechCityLevel.lua": {
+      "address": "Lua/Ability/Config/MechCityLevel.lua.txt",
+      "bundle_guid": "93bf4190d416e12cb92c305fef1ad455",
+      "sha256": "48e020162e123b81eaefc3a64c2f98d34697c96c5e435d5161b2320242201123"
+    },
+    "MechCityReward.lua": {
+      "address": "Lua/Ability/Config/MechCityReward.lua.txt",
+      "bundle_guid": "b64fa61ea7bea5730f223d9fa3458b0e",
+      "sha256": "1cc97f24171293bb960c8d90a4d5a7ffe7acf4487210e410704cf1abae718791"
+    },
+    "NewCardsPool.lua": {
+      "address": "Lua/Ability/Config/NewCardsPool.lua.txt",
+      "bundle_guid": "417ea70ea1d97d782e9951457724ec17",
+      "sha256": "a05ffcebdffa1e9997018577dce665787d7e0d45e5f26d44f898e367ff1ae879"
+    },
+    "NewCardsPoolInfo.lua": {
+      "address": "Lua/Ability/Config/NewCardsPoolInfo.lua.txt",
+      "bundle_guid": "53ad529884784214714039de5d22fe52",
+      "sha256": "e9a9706d02355277c89aa5a7f77f250181e60a59853a9db274195ae6dfc10d92"
+    },
+    "NewHeroSkill.lua": {
+      "address": "Lua/Ability/Config/NewHeroSkill.lua.txt",
+      "bundle_guid": "b3619119cc55eb2569b598f2f9617ce6",
+      "sha256": "33d65cac3fc83fc2362ba4ccd3f4f718f60f30ff761c00ae8175622b18c01199"
+    },
+    "NewHeroSkillLevel.lua": {
+      "address": "Lua/Ability/Config/NewHeroSkillLevel.lua.txt",
+      "bundle_guid": "2f12cebd0a79811c1cc876d7ed2e8b9d",
+      "sha256": "dcec1b02a0a94c6ba6ee0fc0d5b76ac6e960304cbf5e89633f6316f6d0d7348e"
+    },
+    "PointSource.lua": {
+      "address": "Lua/Ability/Config/PointSource.lua.txt",
+      "bundle_guid": "54859584987ee5add025e4aa49e5ee6b",
+      "sha256": "cfa06967ade695342ea6beb4a2b69cf31bbed73d1714ec764cd24fb7413aa5fc"
+    },
+    "PointSourceGroup.lua": {
+      "address": "Lua/Ability/Config/PointSourceGroup.lua.txt",
+      "bundle_guid": "c7f30ff1fc735a7d1dc992a6b2f4963b",
+      "sha256": "ee54db58dec669c173d23a31ca0715f1612b89152a7eee32ac991d6f0d2d1d0d"
+    },
+    "RadarChallengeLv.lua": {
+      "address": "Lua/Ability/Config/RadarChallengeLv.lua.txt",
+      "bundle_guid": "10b25064bfefa80303dd6a13d143b508",
+      "sha256": "f41c332f05c21317af71c2b346dd9661993c40139a23043a62baf8072a4e5dbc"
+    },
+    "RadarDigSpeed.lua": {
+      "address": "Lua/Ability/Config/RadarDigSpeed.lua.txt",
+      "bundle_guid": "9b6819612099b19867c82b5bc5f03e18",
+      "sha256": "55105fde35fa1821fc8c28380bad467972816105f400b8a6b40428c4084487bd"
+    },
+    "RadarLevel.lua": {
+      "address": "Lua/Ability/Config/RadarLevel.lua.txt",
+      "bundle_guid": "05afaa97cd28bfb14ebf51f3a1adbc1b",
+      "sha256": "4a3cff30e720b31e8fcad4c3cf97623c48ef97963be1c946cb44822af0910a52"
+    },
+    "RadarTask.lua": {
+      "address": "Lua/Ability/Config/RadarTask.lua.txt",
+      "bundle_guid": "2fe2d3aa93e3bcd0b92402e7b7b77a4d",
+      "sha256": "db1ff99dd572230bac30a982074a6f1fe1cc539d24dc8310b04638349510703f"
+    },
+    "SeasonAllianceBuildingLevel.lua": {
+      "address": "Lua/Ability/Config/SeasonAllianceBuildingLevel.lua.txt",
+      "bundle_guid": "bd9c7afcfb68816a9deb0c019c100b6c",
+      "sha256": "fe65c82f699b156f8d0d21f5952214e3d6aca0e40adf7ca839ff0249ac9c33ae"
+    },
+    "SeasonVirusLayer.lua": {
+      "address": "Lua/Ability/Config/SeasonVirusLayer.lua.txt",
+      "bundle_guid": "94c0da63d44bac637f774fd755ac58aa",
+      "sha256": "cff43be656d5592fc1ab984b59da2790582a437e8cb5b890d84b5e0c8703ff45"
+    },
+    "SoldierAttr.lua": {
+      "address": "Lua/Ability/Config/SoldierAttr.lua.txt",
+      "bundle_guid": "5b32f81e282816b245402bb2c7a913f5",
+      "sha256": "476312ffccd8737476e993fe7f29a4573c2ece2307b475f1c53a3ca4f8948051"
+    },
+    "SoldierRestraint.lua": {
+      "address": "Lua/Ability/Config/SoldierRestraint.lua.txt",
+      "bundle_guid": "61ed06799d791f916412524da72ef8f5",
+      "sha256": "37cc2bb6c4c098d6e4f42834b0db72155b0a350f3b7ce843378902dd828d4dd4"
+    },
+    "SoldierType.lua": {
+      "address": "Lua/Ability/Config/SoldierType.lua.txt",
+      "bundle_guid": "2545409eeeff1343709e88d0b6ce9d00",
+      "sha256": "fac703e1c70dd9ff7b801a30c72ed50b873a9c67ffca20c36bd463a72c8d4e34"
+    },
+    "TargetReward.lua": {
+      "address": "Lua/Ability/Config/TargetReward.lua.txt",
+      "bundle_guid": "5cf4d9c5ae6128d730646c9457ec8455",
+      "sha256": "0e4e1d4386112081061a83e79877e0765d531b7a57423cdc27f98ae8ea527848"
+    },
+    "UnionGiftCfg.lua": {
+      "address": "Lua/Ability/Config/UnionGiftCfg.lua.txt",
+      "bundle_guid": "a7241d0bcdac725d32a95e01b1f8433b",
+      "sha256": "fdba4ef82c02955ab6f8405ef247bb1438b150acc15131f1d9326d9b7619dadf"
+    },
+    "UnionGiftLevelCfg.lua": {
+      "address": "Lua/Ability/Config/UnionGiftLevelCfg.lua.txt",
+      "bundle_guid": "9bc9bbb3f0c75ee2a6a9ce7b55aaa14c",
+      "sha256": "b61a2fd0fe0bd6ad9ad7278267f31ecfb35a8d20f4fca582c3bcaed23d99afb2"
+    },
+    "UnionTech.lua": {
+      "address": "Lua/Ability/Config/UnionTech.lua.txt",
+      "bundle_guid": "25276b887021815293df138b7cca9c24",
+      "sha256": "87ccdacadd7e82ecfc039fa765e34cf2024d7573a000542faf4d01a1fa67da58"
+    },
+    "UnionTechType.lua": {
+      "address": "Lua/Ability/Config/UnionTechType.lua.txt",
+      "bundle_guid": "f5425aee37a535ca594d4322449fabf8",
+      "sha256": "5116a06cad2b9f1a32f382b5024bb0c32c0747f2bd24783c26ff7a9bb38a79bc"
+    },
+    "UnionTechUpgrade.lua": {
+      "address": "Lua/Ability/Config/UnionTechUpgrade.lua.txt",
+      "bundle_guid": "e5445b9857f8b4125aa15ed095d5d4c8",
+      "sha256": "6b20b705b3f0ad4b3da23eb3e79c4bad79e33602b2d1e07c53d271fa364bf249"
+    },
+    "VipInfo.lua": {
+      "address": "Lua/Ability/Config/VipInfo.lua.txt",
+      "bundle_guid": "012fea6e56cf4deb34194ea261cba200",
+      "sha256": "cbb483201dcd4e280ea09ea09f7ad071e1f887d64b599e768095b7bd7453e95c"
+    },
+    "VipLogin.lua": {
+      "address": "Lua/Ability/Config/VipLogin.lua.txt",
+      "bundle_guid": "98fd45dcb4f4f2ff919abd2166c78b03",
+      "sha256": "ab3421720b48a28a665ead31803ac510dc6090cfdb14951fd3ea6fb21fbd92fa"
+    },
+    "VipPrivilege.lua": {
+      "address": "Lua/Ability/Config/VipPrivilege.lua.txt",
+      "bundle_guid": "9ce0e8d955818e5d4dd611438d06300b",
+      "sha256": "06e81dd778505f5725a77fd3cefb3a2b2248622082c9f87fe8468aa4884c7497"
+    },
+    "VipRadarWorkerInfo.lua": {
+      "address": "Lua/Ability/Config/VipRadarWorkerInfo.lua.txt",
+      "bundle_guid": "c91a7691b772a63600cbbec9714dafec",
+      "sha256": "de56fef53e760e8de988428d4ac5d99703e25fabf4200c5a40a215053f85f27e"
+    },
+    "VirusResistanceLowDamage.lua": {
+      "address": "Lua/Ability/Config/VirusResistanceLowDamage.lua.txt",
+      "bundle_guid": "9f0a494df4ab0ea77e9bbccc668a326e",
+      "sha256": "d6e4db6236982235e961fc0c413cbc9b7fc806772b8abb86e38540776a466fb5"
+    },
+    "Worker.lua": {
+      "address": "Lua/Ability/Config/Worker.lua.txt",
+      "bundle_guid": "340d1818b439399a87b53586eae0aae6",
+      "sha256": "0f7c70a5ad03726c9d95baec5d0694723234a1d049569d8adfdb98c45aa91931"
+    },
+    "WorkerStar.lua": {
+      "address": "Lua/Ability/Config/WorkerStar.lua.txt",
+      "bundle_guid": "0a8ed5d474c396cfb21a99889906b592",
+      "sha256": "d70b8b820885e4833d8e01539283b5d8b18b5516e208cb66ad7ddb5051e1f88f"
+    },
+    "lang_alliance_en.json": {
+      "address": "Json/lang_alliance_en.json",
+      "bundle_guid": "cafe17dc13a23c9cb2b8a92f7c4b68ef",
+      "sha256": "28104d0bcb382e37cfd9d07648203fc58786077f7d7302372fc08a5b6d91d5b9"
+    },
+    "lang_annou_en.json": {
+      "address": "Json/lang_annou_en.json",
+      "bundle_guid": "0768ad53ac375d9700fc6daeac50d22c",
+      "sha256": "08e9d66b74136e355fa2987d915e29928fba5d02a421a0174330c8acfe72d1c3"
+    },
+    "lang_base_en.json": {
+      "address": "Json/lang_base_en.json",
+      "bundle_guid": "9c9860f11603d2013a234eba9b53f651",
+      "sha256": "ac31436cd0e38f640d2bfca34fd08558ea2825784b52cbfb3b5c1f4a2b9568f0"
+    },
+    "lang_battle_en.json": {
+      "address": "Json/lang_battle_en.json",
+      "bundle_guid": "9121da3716ad33cf08a7002fc504e7b1",
+      "sha256": "0046814bf39d3c8bc9a3abac5d6b32e5c98b9ca78ab4e66dd2e87b220d8b19ba"
+    },
+    "lang_benefit_en.json": {
+      "address": "Json/lang_benefit_en.json",
+      "bundle_guid": "51e38a3edc73412cec5bd30f5d764be0",
+      "sha256": "6599d2121a3439fbf5d6836a1033546f3e135c03998394823a0f0b36e84ef8fe"
+    },
+    "lang_building_en.json": {
+      "address": "Json/lang_building_en.json",
+      "bundle_guid": "246841a594564dd17517c27eb01ada25",
+      "sha256": "f87d10e82e8ee8ed96e572b096c7cf7af44b633ac2379db5bad6577b51785859"
+    },
+    "lang_button_en.json": {
+      "address": "Json/lang_button_en.json",
+      "bundle_guid": "bd4f1f1be9cdabf71169d946d7e969b5",
+      "sha256": "613032b20b124b94cc994e6d1d7bd5939871dfc64a1f966b8ecc51114b2d7f5e"
+    },
+    "lang_client_en.json": {
+      "address": "Json/lang_client_en.json",
+      "bundle_guid": "1d27bdcfbb5bd029582b37cff27b4dc9",
+      "sha256": "bb7c956d9d3e316f27a8bc4120dd2ad0a4b4d3a8f45a01b274b2b967b0e2ebc4"
+    },
+    "lang_hero_en.json": {
+      "address": "Json/lang_hero_en.json",
+      "bundle_guid": "9a93792c10e50a69a0adf436f7b9b358",
+      "sha256": "f3f44252e4551f41c4d270d9d537c9edb6af06dd8fed3a1d897c9e0dd71c4cbd"
+    },
+    "lang_hmi_en.json": {
+      "address": "Json/lang_hmi_en.json",
+      "bundle_guid": "127be6d7f53fd880110c72696fb88e5e",
+      "sha256": "96d9efa96f6846415864331ac252b323181c702e409c1f7dd9e4bdfdf9e986b9"
+    },
+    "lang_hotUpdate_en.json": {
+      "address": "Json/lang_hotUpdate_en.json",
+      "bundle_guid": "2360b335b57466a857fdf57a0b5b572e",
+      "sha256": "a363d30b7931e70c40691c4f9d12626b4b8a03e50cb476bbaa9b78266ba9c76a"
+    },
+    "lang_item_en.json": {
+      "address": "Json/lang_item_en.json",
+      "bundle_guid": "d054fd8548933e5baab028ed428f6f16",
+      "sha256": "f59d1893ae6be2a35589e0c30e96a5e105ffd962235ee9dae57af4c2294f2001"
+    },
+    "lang_mail_en.json": {
+      "address": "Json/lang_mail_en.json",
+      "bundle_guid": "d8918cec13c43471dcfcb98e2322ecc3",
+      "sha256": "5cf6177515cf69717d4a0d8d49f5f7c650b5fe9846628b6edc200448fc18a35d"
+    },
+    "lang_map_en.json": {
+      "address": "Json/lang_map_en.json",
+      "bundle_guid": "87626932bd677addeb1c62e9b91d320b",
+      "sha256": "d80ea7220c96673af4aa6df45485a714fc476d546854152fbdbb4861ca51d119"
+    },
+    "lang_operation_en.json": {
+      "address": "Json/lang_operation_en.json",
+      "bundle_guid": "a66669bf310a49bfc23b1fa34a4edf98",
+      "sha256": "c527a3a9fbcf46f4ae4f8b309c6609449761595eb2cff09be6ab0892b6b74524"
+    },
+    "lang_pack_en.json": {
+      "address": "Json/lang_pack_en.json",
+      "bundle_guid": "f3d218ea7cf5b270c3498a4db104ff74",
+      "sha256": "8dfe724d856095e95f681be95e45f9ea64349adc42cfed39e86ae8a4ffba46f7"
+    },
+    "lang_pay_en.json": {
+      "address": "Json/lang_pay_en.json",
+      "bundle_guid": "d40cb5882350eca5afe64f907b70ae38",
+      "sha256": "9118e0fcb280a0db6e831baad4ee619414e0d049b4213b2b2988a11274a833af"
+    },
+    "lang_public_en.json": {
+      "address": "Json/lang_public_en.json",
+      "bundle_guid": "37560873ee5d96d9207ee16e1c3f67fa",
+      "sha256": "337def8a92e4896958c01cf7c194cd48d1dd0350a6edda83fb03f3d8b81772ee"
+    },
+    "lang_system_en.json": {
+      "address": "Json/lang_system_en.json",
+      "bundle_guid": "d70537c69632939edef78f0e23ad864f",
+      "sha256": "54d6b7c5bfe6c6a68fd7816df908415669f7a886603eed4940e6bfc9af4da07e"
+    },
+    "lang_task_en.json": {
+      "address": "Json/lang_task_en.json",
+      "bundle_guid": "d933ce47841ec5e4fe450041c9a0eb05",
+      "sha256": "925b90d5498e40b1a2f2947e42b9c3d4a61c1fd2fbe71bb8d5c5b63d48c9dfe7"
+    },
+    "lang_tips_en.json": {
+      "address": "Json/lang_tips_en.json",
+      "bundle_guid": "f5e462e62b222033906998ca379bed6e",
+      "sha256": "0731e01ff583373eff3d660706c73de7ea5c09163c4499a486c9c3489ba9c14c"
+    }
+  }
+}

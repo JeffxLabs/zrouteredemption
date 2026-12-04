@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>World, Capitol, Mech Cities &amp; Recruitment Odds · ZR:Reference</title><meta name="description" content="Capitol titles and President decrees, Mech City open days and power gates, Radar Lv 1–15, and Recruitment drop rates and pity probabilities."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><style>.table-scroll{overflow-x:auto;max-height:380px;overflow-y:auto}</style></head><body>
+<header class="fieldbar"><a class="brand" href="../"><img src="../assets/ui/chips.webp" width="22" height="22" alt="">ZR:Reference</a><nav aria-label="Related tools"><a href="../heroes/">Heroes</a><a href="../season-1/">Season 1</a><a href="../alliance/">VS Duel</a></nav><button id="theme-toggle" class="icon-btn" aria-label="Switch theme"></button></header>
+<main class="fieldmain"><header class="cover gear-cover"><div><p class="kicker">World intelligence · Build 362</p><h1>World, Capitol &amp; Odds</h1><p>State and Cross-State Capitol buffs, Mech City capture thresholds, Radar Lv 1–15 progression, and exact Recruitment pool drop odds.</p></div><img src="../assets/season-1/field-guide/world-geographic.webp" width="146" height="111" alt="World Geographic Society"></header>
+<nav class="jump" aria-label="Page sections"><a href="#capitol">Capitol &amp; Decrees</a><a href="#mech-cities">Mech Cities</a><a href="#radar">Radar Lv 1–15</a><a href="#recruitment">Recruitment Odds</a></nav>
+<p id="status" role="status">Loading Capitol, Mech City, Radar and Recruitment tables…</p><noscript>This interactive reference requires JavaScript.</noscript>
+<div id="app" hidden>
+<section id="capitol" class="panel"><p class="kicker">01 / Capitol Cabinet</p><h2>Titles &amp; President decrees</h2>
+<div class="workgrid">
+  <div style="overflow-x:auto"><table aria-label="Capitol titles"><thead><tr><th>Title</th><th>Scope</th><th>Buffs / Role</th></tr></thead><tbody id="cap-titles"></tbody></table></div>
+  <div style="overflow-x:auto"><table aria-label="Capitol decrees"><thead><tr><th>Decree</th><th>Effect</th><th>Duration</th><th>Cooldown</th></tr></thead><tbody id="cap-decrees"></tbody></table></div>
+</div>
+<p class="subtle">Two additional placeholder decree rows (IDs 8–9) in the client table lack localized English labels and are omitted.</p>
+</section>
+
+<section id="mech-cities" class="panel"><p class="kicker">02 / Mech Cities</p><h2>Capture levels, open days &amp; power gates</h2>
+<div style="overflow-x:auto"><table aria-label="Mech City levels"><thead><tr><th>Tier</th><th>Opens</th><th>Map Count</th><th>Recommended Power</th><th>Death Rate</th><th>Rally Cap</th><th>Alliance Reward</th></tr></thead><tbody id="mech-levels"></tbody></table></div>
+<p class="subtle">The world map dataset (<code>MechCity</code>) defines 486 city entries total, including Season 1 Lv.7–10 strongholds (10 Lv.7, 17 Lv.8, 16 Lv.9, 9 Lv.10) beyond the 6 rows in <code>MechCityLevel</code>.</p>
+</section>
+
+<section id="radar" class="panel"><p class="kicker">03 / Radar &amp; Dig Speed</p><h2>Radar levels 1–15</h2>
+<div style="overflow-x:auto"><table aria-label="Radar levels"><thead><tr><th>Level</th><th>Tasks Needed</th><th>Refresh</th><th>Storage</th><th>Visible</th><th>Resource Eff.</th><th>Range</th></tr></thead><tbody id="radar-levels"></tbody></table></div>
+<p id="radar-challenge" class="subtle" style="margin-top:10px"></p>
+<div class="fields" style="margin-top:12px"><label>Excavation participants (1–100)<input id="dig-pax" type="number" min="1" max="100" step="1" value="10"></label><div style="align-self:end;padding-bottom:12px"><strong id="dig-out"></strong></div></div>
+</section>
+
+<section id="recruitment" class="panel"><p class="kicker">04 / Recruitment Pools</p><h2>Drop rates &amp; N-ticket calculator</h2>
+<div class="fields"><label>Pool<select id="pool-select"></select></label><label>Tickets / pulls<input id="pool-tickets" type="number" min="1" max="10000" step="1" value="50"></label></div>
+<div id="pool-meta"></div>
+<div id="pool-summary" hidden></div>
+<div class="workgrid" style="margin-top:12px">
+  <div class="table-scroll"><table aria-label="Normal pool rates"><thead><tr><th>Reward</th><th>Quality</th><th>Per Pull</th><th>≥1 in N Pulls</th></tr></thead><tbody id="pool-normal-rows"></tbody></table></div>
+  <div class="table-scroll"><table aria-label="Pity guarantee rates"><thead><tr><th>Guaranteed Pity Pool</th><th>Rate</th></tr></thead><tbody id="pool-pity-rows"></tbody></table></div>
+</div>
+</section>
+</div>
+<footer>Global 1.44.05 / 362 · Bundled catalog V202611261500 · <a href="../docs/expanded-362-systems.md">Data notes</a> · <a href="../">All tools</a></footer></main><script src="../assets/app.js"></script><script src="../assets/field-offline.js"></script><script type="module" src="./world.mjs"></script></body></html>

@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>VS Duel &amp; Alliance Tech · ZR:Reference</title><meta name="description" content="6-day Alliance Competition (VS Duel) scoring calculator with all 9 daily chests, 58 Alliance Tech nodes, and Lv 1–40 Alliance Gift unlocks."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><style>.tab-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.tab-row [aria-pressed=true]{border-color:var(--text);background:var(--s3)}.tech-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:8px;margin-bottom:14px}.tech-btn{text-align:left;padding:8px 10px}.tech-btn small{display:block;color:var(--muted)}.tech-btn[aria-pressed=true]{border-color:var(--text);background:var(--s3)}.unlocked{background:color-mix(in srgb,var(--green,#3fd3a2) 14%,transparent)}.table-scroll{overflow-x:auto;max-height:400px;overflow-y:auto}</style></head><body>
+<header class="fieldbar"><a class="brand" href="../"><img src="../assets/ui/chips.webp" width="22" height="22" alt="">ZR:Reference</a><nav aria-label="Related tools"><a href="../hero-exp/">Hero EXP</a><a href="../research/">Research</a><a href="../troops/">Troops &amp; VIP</a></nav><button id="theme-toggle" class="icon-btn" aria-label="Switch theme"></button></header>
+<main class="fieldmain"><header class="cover gear-cover"><div><p class="kicker">Alliance operations · Build 362</p><h1>VS Duel &amp; Alliance Tech</h1><p>Plan every day of Alliance Competition (VS Duel) across all 9 chests, inspect Alliance Tech trees, and check Alliance Gift milestones.</p></div><img src="../assets/ui/duel.webp" width="146" height="111" alt="Alliance Competition"></header>
+<nav class="jump" aria-label="Page sections"><a href="#vs-duel">VS Duel 6-Day Planner</a><a href="#alliance-tech">Alliance Tech</a><a href="#alliance-gifts">Alliance Gifts</a></nav>
+<p id="status" role="status">Loading VS Duel and Alliance Tech tables…</p><noscript>This interactive calculator requires JavaScript.</noscript>
+<div id="app" hidden>
+<section id="vs-duel" class="panel"><p class="kicker">01 / Alliance Competition</p><h2>VS Duel 6-day scoring</h2>
+<div id="vs-day-tabs" class="tab-row"></div>
+<div class="workgrid">
+  <div><div class="fields"><label>Points Buff (All except Diamond buys, %)<input id="vs-global-buff" type="number" min="0" max="500" step="1" value="0"></label><label class="check" style="align-self:end;padding-bottom:8px"><input id="vs-season" type="checkbox"> Season VS additions (Wingman / S1)</label></div></div>
+  <div id="vs-specific-buffs" class="fields"></div>
+</div>
+<p id="vs-score-line"></p>
+<p><button type="button" id="vs-reset">Clear quantities</button></p>
+<div style="overflow-x:auto"><table aria-label="VS Duel scoring actions"><thead><tr><th>Action</th><th>Base Pts</th><th>With Buffs</th><th>Quantity</th><th>Earned</th></tr></thead><tbody id="vs-sources"></tbody></table></div>
+<details open style="margin-top:14px"><summary>Daily Chests (1–9) &amp; Weekly Thresholds</summary>
+<div style="overflow-x:auto"><table><thead><tr><th>Chest</th><th>Score Goal</th><th>Research Gate</th><th>Rewards</th><th>Status</th></tr></thead><tbody id="vs-chests"></tbody></table></div>
+<div style="overflow-x:auto;margin-top:12px"><table><thead><tr><th>Threshold</th><th>Min Points</th><th>Rule</th><th>Rewards</th></tr></thead><tbody id="vs-weekly"></tbody></table></div>
+</details>
+</section>
+
+<section id="alliance-tech" class="panel"><p class="kicker">02 / Alliance Tech</p><h2>Union Tech trees</h2>
+<div id="ut-tabs" class="tab-row"></div>
+<div id="ut-list" class="tech-grid"></div>
+<div id="ut-detail"></div>
+</section>
+
+<section id="alliance-gifts" class="panel"><p class="kicker">03 / Alliance Gifts</p><h2>Gift levels 1–40 &amp; milestone unlocks</h2>
+<div class="workgrid">
+  <div class="table-scroll"><table aria-label="Alliance Gift levels"><thead><tr><th>Level</th><th>EXP Required</th><th>Milestone</th><th>Effect</th></tr></thead><tbody id="gift-levels"></tbody></table></div>
+  <div class="table-scroll"><table aria-label="Alliance Gift tiers"><thead><tr><th>Gift</th><th>Quality</th><th>EXP</th><th>Description</th></tr></thead><tbody id="gift-types"></tbody></table></div>
+</div>
+</section>
+</div>
+<footer>Global 1.44.05 / 362 · Bundled catalog V202611261500 · <a href="../docs/expanded-362-systems.md">Data notes</a> · <a href="../">All tools</a></footer></main><script src="../assets/app.js"></script><script src="../assets/field-offline.js"></script><script type="module" src="./alliance.mjs"></script></body></html>

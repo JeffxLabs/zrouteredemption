@@ -1,0 +1,6135 @@
+{
+  "source": {
+    "package": "com.zroute.global",
+    "app_version": "1.44.05",
+    "version_code": 362,
+    "catalog_version": "V202611261500",
+    "split_sha256": {
+      "base.apk": "bbb6bed4a4c840cd01bf6db37d3b7a81340af5d9ecd199a1126a7d79d07431a4",
+      "base_assets.apk": "537bf41d095ac9fea730688b7b84c3463efff4df23490df1b137bb12d5115dd8",
+      "config.arm64_v8a.apk": "326c6a7bb016873734fb99aa9716ad931f1649145c423674b2bc8b3bd303392e"
+    },
+    "catalog_sha256": "b7446e40a5dbe601d2cc3a03f2afea2f4522348a5001cca3d64114053bf70574"
+  },
+  "vs_duel": {
+    "parameters": {
+      "contidion_member_count": 20,
+      "saturday_alliance_battle_prep": 300,
+      "move_city_cd": 300
+    },
+    "benefit_defs": {
+      "6001": {
+        "id": 6001,
+        "name": "Alliance Competition: More Radar Quest Points",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "6002": {
+        "id": 6002,
+        "name": "Alliance Competition: More Speedup Points",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "6003": {
+        "id": 6003,
+        "name": "Alliance Competition: More Hero Recruitment Points",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "6004": {
+        "id": 6004,
+        "name": "Alliance Competition: More Points for All Actions (except Diamond Purchases)",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "6005": {
+        "id": 6005,
+        "name": "Alliance Competition: More Building Power Points",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "6006": {
+        "id": 6006,
+        "name": "Alliance Competition: More Tech Power Points",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "6007": {
+        "id": 6007,
+        "name": "Alliance Competition: More Soldier Training Points",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "6008": {
+        "id": 6008,
+        "name": "Alliance Competition: More Kill Points",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "6009": {
+        "id": 6009,
+        "name": "Alliance Competition: More Transport Truck Points",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "6010": {
+        "id": 6010,
+        "name": "Alliance Competition: More Special Quest Points",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "6011": {
+        "id": 6011,
+        "name": "Alliance Competition: More Survivor Recruitment Points",
+        "param_type": 1,
+        "unit": "%"
+      }
+    },
+    "days": [
+      {
+        "day": 1,
+        "stage_id": 570010101,
+        "title": "Radar Training",
+        "stage_points": 1,
+        "day_rewards": [
+          {
+            "id": "item_research_info",
+            "name": "Research Data",
+            "count": 400
+          },
+          {
+            "id": "item_Material_universalFragment_5",
+            "name": "UR Omni Hero Shard",
+            "count": 1
+          },
+          {
+            "id": "item_tactical_supply_random_box",
+            "name": "Tactical Box",
+            "count": 15
+          },
+          {
+            "id": "item_equipment_enhanceStone",
+            "name": "Refined Stone",
+            "count": 1000
+          }
+        ],
+        "sources": [
+          {
+            "id": 1363,
+            "group_id": 0,
+            "points": 155,
+            "text": "Use 1 Stamina",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1364,
+            "group_id": 0,
+            "points": 10500,
+            "text": "Complete 1 Radar Mission",
+            "benefit_ids": [
+              6004,
+              6001
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1365,
+            "group_id": 0,
+            "points": 1,
+            "text": "Consume 650 Hero EXP",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1638,
+            "group_id": 0,
+            "points": 3,
+            "text": "Gather 10 Food (Radar gathering quests do not count towards Points)",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1639,
+            "group_id": 0,
+            "points": 3,
+            "text": "Gather 10 Metal (Radar gathering quests do not count towards Points)",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1640,
+            "group_id": 0,
+            "points": 3,
+            "text": "Gather 6 Oil (Radar gathering quests do not count towards Points)",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1366,
+            "group_id": 0,
+            "points": 35,
+            "text": "Purchase packs containing Diamonds [1 Diamond]",
+            "benefit_ids": [],
+            "season_only": false
+          },
+          {
+            "id": 13001,
+            "group_id": 0,
+            "points": 4,
+            "text": "Use 1 Fighter Combat Chip",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 13002,
+            "group_id": 0,
+            "points": 2600,
+            "text": "Use 1 Fighter Part",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 13027,
+            "group_id": 0,
+            "points": 1150,
+            "text": "Obtain 1 Advanced Wingman Component for every Wingman Chest opened",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": true
+          }
+        ],
+        "chests": [
+          {
+            "stage": 1,
+            "goal": 38000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 8000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 18
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 18
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 18
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 2,
+            "goal": 145000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 9500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 4
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 32
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 32
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 32
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 3,
+            "goal": 550000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 18000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_3",
+                "name": "SR Omni Hero Shard",
+                "count": 4
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 4
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 500
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 4,
+            "goal": 650000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 7500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 5,
+            "goal": 1020000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 8700,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 6,
+            "goal": 2280000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 24500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_4",
+                "name": "SSR Omni Hero Shard",
+                "count": 3
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 12
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 800
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 7,
+            "goal": 2630000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 25000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 190
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 3
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 8,
+            "goal": 3620000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 47000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 220
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 13
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 1900
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 9,
+            "goal": 7190000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 67000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 390
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 16
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 2300
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "stage_id": 570010201,
+        "title": "Base Construction",
+        "stage_points": 2,
+        "day_rewards": [
+          {
+            "id": "item_research_info",
+            "name": "Research Data",
+            "count": 400
+          },
+          {
+            "id": "item_Material_universalFragment_5",
+            "name": "UR Omni Hero Shard",
+            "count": 1
+          },
+          {
+            "id": "item_tactical_supply_random_box",
+            "name": "Tactical Box",
+            "count": 15
+          },
+          {
+            "id": "item_equipment_enhanceStone",
+            "name": "Refined Stone",
+            "count": 1000
+          }
+        ],
+        "sources": [
+          {
+            "id": 1371,
+            "group_id": 0,
+            "points": 55,
+            "text": "1-min Build Speedup",
+            "benefit_ids": [
+              6004,
+              6002
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1372,
+            "group_id": 0,
+            "points": 110,
+            "text": "Gain 10 Power for every construction",
+            "benefit_ids": [
+              6004,
+              6005
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1373,
+            "group_id": 0,
+            "points": 72000,
+            "text": "Complete 1 UR Special Ops mission",
+            "benefit_ids": [
+              6004,
+              6010
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1366,
+            "group_id": 0,
+            "points": 35,
+            "text": "Purchase packs containing Diamonds [1 Diamond]",
+            "benefit_ids": [],
+            "season_only": false
+          },
+          {
+            "id": 13004,
+            "group_id": 0,
+            "points": 110000,
+            "text": "Dispatch UR Transport Truck 1x",
+            "benefit_ids": [
+              6004,
+              6009
+            ],
+            "season_only": false
+          },
+          {
+            "id": 13005,
+            "group_id": 0,
+            "points": 1600,
+            "text": "Recruit Survivors 1x",
+            "benefit_ids": [
+              6004,
+              6011
+            ],
+            "season_only": false
+          }
+        ],
+        "chests": [
+          {
+            "stage": 1,
+            "goal": 38000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 8000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 18
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 18
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 18
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 2,
+            "goal": 145000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 9500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 4
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 32
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 32
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 32
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 3,
+            "goal": 550000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 18000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_3",
+                "name": "SR Omni Hero Shard",
+                "count": 4
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 4
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 500
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 4,
+            "goal": 650000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 7500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 5,
+            "goal": 1020000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 8700,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 6,
+            "goal": 2280000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 24500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_4",
+                "name": "SSR Omni Hero Shard",
+                "count": 3
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 12
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 800
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 7,
+            "goal": 2630000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 25000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 190
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 3
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 8,
+            "goal": 3620000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 47000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 220
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 13
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 1900
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 9,
+            "goal": 7190000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 67000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 390
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 16
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 2300
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "stage_id": 570010301,
+        "title": "Tech Research",
+        "stage_points": 2,
+        "day_rewards": [
+          {
+            "id": "item_research_info",
+            "name": "Research Data",
+            "count": 400
+          },
+          {
+            "id": "item_Material_universalFragment_5",
+            "name": "UR Omni Hero Shard",
+            "count": 1
+          },
+          {
+            "id": "item_tactical_supply_random_box",
+            "name": "Tactical Box",
+            "count": 15
+          },
+          {
+            "id": "item_equipment_enhanceStone",
+            "name": "Refined Stone",
+            "count": 1000
+          }
+        ],
+        "sources": [
+          {
+            "id": 1374,
+            "group_id": 0,
+            "points": 55,
+            "text": "1-min Research Speedup",
+            "benefit_ids": [
+              6004,
+              6002
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1375,
+            "group_id": 0,
+            "points": 320,
+            "text": "Use 1 Research Data.",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1376,
+            "group_id": 0,
+            "points": 110,
+            "text": "Gain 10 Power for every research",
+            "benefit_ids": [
+              6004,
+              6006
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1364,
+            "group_id": 0,
+            "points": 10500,
+            "text": "Complete 1 Radar Mission",
+            "benefit_ids": [
+              6004,
+              6001
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1366,
+            "group_id": 0,
+            "points": 35,
+            "text": "Purchase packs containing Diamonds [1 Diamond]",
+            "benefit_ids": [],
+            "season_only": false
+          },
+          {
+            "id": 13006,
+            "group_id": 110008,
+            "points": 1155,
+            "text": "For each Lv.1 Fighter Component Chest opened",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 13007,
+            "group_id": 110008,
+            "points": 3465,
+            "text": "For each Lv.2 Fighter Component Chest opened",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 13008,
+            "group_id": 110008,
+            "points": 10500,
+            "text": "For each Lv.3 Fighter Component Chest opened",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 13009,
+            "group_id": 110008,
+            "points": 31500,
+            "text": "For each Lv.4 Fighter Component Chest opened",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 13010,
+            "group_id": 110008,
+            "points": 94500,
+            "text": "For each Lv.5 Fighter Component Chest opened",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 13011,
+            "group_id": 110008,
+            "points": 283500,
+            "text": "For each Lv.6 Fighter Component Chest opened",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 13012,
+            "group_id": 110008,
+            "points": 850500,
+            "text": "For each Lv.7 Fighter Component Chest opened",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          }
+        ],
+        "chests": [
+          {
+            "stage": 1,
+            "goal": 38000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 8000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 18
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 18
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 18
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 2,
+            "goal": 145000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 9500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 4
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 32
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 32
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 32
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 3,
+            "goal": 550000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 18000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_3",
+                "name": "SR Omni Hero Shard",
+                "count": 4
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 4
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 500
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 4,
+            "goal": 650000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 7500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 5,
+            "goal": 1020000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 8700,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 6,
+            "goal": 2280000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 24500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_4",
+                "name": "SSR Omni Hero Shard",
+                "count": 3
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 12
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 800
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 7,
+            "goal": 2630000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 25000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 190
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 3
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 8,
+            "goal": 3620000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 47000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 220
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 13
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 1900
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 9,
+            "goal": 7190000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 67000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 390
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 16
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 2300
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "stage_id": 570010401,
+        "title": "Recruit",
+        "stage_points": 2,
+        "day_rewards": [
+          {
+            "id": "item_research_info",
+            "name": "Research Data",
+            "count": 400
+          },
+          {
+            "id": "item_Material_universalFragment_5",
+            "name": "UR Omni Hero Shard",
+            "count": 1
+          },
+          {
+            "id": "item_tactical_supply_random_box",
+            "name": "Tactical Box",
+            "count": 15
+          },
+          {
+            "id": "item_equipment_enhanceStone",
+            "name": "Refined Stone",
+            "count": 1000
+          }
+        ],
+        "sources": [
+          {
+            "id": 1378,
+            "group_id": 0,
+            "points": 10500,
+            "text": "Use 1 UR Hero Shard",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1377,
+            "group_id": 0,
+            "points": 1600,
+            "text": "Recruit Hero 1x",
+            "benefit_ids": [
+              6004,
+              6003
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1381,
+            "group_id": 0,
+            "points": 12,
+            "text": "Use 1 Skill EXP Book",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1365,
+            "group_id": 0,
+            "points": 1,
+            "text": "Consume 650 Hero EXP",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1379,
+            "group_id": 0,
+            "points": 3600,
+            "text": "Use 1 SSR Hero Shard",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1380,
+            "group_id": 0,
+            "points": 1050,
+            "text": "Use 1 SR Hero Shard",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1366,
+            "group_id": 0,
+            "points": 35,
+            "text": "Purchase packs containing Diamonds [1 Diamond]",
+            "benefit_ids": [],
+            "season_only": false
+          },
+          {
+            "id": 13028,
+            "group_id": 0,
+            "points": 10500,
+            "text": "For every 1 Exclusive Weapon Shard consumed",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": true
+          }
+        ],
+        "chests": [
+          {
+            "stage": 1,
+            "goal": 38000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 8000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 18
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 18
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 18
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 2,
+            "goal": 145000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 9500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 4
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 32
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 32
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 32
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 3,
+            "goal": 550000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 18000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_3",
+                "name": "SR Omni Hero Shard",
+                "count": 4
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 4
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 500
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 4,
+            "goal": 650000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 7500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 5,
+            "goal": 1020000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 8700,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 6,
+            "goal": 2280000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 24500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_4",
+                "name": "SSR Omni Hero Shard",
+                "count": 3
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 12
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 800
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 7,
+            "goal": 2630000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 25000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 190
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 3
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 8,
+            "goal": 3620000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 47000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 220
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 13
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 1900
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 9,
+            "goal": 7190000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 67000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 390
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 16
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 2300
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "stage_id": 570010501,
+        "title": "Prepare for Development",
+        "stage_points": 2,
+        "day_rewards": [
+          {
+            "id": "item_research_info",
+            "name": "Research Data",
+            "count": 400
+          },
+          {
+            "id": "item_Material_universalFragment_5",
+            "name": "UR Omni Hero Shard",
+            "count": 1
+          },
+          {
+            "id": "item_tactical_supply_random_box",
+            "name": "Tactical Box",
+            "count": 15
+          },
+          {
+            "id": "item_equipment_enhanceStone",
+            "name": "Refined Stone",
+            "count": 1000
+          }
+        ],
+        "sources": [
+          {
+            "id": 1364,
+            "group_id": 0,
+            "points": 10500,
+            "text": "Complete 1 Radar Mission",
+            "benefit_ids": [
+              6004,
+              6001
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1371,
+            "group_id": 0,
+            "points": 55,
+            "text": "1-min Build Speedup",
+            "benefit_ids": [
+              6004,
+              6002
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1372,
+            "group_id": 0,
+            "points": 110,
+            "text": "Gain 10 Power for every construction",
+            "benefit_ids": [
+              6004,
+              6005
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1374,
+            "group_id": 0,
+            "points": 55,
+            "text": "1-min Research Speedup",
+            "benefit_ids": [
+              6004,
+              6002
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1376,
+            "group_id": 0,
+            "points": 110,
+            "text": "Gain 10 Power for every research",
+            "benefit_ids": [
+              6004,
+              6006
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1382,
+            "group_id": 0,
+            "points": 55,
+            "text": "1-min Training Speedup",
+            "benefit_ids": [
+              6004,
+              6002
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1366,
+            "group_id": 0,
+            "points": 35,
+            "text": "Purchase packs containing Diamonds [1 Diamond]",
+            "benefit_ids": [],
+            "season_only": false
+          },
+          {
+            "id": 1383,
+            "group_id": 110004,
+            "points": 30,
+            "text": "Train a T1 Soldier",
+            "benefit_ids": [
+              6004,
+              6007
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1384,
+            "group_id": 110004,
+            "points": 40,
+            "text": "Train a T2 Soldier",
+            "benefit_ids": [
+              6004,
+              6007
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1385,
+            "group_id": 110004,
+            "points": 50,
+            "text": "Train a T3 Soldier",
+            "benefit_ids": [
+              6004,
+              6007
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1386,
+            "group_id": 110004,
+            "points": 60,
+            "text": "Train a T4 Soldier",
+            "benefit_ids": [
+              6004,
+              6007
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1387,
+            "group_id": 110004,
+            "points": 70,
+            "text": "Train a T5 Soldier",
+            "benefit_ids": [
+              6004,
+              6007
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1388,
+            "group_id": 110004,
+            "points": 80,
+            "text": "Train a T6 Soldier",
+            "benefit_ids": [
+              6004,
+              6007
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1389,
+            "group_id": 110004,
+            "points": 90,
+            "text": "Train a T7 Soldier",
+            "benefit_ids": [
+              6004,
+              6007
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1390,
+            "group_id": 110004,
+            "points": 100,
+            "text": "Train a T8 Soldier",
+            "benefit_ids": [
+              6004,
+              6007
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1391,
+            "group_id": 110004,
+            "points": 110,
+            "text": "Train a T9 Soldier",
+            "benefit_ids": [
+              6004,
+              6007
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1392,
+            "group_id": 110004,
+            "points": 120,
+            "text": "Train a T10 Soldier",
+            "benefit_ids": [
+              6004,
+              6007
+            ],
+            "season_only": false
+          }
+        ],
+        "chests": [
+          {
+            "stage": 1,
+            "goal": 38000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 8000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 18
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 18
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 18
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 2,
+            "goal": 145000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 9500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 4
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 32
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 32
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 32
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 3,
+            "goal": 550000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 18000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_3",
+                "name": "SR Omni Hero Shard",
+                "count": 4
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 4
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 500
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 4,
+            "goal": 650000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 7500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 5,
+            "goal": 1020000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 8700,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 6,
+            "goal": 2280000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 24500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_4",
+                "name": "SSR Omni Hero Shard",
+                "count": 3
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 12
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 800
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 7,
+            "goal": 2630000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 25000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 190
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 3
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 8,
+            "goal": 3620000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 47000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 220
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 13
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 1900
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 9,
+            "goal": 7190000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 67000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 390
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 16
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 2300
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "stage_id": 570010601,
+        "title": "Enemy Buster (Killed)",
+        "stage_points": 4,
+        "day_rewards": [
+          {
+            "id": "item_research_info",
+            "name": "Research Data",
+            "count": 400
+          },
+          {
+            "id": "item_Material_universalFragment_5",
+            "name": "UR Omni Hero Shard",
+            "count": 1
+          },
+          {
+            "id": "item_tactical_supply_random_box",
+            "name": "Tactical Box",
+            "count": 15
+          },
+          {
+            "id": "item_equipment_enhanceStone",
+            "name": "Refined Stone",
+            "count": 1000
+          }
+        ],
+        "sources": [
+          {
+            "id": 1373,
+            "group_id": 0,
+            "points": 72000,
+            "text": "Complete 1 UR Special Ops mission",
+            "benefit_ids": [
+              6004,
+              6010
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1371,
+            "group_id": 0,
+            "points": 55,
+            "text": "1-min Build Speedup",
+            "benefit_ids": [
+              6004,
+              6002
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1374,
+            "group_id": 0,
+            "points": 55,
+            "text": "1-min Research Speedup",
+            "benefit_ids": [
+              6004,
+              6002
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1382,
+            "group_id": 0,
+            "points": 55,
+            "text": "1-min Training Speedup",
+            "benefit_ids": [
+              6004,
+              6002
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1393,
+            "group_id": 0,
+            "points": 55,
+            "text": "Speed up Healing by 1 min",
+            "benefit_ids": [
+              6004,
+              6002
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1366,
+            "group_id": 0,
+            "points": 35,
+            "text": "Purchase packs containing Diamonds [1 Diamond]",
+            "benefit_ids": [],
+            "season_only": false
+          },
+          {
+            "id": 13004,
+            "group_id": 0,
+            "points": 110000,
+            "text": "Dispatch UR Transport Truck 1x",
+            "benefit_ids": [
+              6004,
+              6009
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1394,
+            "group_id": 110005,
+            "points": 15,
+            "text": "Eliminate a Lv.T1 Soldier (specific match).",
+            "benefit_ids": [
+              6004,
+              6008
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1395,
+            "group_id": 110005,
+            "points": 20,
+            "text": "Eliminate a Lv.T2 Soldier (specific match).",
+            "benefit_ids": [
+              6004,
+              6008
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1396,
+            "group_id": 110005,
+            "points": 25,
+            "text": "Eliminate a Lv.T3 Soldier (specific match).",
+            "benefit_ids": [
+              6004,
+              6008
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1397,
+            "group_id": 110005,
+            "points": 30,
+            "text": "Eliminate a Lv.T4 Soldier (specific match).",
+            "benefit_ids": [
+              6004,
+              6008
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1398,
+            "group_id": 110005,
+            "points": 35,
+            "text": "Eliminate a Lv.T5 Soldier (specific match).",
+            "benefit_ids": [
+              6004,
+              6008
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1399,
+            "group_id": 110005,
+            "points": 40,
+            "text": "Eliminate a Lv.T6 Soldier (specific match).",
+            "benefit_ids": [
+              6004,
+              6008
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1400,
+            "group_id": 110005,
+            "points": 45,
+            "text": "Eliminate a Lv.T7 Soldier (specific match).",
+            "benefit_ids": [
+              6004,
+              6008
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1401,
+            "group_id": 110005,
+            "points": 50,
+            "text": "Eliminate a Lv.T8 Soldier (specific match).",
+            "benefit_ids": [
+              6004,
+              6008
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1402,
+            "group_id": 110005,
+            "points": 55,
+            "text": "Eliminate a Lv.T9 Soldier (specific match).",
+            "benefit_ids": [
+              6004,
+              6008
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1403,
+            "group_id": 110005,
+            "points": 60,
+            "text": "Eliminate a Lv.T10 Soldier (specific match).",
+            "benefit_ids": [
+              6004,
+              6008
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1404,
+            "group_id": 110006,
+            "points": 3,
+            "text": "For every T1 soldier eliminated.",
+            "benefit_ids": [
+              6004,
+              6008
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1405,
+            "group_id": 110006,
+            "points": 4,
+            "text": "For every T2 soldier eliminated.",
+            "benefit_ids": [
+              6004,
+              6008
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1406,
+            "group_id": 110006,
+            "points": 5,
+            "text": "For every T3 soldier eliminated.",
+            "benefit_ids": [
+              6004,
+              6008
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1407,
+            "group_id": 110006,
+            "points": 6,
+            "text": "For every T4 soldier eliminated.",
+            "benefit_ids": [
+              6004,
+              6008
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1408,
+            "group_id": 110006,
+            "points": 7,
+            "text": "For every T5 soldier eliminated.",
+            "benefit_ids": [
+              6004,
+              6008
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1409,
+            "group_id": 110006,
+            "points": 8,
+            "text": "For every T6 soldier eliminated.",
+            "benefit_ids": [
+              6004,
+              6008
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1410,
+            "group_id": 110006,
+            "points": 9,
+            "text": "For every T7 soldier eliminated.",
+            "benefit_ids": [
+              6004,
+              6008
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1411,
+            "group_id": 110006,
+            "points": 10,
+            "text": "For every T8 soldier eliminated.",
+            "benefit_ids": [
+              6004,
+              6008
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1412,
+            "group_id": 110006,
+            "points": 11,
+            "text": "For every T9 soldier eliminated.",
+            "benefit_ids": [
+              6004,
+              6008
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1413,
+            "group_id": 110006,
+            "points": 12,
+            "text": "For every T10 soldier eliminated.",
+            "benefit_ids": [
+              6004,
+              6008
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1414,
+            "group_id": 110007,
+            "points": 3,
+            "text": "For every T1 soldier lost.",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1415,
+            "group_id": 110007,
+            "points": 4,
+            "text": "For every T2 soldier lost.",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1416,
+            "group_id": 110007,
+            "points": 5,
+            "text": "For every T3 soldier lost.",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1417,
+            "group_id": 110007,
+            "points": 6,
+            "text": "For every T4 soldier lost.",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1418,
+            "group_id": 110007,
+            "points": 7,
+            "text": "For every T5 soldier lost.",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1419,
+            "group_id": 110007,
+            "points": 8,
+            "text": "For every T6 soldier lost.",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1420,
+            "group_id": 110007,
+            "points": 9,
+            "text": "For every T7 soldier lost.",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1421,
+            "group_id": 110007,
+            "points": 10,
+            "text": "For every T8 soldier lost.",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1422,
+            "group_id": 110007,
+            "points": 11,
+            "text": "For every T9 soldier lost.",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          },
+          {
+            "id": 1423,
+            "group_id": 110007,
+            "points": 12,
+            "text": "For every T10 soldier lost.",
+            "benefit_ids": [
+              6004
+            ],
+            "season_only": false
+          }
+        ],
+        "chests": [
+          {
+            "stage": 1,
+            "goal": 38000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 8000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 18
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 18
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 18
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 2,
+            "goal": 145000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 9500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 4
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 32
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 32
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 32
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 3,
+            "goal": 550000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 18000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_3",
+                "name": "SR Omni Hero Shard",
+                "count": 4
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 4
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 500
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 4,
+            "goal": 650000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 7500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 5,
+            "goal": 1020000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 8700,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 6,
+            "goal": 2280000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 24500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_4",
+                "name": "SSR Omni Hero Shard",
+                "count": 3
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 12
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 800
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 7,
+            "goal": 2630000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 25000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 190
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 3
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 8,
+            "goal": 3620000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 47000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 220
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 13
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 1900
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 9,
+            "goal": 7190000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 67000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 390
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 16
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 2300
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "weekly_rewards": [
+      {
+        "id": 1001,
+        "stage_id": 580010001,
+        "score": 1000000,
+        "title": "Daily Participation Rewards",
+        "tips": "Achieve a minimum of 1,000,000 Daily Alliance Competition Points to claim rewards.",
+        "rewards": [
+          {
+            "id": "item_castleBox_HeroEXP_2",
+            "name": "SR Hero EXP Chest",
+            "count": 25
+          },
+          {
+            "id": "item_castleBox_Food_2",
+            "name": "SR Food Lv. Chest",
+            "count": 25
+          },
+          {
+            "id": "item_castleBox_Metal_2",
+            "name": "SR Metal Lv. Chest",
+            "count": 25
+          },
+          {
+            "id": "item_castleBox_Energy_2",
+            "name": "SR Oil Lv. Chest",
+            "count": 25
+          },
+          {
+            "id": "item_optionalBox_Resource",
+            "name": "Resource Chest",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "id": 1002,
+        "stage_id": 570010001,
+        "score": 200000,
+        "title": "Daily Victory Rewards",
+        "tips": "Achieve a minimum of 200,000 Daily Alliance Competition Points to claim rewards.",
+        "rewards": [
+          {
+            "id": "item_castleBox_HeroEXP_2",
+            "name": "SR Hero EXP Chest",
+            "count": 25
+          },
+          {
+            "id": "item_castleBox_Food_2",
+            "name": "SR Food Lv. Chest",
+            "count": 25
+          },
+          {
+            "id": "item_castleBox_Metal_2",
+            "name": "SR Metal Lv. Chest",
+            "count": 25
+          },
+          {
+            "id": "item_castleBox_Energy_2",
+            "name": "SR Oil Lv. Chest",
+            "count": 25
+          },
+          {
+            "id": "item_optionalBox_Resource",
+            "name": "Resource Chest",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "id": 1003,
+        "stage_id": 570010001,
+        "score": 600000,
+        "title": "Weekly Alliance Victory Rewards",
+        "tips": "Achieve a minimum of 600,000 Weekly Alliance Competition Points to claim rewards.",
+        "rewards": [
+          {
+            "id": "item_research_info",
+            "name": "Research Data",
+            "count": 840
+          },
+          {
+            "id": "item_Resource_allianceCoin_2500",
+            "name": "2,500 Alliance Contribution",
+            "count": 9
+          },
+          {
+            "id": "item_Box_gem_100",
+            "name": "100 Diamonds",
+            "count": 6
+          },
+          {
+            "id": "item_castleBox_Food_3",
+            "name": "SSR Food Lv. Chest",
+            "count": 12
+          },
+          {
+            "id": "item_castleBox_Metal_3",
+            "name": "SSR Metal Lv. Chest",
+            "count": 12
+          },
+          {
+            "id": "item_castleBox_Energy_3",
+            "name": "SSR Oil Lv. Chest",
+            "count": 12
+          },
+          {
+            "id": "item_optionalBox_Resource",
+            "name": "Resource Chest",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "id": 1004,
+        "stage_id": 570010001,
+        "score": 600000,
+        "title": "Weekly Alliance Defeat Rewards",
+        "tips": "Achieve a minimum of 600,000 Weekly Alliance Competition Points to claim rewards.",
+        "rewards": [
+          {
+            "id": "item_research_info",
+            "name": "Research Data",
+            "count": 420
+          },
+          {
+            "id": "item_Resource_allianceCoin_2500",
+            "name": "2,500 Alliance Contribution",
+            "count": 8
+          },
+          {
+            "id": "item_castleBox_Food_3",
+            "name": "SSR Food Lv. Chest",
+            "count": 8
+          },
+          {
+            "id": "item_castleBox_Metal_3",
+            "name": "SSR Metal Lv. Chest",
+            "count": 8
+          },
+          {
+            "id": "item_castleBox_Energy_3",
+            "name": "SSR Oil Lv. Chest",
+            "count": 8
+          },
+          {
+            "id": "item_optionalBox_Resource",
+            "name": "Resource Chest",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "id": 1005,
+        "stage_id": 580010001,
+        "score": 600000,
+        "title": "Weekly Alliance Victory Rewards",
+        "tips": "Achieve a minimum of 600,000 Weekly Alliance Competition Points to claim rewards.",
+        "rewards": [
+          {
+            "id": "item_research_info",
+            "name": "Research Data",
+            "count": 840
+          },
+          {
+            "id": "item_Resource_allianceCoin_2500",
+            "name": "2,500 Alliance Contribution",
+            "count": 9
+          },
+          {
+            "id": "item_Box_gem_100",
+            "name": "100 Diamonds",
+            "count": 6
+          },
+          {
+            "id": "item_castleBox_Food_3",
+            "name": "SSR Food Lv. Chest",
+            "count": 12
+          },
+          {
+            "id": "item_castleBox_Metal_3",
+            "name": "SSR Metal Lv. Chest",
+            "count": 12
+          },
+          {
+            "id": "item_castleBox_Energy_3",
+            "name": "SSR Oil Lv. Chest",
+            "count": 12
+          },
+          {
+            "id": "item_optionalBox_Resource",
+            "name": "Resource Chest",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "id": 1006,
+        "stage_id": 580010001,
+        "score": 600000,
+        "title": "Weekly Alliance Defeat Rewards",
+        "tips": "Achieve a minimum of 600,000 Weekly Alliance Competition Points to claim rewards.",
+        "rewards": [
+          {
+            "id": "item_research_info",
+            "name": "Research Data",
+            "count": 420
+          },
+          {
+            "id": "item_Resource_allianceCoin_2500",
+            "name": "2,500 Alliance Contribution",
+            "count": 8
+          },
+          {
+            "id": "item_castleBox_Food_3",
+            "name": "SSR Food Lv. Chest",
+            "count": 8
+          },
+          {
+            "id": "item_castleBox_Metal_3",
+            "name": "SSR Metal Lv. Chest",
+            "count": 8
+          },
+          {
+            "id": "item_castleBox_Energy_3",
+            "name": "SSR Oil Lv. Chest",
+            "count": 8
+          },
+          {
+            "id": "item_optionalBox_Resource",
+            "name": "Resource Chest",
+            "count": 5
+          }
+        ]
+      }
+    ]
+  },
+  "alliance_tech": {
+    "benefit_defs": {
+      "7001": {
+        "id": 7001,
+        "name": "Offline Auto-Join Rally",
+        "param_type": 2,
+        "unit": ""
+      },
+      "10101": {
+        "id": 10101,
+        "name": "Overall March Speed +",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "10102": {
+        "id": 10102,
+        "name": "March Speed (to Players) +",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "10103": {
+        "id": 10103,
+        "name": "March Speed (to Cities) +",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "10104": {
+        "id": 10104,
+        "name": "Reinforcement March Speed +",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "10131": {
+        "id": 10131,
+        "name": "Squad 1's March Speed (to Monsters) +",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "10138": {
+        "id": 10138,
+        "name": "Squad 2's March Speed (to Monsters) +",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "10145": {
+        "id": 10145,
+        "name": "Squad 3's March Speed (to Monsters) +",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "10152": {
+        "id": 10152,
+        "name": "Squad 4's March Speed (to Monsters) +",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "10160": {
+        "id": 10160,
+        "name": "When teamed up, Troop Hero HP +",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "10161": {
+        "id": 10161,
+        "name": "When teamed up, Troop Hero ATK +",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "10162": {
+        "id": 10162,
+        "name": "When teamed up, Troop Hero DEF +",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "10163": {
+        "id": 10163,
+        "name": "When garrisoning, Troop Hero HP +",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "10164": {
+        "id": 10164,
+        "name": "When garrisoning, Troop Hero ATK +",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "10165": {
+        "id": 10165,
+        "name": "When garrisoning, Troop Hero DEF +",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "10186": {
+        "id": 10186,
+        "name": "Squad 1's DMG to Ambushed Zombies +",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "10187": {
+        "id": 10187,
+        "name": "Ambushed Zombie DMG to Squad 1 Heroes -",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "10188": {
+        "id": 10188,
+        "name": "During Zombie Ambush, Squad 1 Hero HP +",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "10189": {
+        "id": 10189,
+        "name": "During Zombie Ambush, Squad 1 Hero ATK +",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "10190": {
+        "id": 10190,
+        "name": "During Zombie Ambush, Squad 1 Hero DEF +",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "20001": {
+        "id": 20001,
+        "name": "Food Output",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "20002": {
+        "id": 20002,
+        "name": "Metal Output",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "20003": {
+        "id": 20003,
+        "name": "Oil Output",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "20005": {
+        "id": 20005,
+        "name": "Building Speed",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "20007": {
+        "id": 20007,
+        "name": "Building Resource Cost -",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "20008": {
+        "id": 20008,
+        "name": "Tech Research Speed",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "20009": {
+        "id": 20009,
+        "name": "Tech Research Cost -",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "20010": {
+        "id": 20010,
+        "name": "Free Tech Research Speedup Time",
+        "param_type": 3,
+        "unit": "s"
+      },
+      "20012": {
+        "id": 20012,
+        "name": "Help Time",
+        "param_type": 3,
+        "unit": "s"
+      },
+      "20018": {
+        "id": 20018,
+        "name": "Training Speed",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "20019": {
+        "id": 20019,
+        "name": "Soldier Training Cost -",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "20020": {
+        "id": 20020,
+        "name": "Drill Ground Capacity",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "20023": {
+        "id": 20023,
+        "name": "Healing Cost -",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "20024": {
+        "id": 20024,
+        "name": "Food Protection Capacity",
+        "param_type": 2,
+        "unit": ""
+      },
+      "20025": {
+        "id": 20025,
+        "name": "Metal Protection Capacity",
+        "param_type": 2,
+        "unit": ""
+      },
+      "20026": {
+        "id": 20026,
+        "name": "Oil Protection Capacity",
+        "param_type": 2,
+        "unit": ""
+      },
+      "20027": {
+        "id": 20027,
+        "name": "Food Protection",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "20028": {
+        "id": 20028,
+        "name": "Metal Protection",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "20029": {
+        "id": 20029,
+        "name": "Oil Protection",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "20032": {
+        "id": 20032,
+        "name": "Hospital Capacity",
+        "param_type": 2,
+        "unit": ""
+      },
+      "20033": {
+        "id": 20033,
+        "name": "Faster Hero Gear Crafting",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "20034": {
+        "id": 20034,
+        "name": "Oil Cost for Hero Gear Crafting -",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "20051": {
+        "id": 20051,
+        "name": "Max Oil Production Time",
+        "param_type": 3,
+        "unit": "s"
+      },
+      "20079": {
+        "id": 20079,
+        "name": "Soldier Load Increase",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "20083": {
+        "id": 20083,
+        "name": "Gathering Speed +",
+        "param_type": 1,
+        "unit": "%"
+      },
+      "20084": {
+        "id": 20084,
+        "name": "Increased Max Protection Capacity (Food, Metal, Oil)",
+        "param_type": 1,
+        "unit": "%"
+      }
+    },
+    "trees": [
+      {
+        "id": 1,
+        "name": "General",
+        "techs": [
+          {
+            "id": 1001,
+            "name": "Auto Join",
+            "desc": "The most indispensable tech in the alliance! Offline allies will automatically join the team up!",
+            "row": 1,
+            "order": 1,
+            "pos": [
+              1,
+              1,
+              1
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 10000,
+                "upgrade_time_sec": 7200,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 7001,
+                    "value": 1.0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1009,
+            "name": "Advanced Research",
+            "desc": "Allies' Tech Research Cost - Allies' Resource Protection Limit +",
+            "row": 2,
+            "order": 1,
+            "pos": [
+              1,
+              2,
+              1
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 20009,
+                    "value": 0.048
+                  },
+                  {
+                    "type": 20084,
+                    "value": 0.01
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1004,
+            "name": "Gathering SpeedⅠ",
+            "desc": "Allies will gather resources more quickly.",
+            "row": 2,
+            "order": 2,
+            "pos": [
+              1,
+              2,
+              2
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 20083,
+                    "value": 0.38
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1002,
+            "name": "Rapid ConstructionⅠ",
+            "desc": "Allies' Building SPD",
+            "row": 2,
+            "order": 3,
+            "pos": [
+              1,
+              2,
+              3
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 20005,
+                    "value": 0.235
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1005,
+            "name": "Food OutputⅠ",
+            "desc": "Increased Food Output in Allied Cities",
+            "row": 3,
+            "order": 1,
+            "pos": [
+              1,
+              3,
+              1
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 20001,
+                    "value": 0.235
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1006,
+            "name": "Iron Mine OutputⅠ",
+            "desc": "Allies' Metal Output in City +",
+            "row": 3,
+            "order": 2,
+            "pos": [
+              1,
+              3,
+              2
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 20002,
+                    "value": 0.235
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1007,
+            "name": "Oil OutputⅠ",
+            "desc": "Allies' Oil Output +",
+            "row": 3,
+            "order": 3,
+            "pos": [
+              1,
+              3,
+              3
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 20003,
+                    "value": 0.235
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1008,
+            "name": "Research Rate",
+            "desc": "Allies' Tech Research Speed + Provides Free Research Time",
+            "row": 4,
+            "order": 1,
+            "pos": [
+              1,
+              4,
+              1
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 20008,
+                    "value": 0.235
+                  },
+                  {
+                    "type": 20010,
+                    "value": 60.0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1016,
+            "name": "Master Craftsman",
+            "desc": "Craft Speed + Resource Consumption -",
+            "row": 5,
+            "order": 1,
+            "pos": [
+              1,
+              5,
+              1
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 1008,
+                    "level": 1
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 20033,
+                    "value": 0.0225
+                  },
+                  {
+                    "type": 20034,
+                    "value": 0.015
+                  },
+                  {
+                    "type": 20007,
+                    "value": 0.003
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1012,
+            "name": "Oil Protection",
+            "desc": "Allies will protect more Oil.",
+            "row": 6,
+            "order": 1,
+            "pos": [
+              1,
+              6,
+              1
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 20029,
+                    "value": 0.12
+                  },
+                  {
+                    "type": 20026,
+                    "value": 1000.0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1010,
+            "name": "Food Defense",
+            "desc": "Allies will protect more Food.",
+            "row": 6,
+            "order": 2,
+            "pos": [
+              1,
+              6,
+              2
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 20027,
+                    "value": 0.12
+                  },
+                  {
+                    "type": 20024,
+                    "value": 1000.0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1011,
+            "name": "Metal Protection",
+            "desc": "Allies' Metal Resource Protection Limit +",
+            "row": 6,
+            "order": 3,
+            "pos": [
+              1,
+              6,
+              3
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 20028,
+                    "value": 0.12
+                  },
+                  {
+                    "type": 20025,
+                    "value": 1000.0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1013,
+            "name": "Production Rate",
+            "desc": "Allies will craft Gear more quickly.",
+            "row": 7,
+            "order": 1,
+            "pos": [
+              1,
+              7,
+              1
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 20033,
+                    "value": 0.19
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1014,
+            "name": "Deep Production",
+            "desc": "Allies will spend less Oil when crafting Gear.",
+            "row": 8,
+            "order": 1,
+            "pos": [
+              1,
+              8,
+              1
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 20034,
+                    "value": 0.0975
+                  },
+                  {
+                    "type": 20051,
+                    "value": 60.0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1015,
+            "name": "Good Craftsmanship",
+            "desc": "Allies' Building Cost - Allies' Resource Protection Limit +",
+            "row": 9,
+            "order": 1,
+            "pos": [
+              1,
+              9,
+              1
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 20007,
+                    "value": 0.048
+                  },
+                  {
+                    "type": 20084,
+                    "value": 0.01
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Resources",
+        "techs": [
+          {
+            "id": 2016,
+            "name": "Swift Execution",
+            "desc": "Allies' March Speed & DMG to Ambushed Zombies +",
+            "row": 1,
+            "order": 1,
+            "pos": [
+              1,
+              1,
+              1
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 10186,
+                    "value": 0.01
+                  },
+                  {
+                    "type": 10101,
+                    "value": 0.005
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 2001,
+            "name": "Troop LoadⅠ",
+            "desc": "Allies' Troop Load + DMG from Ambushed Zombies -",
+            "row": 2,
+            "order": 1,
+            "pos": [
+              1,
+              2,
+              1
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 20079,
+                    "value": 0.095
+                  },
+                  {
+                    "type": 10187,
+                    "value": 0.01
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 2007,
+            "name": "Troop March",
+            "desc": "Allies' March Speed increases.",
+            "row": 3,
+            "order": 1,
+            "pos": [
+              1,
+              3,
+              1
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 10101,
+                    "value": 0.0475
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 2017,
+            "name": "Troop LoadⅡ",
+            "desc": "Allies' Troop Load + DMG from Ambushed Zombies -",
+            "row": 3,
+            "order": 2,
+            "pos": [
+              1,
+              3,
+              2
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 2001,
+                    "level": 1
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 20079,
+                    "value": 0.01
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 2003,
+            "name": "Instructor's TrainingⅠ",
+            "desc": "Allies will spend fewer resources on Soldier Training.",
+            "row": 3,
+            "order": 3,
+            "pos": [
+              1,
+              3,
+              3
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 20019,
+                    "value": 0.0475
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 2002,
+            "name": "Rapid Recruitment",
+            "desc": "Allies' Soldier Training Speed + DMG to Ambushed Zombies +",
+            "row": 4,
+            "order": 1,
+            "pos": [
+              1,
+              4,
+              1
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 20018,
+                    "value": 0.048
+                  },
+                  {
+                    "type": 10186,
+                    "value": 0.01
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 2004,
+            "name": "Field BlockadeⅠ",
+            "desc": "March Speed increases when allies attack other bases.",
+            "row": 5,
+            "order": 1,
+            "pos": [
+              1,
+              5,
+              1
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 10102,
+                    "value": 0.0975
+                  },
+                  {
+                    "type": 10189,
+                    "value": 0.01
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 2006,
+            "name": "Rapid ReinforcementⅠ",
+            "desc": "March Speed increases when allies reinforce.",
+            "row": 5,
+            "order": 2,
+            "pos": [
+              1,
+              5,
+              2
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 10104,
+                    "value": 0.48
+                  },
+                  {
+                    "type": 10188,
+                    "value": 0.01
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 2005,
+            "name": "Swift SiegeⅠ",
+            "desc": "March Speed increases when allies attack cities.",
+            "row": 5,
+            "order": 3,
+            "pos": [
+              1,
+              5,
+              3
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 10103,
+                    "value": 0.0975
+                  },
+                  {
+                    "type": 10190,
+                    "value": 0.01
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 2011,
+            "name": "Intensive HealingⅠ",
+            "desc": "Allies will spend fewer resources on healing troops.",
+            "row": 6,
+            "order": 1,
+            "pos": [
+              1,
+              6,
+              1
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 20023,
+                    "value": 0.048
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 2018,
+            "name": "Hospital Capacity",
+            "desc": "Allies' Hospital Capacity +",
+            "row": 6,
+            "order": 2,
+            "pos": [
+              1,
+              6,
+              2
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 2004,
+                    "level": 1
+                  },
+                  {
+                    "tech_id": 2006,
+                    "level": 1
+                  },
+                  {
+                    "tech_id": 2005,
+                    "level": 1
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 20032,
+                    "value": 10.0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 2008,
+            "name": "Team Up HPⅠ",
+            "desc": "When allies team up, Hero HP +.",
+            "row": 7,
+            "order": 1,
+            "pos": [
+              1,
+              7,
+              1
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 10160,
+                    "value": 0.095
+                  },
+                  {
+                    "type": 10131,
+                    "value": 0.01
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 2009,
+            "name": "Team Up ATKⅠ",
+            "desc": "When allies team up, Hero ATK +.",
+            "row": 7,
+            "order": 2,
+            "pos": [
+              1,
+              7,
+              2
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 10161,
+                    "value": 0.095
+                  },
+                  {
+                    "type": 10138,
+                    "value": 0.01
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 2010,
+            "name": "Team Up DEFⅠ",
+            "desc": "When allies team up, Hero DEF +.",
+            "row": 7,
+            "order": 3,
+            "pos": [
+              1,
+              7,
+              3
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 10162,
+                    "value": 0.095
+                  },
+                  {
+                    "type": 10145,
+                    "value": 0.01
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 2019,
+            "name": "Rapid Hunt",
+            "desc": "Allies' March Speed to Monsters +",
+            "row": 8,
+            "order": 1,
+            "pos": [
+              1,
+              8,
+              1
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 2008,
+                    "level": 1
+                  },
+                  {
+                    "tech_id": 2009,
+                    "level": 1
+                  },
+                  {
+                    "tech_id": 2010,
+                    "level": 1
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 10152,
+                    "value": 0.01
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 2012,
+            "name": "Garrison HPⅠ",
+            "desc": "When allies garrison, Hero HP +.",
+            "row": 9,
+            "order": 1,
+            "pos": [
+              1,
+              9,
+              1
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 10163,
+                    "value": 0.095
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 2013,
+            "name": "Garrison ATKⅠ",
+            "desc": "When allies garrison, Hero ATK +.",
+            "row": 9,
+            "order": 2,
+            "pos": [
+              1,
+              9,
+              2
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 10164,
+                    "value": 0.095
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 2014,
+            "name": "Garrison DEFⅠ",
+            "desc": "When allies garrison, Hero DEF +.",
+            "row": 9,
+            "order": 3,
+            "pos": [
+              1,
+              9,
+              3
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 10165,
+                    "value": 0.095
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 2015,
+            "name": "Training Ground ExpansionⅠ",
+            "desc": "Allies' Drill Ground Capacity increases.",
+            "row": 10,
+            "order": 1,
+            "pos": [
+              1,
+              10,
+              1
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 20020,
+                    "value": 0.048
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Troops",
+        "techs": [
+          {
+            "id": 3001,
+            "name": "Boosted HelpⅠ",
+            "desc": "Alliance Help will be more effective, reducing additional time with every assistance.",
+            "row": 1,
+            "order": 1,
+            "pos": [
+              1,
+              1,
+              1
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 1001,
+                    "level": 1
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 20012,
+                    "value": 30.0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3002,
+            "name": "Gathering SpeedⅡ",
+            "desc": "Allies will gather resources more quickly.",
+            "row": 1,
+            "order": 2,
+            "pos": [
+              1,
+              1,
+              2
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 1004,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 20083,
+                    "value": 0.035
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 1003,
+            "name": "Boosted HelpⅡ",
+            "desc": "Alliance Help will be more effective, reducing additional time with every assistance.",
+            "row": 2,
+            "order": 1,
+            "pos": [
+              1,
+              2,
+              1
+            ],
+            "max_level": 10,
+            "levels": [
+              {
+                "level": 10,
+                "exp": 7200000,
+                "upgrade_time_sec": 68400,
+                "open_level": 1,
+                "cost": 1200,
+                "pre_techs": [],
+                "benefits": [
+                  {
+                    "type": 20012,
+                    "value": 300.0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3004,
+            "name": "Rapid ConstructionⅡ",
+            "desc": "Allies' Building SPD",
+            "row": 2,
+            "order": 2,
+            "pos": [
+              1,
+              2,
+              2
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 1002,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 20005,
+                    "value": 0.025
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3005,
+            "name": "Research RateⅡ",
+            "desc": "Allies will research technologies faster.",
+            "row": 2,
+            "order": 3,
+            "pos": [
+              1,
+              2,
+              3
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 1008,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 20008,
+                    "value": 0.03
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3006,
+            "name": "Boosted HelpⅢ",
+            "desc": "Alliance Help will be more effective, reducing additional time with every assistance.",
+            "row": 3,
+            "order": 1,
+            "pos": [
+              1,
+              3,
+              1
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 1003,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 20012,
+                    "value": 30.0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3007,
+            "name": "Advanced ResearchⅡ",
+            "desc": "Allies will spend fewer resources on Tech Research.",
+            "row": 4,
+            "order": 1,
+            "pos": [
+              1,
+              4,
+              1
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 1009,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 20009,
+                    "value": 0.003
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3008,
+            "name": "Rapid RecruitmentⅡ",
+            "desc": "Allies will train soldiers faster.",
+            "row": 4,
+            "order": 2,
+            "pos": [
+              1,
+              4,
+              2
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 2002,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 20018,
+                    "value": 0.003
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3009,
+            "name": "Instructor's TrainingⅡ",
+            "desc": "Allies will spend fewer resources on Soldier Training.",
+            "row": 4,
+            "order": 3,
+            "pos": [
+              1,
+              4,
+              3
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 2003,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 20019,
+                    "value": 0.005
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3010,
+            "name": "Training Ground ExpansionⅡ",
+            "desc": "Allies' Drill Ground Capacity increases.",
+            "row": 5,
+            "order": 1,
+            "pos": [
+              1,
+              5,
+              1
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 2015,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 20020,
+                    "value": 0.003
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3011,
+            "name": "Food OutputⅡ",
+            "desc": "Increased Food Output in Allied Cities",
+            "row": 6,
+            "order": 1,
+            "pos": [
+              1,
+              6,
+              1
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 1005,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 20001,
+                    "value": 0.03
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3012,
+            "name": "Iron Mine OutputⅡ",
+            "desc": "Allies' Metal Output in City +",
+            "row": 6,
+            "order": 2,
+            "pos": [
+              1,
+              6,
+              2
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 1006,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 20002,
+                    "value": 0.03
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3013,
+            "name": "Oil OutputⅡ",
+            "desc": "Allies' Oil Output +",
+            "row": 6,
+            "order": 3,
+            "pos": [
+              1,
+              6,
+              3
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 1007,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 20003,
+                    "value": 0.03
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3014,
+            "name": "Resource Protection",
+            "desc": "Allies' Resource Protection Limit +",
+            "row": 7,
+            "order": 1,
+            "pos": [
+              1,
+              7,
+              1
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 1010,
+                    "level": 10
+                  },
+                  {
+                    "tech_id": 1011,
+                    "level": 10
+                  },
+                  {
+                    "tech_id": 1012,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 20029,
+                    "value": 0.01
+                  },
+                  {
+                    "type": 20027,
+                    "value": 0.01
+                  },
+                  {
+                    "type": 20028,
+                    "value": 0.01
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3015,
+            "name": "Swift SiegeⅡ",
+            "desc": "March Speed increases when allies attack cities.",
+            "row": 8,
+            "order": 1,
+            "pos": [
+              1,
+              8,
+              1
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 2005,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 10103,
+                    "value": 0.0125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3016,
+            "name": "Field BlockadeⅡ",
+            "desc": "March Speed increases when allies attack other bases.",
+            "row": 8,
+            "order": 2,
+            "pos": [
+              1,
+              8,
+              2
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 2004,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 10102,
+                    "value": 0.0125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3017,
+            "name": "Rapid ReinforcementⅡ",
+            "desc": "March Speed increases when allies reinforce.",
+            "row": 8,
+            "order": 3,
+            "pos": [
+              1,
+              8,
+              3
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 2006,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 10104,
+                    "value": 0.03
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3018,
+            "name": "Intensive HealingⅡ",
+            "desc": "Allies will spend fewer resources on healing troops.",
+            "row": 9,
+            "order": 1,
+            "pos": [
+              1,
+              9,
+              1
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 2011,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 20023,
+                    "value": 0.003
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3019,
+            "name": "Team Up HPⅡ",
+            "desc": "When allies team up, Hero HP +.",
+            "row": 10,
+            "order": 1,
+            "pos": [
+              1,
+              10,
+              1
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 2008,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 10160,
+                    "value": 0.01
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3020,
+            "name": "Team Up ATKⅡ",
+            "desc": "When allies team up, Hero ATK +.",
+            "row": 10,
+            "order": 2,
+            "pos": [
+              1,
+              10,
+              2
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 2009,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 10161,
+                    "value": 0.01
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3021,
+            "name": "Team Up DEFⅡ",
+            "desc": "When allies team up, Hero DEF +.",
+            "row": 10,
+            "order": 3,
+            "pos": [
+              1,
+              10,
+              3
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 2010,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 10162,
+                    "value": 0.01
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3022,
+            "name": "Garrison HPⅡ",
+            "desc": "When allies garrison, Hero HP +.",
+            "row": 11,
+            "order": 1,
+            "pos": [
+              1,
+              11,
+              1
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 2012,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 10163,
+                    "value": 0.01
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3023,
+            "name": "Garrison ATKⅡ",
+            "desc": "When allies garrison, Hero ATK +.",
+            "row": 11,
+            "order": 2,
+            "pos": [
+              1,
+              11,
+              2
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 2013,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 10164,
+                    "value": 0.01
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3024,
+            "name": "Garrison DEFⅡ",
+            "desc": "When allies garrison, Hero DEF +.",
+            "row": 11,
+            "order": 3,
+            "pos": [
+              1,
+              11,
+              3
+            ],
+            "max_level": 1,
+            "levels": [
+              {
+                "level": 1,
+                "exp": 800000,
+                "upgrade_time_sec": 3600,
+                "open_level": 1,
+                "cost": 120,
+                "pre_techs": [
+                  {
+                    "tech_id": 2014,
+                    "level": 10
+                  }
+                ],
+                "benefits": [
+                  {
+                    "type": 10165,
+                    "value": 0.01
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "Battle",
+        "techs": []
+      }
+    ]
+  },
+  "alliance_gifts": {
+    "levels": [
+      {
+        "level": 1,
+        "exp": 10000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 2,
+        "exp": 150000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 3,
+        "exp": 250000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 4,
+        "exp": 450000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 5,
+        "exp": 900000,
+        "title": "Unlock Alliance Mail",
+        "desc": "R4 members and above can send Alliance Mail."
+      },
+      {
+        "level": 6,
+        "exp": 1300000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 7,
+        "exp": 2200000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 8,
+        "exp": 3500000,
+        "title": "Train Speed Boost",
+        "desc": "Increase travel speed by 10%."
+      },
+      {
+        "level": 9,
+        "exp": 4400000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 10,
+        "exp": 6500000,
+        "title": "More R4",
+        "desc": "R4 member limit increases by 2."
+      },
+      {
+        "level": 11,
+        "exp": 8700000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 12,
+        "exp": 10800000,
+        "title": "Train Enhancement",
+        "desc": "Train can be pillaged 1 less time."
+      },
+      {
+        "level": 13,
+        "exp": 13000000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 14,
+        "exp": 15200000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 15,
+        "exp": 17300000,
+        "title": "Claim All",
+        "desc": "Unlock Claim All for advanced gifts"
+      },
+      {
+        "level": 16,
+        "exp": 19500000,
+        "title": "Train Core Defense",
+        "desc": "The same Commander can fail consecutively up to 3 times."
+      },
+      {
+        "level": 17,
+        "exp": 21600000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 18,
+        "exp": 23800000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 19,
+        "exp": 26000000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 20,
+        "exp": 34600000,
+        "title": "Train First-Class Seat",
+        "desc": "The conductor can invite an ally to become a First Class passenger."
+      },
+      {
+        "level": 21,
+        "exp": 43300000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 22,
+        "exp": 54100000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 23,
+        "exp": 67600000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 24,
+        "exp": 84500000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 25,
+        "exp": 105600000,
+        "title": "Train Car Expansion",
+        "desc": "Each carriage can take 1 more passenger"
+      },
+      {
+        "level": 26,
+        "exp": 132000000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 27,
+        "exp": 165000000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 28,
+        "exp": 206300000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 29,
+        "exp": 257900000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 30,
+        "exp": 322400000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 31,
+        "exp": 390100000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 32,
+        "exp": 458370000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 33,
+        "exp": 538580000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 34,
+        "exp": 632830000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 35,
+        "exp": 743580000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 36,
+        "exp": 873710000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 37,
+        "exp": 1026610000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 38,
+        "exp": 1206270000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 39,
+        "exp": 1417370000,
+        "title": "",
+        "desc": ""
+      },
+      {
+        "level": 40,
+        "exp": 1665410000,
+        "title": "",
+        "desc": ""
+      }
+    ],
+    "gift_types": [
+      {
+        "id": 1001,
+        "name": "Lv.1 Alliance Chest",
+        "quality": 2,
+        "exp": 10,
+        "desc": "Buy this, and all alliance members will receive a random reward."
+      },
+      {
+        "id": 1002,
+        "name": "Lv.2 Alliance Chest",
+        "quality": 2,
+        "exp": 50,
+        "desc": "Buy this, and all alliance members will receive a random reward."
+      },
+      {
+        "id": 1003,
+        "name": "Lv.3 Alliance Chest",
+        "quality": 3,
+        "exp": 100,
+        "desc": "Buy this, and all alliance members will receive a random reward."
+      },
+      {
+        "id": 1004,
+        "name": "Lv.4 Alliance Chest",
+        "quality": 4,
+        "exp": 200,
+        "desc": "Buy this, and all alliance members will receive a random reward."
+      },
+      {
+        "id": 1005,
+        "name": "Lv.5 Alliance Chest",
+        "quality": 5,
+        "exp": 500,
+        "desc": "Buy this, and all alliance members will receive a random reward."
+      },
+      {
+        "id": 1006,
+        "name": "Lv.6 Alliance Chest",
+        "quality": 6,
+        "exp": 1000,
+        "desc": "Buy this, and all alliance members will receive a random reward."
+      },
+      {
+        "id": 10001,
+        "name": "Lv.1 Alliance Chest",
+        "quality": 0,
+        "exp": 10,
+        "desc": "Buy this, and all alliance members will receive a random reward."
+      },
+      {
+        "id": 10002,
+        "name": "Lv.2 Alliance Chest",
+        "quality": 0,
+        "exp": 10,
+        "desc": "Buy this, and all alliance members will receive a random reward."
+      },
+      {
+        "id": 10003,
+        "name": "Lv.3 Alliance Chest",
+        "quality": 0,
+        "exp": 10,
+        "desc": "Buy this, and all alliance members will receive a random reward."
+      },
+      {
+        "id": 10004,
+        "name": "Lv.1 Alliance Chest",
+        "quality": 2,
+        "exp": 20,
+        "desc": "Buy this, and all alliance members will receive a random reward."
+      },
+      {
+        "id": 10005,
+        "name": "Lv.2 Alliance Chest",
+        "quality": 2,
+        "exp": 20,
+        "desc": "Buy this, and all alliance members will receive a random reward."
+      },
+      {
+        "id": 10006,
+        "name": "Lv.3 Alliance Chest",
+        "quality": 3,
+        "exp": 20,
+        "desc": "Buy this, and all alliance members will receive a random reward."
+      },
+      {
+        "id": 10007,
+        "name": "Lv.4 Alliance Chest",
+        "quality": 3,
+        "exp": 20,
+        "desc": "Buy this, and all alliance members will receive a random reward."
+      },
+      {
+        "id": 10008,
+        "name": "Lv.5 Alliance Chest",
+        "quality": 3,
+        "exp": 20,
+        "desc": "Buy this, and all alliance members will receive a random reward."
+      }
+    ]
+  }
+}

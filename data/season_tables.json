@@ -1,0 +1,463 @@
+{
+  "source": {
+    "package": "com.zroute.global",
+    "app_version": "1.44.05",
+    "version_code": 362,
+    "catalog_version": "V202611261500",
+    "split_sha256": {
+      "base.apk": "bbb6bed4a4c840cd01bf6db37d3b7a81340af5d9ecd199a1126a7d79d07431a4",
+      "base_assets.apk": "537bf41d095ac9fea730688b7b84c3463efff4df23490df1b137bb12d5115dd8",
+      "config.arm64_v8a.apk": "326c6a7bb016873734fb99aa9716ad931f1649145c423674b2bc8b3bd303392e"
+    },
+    "catalog_sha256": "b7446e40a5dbe601d2cc3a03f2afea2f4522348a5001cca3d64114053bf70574"
+  },
+  "s2_alliance_furnace": [
+    {
+      "level": 1,
+      "rare_soil": 0,
+      "coal_max": 200000,
+      "burn_speed": 300,
+      "burn_temp": 3,
+      "overload_temp": 6,
+      "health": 205000,
+      "range": 38,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    },
+    {
+      "level": 2,
+      "rare_soil": 15000,
+      "coal_max": 300000,
+      "burn_speed": 360,
+      "burn_temp": 3.5,
+      "overload_temp": 7,
+      "health": 210000,
+      "range": 38,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    },
+    {
+      "level": 3,
+      "rare_soil": 45000,
+      "coal_max": 400000,
+      "burn_speed": 420,
+      "burn_temp": 4,
+      "overload_temp": 8,
+      "health": 215000,
+      "range": 38,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    },
+    {
+      "level": 4,
+      "rare_soil": 90000,
+      "coal_max": 500000,
+      "burn_speed": 480,
+      "burn_temp": 4.5,
+      "overload_temp": 9,
+      "health": 220000,
+      "range": 38,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    },
+    {
+      "level": 5,
+      "rare_soil": 150000,
+      "coal_max": 600000,
+      "burn_speed": 540,
+      "burn_temp": 5,
+      "overload_temp": 10,
+      "health": 225000,
+      "range": 38,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    },
+    {
+      "level": 6,
+      "rare_soil": 225000,
+      "coal_max": 750000,
+      "burn_speed": 600,
+      "burn_temp": 5.5,
+      "overload_temp": 11,
+      "health": 230000,
+      "range": 38,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    },
+    {
+      "level": 7,
+      "rare_soil": 300000,
+      "coal_max": 900000,
+      "burn_speed": 660,
+      "burn_temp": 6,
+      "overload_temp": 12,
+      "health": 235000,
+      "range": 38,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    },
+    {
+      "level": 8,
+      "rare_soil": 375000,
+      "coal_max": 1050000,
+      "burn_speed": 720,
+      "burn_temp": 6.5,
+      "overload_temp": 13,
+      "health": 240000,
+      "range": 38,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    },
+    {
+      "level": 9,
+      "rare_soil": 450000,
+      "coal_max": 1250000,
+      "burn_speed": 780,
+      "burn_temp": 7,
+      "overload_temp": 14,
+      "health": 245000,
+      "range": 38,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    },
+    {
+      "level": 10,
+      "rare_soil": 525000,
+      "coal_max": 1450000,
+      "burn_speed": 840,
+      "burn_temp": 7.5,
+      "overload_temp": 15,
+      "health": 250000,
+      "range": 38,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    },
+    {
+      "level": 11,
+      "rare_soil": 625000,
+      "coal_max": 1650000,
+      "burn_speed": 900,
+      "burn_temp": 8,
+      "overload_temp": 16,
+      "health": 255000,
+      "range": 38,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    },
+    {
+      "level": 12,
+      "rare_soil": 725000,
+      "coal_max": 1850000,
+      "burn_speed": 960,
+      "burn_temp": 8.5,
+      "overload_temp": 17,
+      "health": 260000,
+      "range": 38,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    },
+    {
+      "level": 13,
+      "rare_soil": 850000,
+      "coal_max": 2100000,
+      "burn_speed": 1020,
+      "burn_temp": 9,
+      "overload_temp": 18,
+      "health": 265000,
+      "range": 38,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    },
+    {
+      "level": 14,
+      "rare_soil": 975000,
+      "coal_max": 2350000,
+      "burn_speed": 1080,
+      "burn_temp": 9.5,
+      "overload_temp": 19,
+      "health": 270000,
+      "range": 38,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    },
+    {
+      "level": 15,
+      "rare_soil": 1125000,
+      "coal_max": 2600000,
+      "burn_speed": 1140,
+      "burn_temp": 10,
+      "overload_temp": 20,
+      "health": 275000,
+      "range": 38,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    },
+    {
+      "level": 16,
+      "rare_soil": 1275000,
+      "coal_max": 2900000,
+      "burn_speed": 1200,
+      "burn_temp": 10.5,
+      "overload_temp": 21,
+      "health": 280000,
+      "range": 38,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    },
+    {
+      "level": 17,
+      "rare_soil": 1450000,
+      "coal_max": 3200000,
+      "burn_speed": 1260,
+      "burn_temp": 11,
+      "overload_temp": 22,
+      "health": 285000,
+      "range": 38,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    },
+    {
+      "level": 18,
+      "rare_soil": 1625000,
+      "coal_max": 3500000,
+      "burn_speed": 1320,
+      "burn_temp": 11.5,
+      "overload_temp": 23,
+      "health": 290000,
+      "range": 38,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    },
+    {
+      "level": 19,
+      "rare_soil": 1800000,
+      "coal_max": 3850000,
+      "burn_speed": 1380,
+      "burn_temp": 12,
+      "overload_temp": 24,
+      "health": 295000,
+      "range": 38,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    },
+    {
+      "level": 20,
+      "rare_soil": 2000000,
+      "coal_max": 4150000,
+      "burn_speed": 1440,
+      "burn_temp": 12.5,
+      "overload_temp": 25,
+      "health": 300000,
+      "range": 38,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    }
+  ],
+  "s2_secondary_buildings": [
+    {
+      "building_id": 202,
+      "level": 1,
+      "rare_soil": 2000000,
+      "coal_max": 0,
+      "burn_speed": 0,
+      "burn_temp": 0,
+      "overload_temp": 0,
+      "health": 30000,
+      "range": 0,
+      "alliance_reward_id": null,
+      "alliance_reward_name": null,
+      "alliance_reward_num": 0
+    }
+  ],
+  "s1_virus_resistance": [
+    {
+      "resistance_pct": 0,
+      "player_damage_pct": -99,
+      "monster_damage_pct": 0
+    },
+    {
+      "resistance_pct": 10,
+      "player_damage_pct": -90,
+      "monster_damage_pct": 0
+    },
+    {
+      "resistance_pct": 20,
+      "player_damage_pct": -80,
+      "monster_damage_pct": 0
+    },
+    {
+      "resistance_pct": 30,
+      "player_damage_pct": -70,
+      "monster_damage_pct": 0
+    },
+    {
+      "resistance_pct": 40,
+      "player_damage_pct": -60,
+      "monster_damage_pct": 0
+    },
+    {
+      "resistance_pct": 50,
+      "player_damage_pct": -50,
+      "monster_damage_pct": 0
+    },
+    {
+      "resistance_pct": 60,
+      "player_damage_pct": -40,
+      "monster_damage_pct": 0
+    },
+    {
+      "resistance_pct": 70,
+      "player_damage_pct": -30,
+      "monster_damage_pct": 0
+    },
+    {
+      "resistance_pct": 80,
+      "player_damage_pct": -20,
+      "monster_damage_pct": 0
+    },
+    {
+      "resistance_pct": 90,
+      "player_damage_pct": -10,
+      "monster_damage_pct": 0
+    },
+    {
+      "resistance_pct": 100,
+      "player_damage_pct": 20,
+      "monster_damage_pct": 0
+    }
+  ],
+  "s1_virus_layers": [
+    {
+      "id": 1,
+      "type": 1,
+      "pre_num": -60,
+      "num": -100,
+      "title": "γ Pathogen Outbreak",
+      "description": "When the countdown ends, the base will release the γ Pathogen, infecting nearby Commanders with 1/3 of your base's γ Pathogen stacks.",
+      "benefits": []
+    },
+    {
+      "id": 2,
+      "type": 2,
+      "pre_num": -40,
+      "num": -60,
+      "title": "Panic Spreads",
+      "description": "Soldier Morale -5%",
+      "benefits": [
+        {
+          "id": 50004,
+          "name": "Home Boost",
+          "param_type": 1,
+          "unit": "%",
+          "value": -0.05
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": 2,
+      "pre_num": -20,
+      "num": -40,
+      "title": "Toxin Erosion",
+      "description": "Hero Damage -5%",
+      "benefits": [
+        {
+          "id": 10017,
+          "name": "Hero Damage",
+          "param_type": 1,
+          "unit": "%",
+          "value": -0.05
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": 2,
+      "pre_num": -1,
+      "num": -20,
+      "title": "Viral Mutation",
+      "description": "Wounded Healing Speed -25%",
+      "benefits": [
+        {
+          "id": 50002,
+          "name": "Home Boost",
+          "param_type": 1,
+          "unit": "%",
+          "value": -0.25
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": 2,
+      "pre_num": 0,
+      "num": -1,
+      "title": "Ecological Contamination",
+      "description": "Farm, Foundry, and Oil Extraction Well production -15%",
+      "benefits": [
+        {
+          "id": 50001,
+          "name": "Home Boost",
+          "param_type": 1,
+          "unit": "%",
+          "value": -0.15
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": 3,
+      "pre_num": 0,
+      "num": 0,
+      "title": "",
+      "description": "",
+      "benefits": []
+    },
+    {
+      "id": 7,
+      "type": 4,
+      "pre_num": 0,
+      "num": 30,
+      "title": "Super Antibody State",
+      "description": "Soldier Morale +5%",
+      "benefits": [
+        {
+          "id": 50004,
+          "name": "Home Boost",
+          "param_type": 1,
+          "unit": "%",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": 5,
+      "pre_num": 30,
+      "num": 50,
+      "title": "",
+      "description": "",
+      "benefits": []
+    }
+  ]
+}

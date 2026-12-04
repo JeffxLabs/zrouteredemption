@@ -1,17 +1,27 @@
 {
   "strings": {
-    "Hero Gear Planner": {"fr":"Planificateur d’équipement des héros","ru":"Планировщик снаряжения героев","tr":"Kahraman Ekipmanı Planlayıcısı","pl":"Planer wyposażenia bohaterów","es":"Planificador de equipo de héroes","pt":"Planejador de equipamentos de heróis","de":"Ausrüstungsplaner für Helden","ko":"영웅 장비 플래너","zh":"英雄装备规划器"},
-  "Season 1": {
-   "fr": "Saison 1",
-   "ru": "Сезон 1",
-   "tr": "1. Sezon",
-   "pl": "Sezon 1",
-   "es": "Temporada 1",
-   "pt": "Temporada 1",
-   "de": "Saison 1",
-   "ko": "시즌 1",
-   "zh": "赛季1"
-  },
+    "Hero Gear Planner": {
+      "fr": "Planificateur d’équipement des héros",
+      "ru": "Планировщик снаряжения героев",
+      "tr": "Kahraman Ekipmanı Planlayıcısı",
+      "pl": "Planer wyposażenia bohaterów",
+      "es": "Planificador de equipo de héroes",
+      "pt": "Planejador de equipamentos de heróis",
+      "de": "Ausrüstungsplaner für Helden",
+      "ko": "영웅 장비 플래너",
+      "zh": "英雄装备规划器"
+    },
+    "Season 1": {
+      "fr": "Saison 1",
+      "ru": "Сезон 1",
+      "tr": "1. Sezon",
+      "pl": "Sezon 1",
+      "es": "Temporada 1",
+      "pt": "Temporada 1",
+      "de": "Saison 1",
+      "ko": "시즌 1",
+      "zh": "赛季1"
+    },
     "Fighter": {
       "fr": "Chasseur",
       "ru": "Истребитель",
@@ -2123,6 +2133,17 @@
       "de": "Ein Sammelheld (schwach im Kampf). Setze ihn für Sammelmärsche ein.",
       "ko": "채집 영웅 1명(전투에 약함). 자원 채집 행군에 보내세요.",
       "zh": "1名采集英雄（战斗较弱）。派他去采集资源。"
+    },
+    "Exclusive Weapons & Honor Wall": {
+      "fr": "Armes exclusives et Mur d’honneur",
+      "ru": "Эксклюзивное оружие и Стена почета",
+      "tr": "Özel Silahlar ve Onur Duvarı",
+      "pl": "Broń ekskluzywna i Ściana Chwały",
+      "es": "Armas exclusivas y Muro de Honor",
+      "pt": "Armas exclusivas e Mural da Honra",
+      "de": "Exklusive Waffen & Ehrenmauer",
+      "ko": "전용 무기 및 명예의 벽",
+      "zh": "专属武器与荣誉墙"
     }
   }
 }

@@ -1,9 +1,53 @@
 {
   "strings": {
-    "Season 2: Polar Storm": {"fr":"Saison 2 : Tempête polaire","ru":"Сезон 2: Полярная буря","tr":"2. Sezon: Kutup Fırtınası","pl":"Sezon 2: Burza polarna","es":"Temporada 2: Tormenta polar","pt":"Temporada 2: Tempestade polar","de":"Saison 2: Polarsturm","ko":"시즌 2: 극지 폭풍","zh":"第2赛季：极地风暴","th":"ซีซัน 2: พายุขั้วโลก"},
-    "Hero Gear Planner": {"fr":"Planificateur d’équipement des héros","ru":"Планировщик снаряжения героев","tr":"Kahraman Ekipmanı Planlayıcısı","pl":"Planer wyposażenia bohaterów","es":"Planificador de equipo de héroes","pt":"Planejador de equipamentos de heróis","de":"Ausrüstungsplaner für Helden","ko":"영웅 장비 플래너","zh":"英雄装备规划器","th":"เครื่องมือวางแผนอุปกรณ์ฮีโร่"},
-    "Furnaces, territory and an illustrated map preview. Guide in English.": {"fr":"Fourneaux, territoires et aperçu de la carte. Guide en anglais.","ru":"Печи, территории и схема карты. Руководство на английском.","tr":"Fırınlar, bölgeler ve harita önizlemesi. Rehber İngilizcedir.","pl":"Piece, terytoria i podgląd mapy. Poradnik po angielsku.","es":"Hornos, territorio y un avance del mapa. Guía en inglés.","pt":"Fornalhas, territórios e prévia do mapa. Guia em inglês.","de":"Öfen, Gebiete und eine Kartenvorschau. Leitfaden auf Englisch.","ko":"용광로, 영토 및 지도 미리보기. 영어 가이드입니다.","zh":"熔炉、领地和地图预览。指南为英文。","th":"เตาหลอม ดินแดน และตัวอย่างแผนที่ คู่มือภาษาอังกฤษ"},
-    "Compare upgrade costs and choose who gets each piece. Tool in English.": {"fr":"Comparez les coûts et choisissez qui équiper. Outil en anglais.","ru":"Сравните затраты и выберите, кого экипировать. Инструмент на английском.","tr":"Geliştirme maliyetlerini karşılaştırın ve ekipmanı kime vereceğinizi seçin. Araç İngilizcedir.","pl":"Porównaj koszty ulepszeń i wybierz, komu dać sprzęt. Narzędzie po angielsku.","es":"Compara los costes de mejora y decide a quién equipar. Herramienta en inglés.","pt":"Compare os custos de melhoria e escolha quem equipar. Ferramenta em inglês.","de":"Vergleiche Ausbaukosten und entscheide, wer welches Teil erhält. Tool auf Englisch.","ko":"강화 비용을 비교하고 장비를 줄 영웅을 고르세요. 영어 도구입니다.","zh":"比较升级成本，决定每件装备给谁。工具为英文。","th":"เปรียบเทียบค่าอัปเกรดและเลือกฮีโร่ให้เหมาะกับอุปกรณ์ เครื่องมือภาษาอังกฤษ"},
+    "Season 2: Polar Storm": {
+      "fr": "Saison 2 : Tempête polaire",
+      "ru": "Сезон 2: Полярная буря",
+      "tr": "2. Sezon: Kutup Fırtınası",
+      "pl": "Sezon 2: Burza polarna",
+      "es": "Temporada 2: Tormenta polar",
+      "pt": "Temporada 2: Tempestade polar",
+      "de": "Saison 2: Polarsturm",
+      "ko": "시즌 2: 극지 폭풍",
+      "zh": "第2赛季：极地风暴",
+      "th": "ซีซัน 2: พายุขั้วโลก"
+    },
+    "Hero Gear Planner": {
+      "fr": "Planificateur d’équipement des héros",
+      "ru": "Планировщик снаряжения героев",
+      "tr": "Kahraman Ekipmanı Planlayıcısı",
+      "pl": "Planer wyposażenia bohaterów",
+      "es": "Planificador de equipo de héroes",
+      "pt": "Planejador de equipamentos de heróis",
+      "de": "Ausrüstungsplaner für Helden",
+      "ko": "영웅 장비 플래너",
+      "zh": "英雄装备规划器",
+      "th": "เครื่องมือวางแผนอุปกรณ์ฮีโร่"
+    },
+    "Furnaces, territory and an illustrated map preview. Guide in English.": {
+      "fr": "Fourneaux, territoires et aperçu de la carte. Guide en anglais.",
+      "ru": "Печи, территории и схема карты. Руководство на английском.",
+      "tr": "Fırınlar, bölgeler ve harita önizlemesi. Rehber İngilizcedir.",
+      "pl": "Piece, terytoria i podgląd mapy. Poradnik po angielsku.",
+      "es": "Hornos, territorio y un avance del mapa. Guía en inglés.",
+      "pt": "Fornalhas, territórios e prévia do mapa. Guia em inglês.",
+      "de": "Öfen, Gebiete und eine Kartenvorschau. Leitfaden auf Englisch.",
+      "ko": "용광로, 영토 및 지도 미리보기. 영어 가이드입니다.",
+      "zh": "熔炉、领地和地图预览。指南为英文。",
+      "th": "เตาหลอม ดินแดน และตัวอย่างแผนที่ คู่มือภาษาอังกฤษ"
+    },
+    "Compare upgrade costs and choose who gets each piece. Tool in English.": {
+      "fr": "Comparez les coûts et choisissez qui équiper. Outil en anglais.",
+      "ru": "Сравните затраты и выберите, кого экипировать. Инструмент на английском.",
+      "tr": "Geliştirme maliyetlerini karşılaştırın ve ekipmanı kime vereceğinizi seçin. Araç İngilizcedir.",
+      "pl": "Porównaj koszty ulepszeń i wybierz, komu dać sprzęt. Narzędzie po angielsku.",
+      "es": "Compara los costes de mejora y decide a quién equipar. Herramienta en inglés.",
+      "pt": "Compare os custos de melhoria e escolha quem equipar. Ferramenta em inglês.",
+      "de": "Vergleiche Ausbaukosten und entscheide, wer welches Teil erhält. Tool auf Englisch.",
+      "ko": "강화 비용을 비교하고 장비를 줄 영웅을 고르세요. 영어 도구입니다.",
+      "zh": "比较升级成本，决定每件装备给谁。工具为英文。",
+      "th": "เปรียบเทียบค่าอัปเกรดและเลือกฮีโร่ให้เหมาะกับอุปกรณ์ เครื่องมือภาษาอังกฤษ"
+    },
     "Season 1": {
       "fr": "Saison 1",
       "ru": "Сезон 1",
@@ -483,6 +527,114 @@
       "ko": "11개 언어",
       "zh": "11 种语言",
       "th": "รองรับ 11 ภาษา"
+    },
+    "Regular gear, exclusive weapons, Wall of Honor and squad allocation. Tool in English.": {
+      "fr": "Équipement classique, armes exclusives, Mur d’honneur et répartition d’escouade. Outil en anglais.",
+      "ru": "Обычное снаряжение, эксклюзивное оружие, Стена почета и распределение по отряду. Инструмент на английском.",
+      "tr": "Normal ekipman, özel silahlar, Onur Duvarı ve takım dağılımı. Araç İngilizcedir.",
+      "pl": "Zwykły sprzęt, broń ekskluzywna, Ściana Chwały i przydział w drużynie. Narzędzie po angielsku.",
+      "es": "Equipo estándar, armas exclusivas, Muro de Honor y asignación de escuadra. Herramienta en inglés.",
+      "pt": "Equipamento comum, armas exclusivas, Mural da Honra e alocação de esquadrão. Ferramenta em inglês.",
+      "de": "Normale Ausrüstung, exklusive Waffen, Ehrenmauer und Truppzuweisung. Tool auf Englisch.",
+      "ko": "일반 장비, 전용 무기, 명예의 벽 및 부대 배정. 영어 도구입니다.",
+      "zh": "常规装备、专属武器、荣誉墙与小队分配。工具为英文。",
+      "th": "อุปกรณ์ทั่วไป อาวุธเฉพาะ กำแพงเกียรติยศ และการจัดสรรทีม เครื่องมือภาษาอังกฤษ"
+    },
+    "Survivors": {
+      "fr": "Survivants",
+      "ru": "Выжившие",
+      "tr": "Hayatta Kalanlar",
+      "pl": "Ocalali",
+      "es": "Supervivientes",
+      "pt": "Sobreviventes",
+      "de": "Überlebende",
+      "ko": "생존자",
+      "zh": "幸存者",
+      "th": "ผู้รอดชีวิต"
+    },
+    "383 survivors, star-level buffs and Producer ROI totals. Tool in English.": {
+      "fr": "383 survivants, bonus d’étoiles et totaux pour la rentabilité des producteurs. Outil en anglais.",
+      "ru": "383 выживших, бонусы звезд и суммы для окупаемости добычи. Инструмент на английском.",
+      "tr": "383 hayatta kalan, yıldız bonusları ve Üretici getirisi toplamları. Araç İngilizcedir.",
+      "pl": "383 ocalałych, premie gwiazdek i sumy do zwrotu z produkcji. Narzędzie po angielsku.",
+      "es": "383 supervivientes, mejoras por estrellas y totales para rentabilidad de productores. Herramienta en inglés.",
+      "pt": "383 sobreviventes, bônus de estrelas e totais para rentabilidade dos produtores. Ferramenta em inglês.",
+      "de": "383 Überlebende, Sterne-Boni und Summen für die Produktionsrendite. Tool auf Englisch.",
+      "ko": "383명의 생존자, 성급 버프 및 생산 효율 합계. 영어 도구입니다.",
+      "zh": "383名幸存者、星级增益及生产收益率合计。工具为英文。",
+      "th": "ผู้รอดชีวิต 383 คน บัฟระดับดาว และผลรวม ROI ของผู้ผลิต เครื่องมือภาษาอังกฤษ"
+    },
+    "Troops, VIP & Decorations": {
+      "fr": "Troupes, VIP et décorations",
+      "ru": "Войска, VIP и украшения",
+      "tr": "Birlikler, VIP ve Dekorasyonlar",
+      "pl": "Oddziały, VIP i dekoracje",
+      "es": "Tropas, VIP y decoraciones",
+      "pt": "Tropas, VIP e decorações",
+      "de": "Truppen, VIP & Dekorationen",
+      "ko": "병력, VIP 및 장식",
+      "zh": "士兵、VIP 与装饰",
+      "th": "กองกำลัง VIP และสิ่งตกแต่ง"
+    },
+    "T1–T10 soldier costs, VIP 1–18 perks and all 46 base decorations. Tool in English.": {
+      "fr": "Coûts des soldats T1–T10, avantages VIP 1–18 et les 46 décorations de base. Outil en anglais.",
+      "ru": "Затраты на солдат T1–T10, бонусы VIP 1–18 и все 46 украшений базы. Инструмент на английском.",
+      "tr": "T1–T10 asker maliyetleri, VIP 1–18 avantajları ve 46 üs dekorasyonu. Araç İngilizcedir.",
+      "pl": "Koszty żołnierzy T1–T10, przywileje VIP 1–18 i wszystkie 46 dekoracji bazy. Narzędzie po angielsku.",
+      "es": "Costes de soldados T1–T10, ventajas VIP 1–18 y las 46 decoraciones de base. Herramienta en inglés.",
+      "pt": "Custos de soldados T1–T10, benefícios VIP 1–18 e todas as 46 decorações da base. Ferramenta em inglês.",
+      "de": "T1–T10 Soldatenkosten, VIP 1–18 Vorteile und alle 46 Basisdekorationen. Tool auf Englisch.",
+      "ko": "T1–T10 병사 비용, VIP 1–18 혜택 및 기지 장식 46종. 영어 도구입니다.",
+      "zh": "T1–T10 士兵成本、VIP 1–18 特权与全部 46 种基地装饰。工具为英文。",
+      "th": "ค่าใช้จ่ายทหาร T1–T10 สิทธิพิเศษ VIP 1–18 และสิ่งตกแต่งฐาน 46 รายการ เครื่องมือภาษาอังกฤษ"
+    },
+    "VS Duel & Alliance Tech": {
+      "fr": "Duel VS et technologie d’alliance",
+      "ru": "Дуэль альянсов и технологии",
+      "tr": "VS Düello ve İttifak Teknolojisi",
+      "pl": "Pojedynek VS i technologia sojuszu",
+      "es": "Duelo VS y tecnología de alianza",
+      "pt": "Duelo VS e tecnologia da aliança",
+      "de": "VS-Duell & Allianz-Tech",
+      "ko": "VS 대결 및 연맹 기술",
+      "zh": "联盟对决与联盟科技",
+      "th": "การประลอง VS และเทคโนโลยีพันธมิตร"
+    },
+    "6-day Alliance Competition scoring, Alliance Tech trees and Gift levels. Tool in English.": {
+      "fr": "Score des 6 jours de compétition d’alliance, arbres de technologie et niveaux de cadeaux. Outil en anglais.",
+      "ru": "Подсчет очков 6 дней соревнования альянсов, деревья технологий и уровни подарков. Инструмент на английском.",
+      "tr": "6 günlük İttifak Yarışması puanlaması, İttifak Teknolojisi ağaçları ve Hediye seviyeleri. Araç İngilizcedir.",
+      "pl": "Punktacja 6 dni rywalizacji sojuszy, drzewka technologii sojuszu i poziomy prezentów. Narzędzie po angielsku.",
+      "es": "Puntuación de 6 días de Competición de Alianza, árboles de tecnología y niveles de regalos. Herramienta en inglés.",
+      "pt": "Pontuação dos 6 dias da Competição da Aliança, árvores de tecnologia e níveis de presentes. Ferramenta em inglês.",
+      "de": "6-Tage-Allianzwettbewerb-Punkte, Allianz-Forschungsbäume und Geschenkstufen. Tool auf Englisch.",
+      "ko": "6일간 연맹 대결 점수, 연맹 기술 트리 및 선물 레벨. 영어 도구입니다.",
+      "zh": "6 天联盟对决积分、联盟科技树与礼物等级。工具为英文。",
+      "th": "คะแนนการแข่งขันพันธมิตร 6 วัน ผังเทคโนโลยีพันธมิตร และระดับของขวัญ เครื่องมือภาษาอังกฤษ"
+    },
+    "World, Capitol & Odds": {
+      "fr": "Monde, Capitole et probabilités",
+      "ru": "Мир, Капитолий и шансы",
+      "tr": "Dünya, Başkent ve Oranlar",
+      "pl": "Świat, Kapitol i szanse",
+      "es": "Mundo, Capitolio y probabilidades",
+      "pt": "Mundo, Capitólio e chances",
+      "de": "Welt, Kapitol & Chancen",
+      "ko": "월드, 캐피톨 및 확률",
+      "zh": "世界、国会与招募概率",
+      "th": "โลก แคปิตอล และอัตราการสุ่ม"
+    },
+    "Capitol titles and decrees, Mech Cities, Radar Lv 1–15 and recruitment odds. Tool in English.": {
+      "fr": "Titres et décrets du Capitole, Cités Méca, Radar niv. 1–15 et taux de recrutement. Outil en anglais.",
+      "ru": "Титулы и указы Капитолия, Меха-города, Радар ур. 1–15 и шансы найма. Инструмент на английском.",
+      "tr": "Başkent unvanları ve kararnameleri, Meka Şehirler, Radar Sv 1–15 ve alım oranları. Araç İngilizcedir.",
+      "pl": "Tytuły i dekrety Kapitolu, Miasta Mechów, Radar poz. 1–15 i szanse rekrutacji. Narzędzie po angielsku.",
+      "es": "Títulos y decretos del Capitolio, Ciudades Meca, Radar nv. 1–15 y probabilidades de reclutamiento. Herramienta en inglés.",
+      "pt": "Títulos e decretos do Capitólio, Cidades Meca, Radar nv. 1–15 e chances de recrutamento. Ferramenta em inglês.",
+      "de": "Kapitolstitel und Erlasse, Mech-Städte, Radar Lv. 1–15 und Rekrutierungschancen. Tool auf Englisch.",
+      "ko": "캐피톨 직위와 칙령, 메카 시티, 레이더 1–15레벨 및 모집 확률. 영어 도구입니다.",
+      "zh": "国会头衔与法令、机甲城市、雷达 1–15 级及招募概率。工具为英文。",
+      "th": "ตำแหน่งและกฤษฎีกาแคปิตอล เมืองจักรกล เรดาร์ Lv 1–15 และอัตราการรับสมัคร เครื่องมือภาษาอังกฤษ"
     }
   }
 }

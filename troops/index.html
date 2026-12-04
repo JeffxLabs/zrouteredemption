@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>Troops, VIP 1–18 &amp; Base Decorations · ZR:Reference</title><meta name="description" content="T1–T10 soldier stats, training and healing batch calculator, VIP 1–18 curves and perks, and all 46 base decorations."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><style>.pick-deco{border:0;background:none;padding:0;color:var(--accent,#5ab4ff);font-weight:700;text-align:left}.table-scroll{overflow-x:auto;max-height:380px;overflow-y:auto}.table-scroll th{position:sticky;top:0;background:var(--s1)}</style></head><body>
+<header class="fieldbar"><a class="brand" href="../"><img src="../assets/ui/chips.webp" width="22" height="22" alt="">ZR:Reference</a><nav aria-label="Related tools"><a href="../base/">Base</a><a href="../survivors/">Survivors</a><a href="../alliance/">VS Duel</a></nav><button id="theme-toggle" class="icon-btn" aria-label="Switch theme"></button></header>
+<main class="fieldmain"><header class="cover gear-cover"><div><p class="kicker">Account progression · Build 362</p><h1>Troops, VIP &amp; Decorations</h1><p>Batch-price T1–T10 training and healing, map VIP 1–18 EXP curves, and budget all 46 base decorations.</p></div><img src="../assets/buildings/1020.webp" width="146" height="111" alt="Soldier Training Camp"></header>
+<nav class="jump" aria-label="Page sections"><a href="#soldiers">T1–T10 Soldiers</a><a href="#vip">VIP 1–18</a><a href="#decorations">Base Decorations</a></nav>
+<p id="status" role="status">Loading build 362 soldier, VIP and decoration tables…</p><noscript>This interactive reference requires JavaScript.</noscript>
+<div id="app" hidden>
+<section id="soldiers" class="panel"><p class="kicker">01 / Soldiers</p><h2>T1–T10 Training &amp; Healing</h2>
+<div class="workgrid">
+  <div>
+    <div class="fields"><label>Soldier tier<select id="sol-tier"></select></label><label>Action<select id="sol-mode"><option value="train">Train soldiers</option><option value="heal">Heal wounded</option></select></label></div>
+    <div class="fields"><label>Quantity<input id="sol-count" type="number" min="0" max="10000000" step="100" value="5000"></label><label>Training / Healing Speed +<input id="sol-speed" type="number" min="0" max="2000" step="1" value="100"></label></div>
+  </div>
+  <div id="sol-out"></div>
+</div>
+<div style="overflow-x:auto;margin-top:14px"><table aria-label="T1 to T10 soldiers"><thead><tr><th>Tier</th><th>Gate</th><th>Power</th><th>Load</th><th>Food</th><th>Metal</th><th>Train / Heal</th><th>ATK / DEF / HP</th><th>VS Day 5</th></tr></thead><tbody id="soldier-rows"></tbody></table></div>
+<details style="margin-top:12px"><summary>Faction counter matrix (Warrior · Tactical · Assault)</summary>
+<table><thead><tr><th>Attacker</th><th>Defender</th><th>Damage Factor</th></tr></thead><tbody id="restraint-rows"></tbody></table>
+</details>
+</section>
+
+<section id="vip" class="panel"><p class="kicker">02 / VIP 1–18</p><h2>VIP EXP curve &amp; perks</h2>
+<div class="workgrid">
+  <div>
+    <div class="fields"><label>Current VIP<select id="vip-from"></select></label><label>Target VIP<select id="vip-to"></select></label></div>
+    <div id="vip-out"></div>
+  </div>
+  <div><h3>Perk comparison</h3><div id="vip-perks"></div></div>
+</div>
+<details style="margin-top:12px"><summary>Full VIP 1–18 EXP &amp; daily free pack table</summary>
+<div class="table-scroll"><table><thead><tr><th>Level</th><th>Total EXP</th><th>Step EXP</th><th>Daily Free Pack</th></tr></thead><tbody id="vip-matrix"></tbody></table></div>
+</details>
+</section>
+
+<section id="decorations" class="panel"><p class="kicker">03 / Decorations (46)</p><h2>Base decoration upgrades</h2>
+<div class="workgrid">
+  <div>
+    <div class="fields"><label>Quality<select id="deco-quality"><option value="0">All qualities</option><option value="4">Quality 4</option><option value="3">Quality 3</option><option value="2">Quality 2</option></select></label><label>Search<input id="deco-search" type="search" placeholder="e.g. Tesla, Lion, Golf"></label></div>
+    <div class="table-scroll"><table aria-label="Base decorations"><thead><tr><th>Decoration</th><th>Quality</th><th>Max</th><th>Max Benefits</th></tr></thead><tbody id="deco-rows"></tbody></table></div>
+  </div>
+  <div>
+    <h3 id="deco-title">Select a decoration</h3>
+    <div class="fields"><label>From<select id="deco-from"></select></label><label>To<select id="deco-to"></select></label></div>
+    <div id="deco-out"></div>
+  </div>
+</div>
+</section>
+</div>
+<footer>Global 1.44.05 / 362 · Bundled catalog V202611261500 · <a href="../docs/expanded-362-systems.md">Data notes</a> · <a href="../">All tools</a></footer></main><script src="../assets/app.js"></script><script src="../assets/field-offline.js"></script><script type="module" src="./troops.mjs"></script></body></html>

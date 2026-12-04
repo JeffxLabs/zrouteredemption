@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>Survivors Directory &amp; Star Planner · ZR:Reference</title><meta name="description" content="All 383 survivors across 17 base posts, star-upgrade chip and token costs, and assigned roster totals wired directly into Producer ROI."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><style>.pick-survivor{border:0;background:none;padding:0;color:var(--accent,#5ab4ff);font-weight:700;text-align:left}.table-scroll{overflow-x:auto;max-height:420px;overflow-y:auto}.table-scroll th{position:sticky;top:0;background:var(--s1)}.fieldmain td:last-child,.fieldmain th:last-child{text-align:left}</style></head><body>
+<header class="fieldbar"><a class="brand" href="../"><img src="../assets/ui/chips.webp" width="22" height="22" alt="">ZR:Reference</a><nav aria-label="Related tools"><a href="../base/#producer-roi">Producer ROI</a><a href="../troops/">Troops &amp; VIP</a><a href="../world/">World &amp; Odds</a></nav><button id="theme-toggle" class="icon-btn" aria-label="Switch theme"></button></header>
+<main class="fieldmain"><header class="cover gear-cover"><div><p class="kicker">Base staffing · Build 362</p><h1>Survivors Directory</h1><p>Browse all 383 survivors across 17 posts, price star upgrades from 0★ to 5★, and export your assigned totals straight into Producer ROI.</p></div><img src="../assets/buildings/1001.webp" width="146" height="111" alt="Base HQ"></header>
+<p id="status" role="status">Loading build 362 survivor tables…</p><noscript>This interactive planner requires JavaScript.</noscript>
+<div id="app" hidden>
+<section class="panel"><p class="kicker">01 / Directory</p><h2>Filter 383 survivors</h2>
+<div class="fields"><label>Post / Building<select id="filter-post"></select></label><label>Quality tier<select id="filter-quality"><option value="0">All tiers</option><option value="5">Tier 5 (Orange)</option><option value="4">Tier 4 (Purple)</option><option value="3">Tier 3 (Blue)</option><option value="2">Tier 2 (Green)</option><option value="1">Tier 1 (White)</option></select></label></div>
+<label>Search by name or post<input id="filter-search" type="search" placeholder="e.g. Emma, Lucas, Farmer, Builder"></label>
+<p id="match-count" class="subtle"></p>
+<div class="table-scroll"><table aria-label="Survivors directory"><thead><tr><th>Name</th><th>Post</th><th>Quality</th><th>Power (0★ → 5★)</th><th>Max 5★ Benefits</th></tr></thead><tbody id="survivor-rows"></tbody></table></div>
+<p id="list-cap-note" class="subtle" hidden>Showing the first 120 matches. Narrow your post, tier, or search filter to see others.</p>
+</section>
+<div class="workgrid">
+<section class="panel"><p class="kicker">02 / Star Planner</p><h2 id="selected-name">Select a survivor</h2><p id="selected-meta" class="subtle"></p>
+<div class="fields"><label>Current star<select id="from-star"></select></label><label>Target star<select id="to-star"></select></label></div>
+<div id="upgrade-costs" class="materials"></div>
+<details open><summary>Benefit progression</summary><div id="upgrade-benefits"></div></details>
+<div class="fields"><label>Roster star<select id="roster-add-star"></select></label><div style="display:flex;align-items:end"><button type="button" id="add-to-roster" class="primary">Add to my roster</button></div></div>
+<p id="add-hint" class="subtle"></p>
+</section>
+<section class="panel"><p class="kicker">03 / Assigned Roster</p><h2>Producer ROI &amp; base totals</h2>
+<p class="subtle">Exact sums follow the client’s <code>WorkerData.GetBenefitValueByBuildAndBenefitId</code> rule (summing all active benefit entries on each assigned survivor). Saved in your browser.</p>
+<div id="roster-summary"></div>
+<p style="margin-top:14px"><a id="open-roi" class="primary" style="display:inline-block;text-decoration:none;border-radius:9px" href="../base/#producer-roi">Open in Producer ROI →</a> <button type="button" id="clear-roster">Clear roster</button></p>
+<details><summary>Other roster totals</summary><div id="roster-other-benefits"></div></details>
+<details open><summary>Assigned survivors</summary><div id="roster-list"></div></details>
+</section>
+</div>
+<section class="panel"><p class="kicker">04 / VIP Radar Survivors</p><h2>Adventurer Radar chest milestones</h2><p class="subtle">From <code>VipRadarWorkerInfo</code> (0★ to 5★).</p>
+<div class="table-scroll"><table aria-label="VIP Radar Survivor milestones"><thead><tr><th>Star</th><th>Daily Chest</th><th>Chest Contents</th></tr></thead><tbody id="vip-radar-rows"></tbody></table></div>
+</section>
+</div>
+<footer>Global 1.44.05 / 362 · Bundled catalog V202611261500 · <a href="../docs/expanded-362-systems.md">Data notes</a> · <a href="../">All tools</a></footer></main><script src="../assets/app.js"></script><script src="../assets/field-offline.js"></script><script type="module" src="./survivors.mjs"></script></body></html>

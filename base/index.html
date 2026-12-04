@@ -609,7 +609,7 @@
           </div>
           <details class="settings survivor-settings" open>
             <summary><img src="../assets/buildings/1001.webp" alt=""> Survivor buff modifiers</summary>
-            <p class="advanced-note">Enter your current totals from the in-game Survivor/bonus screen. The values are not guessed; benefit names and IDs come from the client data.</p>
+            <p class="advanced-note">Enter your current totals from the in-game Survivor/bonus screen. The values are not guessed; benefit names and IDs come from the client data. <a href="../survivors/">Calculate from your assigned Survivors →</a></p>
             <div id="roi-survivor-shared-inputs" class="settings-grid"></div>
             <p class="advanced-note">Resource output benefits apply to the matching Food, Metal, or Oil producer.</p>
             <div id="roi-survivor-output-inputs" class="settings-grid"></div>
@@ -690,7 +690,7 @@
     const RESEARCH_IDS = [1001, 1008, 1015, 1022];
     const ROI_RESOURCE_NAMES = {1: "Food", 2: "Metal", 3: "Oil", 5: "Hero EXP", 99: "Produced material"};
     const ROI_SURVIVOR_SHARED = [
-      {benefitId: 20006, inputId: "roi-survivor-free", unit: "minutes", min: 0, max: 100000, step: 1}
+      {benefitId: 20006, inputId: "roi-survivor-free", unit: "minutes", min: 0, max: 100000, step: "any"}
     ];
     const ROI_SURVIVOR_OUTPUTS = [
       {type: 1, benefitId: 20001, resource: "food"},
@@ -1287,8 +1287,14 @@
         producers = resources.producer_buildings;
         if (research.some(tech => !tech) || vipSpeed?.length !== 19) throw new Error("Construction modifier data is incomplete");
         renderSurvivorModifierInputs(progression.benefits);
+        const qp = new URLSearchParams(location.search);
+        for (const [param, inputId, max] of [["sFood", "roi-survivor-output-1", 10000], ["sMetal", "roi-survivor-output-2", 10000], ["sOil", "roi-survivor-output-3", 10000], ["sFree", "roi-survivor-free", 100000]]) {
+          if (!qp.has(param)) continue;
+          const v = Number(qp.get(param));
+          if (Number.isFinite(v) && v >= 0 && v <= max) $(inputId).value = String(v);
+        }
         selfCheck();
-        const requestedBase = Number(new URLSearchParams(location.search).get("current"));
+        const requestedBase = Number(qp.get("current"));
         const startingBase = Number.isInteger(requestedBase) && requestedBase >= 0 && requestedBase <= 30 ? requestedBase : 22;
         $("current-base").value = startingBase;
         updateBasePicker();
