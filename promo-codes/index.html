@@ -2,36 +2,63 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#000000">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Z Route Codes">
   <link rel="manifest" href="../manifest.webmanifest">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎁</text></svg>">
+  <link rel="icon" href="../assets/ui/chips.webp" type="image/webp">
   <title>Z Route Promo Codes · Gift Redemption</title>
   <style>
     :root {
       --bg: #000000;
-      --card-bg: #0c0c0e;
-      --card-border: rgba(255, 255, 255, 0.08);
-      --card-used-bg: #050506;
+      --surface: #0c0c0f;
+      --surface-2: #16161a;
+      --surface-3: #222227;
+      --card-used-bg: #070709;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(255, 255, 255, 0.16);
       --text-main: #f3f4f6;
-      --text-muted: #8e8e93;
+      --text-muted: #9898a2;
       --accent: #0a84ff;
-      --accent-gradient: linear-gradient(135deg, #0a84ff, #00d2ff);
-      --cyan: #30d158;
+      --accent-soft: rgba(10, 132, 255, 0.16);
+      --accent-gradient: linear-gradient(135deg, #0a84ff, #00b8ff);
+      --green: #30d158;
+      --green-soft: rgba(48, 209, 88, 0.15);
+      --amber: #ff9f0a;
+      --amber-soft: rgba(255, 159, 10, 0.15);
       --red: #ff453a;
-      --pill-bg: #1c1c1e;
-      --pill-border: rgba(255, 255, 255, 0.12);
-      --nav-bg: rgba(10, 10, 12, 0.85);
+      --red-soft: rgba(255, 69, 58, 0.15);
+      --nav-bg: rgba(10, 10, 12, 0.88);
       --safe-top: env(safe-area-inset-top, 0px);
       --safe-bottom: env(safe-area-inset-bottom, 0px);
     }
 
+    html.day {
+      --bg: #f2f2f7;
+      --surface: #ffffff;
+      --surface-2: #e5e5ea;
+      --surface-3: #d8d8df;
+      --card-used-bg: #ebebf0;
+      --border: rgba(0, 0, 0, 0.09);
+      --border-strong: rgba(0, 0, 0, 0.16);
+      --text-main: #111114;
+      --text-muted: #5c5c66;
+      --accent-soft: rgba(10, 132, 255, 0.12);
+      --green: #1e9e42;
+      --green-soft: rgba(30, 158, 66, 0.12);
+      --amber: #c97200;
+      --amber-soft: rgba(201, 114, 0, 0.12);
+      --red: #d92d20;
+      --red-soft: rgba(217, 45, 32, 0.12);
+      --nav-bg: rgba(249, 249, 251, 0.9);
+    }
+
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     html { background-color: var(--bg); color-scheme: dark; }
+    html.day { color-scheme: light; }
     body {
       margin: 0;
       padding: 0;
@@ -39,9 +66,13 @@
       color: var(--text-main);
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       min-height: 100vh;
-      padding-top: calc(var(--safe-top) + 60px);
-      padding-bottom: calc(var(--safe-bottom) + 80px);
-      user-select: none;
+      padding-top: calc(var(--safe-top) + 56px);
+      padding-bottom: calc(var(--safe-bottom) + 78px);
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
     }
 
     /* Fixed Glass Header */
@@ -52,47 +83,57 @@
       right: 0;
       z-index: 100;
       background: var(--nav-bg);
-      backdrop-filter: blur(25px) saturate(180%);
-      -webkit-backdrop-filter: blur(25px) saturate(180%);
-      border-bottom: 0.5px solid var(--card-border);
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      border-bottom: 1px solid var(--border);
       padding-top: var(--safe-top);
     }
     .header-inner {
-      max-width: 600px;
+      max-width: 680px;
       margin: 0 auto;
       height: 54px;
       padding: 0 16px;
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 10px;
     }
     .header-title {
-      font-size: 17px;
+      font-size: 16px;
       font-weight: 700;
-      letter-spacing: -0.4px;
+      letter-spacing: -0.3px;
       display: flex;
       align-items: center;
       gap: 8px;
+      min-width: 0;
     }
-    .header-title .brand { display: flex; align-items: center; gap: 8px; color: inherit; text-decoration: none; }
+    .header-title .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: inherit;
+      text-decoration: none;
+      white-space: nowrap;
+    }
     .header-title .brand img { width: 22px; height: 22px; object-fit: contain; }
     .header-badge {
       font-size: 11px;
-      font-weight: 600;
-      background: rgba(10, 132, 255, 0.15);
+      font-weight: 700;
+      background: var(--accent-soft);
       color: var(--accent);
       padding: 3px 8px;
-      border-radius: 12px;
-      letter-spacing: 0;
+      border-radius: 999px;
+      white-space: nowrap;
     }
     .header-actions {
       display: flex;
       align-items: center;
       gap: 8px;
+      flex-shrink: 0;
     }
     .icon-btn {
-      background: var(--pill-bg);
-      border: 0.5px solid var(--pill-border);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
       color: var(--text-main);
       width: 34px;
       height: 34px;
@@ -101,35 +142,182 @@
       place-items: center;
       font-size: 15px;
       cursor: pointer;
-      transition: transform 0.15s ease, opacity 0.15s ease;
+      transition: transform 0.15s ease, border-color 0.15s ease;
     }
-    .icon-btn:active { transform: scale(0.92); opacity: 0.8; }
-
+    .icon-btn:active { transform: scale(0.92); }
     .language-control select {
-      background: var(--pill-bg);
-      border: 0.5px solid var(--pill-border);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
       color: var(--text-main);
-      border-radius: 99px;
+      border-radius: 999px;
       padding: 6px 10px;
       font-size: 12px;
       font-weight: 600;
-      outline: none;
       cursor: pointer;
     }
 
     /* Main Container */
     .container {
-      max-width: 600px;
+      max-width: 680px;
       margin: 0 auto;
-      padding: 12px 16px;
+      padding: 12px 16px 24px;
     }
 
-    /* Compact Search & Filter Control Bar */
-    .control-bar {
+    /* Quick Redeem Strip */
+    .quick-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
       display: flex;
       flex-direction: column;
       gap: 10px;
-      margin-bottom: 16px;
+    }
+    .progress-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .progress-row strong { color: var(--text-main); }
+    .progress-track {
+      height: 5px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: var(--accent-gradient);
+      transition: width 0.25s ease;
+    }
+    .quick-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn {
+      height: 36px;
+      padding: 0 12px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 650;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-2);
+      color: var(--text-main);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: transform 0.12s ease, opacity 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; transform: none; }
+    .btn-primary {
+      background: var(--accent-gradient);
+      color: #ffffff;
+      border: 0;
+      font-weight: 700;
+      box-shadow: 0 2px 10px rgba(10, 132, 255, 0.25);
+    }
+    .btn-next { flex: 1 1 200px; }
+    .btn-subtle {
+      height: 32px;
+      padding: 0 10px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .btn-subtle:hover { color: var(--text-main); }
+
+    .auto-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12px;
+      color: var(--text-muted);
+      cursor: pointer;
+      user-select: none;
+    }
+    .auto-toggle input {
+      width: 15px;
+      height: 15px;
+      accent-color: var(--accent);
+      margin: 0;
+    }
+    .quick-foot {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* Collapsible How-to & Add Code */
+    .extras-row {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    details.drawer {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+    details.drawer summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--text-main);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    details.drawer summary::-webkit-details-marker { display: none; }
+    details.drawer summary::after {
+      content: "+";
+      font-size: 15px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+    details.drawer[open] summary::after { content: "−"; }
+    details.drawer p { margin: 8px 0 0; line-height: 1.5; }
+    .add-form {
+      display: flex;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .add-input {
+      flex: 1;
+      min-width: 0;
+      height: 36px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0 11px;
+      color: var(--text-main);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13.5px;
+      text-transform: uppercase;
+    }
+    .add-input:focus { border-color: var(--accent); outline: none; }
+
+    /* Search & Filter Control Bar */
+    .control-bar {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 12px;
     }
     .search-box {
       position: relative;
@@ -138,199 +326,239 @@
     .search-input {
       width: 100%;
       height: 38px;
-      background: #1c1c1e;
-      border: 0.5px solid var(--card-border);
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 0 12px 0 36px;
+      padding: 0 34px 0 34px;
       color: var(--text-main);
       font-size: 14px;
-      outline: none;
       transition: border-color 0.2s ease;
     }
-    .search-input:focus {
-      border-color: var(--accent);
-    }
+    .search-input:focus { border-color: var(--accent); outline: none; }
     .search-icon {
       position: absolute;
       left: 11px;
       top: 50%;
       transform: translateY(-50%);
-      font-size: 14px;
+      width: 15px;
+      height: 15px;
       color: var(--text-muted);
       pointer-events: none;
     }
+    .search-clear {
+      position: absolute;
+      right: 6px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 26px;
+      height: 26px;
+      border: 0;
+      border-radius: 50%;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 15px;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+    .search-clear[hidden] { display: none; }
 
     .filter-tabs {
-      display: flex;
-      background: #1c1c1e;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: var(--surface-2);
       padding: 3px;
-      border-radius: 99px;
-      gap: 2px;
+      border-radius: 12px;
+      gap: 3px;
     }
     .tab-btn {
-      flex: 1;
-      height: 28px;
+      height: 30px;
       border: 0;
-      border-radius: 99px;
+      border-radius: 9px;
       background: transparent;
       color: var(--text-muted);
       font-size: 12px;
-      font-weight: 600;
+      font-weight: 650;
       cursor: pointer;
-      transition: background 0.2s ease, color 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      transition: background 0.18s ease, color 0.18s ease;
+      white-space: nowrap;
+    }
+    .tab-btn .tab-count {
+      font-size: 10.5px;
+      opacity: 0.75;
     }
     .tab-btn.active {
-      background: #2c2c2e;
+      background: var(--surface);
       color: var(--text-main);
-      box-shadow: 0 1px 3px rgba(0,0,0,0.4);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
     }
 
-    /* Cards Grid / List */
+    /* Codes List */
     .codes-list {
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 8px;
     }
-
     .code-card {
-      background: var(--card-bg);
-      border: 0.5px solid var(--card-border);
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 14px;
+      padding: 12px 14px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      transition: opacity 0.2s ease, transform 0.15s ease, border-color 0.2s ease;
+      transition: opacity 0.2s ease, border-color 0.2s ease, background 0.2s ease;
     }
-    .code-card:active { transform: scale(0.995); }
+    .code-card.is-recent {
+      border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+    }
     .code-card.is-used {
+      opacity: 0.52;
+      background: var(--card-used-bg);
+    }
+    .code-card.is-expired {
       opacity: 0.45;
       background: var(--card-used-bg);
-      border-color: rgba(255, 255, 255, 0.03);
+    }
+    .code-card.is-expired .code-title {
+      text-decoration: line-through;
     }
 
     .card-info {
       display: flex;
       flex-direction: column;
-      gap: 4px;
+      gap: 5px;
       min-width: 0;
     }
     .code-title {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 19px;
+      font-size: 18px;
       font-weight: 800;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.4px;
       color: var(--text-main);
-      line-height: 1.1;
+      line-height: 1.15;
+      user-select: text;
+      word-break: break-all;
     }
     .code-meta {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
-      gap: 8px;
+      gap: 5px;
       font-size: 11px;
       color: var(--text-muted);
     }
-    .date-tag {
-      background: rgba(255, 255, 255, 0.06);
-      padding: 1px 6px;
-      border-radius: 4px;
-      color: #a1a1a6;
-      font-weight: 500;
-    }
-    .vote-counts {
-      display: flex;
+    .pill {
+      display: inline-flex;
       align-items: center;
-      gap: 4px;
+      padding: 1.5px 6px;
+      border-radius: 5px;
+      font-weight: 600;
+      background: var(--surface-2);
+      color: var(--text-muted);
     }
-    .count-work { color: var(--cyan); font-weight: 600; }
-    .count-fail { color: var(--red); font-weight: 600; }
+    .pill-new {
+      background: var(--green-soft);
+      color: var(--green);
+    }
+    .pill-custom {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .pill-expired {
+      background: var(--red-soft);
+      color: var(--red);
+    }
 
-    /* Actions */
     .card-actions {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
       flex-shrink: 0;
     }
-    
-    .btn-action {
-      height: 36px;
-      padding: 0 12px;
-      border-radius: 10px;
-      font-size: 12px;
-      font-weight: 600;
-      border: 0.5px solid var(--pill-border);
-      background: var(--pill-bg);
-      color: var(--text-main);
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 4px;
-      transition: all 0.15s ease;
-    }
-    .btn-action:active { transform: scale(0.95); }
-
     .btn-copy {
-      background: var(--accent-gradient);
-      color: #ffffff;
-      border: none;
-      font-weight: 700;
-      box-shadow: 0 2px 8px rgba(10, 132, 255, 0.25);
+      min-width: 68px;
+      height: 36px;
+      padding: 0 13px;
     }
-    .btn-copy:active { opacity: 0.9; }
-
+    .btn-used {
+      height: 36px;
+      padding: 0 10px;
+      font-size: 12px;
+    }
     .btn-used.active {
-      background: rgba(48, 209, 88, 0.15);
-      color: var(--cyan);
-      border-color: rgba(48, 209, 88, 0.3);
+      background: var(--green-soft);
+      color: var(--green);
+      border-color: color-mix(in srgb, var(--green) 40%, transparent);
     }
-
-    /* Minimal Vote Buttons inside card */
-    .vote-btns {
-      display: flex;
-      gap: 4px;
-    }
-    .btn-vote {
-      width: 28px;
-      height: 28px;
-      border-radius: 6px;
-      border: 0.5px solid var(--pill-border);
-      background: #1c1c1e;
+    .btn-exp {
+      width: 34px;
+      height: 36px;
+      padding: 0;
       color: var(--text-muted);
-      font-size: 11px;
-      display: grid;
-      place-items: center;
-      cursor: pointer;
     }
-    .btn-vote.active-work { background: rgba(48, 209, 88, 0.2); color: var(--cyan); border-color: var(--cyan); }
-    .btn-vote.active-fail { background: rgba(255, 69, 58, 0.2); color: var(--red); border-color: var(--red); }
+    .btn-exp.active {
+      background: var(--red-soft);
+      color: var(--red);
+      border-color: color-mix(in srgb, var(--red) 40%, transparent);
+    }
 
-    /* Toast Notification */
+    .empty-state {
+      text-align: center;
+      padding: 36px 20px;
+      color: var(--text-muted);
+      font-size: 14px;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: 14px;
+    }
+
+    /* Toast with optional Undo */
     .toast {
       position: fixed;
-      top: calc(var(--safe-top) + 64px);
+      top: calc(var(--safe-top) + 62px);
       left: 50%;
-      transform: translateX(-50%) translateY(-20px);
+      transform: translateX(-50%) translateY(-16px);
       opacity: 0;
-      background: rgba(255, 255, 255, 0.95);
-      color: #000000;
-      padding: 9px 18px;
-      border-radius: 20px;
+      background: rgba(24, 24, 28, 0.96);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 8px 14px;
+      border-radius: 999px;
       font-size: 13px;
-      font-weight: 700;
-      box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+      font-weight: 650;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
       z-index: 200;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
       pointer-events: none;
-      transition: all 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      transition: opacity 0.2s ease, transform 0.22s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      max-width: calc(100vw - 32px);
     }
     .toast.show {
       opacity: 1;
       transform: translateX(-50%) translateY(0);
+      pointer-events: auto;
     }
+    .toast-undo {
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      border: 0;
+      border-radius: 999px;
+      padding: 3px 9px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .toast-undo[hidden] { display: none; }
 
-    /* Fixed Native Bottom Navigation */
+    /* Fixed Bottom Navigation (5 items) */
     .bottom-nav {
       position: fixed;
       bottom: 0;
@@ -338,12 +566,12 @@
       right: 0;
       z-index: 100;
       background: var(--nav-bg);
-      backdrop-filter: blur(25px) saturate(180%);
-      -webkit-backdrop-filter: blur(25px) saturate(180%);
-      border-top: 0.5px solid var(--card-border);
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      border-top: 1px solid var(--border);
       padding-bottom: var(--safe-bottom);
       display: grid;
-      grid-template-columns: repeat(6, 1fr);
+      grid-template-columns: repeat(5, 1fr);
       height: calc(56px + var(--safe-bottom));
     }
     .nav-item {
@@ -358,6 +586,7 @@
       gap: 4px;
       transition: color 0.15s ease;
     }
+    .nav-item:hover { color: var(--text-main); }
     .nav-item .icon {
       display: flex;
       align-items: center;
@@ -365,32 +594,18 @@
       width: 20px;
       height: 20px;
     }
-    .nav-item.active {
-      color: var(--accent);
-    }
 
-    /* Light Mode Overrides if toggled */
-    html.day {
-      --bg: #f2f2f7;
-      --card-bg: #ffffff;
-      --card-border: rgba(0, 0, 0, 0.08);
-      --card-used-bg: #e5e5ea;
-      --text-main: #000000;
-      --text-muted: #6c6c70;
-      --pill-bg: #e5e5ea;
-      --pill-border: rgba(0, 0, 0, 0.1);
-      --nav-bg: rgba(249, 249, 249, 0.88);
+    @media (max-width: 440px) {
+      .code-card { padding: 11px 12px; gap: 8px; }
+      .code-title { font-size: 16.5px; }
+      .btn-copy { min-width: 58px; padding: 0 10px; }
+      .btn-used { padding: 0 8px; }
     }
-    html.day .search-input { background: #e3e3e8; }
-    html.day .filter-tabs { background: #e3e3e8; }
-    html.day .tab-btn.active { background: #ffffff; }
-    html.day .toast { background: #000000; color: #ffffff; }
   </style>
   <script src="../i18n.js"></script>
 </head>
 <body>
 
-  <!-- Header -->
   <header class="app-header">
     <div class="header-inner">
       <div class="header-title">
@@ -401,32 +616,65 @@
         <label class="language-control">
           <select id="language-select" aria-label="Language"></select>
         </label>
-        <button class="icon-btn" id="btn-theme" title="Toggle theme">☾</button>
+        <button class="icon-btn" id="btn-theme" type="button" aria-label="Switch theme" title="Toggle theme">☾</button>
       </div>
     </div>
   </header>
 
-  <!-- Main Content -->
   <main class="container">
+    <section class="quick-panel" aria-label="Quick redeem">
+      <div class="progress-row">
+        <span id="progress-label"><strong>0</strong> of 0 redeemed</span>
+        <span id="remaining-label">0 remaining</span>
+      </div>
+      <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+      <div class="quick-actions">
+        <button type="button" class="btn btn-primary btn-next" id="btn-copy-next">Copy next unused</button>
+        <button type="button" class="btn" id="btn-copy-all" title="Copy all unused codes one per line">Copy all unused</button>
+      </div>
+      <div class="quick-foot">
+        <label class="auto-toggle"><input type="checkbox" id="auto-mark"> Auto-mark used when copying</label>
+        <button type="button" class="btn btn-subtle" id="btn-reset">Reset marks</button>
+      </div>
+    </section>
+
+    <div class="extras-row">
+      <details class="drawer">
+        <summary>How to redeem in-game</summary>
+        <p>Open <strong>Z Route: Redemption</strong> → tap your <strong>Avatar</strong> (top-left) → <strong>Settings</strong> → <strong>Gift Code</strong>, then paste a code and confirm. Each code works once per character; older or server-specific codes may show as expired.</p>
+      </details>
+      <details class="drawer">
+        <summary>Add a personal / alliance code</summary>
+        <p>Saved only on this device so you can track newly posted Discord or alliance codes alongside the main list.</p>
+        <form class="add-form" id="add-code-form">
+          <input type="text" id="add-code-input" class="add-input" placeholder="e.g. ZRR2026NEW" maxlength="32" autocomplete="off" aria-label="New promo code">
+          <button type="submit" class="btn btn-primary">Add</button>
+        </form>
+      </details>
+    </div>
+
     <div class="control-bar">
       <div class="search-box">
-        <span class="search-icon">🔍</span>
-        <input type="text" id="search-input" class="search-input" placeholder="Search codes..." autocomplete="off">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="search-input" class="search-input" placeholder="Search codes..." autocomplete="off" aria-label="Search codes">
+        <button type="button" id="search-clear" class="search-clear" aria-label="Clear search" hidden>×</button>
       </div>
-      <div class="filter-tabs">
-        <button class="tab-btn active" data-filter="all">All</button>
-        <button class="tab-btn" data-filter="unused">Unused</button>
-        <button class="tab-btn" data-filter="used">Used</button>
+      <div class="filter-tabs" role="tablist" aria-label="Filter codes">
+        <button type="button" class="tab-btn active" data-filter="all" role="tab" aria-selected="true"><span data-i18n-label>All</span> <span class="tab-count" id="cnt-all"></span></button>
+        <button type="button" class="tab-btn" data-filter="unused" role="tab" aria-selected="false"><span data-i18n-label>Unused</span> <span class="tab-count" id="cnt-unused"></span></button>
+        <button type="button" class="tab-btn" data-filter="used" role="tab" aria-selected="false"><span data-i18n-label>Used</span> <span class="tab-count" id="cnt-used"></span></button>
+        <button type="button" class="tab-btn" data-filter="expired" role="tab" aria-selected="false"><span>Expired</span> <span class="tab-count" id="cnt-expired"></span></button>
       </div>
     </div>
 
-    <section class="codes-list" id="codes-container"></section>
+    <section class="codes-list" id="codes-container" aria-live="polite"></section>
   </main>
 
-  <!-- Toast -->
-  <div class="toast" id="toast">Copied to clipboard</div>
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span id="toast-msg">Copied to clipboard</span>
+    <button type="button" class="toast-undo" id="toast-undo" hidden>Undo</button>
+  </div>
 
-  <!-- Bottom Navigation -->
   <nav class="bottom-nav">
     <a href="../base/" class="nav-item">
       <span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg></span>
@@ -461,7 +709,10 @@
     ];
 
     const codeDates = {
+      'ZRX1KFGB': '2026-11-30',
+      'DC115KRFQ': '2026-11-30',
       'ZRTHNK26': '2026-11-26',
+      'VK140KRBZS': '2026-11-23',
       'DC105KGLT': '2026-11-10',
       'DC100KPVNF': '2026-10-31',
       'VK130KOHJH': '2026-10-31',
@@ -480,124 +731,252 @@
       'DC60KHAX': '2026-08-31'
     };
 
-    const voteKey = 'zroute-votes';
     const usedKey = 'zroute-used';
-    const votes = JSON.parse(localStorage.getItem(voteKey) || '{}');
-    const used = JSON.parse(localStorage.getItem(usedKey) || '[]');
+    const expiredKey = 'zroute-expired';
+    const customKey = 'zroute-custom-codes';
+    const autoMarkKey = 'zroute-codes-automark';
+
+    function loadJson(key, fallback) {
+      try { return JSON.parse(localStorage.getItem(key) || 'null') ?? fallback; }
+      catch { return fallback; }
+    }
+    function saveJson(key, val) {
+      try { localStorage.setItem(key, JSON.stringify(val)); } catch {}
+    }
+
+    const used = new Set(loadJson(usedKey, []));
+    const expired = new Set(loadJson(expiredKey, []));
+    let customCodes = loadJson(customKey, []).filter(c => typeof c === 'string' && c.trim());
+    let autoMark = localStorage.getItem(autoMarkKey) !== '0';
 
     let currentFilter = 'all';
     let searchQuery = '';
-    let toastTimer;
+    let toastTimer = 0;
+    let undoHandler = null;
 
-    const container = document.getElementById('codes-container');
-    const countBadge = document.getElementById('count-badge');
-    const toast = document.getElementById('toast');
-    const searchInput = document.getElementById('search-input');
+    const $ = id => document.getElementById(id);
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+    const container = $('codes-container');
+    const countBadge = $('count-badge');
+    const toast = $('toast');
+    const toastMsg = $('toast-msg');
+    const toastUndo = $('toast-undo');
+    const searchInput = $('search-input');
+    const searchClear = $('search-clear');
     const tabBtns = document.querySelectorAll('.tab-btn');
-    const themeBtn = document.getElementById('btn-theme');
+    const themeBtn = $('btn-theme');
+    const autoMarkInput = $('auto-mark');
+    const copyNextBtn = $('btn-copy-next');
+    const copyAllBtn = $('btn-copy-all');
+    const resetBtn = $('btn-reset');
+    const addForm = $('add-code-form');
+    const addInput = $('add-code-input');
 
     function t(str) {
       return (window.I18N && window.I18N.t) ? window.I18N.t(str) : str;
     }
 
-    function showToast(msg) {
-      toast.textContent = msg;
+    function allCodes() {
+      const seen = new Set();
+      const out = [];
+      for (const c of [...customCodes, ...codes]) {
+        const up = c.trim().toUpperCase();
+        if (!up || seen.has(up)) continue;
+        seen.add(up);
+        out.push(up);
+      }
+      return out;
+    }
+
+    function sourceTag(code) {
+      if (customCodes.includes(code)) return { label: 'Custom', cls: 'pill-custom' };
+      if (/^DC\d/i.test(code)) return { label: 'Discord', cls: '' };
+      if (/^VK\d/i.test(code)) return { label: 'VK', cls: '' };
+      if (/^ZRX/i.test(code)) return { label: 'X / Twitter', cls: '' };
+      return { label: 'Event', cls: '' };
+    }
+
+    function dateInfo(code) {
+      const iso = codeDates[code];
+      if (!iso) return null;
+      const ms = Date.parse(iso + 'T00:00:00Z');
+      if (!Number.isFinite(ms)) return { iso, age: '', recent: false };
+      const days = Math.floor((Date.now() - ms) / 86400000);
+      let age = '';
+      if (days <= 0) age = 'today';
+      else if (days < 14) age = `${days}d ago`;
+      else if (days < 60) age = `${Math.floor(days / 7)}w ago`;
+      else age = `${Math.floor(days / 30)}mo ago`;
+      return { iso, age, recent: days <= 14 };
+    }
+
+    function showToast(msg, onUndo = null) {
+      toastMsg.textContent = msg;
+      undoHandler = onUndo;
+      toastUndo.hidden = !onUndo;
       toast.classList.add('show');
-      if (navigator.vibrate) navigator.vibrate(30);
+      if (navigator.vibrate) navigator.vibrate(25);
       clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => toast.classList.remove('show'), 1800);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove('show');
+        undoHandler = null;
+      }, onUndo ? 3600 : 1900);
+    }
+
+    async function writeClipboard(text) {
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+      }
+    }
+
+    function persistState() {
+      saveJson(usedKey, [...used]);
+      saveJson(expiredKey, [...expired]);
+      saveJson(customKey, customCodes);
     }
 
     async function copyCode(code) {
-      try {
-        await navigator.clipboard.writeText(code);
-      } catch {
-        const input = document.createElement('input');
-        input.value = code;
-        document.body.appendChild(input);
-        input.select();
-        document.execCommand('copy');
-        input.remove();
+      await writeClipboard(code);
+      if (autoMark && !used.has(code) && !expired.has(code)) {
+        used.add(code);
+        persistState();
+        render();
+        showToast(`${code} · ${t('Copied to clipboard')} (${t('Used')})`, () => {
+          used.delete(code);
+          persistState();
+          render();
+        });
+      } else {
+        showToast(`${code} · ${t('Copied to clipboard')}`);
       }
-      showToast(t('Copied to clipboard'));
     }
 
     function toggleUsed(code) {
-      const idx = used.indexOf(code);
-      if (idx < 0) {
-        used.push(code);
+      if (used.has(code)) {
+        used.delete(code);
       } else {
-        used.splice(idx, 1);
+        used.add(code);
+        expired.delete(code);
       }
-      localStorage.setItem(usedKey, JSON.stringify(used));
+      persistState();
       render();
     }
 
-    function vote(code, isWorked) {
-      const v = votes[code] || { w: 0, f: 0, m: null };
-      if (v.m === isWorked) {
-        v[isWorked ? 'w' : 'f']--;
-        v.m = null;
+    function toggleExpired(code) {
+      const wasExpired = expired.has(code);
+      const wasUsed = used.has(code);
+      if (wasExpired) {
+        expired.delete(code);
       } else {
-        if (v.m !== null) v[v.m ? 'w' : 'f']--;
-        v[isWorked ? 'w' : 'f']++;
-        v.m = isWorked;
+        expired.add(code);
+        used.delete(code);
       }
-      votes[code] = v;
-      localStorage.setItem(voteKey, JSON.stringify(votes));
+      persistState();
       render();
+      if (!wasExpired) {
+        showToast(`${code} marked expired`, () => {
+          expired.delete(code);
+          if (wasUsed) used.add(code);
+          persistState();
+          render();
+        });
+      }
+    }
+
+    function removeCustom(code) {
+      customCodes = customCodes.filter(c => c !== code);
+      used.delete(code);
+      expired.delete(code);
+      persistState();
+      render();
+      showToast(`Removed ${code}`);
     }
 
     function render() {
-      const totalUsed = used.length;
-      countBadge.textContent = `${totalUsed}/${codes.length} ${t('used')}`;
+      const list = allCodes();
+      const total = list.length;
+      const usedList = list.filter(c => used.has(c));
+      const expiredList = list.filter(c => expired.has(c) && !used.has(c));
+      const unusedList = list.filter(c => !used.has(c) && !expired.has(c));
 
-      const filtered = codes.filter(code => {
-        const isUsed = used.includes(code);
-        if (currentFilter === 'unused' && isUsed) return false;
+      countBadge.textContent = `${usedList.length}/${total}`;
+      $('progress-label').innerHTML = `<strong>${usedList.length}</strong> of ${total} redeemed`;
+      $('remaining-label').textContent = `${unusedList.length} unused${expiredList.length ? ` · ${expiredList.length} expired` : ''}`;
+      $('progress-fill').style.width = total ? `${Math.round((usedList.length / total) * 100)}%` : '0%';
+
+      $('cnt-all').textContent = `(${total})`;
+      $('cnt-unused').textContent = `(${unusedList.length})`;
+      $('cnt-used').textContent = `(${usedList.length})`;
+      $('cnt-expired').textContent = `(${expiredList.length})`;
+
+      const nextUnused = unusedList[0] || null;
+      copyNextBtn.disabled = !nextUnused;
+      copyNextBtn.textContent = nextUnused ? `Copy next: ${nextUnused}` : 'All codes redeemed';
+      copyAllBtn.disabled = unusedList.length === 0;
+      resetBtn.disabled = usedList.length === 0 && expiredList.length === 0;
+
+      const q = searchQuery.toLowerCase();
+      let filtered = list.filter(code => {
+        const isUsed = used.has(code);
+        const isExp = expired.has(code) && !isUsed;
+        if (currentFilter === 'unused' && (isUsed || isExp)) return false;
         if (currentFilter === 'used' && !isUsed) return false;
-        if (searchQuery && !code.toLowerCase().includes(searchQuery.toLowerCase())) return false;
+        if (currentFilter === 'expired' && !isExp) return false;
+        if (q) {
+          const src = sourceTag(code).label.toLowerCase();
+          const dt = (codeDates[code] || '').toLowerCase();
+          if (!code.toLowerCase().includes(q) && !src.includes(q) && !dt.includes(q)) return false;
+        }
         return true;
       });
 
+      if (currentFilter === 'all') {
+        const rank = c => (used.has(c) ? 1 : (expired.has(c) ? 2 : 0));
+        filtered = [...filtered].sort((a, b) => rank(a) - rank(b));
+      }
+
       if (filtered.length === 0) {
-        container.innerHTML = `<div style="text-align:center; padding: 40px 20px; color: var(--text-muted); font-size:14px;">${t('No promo codes found')}</div>`;
+        container.innerHTML = `<div class="empty-state">${esc(t('No promo codes found'))}</div>`;
         return;
       }
 
       container.innerHTML = filtered.map(code => {
-        const isUsed = used.includes(code);
-        const v = votes[code] || { w: 0, f: 0, m: null };
-        const date = codeDates[code];
+        const isUsed = used.has(code);
+        const isExp = expired.has(code) && !isUsed;
+        const isCustom = customCodes.includes(code);
+        const src = sourceTag(code);
+        const dt = dateInfo(code);
+        const cardCls = isUsed ? 'is-used' : (isExp ? 'is-expired' : (dt?.recent ? 'is-recent' : ''));
 
         return `
-          <div class="code-card ${isUsed ? 'is-used' : ''}">
+          <article class="code-card ${cardCls}" data-code="${esc(code)}">
             <div class="card-info">
-              <div class="code-title">${code}</div>
+              <div class="code-title">${esc(code)}</div>
               <div class="code-meta">
-                ${date ? `<span class="date-tag">${date}</span>` : ''}
-                <div class="vote-counts">
-                  <span class="count-work">✓ ${v.w}</span>
-                  <span class="count-fail">✕ ${v.f}</span>
-                </div>
+                ${dt?.recent && !isUsed && !isExp ? '<span class="pill pill-new">New</span>' : ''}
+                <span class="pill ${src.cls}">${esc(src.label)}</span>
+                ${dt ? `<span class="pill">${esc(dt.iso)}${dt.age ? ` · ${esc(dt.age)}` : ''}</span>` : ''}
+                ${isExp ? '<span class="pill pill-expired">Expired</span>' : ''}
               </div>
             </div>
-
             <div class="card-actions">
-              <div class="vote-btns">
-                <button class="btn-vote ${v.m === true ? 'active-work' : ''}" onclick="vote('${code}', true)" title="Worked">✓</button>
-                <button class="btn-vote ${v.m === false ? 'active-fail' : ''}" onclick="vote('${code}', false)" title="Didn't work">✕</button>
-              </div>
-
-              <button class="btn-action btn-used ${isUsed ? 'active' : ''}" onclick="toggleUsed('${code}')">
-                ${isUsed ? '✓' : t('Used')}
-              </button>
-
-              <button class="btn-action btn-copy" onclick="copyCode('${code}')">
-                ${t('Copy')}
-              </button>
+              <button type="button" class="btn btn-primary btn-copy" data-act="copy">${esc(t('Copy'))}</button>
+              <button type="button" class="btn btn-used ${isUsed ? 'active' : ''}" data-act="used" aria-pressed="${isUsed}" title="Mark as redeemed">${isUsed ? '✓' : esc(t('Used'))}</button>
+              ${isCustom
+                ? '<button type="button" class="btn btn-exp" data-act="remove" aria-label="Remove custom code" title="Remove custom code">🗑</button>'
+                : `<button type="button" class="btn btn-exp ${isExp ? 'active' : ''}" data-act="expired" aria-pressed="${isExp}" aria-label="Mark expired" title="Mark expired">✕</button>`}
             </div>
-          </div>
+          </article>
         `;
       }).join('');
 
@@ -606,16 +985,92 @@
       }
     }
 
-    /* Event Listeners */
+    container.addEventListener('click', e => {
+      const btn = e.target.closest('[data-act]');
+      if (!btn) return;
+      const card = btn.closest('[data-code]');
+      if (!card) return;
+      const code = card.dataset.code;
+      const act = btn.dataset.act;
+      if (act === 'copy') copyCode(code);
+      else if (act === 'used') toggleUsed(code);
+      else if (act === 'expired') toggleExpired(code);
+      else if (act === 'remove') removeCustom(code);
+    });
+
+    copyNextBtn.addEventListener('click', () => {
+      const next = allCodes().find(c => !used.has(c) && !expired.has(c));
+      if (next) copyCode(next);
+    });
+
+    copyAllBtn.addEventListener('click', async () => {
+      const unusedList = allCodes().filter(c => !used.has(c) && !expired.has(c));
+      if (!unusedList.length) return;
+      await writeClipboard(unusedList.join('\n'));
+      showToast(`Copied ${unusedList.length} unused codes`);
+    });
+
+    autoMarkInput.checked = autoMark;
+    autoMarkInput.addEventListener('change', () => {
+      autoMark = autoMarkInput.checked;
+      try { localStorage.setItem(autoMarkKey, autoMark ? '1' : '0'); } catch {}
+    });
+
+    resetBtn.addEventListener('click', () => {
+      if (!used.size && !expired.size) return;
+      if (!confirm('Clear all Used and Expired marks on this device?')) return;
+      used.clear();
+      expired.clear();
+      persistState();
+      render();
+      showToast('Marks cleared');
+    });
+
+    addForm.addEventListener('submit', e => {
+      e.preventDefault();
+      const raw = addInput.value.trim().toUpperCase().replace(/\s+/g, '');
+      if (!raw) return;
+      if (allCodes().includes(raw)) {
+        showToast(`${raw} is already in the list`);
+        return;
+      }
+      customCodes.unshift(raw);
+      persistState();
+      addInput.value = '';
+      render();
+      showToast(`Added ${raw}`);
+    });
+
+    toastUndo.addEventListener('click', () => {
+      if (undoHandler) {
+        const fn = undoHandler;
+        undoHandler = null;
+        fn();
+      }
+      toast.classList.remove('show');
+    });
+
     searchInput.addEventListener('input', e => {
       searchQuery = e.target.value.trim();
+      searchClear.hidden = !searchQuery;
+      render();
+    });
+    searchClear.addEventListener('click', () => {
+      searchInput.value = '';
+      searchQuery = '';
+      searchClear.hidden = true;
+      searchInput.focus();
       render();
     });
 
     tabBtns.forEach(btn => {
       btn.addEventListener('click', () => {
-        tabBtns.forEach(b => b.classList.remove('active'));
+        tabBtns.forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
         btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
         currentFilter = btn.dataset.filter;
         render();
       });
@@ -624,21 +1079,23 @@
     function setTheme(theme) {
       const isDay = theme === 'day';
       document.documentElement.classList.toggle('day', isDay);
-      themeBtn.textContent = isDay ? '☼' : '☾';
-      localStorage.setItem('zroute-theme', theme);
+      themeBtn.textContent = isDay ? '☾' : '☼';
+      const meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.content = isDay ? '#f2f2f7' : '#000000';
+      try { localStorage.setItem('theme', isDay ? 'day' : 'night'); } catch {}
     }
 
     themeBtn.addEventListener('click', () => {
-      const isDay = document.documentElement.classList.contains('day');
-      setTheme(isDay ? 'night' : 'day');
+      setTheme(document.documentElement.classList.contains('day') ? 'night' : 'day');
     });
 
-    document.addEventListener('languagechange', () => {
-      render();
-    });
+    document.addEventListener('languagechange', () => render());
 
-    // Init theme (defaulting to night/OLED black)
-    setTheme(localStorage.getItem('zroute-theme') || 'night');
+    const savedTheme = (() => {
+      try { return localStorage.getItem('theme') || localStorage.getItem('zroute-theme'); }
+      catch { return null; }
+    })();
+    setTheme(savedTheme || (matchMedia('(prefers-color-scheme: light)').matches ? 'day' : 'night'));
 
     render();
   </script>
