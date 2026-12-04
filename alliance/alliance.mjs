@@ -1,4 +1,4 @@
-import { calcVsDay } from './model.mjs';
+import { calcVsDay, selectVsWeeklyRewards } from './model.mjs';
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -70,6 +70,13 @@ function renderVsDay() {
     <td><input type="number" class="vs-qty" data-sid="${r.id}" min="0" max="100000000" step="1" value="${vsCounts[r.id] || 0}" aria-label="Quantity for ${esc(r.text)}"></td>
     <td>${r.earned.toLocaleString('en-US')}</td>
   </tr>`).join('');
+
+  $('vs-weekly').innerHTML = selectVsWeeklyRewards(DATA.vs_duel.weekly_rewards, includeSeason).map(w => `<tr>
+    <th scope="row">${esc(w.title)}</th>
+    <td>${w.score.toLocaleString('en-US')}</td>
+    <td>${esc(w.tips)}</td>
+    <td>${w.rewards.map(r => `${esc(r.name)} ×${r.count}`).join(', ')}</td>
+  </tr>`).join('');
 }
 
 function renderTechTree() {
@@ -111,13 +118,6 @@ async function init() {
     renderVsDayTabs();
     renderVsBuffInputs();
     renderVsDay();
-
-    $('vs-weekly').innerHTML = DATA.vs_duel.weekly_rewards.map(w => `<tr>
-      <th scope="row">${esc(w.title)}</th>
-      <td>${w.score.toLocaleString('en-US')}</td>
-      <td>${esc(w.tips)}</td>
-      <td>${w.rewards.map(r => `${esc(r.name)} ×${r.count}`).join(', ')}</td>
-    </tr>`).join('');
 
     renderTechTree();
 

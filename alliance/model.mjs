@@ -7,7 +7,7 @@ export function calcVsSourceMultiplier(src, buffs) {
   return 1 + pct / 100;
 }
 
-export function calcVsDay(dayData, counts = {}, buffs = {}, includeSeason = false) {
+export function calcVsDay(dayData, counts = {}, buffs = {}, includeSeason = true) {
   let totalPoints = 0;
   const rows = [];
   for (const src of dayData.sources) {
@@ -25,7 +25,8 @@ export function calcVsDay(dayData, counts = {}, buffs = {}, includeSeason = fals
       earned,
     });
   }
-  const chests = dayData.chests.map(c => ({
+  const activeChests = (includeSeason && dayData.season_chests?.length) ? dayData.season_chests : dayData.chests;
+  const chests = activeChests.map(c => ({
     ...c,
     unlocked: totalPoints >= c.goal,
   }));
@@ -41,4 +42,10 @@ export function calcVsDay(dayData, counts = {}, buffs = {}, includeSeason = fals
     unlockedCount,
     nextChest,
   };
+}
+
+export function selectVsWeeklyRewards(weeklyRewards = [], includeSeason = true) {
+  const stageId = includeSeason ? 580010001 : 570010001;
+  const filtered = weeklyRewards.filter(w => w.stage_id === stageId);
+  return filtered.length ? filtered : weeklyRewards;
 }

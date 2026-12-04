@@ -6,7 +6,7 @@ import { runInNewContext } from 'node:vm';
 import { starLabel, getCurveRow, upgradeCost, rosterTotals, producerRoiHref } from '../survivors/model.mjs';
 import { exclusiveLevelCost, strengthenCost, honorWallCost } from '../gear/exclusive_model.mjs';
 import { batchSoldierCost, vipDelta, decoUpgradeCost } from '../troops/model.mjs';
-import { calcVsDay } from '../alliance/model.mjs';
+import { calcVsDay, selectVsWeeklyRewards } from '../alliance/model.mjs';
 import { digSpeedMultiplier, pullSuccessChance } from '../world/model.mjs';
 
 const root = new URL('../', import.meta.url);
@@ -107,13 +107,30 @@ assert.ok(teslaMax.totalCost > 0 && teslaMax.toB[20005] === 0.45);
 
 // 5. VS Duel & Alliance Tech & Gifts
 assert.equal(allianceSystems.vs_duel.days.length, 6);
+assert.match(read('alliance/index.html'), /<input\b[^>]*id="vs-season"[^>]*\bchecked\b/);
 const day4 = allianceSystems.vs_duel.days[3];
 assert.equal(day4.chests.length, 9);
 assert.equal(day4.chests[8].goal, 7190000);
+assert.equal(day4.season_chests.length, 9);
+const vsDefault = calcVsDay(day4);
+assert.equal(vsDefault.rows.length, 8);
+assert.ok(vsDefault.rows.some(r => r.id === 13028));
+assert.ok(vsDefault.chests[8].rewards.some(r => r.name === 'Universal Exclusive Weapon Shard'));
+assert.ok(vsDefault.chests[8].rewards.some(r => r.name === 'Advanced Wingman Component'));
 const urShardSrc = day4.sources.find(s => s.id === 1378);
 const diamondSrc = day4.sources.find(s => s.id === 1366);
 const vsRes = calcVsDay(day4, { [urShardSrc.id]: 100, [diamondSrc.id]: 1000 }, { globalPct: 100, byBenefitId: {} }, false);
 assert.equal(vsRes.totalPoints, 100 * 10500 * 2 + 1000 * 35);
+assert.equal(vsRes.rows.length, 7);
+assert.equal(vsRes.chests[8].rewards.some(r => r.name === 'Universal Exclusive Weapon Shard'), false);
+const s1Weekly = selectVsWeeklyRewards(allianceSystems.vs_duel.weekly_rewards);
+assert.equal(s1Weekly.length, 3);
+assert.ok(s1Weekly.every(w => w.stage_id === 580010001));
+assert.ok(s1Weekly.some(w => w.score === 1000000));
+const stdWeekly = selectVsWeeklyRewards(allianceSystems.vs_duel.weekly_rewards, false);
+assert.equal(stdWeekly.length, 3);
+assert.ok(stdWeekly.every(w => w.stage_id === 570010001));
+assert.ok(stdWeekly.some(w => w.score === 200000));
 assert.equal(allianceSystems.alliance_tech.trees.reduce((s, t) => s + t.techs.length, 0), 58);
 assert.equal(allianceSystems.alliance_gifts.levels.length, 40);
 

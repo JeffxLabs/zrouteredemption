@@ -113,6 +113,33 @@
             "count": 1000
           }
         ],
+        "season_day_rewards": [
+          {
+            "id": "item_exclusiveWeapon_universalFragment",
+            "name": "Universal Exclusive Weapon Shard",
+            "count": 1
+          },
+          {
+            "id": "item_research_info",
+            "name": "Research Data",
+            "count": 400
+          },
+          {
+            "id": "item_Material_universalFragment_5",
+            "name": "UR Omni Hero Shard",
+            "count": 1
+          },
+          {
+            "id": "item_tactical_supply_random_box",
+            "name": "Tactical Box",
+            "count": 15
+          },
+          {
+            "id": "item_equipment_enhanceStone",
+            "name": "Refined Stone",
+            "count": 1000
+          }
+        ],
         "sources": [
           {
             "id": 1363,
@@ -566,6 +593,384 @@
               }
             ]
           }
+        ],
+        "season_chests": [
+          {
+            "stage": 1,
+            "goal": 38000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 8000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 18
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 18
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 18
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 2,
+            "goal": 145000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 9500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 4
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 32
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 32
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 32
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 3,
+            "goal": 550000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 18000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_3",
+                "name": "SR Omni Hero Shard",
+                "count": 4
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 4
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 500
+              },
+              {
+                "id": "item_fighter_jet_experience_card_2",
+                "name": "Advanced Wingman Component",
+                "count": 10
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 4,
+            "goal": 650000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 7500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 5,
+            "goal": 1020000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 8700,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 6,
+            "goal": 2280000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 24500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_4",
+                "name": "SSR Omni Hero Shard",
+                "count": 3
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 12
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 800
+              },
+              {
+                "id": "item_fighter_jet_experience_card_2",
+                "name": "Advanced Wingman Component",
+                "count": 10
+              },
+              {
+                "id": "item_exclusiveWeapon_universalFragment",
+                "name": "Universal Exclusive Weapon Shard",
+                "count": 1
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 7,
+            "goal": 2630000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 25000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 190
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 3
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 8,
+            "goal": 3620000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 47000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 220
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 13
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 1900
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 9,
+            "goal": 7190000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 67000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 390
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 16
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 2300
+              },
+              {
+                "id": "item_fighter_jet_experience_card_2",
+                "name": "Advanced Wingman Component",
+                "count": 10
+              },
+              {
+                "id": "item_exclusiveWeapon_universalFragment",
+                "name": "Universal Exclusive Weapon Shard",
+                "count": 1
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          }
         ]
       },
       {
@@ -574,6 +979,33 @@
         "title": "Base Construction",
         "stage_points": 2,
         "day_rewards": [
+          {
+            "id": "item_research_info",
+            "name": "Research Data",
+            "count": 400
+          },
+          {
+            "id": "item_Material_universalFragment_5",
+            "name": "UR Omni Hero Shard",
+            "count": 1
+          },
+          {
+            "id": "item_tactical_supply_random_box",
+            "name": "Tactical Box",
+            "count": 15
+          },
+          {
+            "id": "item_equipment_enhanceStone",
+            "name": "Refined Stone",
+            "count": 1000
+          }
+        ],
+        "season_day_rewards": [
+          {
+            "id": "item_exclusiveWeapon_universalFragment",
+            "name": "Universal Exclusive Weapon Shard",
+            "count": 1
+          },
           {
             "id": "item_research_info",
             "name": "Research Data",
@@ -1012,6 +1444,384 @@
               }
             ]
           }
+        ],
+        "season_chests": [
+          {
+            "stage": 1,
+            "goal": 38000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 8000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 18
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 18
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 18
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 2,
+            "goal": 145000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 9500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 4
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 32
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 32
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 32
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 3,
+            "goal": 550000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 18000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_3",
+                "name": "SR Omni Hero Shard",
+                "count": 4
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 4
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 500
+              },
+              {
+                "id": "item_fighter_jet_experience_card_2",
+                "name": "Advanced Wingman Component",
+                "count": 10
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 4,
+            "goal": 650000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 7500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 5,
+            "goal": 1020000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 8700,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 6,
+            "goal": 2280000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 24500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_4",
+                "name": "SSR Omni Hero Shard",
+                "count": 3
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 12
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 800
+              },
+              {
+                "id": "item_fighter_jet_experience_card_2",
+                "name": "Advanced Wingman Component",
+                "count": 10
+              },
+              {
+                "id": "item_exclusiveWeapon_universalFragment",
+                "name": "Universal Exclusive Weapon Shard",
+                "count": 1
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 7,
+            "goal": 2630000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 25000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 190
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 3
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 8,
+            "goal": 3620000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 47000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 220
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 13
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 1900
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 9,
+            "goal": 7190000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 67000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 390
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 16
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 2300
+              },
+              {
+                "id": "item_fighter_jet_experience_card_2",
+                "name": "Advanced Wingman Component",
+                "count": 10
+              },
+              {
+                "id": "item_exclusiveWeapon_universalFragment",
+                "name": "Universal Exclusive Weapon Shard",
+                "count": 1
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          }
         ]
       },
       {
@@ -1020,6 +1830,33 @@
         "title": "Tech Research",
         "stage_points": 2,
         "day_rewards": [
+          {
+            "id": "item_research_info",
+            "name": "Research Data",
+            "count": 400
+          },
+          {
+            "id": "item_Material_universalFragment_5",
+            "name": "UR Omni Hero Shard",
+            "count": 1
+          },
+          {
+            "id": "item_tactical_supply_random_box",
+            "name": "Tactical Box",
+            "count": 15
+          },
+          {
+            "id": "item_equipment_enhanceStone",
+            "name": "Refined Stone",
+            "count": 1000
+          }
+        ],
+        "season_day_rewards": [
+          {
+            "id": "item_exclusiveWeapon_universalFragment",
+            "name": "Universal Exclusive Weapon Shard",
+            "count": 1
+          },
           {
             "id": "item_research_info",
             "name": "Research Data",
@@ -1516,6 +2353,384 @@
               }
             ]
           }
+        ],
+        "season_chests": [
+          {
+            "stage": 1,
+            "goal": 38000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 8000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 18
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 18
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 18
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 2,
+            "goal": 145000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 9500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 4
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 32
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 32
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 32
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 3,
+            "goal": 550000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 18000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_3",
+                "name": "SR Omni Hero Shard",
+                "count": 4
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 4
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 500
+              },
+              {
+                "id": "item_fighter_jet_experience_card_2",
+                "name": "Advanced Wingman Component",
+                "count": 10
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 4,
+            "goal": 650000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 7500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 5,
+            "goal": 1020000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 8700,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 6,
+            "goal": 2280000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 24500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_4",
+                "name": "SSR Omni Hero Shard",
+                "count": 3
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 12
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 800
+              },
+              {
+                "id": "item_fighter_jet_experience_card_2",
+                "name": "Advanced Wingman Component",
+                "count": 10
+              },
+              {
+                "id": "item_exclusiveWeapon_universalFragment",
+                "name": "Universal Exclusive Weapon Shard",
+                "count": 1
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 7,
+            "goal": 2630000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 25000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 190
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 3
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 8,
+            "goal": 3620000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 47000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 220
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 13
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 1900
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 9,
+            "goal": 7190000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 67000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 390
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 16
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 2300
+              },
+              {
+                "id": "item_fighter_jet_experience_card_2",
+                "name": "Advanced Wingman Component",
+                "count": 10
+              },
+              {
+                "id": "item_exclusiveWeapon_universalFragment",
+                "name": "Universal Exclusive Weapon Shard",
+                "count": 1
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          }
         ]
       },
       {
@@ -1524,6 +2739,33 @@
         "title": "Recruit",
         "stage_points": 2,
         "day_rewards": [
+          {
+            "id": "item_research_info",
+            "name": "Research Data",
+            "count": 400
+          },
+          {
+            "id": "item_Material_universalFragment_5",
+            "name": "UR Omni Hero Shard",
+            "count": 1
+          },
+          {
+            "id": "item_tactical_supply_random_box",
+            "name": "Tactical Box",
+            "count": 15
+          },
+          {
+            "id": "item_equipment_enhanceStone",
+            "name": "Refined Stone",
+            "count": 1000
+          }
+        ],
+        "season_day_rewards": [
+          {
+            "id": "item_exclusiveWeapon_universalFragment",
+            "name": "Universal Exclusive Weapon Shard",
+            "count": 1
+          },
           {
             "id": "item_research_info",
             "name": "Research Data",
@@ -1978,6 +3220,384 @@
               }
             ]
           }
+        ],
+        "season_chests": [
+          {
+            "stage": 1,
+            "goal": 38000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 8000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 18
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 18
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 18
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 2,
+            "goal": 145000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 9500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 4
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 32
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 32
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 32
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 3,
+            "goal": 550000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 18000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_3",
+                "name": "SR Omni Hero Shard",
+                "count": 4
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 4
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 500
+              },
+              {
+                "id": "item_fighter_jet_experience_card_2",
+                "name": "Advanced Wingman Component",
+                "count": 10
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 4,
+            "goal": 650000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 7500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 5,
+            "goal": 1020000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 8700,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 6,
+            "goal": 2280000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 24500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_4",
+                "name": "SSR Omni Hero Shard",
+                "count": 3
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 12
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 800
+              },
+              {
+                "id": "item_fighter_jet_experience_card_2",
+                "name": "Advanced Wingman Component",
+                "count": 10
+              },
+              {
+                "id": "item_exclusiveWeapon_universalFragment",
+                "name": "Universal Exclusive Weapon Shard",
+                "count": 1
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 7,
+            "goal": 2630000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 25000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 190
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 3
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 8,
+            "goal": 3620000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 47000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 220
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 13
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 1900
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 9,
+            "goal": 7190000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 67000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 390
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 16
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 2300
+              },
+              {
+                "id": "item_fighter_jet_experience_card_2",
+                "name": "Advanced Wingman Component",
+                "count": 10
+              },
+              {
+                "id": "item_exclusiveWeapon_universalFragment",
+                "name": "Universal Exclusive Weapon Shard",
+                "count": 1
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          }
         ]
       },
       {
@@ -1986,6 +3606,33 @@
         "title": "Prepare for Development",
         "stage_points": 2,
         "day_rewards": [
+          {
+            "id": "item_research_info",
+            "name": "Research Data",
+            "count": 400
+          },
+          {
+            "id": "item_Material_universalFragment_5",
+            "name": "UR Omni Hero Shard",
+            "count": 1
+          },
+          {
+            "id": "item_tactical_supply_random_box",
+            "name": "Tactical Box",
+            "count": 15
+          },
+          {
+            "id": "item_equipment_enhanceStone",
+            "name": "Refined Stone",
+            "count": 1000
+          }
+        ],
+        "season_day_rewards": [
+          {
+            "id": "item_exclusiveWeapon_universalFragment",
+            "name": "Universal Exclusive Weapon Shard",
+            "count": 1
+          },
           {
             "id": "item_research_info",
             "name": "Research Data",
@@ -2545,6 +4192,384 @@
               }
             ]
           }
+        ],
+        "season_chests": [
+          {
+            "stage": 1,
+            "goal": 38000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 8000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 18
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 18
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 18
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 2,
+            "goal": 145000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 9500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 4
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 32
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 32
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 32
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 3,
+            "goal": 550000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 18000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_3",
+                "name": "SR Omni Hero Shard",
+                "count": 4
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 4
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 500
+              },
+              {
+                "id": "item_fighter_jet_experience_card_2",
+                "name": "Advanced Wingman Component",
+                "count": 10
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 4,
+            "goal": 650000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 7500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 5,
+            "goal": 1020000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 8700,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 6,
+            "goal": 2280000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 24500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_4",
+                "name": "SSR Omni Hero Shard",
+                "count": 3
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 12
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 800
+              },
+              {
+                "id": "item_fighter_jet_experience_card_2",
+                "name": "Advanced Wingman Component",
+                "count": 10
+              },
+              {
+                "id": "item_exclusiveWeapon_universalFragment",
+                "name": "Universal Exclusive Weapon Shard",
+                "count": 1
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 7,
+            "goal": 2630000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 25000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 190
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 3
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 8,
+            "goal": 3620000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 47000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 220
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 13
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 1900
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 9,
+            "goal": 7190000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 67000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 390
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 16
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 2300
+              },
+              {
+                "id": "item_fighter_jet_experience_card_2",
+                "name": "Advanced Wingman Component",
+                "count": 10
+              },
+              {
+                "id": "item_exclusiveWeapon_universalFragment",
+                "name": "Universal Exclusive Weapon Shard",
+                "count": 1
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          }
         ]
       },
       {
@@ -2553,6 +4578,33 @@
         "title": "Enemy Buster (Killed)",
         "stage_points": 4,
         "day_rewards": [
+          {
+            "id": "item_research_info",
+            "name": "Research Data",
+            "count": 400
+          },
+          {
+            "id": "item_Material_universalFragment_5",
+            "name": "UR Omni Hero Shard",
+            "count": 1
+          },
+          {
+            "id": "item_tactical_supply_random_box",
+            "name": "Tactical Box",
+            "count": 15
+          },
+          {
+            "id": "item_equipment_enhanceStone",
+            "name": "Refined Stone",
+            "count": 1000
+          }
+        ],
+        "season_day_rewards": [
+          {
+            "id": "item_exclusiveWeapon_universalFragment",
+            "name": "Universal Exclusive Weapon Shard",
+            "count": 1
+          },
           {
             "id": "item_research_info",
             "name": "Research Data",
@@ -3314,6 +5366,384 @@
                 "id": "item_equipment_enhanceStone",
                 "name": "Refined Stone",
                 "count": 2300
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          }
+        ],
+        "season_chests": [
+          {
+            "stage": 1,
+            "goal": 38000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 8000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 18
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 18
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 18
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 2,
+            "goal": 145000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 9500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_10",
+                "name": "10 Diamonds",
+                "count": 4
+              },
+              {
+                "id": "item_wood_50k",
+                "name": "50K Metal",
+                "count": 32
+              },
+              {
+                "id": "item_food_50k",
+                "name": "50K Food",
+                "count": 32
+              },
+              {
+                "id": "item_steel_30k",
+                "name": "30K Oil",
+                "count": 32
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 3,
+            "goal": 550000,
+            "tech_gate_id": null,
+            "tech_gate_name": null,
+            "reward_worth": 18000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_3",
+                "name": "SR Omni Hero Shard",
+                "count": 4
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 4
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 500
+              },
+              {
+                "id": "item_fighter_jet_experience_card_2",
+                "name": "Advanced Wingman Component",
+                "count": 10
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 4,
+            "goal": 650000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 7500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 8
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 5,
+            "goal": 1020000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 8700,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 40
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 1
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 12
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 6,
+            "goal": 2280000,
+            "tech_gate_id": 9004,
+            "tech_gate_name": "Medium Reward",
+            "reward_worth": 24500,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 120
+              },
+              {
+                "id": "item_Material_universalFragment_4",
+                "name": "SSR Omni Hero Shard",
+                "count": 3
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 12
+              },
+              {
+                "id": "item_drone_componentBox_2",
+                "name": "Lv.2 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 800
+              },
+              {
+                "id": "item_fighter_jet_experience_card_2",
+                "name": "Advanced Wingman Component",
+                "count": 10
+              },
+              {
+                "id": "item_exclusiveWeapon_universalFragment",
+                "name": "Universal Exclusive Weapon Shard",
+                "count": 1
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 7,
+            "goal": 2630000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 25000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 190
+              },
+              {
+                "id": "item_Box_gem_50",
+                "name": "50 Diamonds",
+                "count": 3
+              },
+              {
+                "id": "item_castleBox_Metal_2",
+                "name": "SR Metal Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Food_2",
+                "name": "SR Food Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_castleBox_Energy_2",
+                "name": "SR Oil Lv. Chest",
+                "count": 16
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 8,
+            "goal": 3620000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 47000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 220
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 13
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 1900
+              },
+              {
+                "id": "item_optionalBox_Resource",
+                "name": "Resource Chest",
+                "count": 10
+              }
+            ]
+          },
+          {
+            "stage": 9,
+            "goal": 7190000,
+            "tech_gate_id": 9010,
+            "tech_gate_name": "Ultimate Reward",
+            "reward_worth": 67000,
+            "rewards": [
+              {
+                "id": "item_research_info",
+                "name": "Research Data",
+                "count": 390
+              },
+              {
+                "id": "item_Material_universalFragment_5",
+                "name": "UR Omni Hero Shard",
+                "count": 1
+              },
+              {
+                "id": "item_tactical_supply_random_box",
+                "name": "Tactical Box",
+                "count": 16
+              },
+              {
+                "id": "item_drone_componentBox_3",
+                "name": "Lv.3 Fighter Component Chest",
+                "count": 1
+              },
+              {
+                "id": "item_equipment_enhanceStone",
+                "name": "Refined Stone",
+                "count": 2300
+              },
+              {
+                "id": "item_fighter_jet_experience_card_2",
+                "name": "Advanced Wingman Component",
+                "count": 10
+              },
+              {
+                "id": "item_exclusiveWeapon_universalFragment",
+                "name": "Universal Exclusive Weapon Shard",
+                "count": 1
               },
               {
                 "id": "item_optionalBox_Resource",

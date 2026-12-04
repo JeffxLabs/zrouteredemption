@@ -611,21 +611,27 @@ def build_alliance_systems(t, en):
             if pid in ps_by_id:
                 sources.append(make_src(ps_by_id[pid], True))
 
-        chests = []
-        for tr in tr_by_cfg.get(tid, []):
-            gate_id = None
-            conds = tr.get('openCondition', {})
-            for c in (conds.values() if isinstance(conds, dict) else (conds or [])):
-                if c.get('id') == 20201 and str(c.get('param1', '')).isdigit():
-                    gate_id = int(c['param1'])
-            chests.append({
-                'stage': tr['stage'],
-                'goal': tr['goalvalue1'],
-                'tech_gate_id': gate_id,
-                'tech_gate_name': txt(en, ct.get(gate_id, {}).get('name', '')) if gate_id else None,
-                'reward_worth': tr['rewardWorth'],
-                'rewards': resolve_rewards(tr['reward'], items_tbl, en),
-            })
+        def build_chests(target_id):
+            rows = []
+            for tr in tr_by_cfg.get(target_id, []):
+                gate_id = None
+                conds = tr.get('openCondition', {})
+                for c in (conds.values() if isinstance(conds, dict) else (conds or [])):
+                    if c.get('id') == 20201 and str(c.get('param1', '')).isdigit():
+                        gate_id = int(c['param1'])
+                rows.append({
+                    'stage': tr['stage'],
+                    'goal': tr['goalvalue1'],
+                    'tech_gate_id': gate_id,
+                    'tech_gate_name': txt(en, ct.get(gate_id, {}).get('name', '')) if gate_id else None,
+                    'reward_worth': tr['rewardWorth'],
+                    'rewards': resolve_rewards(tr['reward'], items_tbl, en),
+                })
+            return rows
+
+        tid_sea = int(str(s_sea['stageId'])[:7]) if s_sea else None
+        chests = build_chests(tid)
+        season_chests = build_chests(tid_sea) if tid_sea else []
 
         title = txt(en, s.get('rightEntryName', ''))
         if day == 6 and title == 'Killed':
@@ -637,8 +643,10 @@ def build_alliance_systems(t, en):
             'title': title,
             'stage_points': s['stagePoints'],
             'day_rewards': resolve_rewards(s['reward'], items_tbl, en),
+            'season_day_rewards': resolve_rewards(s_sea['reward'], items_tbl, en) if s_sea else [],
             'sources': sources,
             'chests': chests,
+            'season_chests': season_chests,
         })
 
     weekly = []
