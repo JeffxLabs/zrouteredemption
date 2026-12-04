@@ -6340,7 +6340,7 @@
           },
           {
             "id": 1004,
-            "name": "Gathering SpeedⅠ",
+            "name": "Gathering Speed I",
             "desc": "Allies will gather resources more quickly.",
             "row": 2,
             "order": 2,
@@ -6369,7 +6369,7 @@
           },
           {
             "id": 1002,
-            "name": "Rapid ConstructionⅠ",
+            "name": "Rapid Construction I",
             "desc": "Allies' Building SPD",
             "row": 2,
             "order": 3,
@@ -6398,7 +6398,7 @@
           },
           {
             "id": 1005,
-            "name": "Food OutputⅠ",
+            "name": "Food Output I",
             "desc": "Increased Food Output in Allied Cities",
             "row": 3,
             "order": 1,
@@ -6427,7 +6427,7 @@
           },
           {
             "id": 1006,
-            "name": "Iron Mine OutputⅠ",
+            "name": "Iron Mine Output I",
             "desc": "Allies' Metal Output in City +",
             "row": 3,
             "order": 2,
@@ -6456,7 +6456,7 @@
           },
           {
             "id": 1007,
-            "name": "Oil OutputⅠ",
+            "name": "Oil Output I",
             "desc": "Allies' Oil Output +",
             "row": 3,
             "order": 3,
@@ -6793,7 +6793,7 @@
           },
           {
             "id": 2001,
-            "name": "Troop LoadⅠ",
+            "name": "Troop Load I",
             "desc": "Allies' Troop Load + DMG from Ambushed Zombies -",
             "row": 2,
             "order": 1,
@@ -6855,7 +6855,7 @@
           },
           {
             "id": 2017,
-            "name": "Troop LoadⅡ",
+            "name": "Troop Load II",
             "desc": "Allies' Troop Load + DMG from Ambushed Zombies -",
             "row": 3,
             "order": 2,
@@ -6889,7 +6889,7 @@
           },
           {
             "id": 2003,
-            "name": "Instructor's TrainingⅠ",
+            "name": "Instructor's Training I",
             "desc": "Allies will spend fewer resources on Soldier Training.",
             "row": 3,
             "order": 3,
@@ -6951,7 +6951,7 @@
           },
           {
             "id": 2004,
-            "name": "Field BlockadeⅠ",
+            "name": "Field Blockade I",
             "desc": "March Speed increases when allies attack other bases.",
             "row": 5,
             "order": 1,
@@ -6984,7 +6984,7 @@
           },
           {
             "id": 2006,
-            "name": "Rapid ReinforcementⅠ",
+            "name": "Rapid Reinforcement I",
             "desc": "March Speed increases when allies reinforce.",
             "row": 5,
             "order": 2,
@@ -7017,7 +7017,7 @@
           },
           {
             "id": 2005,
-            "name": "Swift SiegeⅠ",
+            "name": "Swift Siege I",
             "desc": "March Speed increases when allies attack cities.",
             "row": 5,
             "order": 3,
@@ -7050,7 +7050,7 @@
           },
           {
             "id": 2011,
-            "name": "Intensive HealingⅠ",
+            "name": "Intensive Healing I",
             "desc": "Allies will spend fewer resources on healing troops.",
             "row": 6,
             "order": 1,
@@ -7121,7 +7121,7 @@
           },
           {
             "id": 2008,
-            "name": "Team Up HPⅠ",
+            "name": "Team Up HP I",
             "desc": "When allies team up, Hero HP +.",
             "row": 7,
             "order": 1,
@@ -7154,7 +7154,7 @@
           },
           {
             "id": 2009,
-            "name": "Team Up ATKⅠ",
+            "name": "Team Up ATK I",
             "desc": "When allies team up, Hero ATK +.",
             "row": 7,
             "order": 2,
@@ -7187,7 +7187,7 @@
           },
           {
             "id": 2010,
-            "name": "Team Up DEFⅠ",
+            "name": "Team Up DEF I",
             "desc": "When allies team up, Hero DEF +.",
             "row": 7,
             "order": 3,
@@ -7262,7 +7262,7 @@
           },
           {
             "id": 2012,
-            "name": "Garrison HPⅠ",
+            "name": "Garrison HP I",
             "desc": "When allies garrison, Hero HP +.",
             "row": 9,
             "order": 1,
@@ -7291,7 +7291,7 @@
           },
           {
             "id": 2013,
-            "name": "Garrison ATKⅠ",
+            "name": "Garrison ATK I",
             "desc": "When allies garrison, Hero ATK +.",
             "row": 9,
             "order": 2,
@@ -7320,7 +7320,7 @@
           },
           {
             "id": 2014,
-            "name": "Garrison DEFⅠ",
+            "name": "Garrison DEF I",
             "desc": "When allies garrison, Hero DEF +.",
             "row": 9,
             "order": 3,
@@ -7349,7 +7349,7 @@
           },
           {
             "id": 2015,
-            "name": "Training Ground ExpansionⅠ",
+            "name": "Training Ground Expansion I",
             "desc": "Allies' Drill Ground Capacity increases.",
             "row": 10,
             "order": 1,
@@ -7384,7 +7384,7 @@
         "techs": [
           {
             "id": 3001,
-            "name": "Boosted HelpⅠ",
+            "name": "Boosted Help I",
             "desc": "Alliance Help will be more effective, reducing additional time with every assistance.",
             "row": 1,
             "order": 1,
@@ -7418,7 +7418,7 @@
           },
           {
             "id": 3002,
-            "name": "Gathering SpeedⅡ",
+            "name": "Gathering Speed II",
             "desc": "Allies will gather resources more quickly.",
             "row": 1,
             "order": 2,
@@ -7452,7 +7452,7 @@
           },
           {
             "id": 1003,
-            "name": "Boosted HelpⅡ",
+            "name": "Boosted Help II",
             "desc": "Alliance Help will be more effective, reducing additional time with every assistance.",
             "row": 2,
             "order": 1,
@@ -7481,7 +7481,7 @@
           },
           {
             "id": 3004,
-            "name": "Rapid ConstructionⅡ",
+            "name": "Rapid Construction II",
             "desc": "Allies' Building SPD",
             "row": 2,
             "order": 2,
@@ -7515,7 +7515,7 @@
           },
           {
             "id": 3005,
-            "name": "Research RateⅡ",
+            "name": "Research Rate II",
             "desc": "Allies will research technologies faster.",
             "row": 2,
             "order": 3,
@@ -7549,7 +7549,7 @@
           },
           {
             "id": 3006,
-            "name": "Boosted HelpⅢ",
+            "name": "Boosted Help III",
             "desc": "Alliance Help will be more effective, reducing additional time with every assistance.",
             "row": 3,
             "order": 1,
@@ -7583,7 +7583,7 @@
           },
           {
             "id": 3007,
-            "name": "Advanced ResearchⅡ",
+            "name": "Advanced Research II",
             "desc": "Allies will spend fewer resources on Tech Research.",
             "row": 4,
             "order": 1,
@@ -7617,7 +7617,7 @@
           },
           {
             "id": 3008,
-            "name": "Rapid RecruitmentⅡ",
+            "name": "Rapid Recruitment II",
             "desc": "Allies will train soldiers faster.",
             "row": 4,
             "order": 2,
@@ -7651,7 +7651,7 @@
           },
           {
             "id": 3009,
-            "name": "Instructor's TrainingⅡ",
+            "name": "Instructor's Training II",
             "desc": "Allies will spend fewer resources on Soldier Training.",
             "row": 4,
             "order": 3,
@@ -7685,7 +7685,7 @@
           },
           {
             "id": 3010,
-            "name": "Training Ground ExpansionⅡ",
+            "name": "Training Ground Expansion II",
             "desc": "Allies' Drill Ground Capacity increases.",
             "row": 5,
             "order": 1,
@@ -7719,7 +7719,7 @@
           },
           {
             "id": 3011,
-            "name": "Food OutputⅡ",
+            "name": "Food Output II",
             "desc": "Increased Food Output in Allied Cities",
             "row": 6,
             "order": 1,
@@ -7753,7 +7753,7 @@
           },
           {
             "id": 3012,
-            "name": "Iron Mine OutputⅡ",
+            "name": "Iron Mine Output II",
             "desc": "Allies' Metal Output in City +",
             "row": 6,
             "order": 2,
@@ -7787,7 +7787,7 @@
           },
           {
             "id": 3013,
-            "name": "Oil OutputⅡ",
+            "name": "Oil Output II",
             "desc": "Allies' Oil Output +",
             "row": 6,
             "order": 3,
@@ -7871,7 +7871,7 @@
           },
           {
             "id": 3015,
-            "name": "Swift SiegeⅡ",
+            "name": "Swift Siege II",
             "desc": "March Speed increases when allies attack cities.",
             "row": 8,
             "order": 1,
@@ -7905,7 +7905,7 @@
           },
           {
             "id": 3016,
-            "name": "Field BlockadeⅡ",
+            "name": "Field Blockade II",
             "desc": "March Speed increases when allies attack other bases.",
             "row": 8,
             "order": 2,
@@ -7939,7 +7939,7 @@
           },
           {
             "id": 3017,
-            "name": "Rapid ReinforcementⅡ",
+            "name": "Rapid Reinforcement II",
             "desc": "March Speed increases when allies reinforce.",
             "row": 8,
             "order": 3,
@@ -7973,7 +7973,7 @@
           },
           {
             "id": 3018,
-            "name": "Intensive HealingⅡ",
+            "name": "Intensive Healing II",
             "desc": "Allies will spend fewer resources on healing troops.",
             "row": 9,
             "order": 1,
@@ -8007,7 +8007,7 @@
           },
           {
             "id": 3019,
-            "name": "Team Up HPⅡ",
+            "name": "Team Up HP II",
             "desc": "When allies team up, Hero HP +.",
             "row": 10,
             "order": 1,
@@ -8041,7 +8041,7 @@
           },
           {
             "id": 3020,
-            "name": "Team Up ATKⅡ",
+            "name": "Team Up ATK II",
             "desc": "When allies team up, Hero ATK +.",
             "row": 10,
             "order": 2,
@@ -8075,7 +8075,7 @@
           },
           {
             "id": 3021,
-            "name": "Team Up DEFⅡ",
+            "name": "Team Up DEF II",
             "desc": "When allies team up, Hero DEF +.",
             "row": 10,
             "order": 3,
@@ -8109,7 +8109,7 @@
           },
           {
             "id": 3022,
-            "name": "Garrison HPⅡ",
+            "name": "Garrison HP II",
             "desc": "When allies garrison, Hero HP +.",
             "row": 11,
             "order": 1,
@@ -8143,7 +8143,7 @@
           },
           {
             "id": 3023,
-            "name": "Garrison ATKⅡ",
+            "name": "Garrison ATK II",
             "desc": "When allies garrison, Hero ATK +.",
             "row": 11,
             "order": 2,
@@ -8177,7 +8177,7 @@
           },
           {
             "id": 3024,
-            "name": "Garrison DEFⅡ",
+            "name": "Garrison DEF II",
             "desc": "When allies garrison, Hero DEF +.",
             "row": 11,
             "order": 3,

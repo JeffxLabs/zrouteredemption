@@ -12,12 +12,18 @@ ROOT = Path(__file__).resolve().parents[1]
 PINS = json.loads((ROOT / 'data/build-362-expanded-sources.json').read_text())
 SOURCE = PINS['source']
 TAG_RE = re.compile(r'</?(?:color|link|u|b|i|size)\b[^>]*>', re.I)
+ROMAN_MAP = {
+    '\u2160': 'I', '\u2161': 'II', '\u2162': 'III', '\u2163': 'IV', '\u2164': 'V',
+    '\u2165': 'VI', '\u2166': 'VII', '\u2167': 'VIII', '\u2168': 'IX', '\u2169': 'X',
+}
+ROMAN_RE = re.compile(r'[\u2160-\u2169]')
 
 
 def clean_text(value):
     if value is None:
         return ''
     text = TAG_RE.sub('', str(value))
+    text = ROMAN_RE.sub(lambda m: f' {ROMAN_MAP[m.group(0)]}', text)
     return re.sub(r'\s+', ' ', text).strip()
 
 

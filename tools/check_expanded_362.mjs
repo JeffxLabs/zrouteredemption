@@ -15,10 +15,12 @@ const json = rel => JSON.parse(read(rel));
 
 const tagRx = /<\/?(?:color|link|u|b|i|size)\b/i;
 const phRx = /\{\d+\}/;
+const romanRx = /[\u2160-\u216f]/;
 function auditStrings(val, where) {
   if (typeof val === 'string') {
     assert.ok(!tagRx.test(val), `Rich-text tag leaked in ${where}: ${val}`);
     assert.ok(!phRx.test(val), `Unfilled placeholder leaked in ${where}: ${val}`);
+    assert.ok(!romanRx.test(val), `Unicode Roman numeral leaked in ${where}: ${val}`);
   } else if (Array.isArray(val)) {
     val.forEach((x, i) => auditStrings(x, `${where}[${i}]`));
   } else if (val && typeof val === 'object') {
@@ -131,6 +133,9 @@ const stdWeekly = selectVsWeeklyRewards(allianceSystems.vs_duel.weekly_rewards, 
 assert.equal(stdWeekly.length, 3);
 assert.ok(stdWeekly.every(w => w.stage_id === 570010001));
 assert.ok(stdWeekly.some(w => w.score === 200000));
+const allTechNames = allianceSystems.alliance_tech.trees.flatMap(t => t.techs.map(x => x.name));
+assert.ok(allTechNames.includes('Food Output I'));
+assert.ok(allTechNames.includes('Food Output II'));
 assert.equal(allianceSystems.alliance_tech.trees.reduce((s, t) => s + t.techs.length, 0), 58);
 assert.equal(allianceSystems.alliance_gifts.levels.length, 40);
 
