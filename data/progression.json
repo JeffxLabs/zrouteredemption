@@ -61340,13 +61340,13 @@
           "base_time_seconds": 4,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 4200
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 4200
             }
           ],
@@ -61387,13 +61387,13 @@
           "base_time_seconds": 750,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 16800
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 8400
             }
           ],
@@ -61434,13 +61434,13 @@
           "base_time_seconds": 1125,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 33600
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 16800
             }
           ],
@@ -61481,13 +61481,13 @@
           "base_time_seconds": 1688,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 67200
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 33600
             }
           ],
@@ -61528,13 +61528,13 @@
           "base_time_seconds": 2592,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 134400
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 67200
             }
           ],
@@ -61575,13 +61575,13 @@
           "base_time_seconds": 3797,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 188200
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 100800
             }
           ],
@@ -61622,13 +61622,13 @@
           "base_time_seconds": 5696,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 244600
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 151200
             }
           ],
@@ -61669,13 +61669,13 @@
           "base_time_seconds": 8543,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 293500
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 226800
             }
           ],
@@ -61716,13 +61716,13 @@
           "base_time_seconds": 12815,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 352200
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 340200
             }
           ],
@@ -61763,13 +61763,13 @@
           "base_time_seconds": 19222,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 422700
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 510300
             }
           ],
@@ -61810,13 +61810,13 @@
           "base_time_seconds": 21144,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 507200
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 561300
             }
           ],
@@ -61857,13 +61857,13 @@
           "base_time_seconds": 23259,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 608700
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 617500
             }
           ],
@@ -61904,13 +61904,13 @@
           "base_time_seconds": 25585,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 730400
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 679200
             }
           ],
@@ -61951,13 +61951,13 @@
           "base_time_seconds": 28143,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 876500
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 747100
             }
           ],
@@ -61998,13 +61998,13 @@
           "base_time_seconds": 30957,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1050000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
+              "count": 1051800
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
               "count": 821800
             }
           ],
@@ -62045,13 +62045,13 @@
           "base_time_seconds": 34053,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1160000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
+              "count": 1156900
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
               "count": 904000
             }
           ],
@@ -62092,13 +62092,13 @@
           "base_time_seconds": 37458,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1270000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
+              "count": 1272600
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
               "count": 994400
             }
           ],
@@ -62139,14 +62139,14 @@
           "base_time_seconds": 41204,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1400000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1090000
+              "count": 1399900
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1093900
             }
           ],
           "special_costs": [],
@@ -62186,14 +62186,14 @@
           "base_time_seconds": 45324,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1540000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1200000
+              "count": 1539900
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1203300
             }
           ],
           "special_costs": [],
@@ -62233,14 +62233,14 @@
           "base_time_seconds": 49857,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1690000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1320000
+              "count": 1693900
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1323600
             }
           ],
           "special_costs": [],
@@ -62280,14 +62280,14 @@
           "base_time_seconds": 54842,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1860000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1390000
+              "count": 1863300
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1389800
             }
           ],
           "special_costs": [],
@@ -62327,14 +62327,14 @@
           "base_time_seconds": 60326,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 2050000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1460000
+              "count": 2049600
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1459300
             }
           ],
           "special_costs": [],
@@ -62374,14 +62374,14 @@
           "base_time_seconds": 66359,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 2250000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1530000
+              "count": 2254600
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1532200
             }
           ],
           "special_costs": [],
@@ -62421,14 +62421,14 @@
           "base_time_seconds": 72995,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 2480000
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
-              "count": 1610000
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1608800
             }
           ],
           "special_costs": [],
@@ -62468,14 +62468,14 @@
           "base_time_seconds": 80294,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 2730000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1690000
+              "count": 2728000
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1689300
             }
           ],
           "special_costs": [],
@@ -62515,14 +62515,14 @@
           "base_time_seconds": 88324,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 2860000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1770000
+              "count": 2864400
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1773700
             }
           ],
           "special_costs": [],
@@ -62562,14 +62562,14 @@
           "base_time_seconds": 97156,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 3010000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1860000
+              "count": 3007600
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1862400
             }
           ],
           "special_costs": [],
@@ -62609,14 +62609,14 @@
           "base_time_seconds": 102071,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 3160000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1960000
+              "count": 3158000
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1955500
             }
           ],
           "special_costs": [],
@@ -62656,14 +62656,14 @@
           "base_time_seconds": 117559,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 3320000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 2050000
+              "count": 3315900
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 2053300
             }
           ],
           "special_costs": [],
@@ -62703,14 +62703,14 @@
           "base_time_seconds": 129314,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 3480000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 2160000
+              "count": 3481700
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 2156000
             }
           ],
           "special_costs": [],
@@ -62779,13 +62779,13 @@
           "base_time_seconds": 4,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 4200
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 4200
             }
           ],
@@ -62826,13 +62826,13 @@
           "base_time_seconds": 750,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 16800
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 8400
             }
           ],
@@ -62873,13 +62873,13 @@
           "base_time_seconds": 1125,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 33600
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 16800
             }
           ],
@@ -62920,13 +62920,13 @@
           "base_time_seconds": 1688,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 67200
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 33600
             }
           ],
@@ -62967,13 +62967,13 @@
           "base_time_seconds": 2592,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 134400
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 67200
             }
           ],
@@ -63014,13 +63014,13 @@
           "base_time_seconds": 3797,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 188200
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 100800
             }
           ],
@@ -63061,13 +63061,13 @@
           "base_time_seconds": 5696,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 244600
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 151200
             }
           ],
@@ -63108,13 +63108,13 @@
           "base_time_seconds": 8543,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 293500
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 226800
             }
           ],
@@ -63155,13 +63155,13 @@
           "base_time_seconds": 12815,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 352200
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 340200
             }
           ],
@@ -63202,13 +63202,13 @@
           "base_time_seconds": 19222,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 422700
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 510300
             }
           ],
@@ -63249,13 +63249,13 @@
           "base_time_seconds": 21144,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 507200
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 561300
             }
           ],
@@ -63296,13 +63296,13 @@
           "base_time_seconds": 23259,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 608700
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 617500
             }
           ],
@@ -63343,13 +63343,13 @@
           "base_time_seconds": 25585,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 730400
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 679200
             }
           ],
@@ -63390,13 +63390,13 @@
           "base_time_seconds": 28143,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 876500
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 747100
             }
           ],
@@ -63437,13 +63437,13 @@
           "base_time_seconds": 30957,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1050000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
+              "count": 1051800
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
               "count": 821800
             }
           ],
@@ -63484,13 +63484,13 @@
           "base_time_seconds": 34053,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1160000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
+              "count": 1156900
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
               "count": 904000
             }
           ],
@@ -63531,13 +63531,13 @@
           "base_time_seconds": 37458,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1270000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
+              "count": 1272600
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
               "count": 994400
             }
           ],
@@ -63578,14 +63578,14 @@
           "base_time_seconds": 41204,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1400000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1090000
+              "count": 1399900
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1093900
             }
           ],
           "special_costs": [],
@@ -63625,14 +63625,14 @@
           "base_time_seconds": 45324,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1540000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1200000
+              "count": 1539900
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1203300
             }
           ],
           "special_costs": [],
@@ -63672,14 +63672,14 @@
           "base_time_seconds": 49857,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1690000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1320000
+              "count": 1693900
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1323600
             }
           ],
           "special_costs": [],
@@ -63719,14 +63719,14 @@
           "base_time_seconds": 54842,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1860000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1390000
+              "count": 1863300
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1389800
             }
           ],
           "special_costs": [],
@@ -63766,14 +63766,14 @@
           "base_time_seconds": 60326,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 2050000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1460000
+              "count": 2049600
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1459300
             }
           ],
           "special_costs": [],
@@ -63813,14 +63813,14 @@
           "base_time_seconds": 66359,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 2250000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1530000
+              "count": 2254600
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1532200
             }
           ],
           "special_costs": [],
@@ -63860,14 +63860,14 @@
           "base_time_seconds": 72995,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 2480000
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
-              "count": 1610000
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1608800
             }
           ],
           "special_costs": [],
@@ -63907,14 +63907,14 @@
           "base_time_seconds": 80294,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 2730000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1690000
+              "count": 2728000
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1689300
             }
           ],
           "special_costs": [],
@@ -63954,14 +63954,14 @@
           "base_time_seconds": 88324,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 2860000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1770000
+              "count": 2864400
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1773700
             }
           ],
           "special_costs": [],
@@ -64001,14 +64001,14 @@
           "base_time_seconds": 97156,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 3010000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1860000
+              "count": 3007600
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1862400
             }
           ],
           "special_costs": [],
@@ -64048,14 +64048,14 @@
           "base_time_seconds": 102071,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 3160000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1960000
+              "count": 3158000
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1955500
             }
           ],
           "special_costs": [],
@@ -64095,14 +64095,14 @@
           "base_time_seconds": 117559,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 3320000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 2050000
+              "count": 3315900
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 2053300
             }
           ],
           "special_costs": [],
@@ -64142,14 +64142,14 @@
           "base_time_seconds": 129314,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 3480000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 2160000
+              "count": 3481700
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 2156000
             }
           ],
           "special_costs": [],
@@ -64218,13 +64218,13 @@
           "base_time_seconds": 4,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 4200
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 4200
             }
           ],
@@ -64265,13 +64265,13 @@
           "base_time_seconds": 750,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 16800
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 8400
             }
           ],
@@ -64312,13 +64312,13 @@
           "base_time_seconds": 1125,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 33600
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 16800
             }
           ],
@@ -64359,13 +64359,13 @@
           "base_time_seconds": 1688,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 67200
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 33600
             }
           ],
@@ -64406,13 +64406,13 @@
           "base_time_seconds": 2592,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 134400
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 67200
             }
           ],
@@ -64453,13 +64453,13 @@
           "base_time_seconds": 3797,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 188200
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 100800
             }
           ],
@@ -64500,13 +64500,13 @@
           "base_time_seconds": 5696,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 244600
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 151200
             }
           ],
@@ -64547,13 +64547,13 @@
           "base_time_seconds": 8543,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 293500
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 226800
             }
           ],
@@ -64594,13 +64594,13 @@
           "base_time_seconds": 12815,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 352200
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 340200
             }
           ],
@@ -64641,13 +64641,13 @@
           "base_time_seconds": 19222,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 422700
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 510300
             }
           ],
@@ -64688,13 +64688,13 @@
           "base_time_seconds": 21144,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 507200
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 561300
             }
           ],
@@ -64735,13 +64735,13 @@
           "base_time_seconds": 23259,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 608700
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 617500
             }
           ],
@@ -64782,13 +64782,13 @@
           "base_time_seconds": 25585,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 730400
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 679200
             }
           ],
@@ -64829,13 +64829,13 @@
           "base_time_seconds": 28143,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 876500
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
+              "type": 211,
+              "type_name": "Uranium",
               "count": 747100
             }
           ],
@@ -64876,13 +64876,13 @@
           "base_time_seconds": 30957,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1050000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
+              "count": 1051800
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
               "count": 821800
             }
           ],
@@ -64923,13 +64923,13 @@
           "base_time_seconds": 34053,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1160000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
+              "count": 1156900
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
               "count": 904000
             }
           ],
@@ -64970,13 +64970,13 @@
           "base_time_seconds": 37458,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1270000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
+              "count": 1272600
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
               "count": 994400
             }
           ],
@@ -65017,14 +65017,14 @@
           "base_time_seconds": 41204,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1400000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1090000
+              "count": 1399900
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1093900
             }
           ],
           "special_costs": [],
@@ -65064,14 +65064,14 @@
           "base_time_seconds": 45324,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1540000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1200000
+              "count": 1539900
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1203300
             }
           ],
           "special_costs": [],
@@ -65111,14 +65111,14 @@
           "base_time_seconds": 49857,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1690000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1320000
+              "count": 1693900
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1323600
             }
           ],
           "special_costs": [],
@@ -65158,14 +65158,14 @@
           "base_time_seconds": 54842,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 1860000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1390000
+              "count": 1863300
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1389800
             }
           ],
           "special_costs": [],
@@ -65205,14 +65205,14 @@
           "base_time_seconds": 60326,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 2050000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1460000
+              "count": 2049600
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1459300
             }
           ],
           "special_costs": [],
@@ -65252,14 +65252,14 @@
           "base_time_seconds": 66359,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 2250000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1530000
+              "count": 2254600
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1532200
             }
           ],
           "special_costs": [],
@@ -65299,14 +65299,14 @@
           "base_time_seconds": 72995,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
+              "type": 212,
+              "type_name": "Antibody",
               "count": 2480000
             },
             {
-              "type": 212,
-              "type_name": "Antibody",
-              "count": 1610000
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1608800
             }
           ],
           "special_costs": [],
@@ -65346,14 +65346,14 @@
           "base_time_seconds": 80294,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 2730000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1690000
+              "count": 2728000
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1689300
             }
           ],
           "special_costs": [],
@@ -65393,14 +65393,14 @@
           "base_time_seconds": 88324,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 2860000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1770000
+              "count": 2864400
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1773700
             }
           ],
           "special_costs": [],
@@ -65440,14 +65440,14 @@
           "base_time_seconds": 97156,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 3010000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1860000
+              "count": 3007600
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1862400
             }
           ],
           "special_costs": [],
@@ -65487,14 +65487,14 @@
           "base_time_seconds": 102071,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 3160000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 1960000
+              "count": 3158000
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 1955500
             }
           ],
           "special_costs": [],
@@ -65534,14 +65534,14 @@
           "base_time_seconds": 117559,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 3320000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 2050000
+              "count": 3315900
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 2053300
             }
           ],
           "special_costs": [],
@@ -65581,14 +65581,14 @@
           "base_time_seconds": 129314,
           "costs": [
             {
-              "type": 211,
-              "type_name": "Uranium",
-              "count": 3480000
-            },
-            {
               "type": 212,
               "type_name": "Antibody",
-              "count": 2160000
+              "count": 3481700
+            },
+            {
+              "type": 211,
+              "type_name": "Uranium",
+              "count": 2156000
             }
           ],
           "special_costs": [],

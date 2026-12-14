@@ -27,7 +27,11 @@ def main(src):
     def icon(name):
         return '../assets/fighter/' + name + '.webp'
     items = tables['Item']
-    version, catalog = ('v1.44.05','P1_V202611261500') if modern else ('v1.30.07','P1_V202609071132')
+    if modern:
+        from client362 import SOURCE as _SOURCE
+        version, catalog = ('v' + _SOURCE['app_version'], 'P1_' + _SOURCE['catalog_version'])
+    else:
+        version, catalog = ('v1.30.07', 'P1_V202609071132')
     data = {'source': {'client': version, 'catalog': catalog,
         'tables': list(tables), 'validation': 'Historical screenshot check (2026-10-05): Lv.95 Stage 3/5 and six components.',
         'rules': ['Stage shown = phase - 1 for key upgrades.',

@@ -3809,7 +3809,7 @@
   },
   "30006": {
    "name": "Monroe",
-   "head_sprite": "Icon_Hero_MarilynMonroe",
+   "head_sprite": "Icon_Hero_Monroe",
    "card_sprite": "UI_Sprite/Others/HeroCard/Pic_Hero_Monroe_List.png",
    "replaced_by": null,
    "replaces": null,

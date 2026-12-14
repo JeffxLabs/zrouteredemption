@@ -65,7 +65,11 @@ def main(src, lang_building, lang_benefit, out):
             "unlock": [condition(c, type_names) for c in t["precondition"] or []],
             "techs": nodes,
         })
-    catalog = "V202611261500" if (src / "CollegeTech.lua").read_bytes().startswith(b'\x1bLua') else "V202610032200"
+    if (src / "CollegeTech.lua").read_bytes().startswith(b'\x1bLua'):
+        root = Path(__file__).resolve().parent.parent
+        catalog = json.loads((root / "data/build-362-sources.json").read_text())["source"]["catalog_version"]
+    else:
+        catalog = "V202610032200"
     Path(out).write_text(json.dumps({"source": f"CollegeTechType, CollegeTech (catalog {catalog})", "trees": trees},
                                     indent=1, ensure_ascii=False) + "\n")
     print(len(trees), "trees", sum(len(t["techs"]) for t in trees), "techs")

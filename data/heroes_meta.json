@@ -1,7 +1,7 @@
 {
   "sources": {
-    "tables": "client 1.44.05 (catalog V202611261500): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; skill values, icons and squad rules from HeroSkillDes, HeroInfo, HeroCamp and HeroCampAttr of catalog V202611261500",
-    "text": "lang_hero_en.json from client catalog V202611261500",
+    "tables": "client 1.44.05 (catalog V202612130146): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; skill values, icons and squad rules from HeroSkillDes, HeroInfo, HeroCamp and HeroCampAttr of catalog V202612130146",
+    "text": "lang_hero_en.json from client catalog V202612130146",
     "sprites": "UI_HeroSkill, UI_HeroIcon and UI_Hero sprite atlases from client catalog V202610032200"
   },
   "level_curves": {

@@ -16,7 +16,8 @@ from copy import deepcopy
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LANG_CATALOG = "V202611261500"
+_SOURCE = json.loads((ROOT / "data/build-362-sources.json").read_text())["source"]
+LANG_CATALOG = _SOURCE["catalog_version"]
 ART_CATALOG = "V202610032200"
 
 QUALITY = {3: "SR", 4: "SSR", 5: "UR"}
@@ -318,7 +319,7 @@ def main():
 
     meta = {
         "sources": {
-            "tables": "client 1.44.05 (catalog V202611261500): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; skill values, icons and squad rules from HeroSkillDes, HeroInfo, HeroCamp and HeroCampAttr of catalog V202611261500",
+            "tables": f"client {_SOURCE['app_version']} (catalog {LANG_CATALOG}): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; skill values, icons and squad rules from HeroSkillDes, HeroInfo, HeroCamp and HeroCampAttr of catalog {LANG_CATALOG}",
             "text": f"lang_hero_en.json from client catalog {LANG_CATALOG}",
             "sprites": f"UI_HeroSkill, UI_HeroIcon and UI_Hero sprite atlases from client catalog {ART_CATALOG}",
         },

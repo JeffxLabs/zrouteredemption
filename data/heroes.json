@@ -19600,7 +19600,7 @@
       "required_exclusive_gear_level": 0,
       "ability": 3250,
       "exclusive_gear_ability": 0,
-      "cooldown": 9000,
+      "cooldown": 10000,
       "type": 2
     },
     {
@@ -19613,7 +19613,7 @@
       "required_exclusive_gear_level": 0,
       "ability": 6500,
       "exclusive_gear_ability": 0,
-      "cooldown": 9000,
+      "cooldown": 10000,
       "type": 2
     },
     {
@@ -19626,7 +19626,7 @@
       "required_exclusive_gear_level": 0,
       "ability": 10800,
       "exclusive_gear_ability": 0,
-      "cooldown": 9000,
+      "cooldown": 10000,
       "type": 2
     },
     {
@@ -19639,7 +19639,7 @@
       "required_exclusive_gear_level": 0,
       "ability": 17300,
       "exclusive_gear_ability": 0,
-      "cooldown": 9000,
+      "cooldown": 10000,
       "type": 2
     },
     {
@@ -19652,7 +19652,7 @@
       "required_exclusive_gear_level": 0,
       "ability": 25950,
       "exclusive_gear_ability": 0,
-      "cooldown": 9000,
+      "cooldown": 10000,
       "type": 2
     },
     {
@@ -19665,7 +19665,7 @@
       "required_exclusive_gear_level": 0,
       "ability": 34600,
       "exclusive_gear_ability": 0,
-      "cooldown": 9000,
+      "cooldown": 10000,
       "type": 2
     },
     {

@@ -5535,7 +5535,7 @@
     "counters": "Assault",
     "countered_by": "Tactical",
     "head": "../assets/heroes/heads/30006.webp",
-    "head_sprite": "Icon_Hero_MarilynMonroe",
+    "head_sprite": "Icon_Hero_Monroe",
     "story": "Androids should be noble and beautiful works of art, not mass-produced or made carelessly, nor should they become tools for human laziness. She should have thoughts, emotions, and love. She is imperfect, has a temper, and should not be bound by cold code to remain loyal to humans. Let her decide whether to use her power to protect or destroy us. If you truly create her in the future... please name her Anna. —Professor K's last words",
     "skills": [
       {
@@ -7132,7 +7132,7 @@
         "effect_type_source": "Physical DMG",
         "is_pve_only": false,
         "cooldown_s": 9.1,
-        "cooldown_ms": 9000,
+        "cooldown_ms": 10000,
         "cooldown": "9.1s",
         "unlock": "Hero Lv. 5",
         "unlock_level": 5,

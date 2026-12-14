@@ -1,0 +1,2968 @@
+{
+  "schema_version": 1,
+  "source": {
+    "package": "com.zroute.global",
+    "app_version": "1.44.05",
+    "version_code": 362,
+    "bundled_catalog_version": "V202611261500",
+    "bundled_stock_catalog_sha256": "b7446e40a5dbe601d2cc3a03f2afea2f4522348a5001cca3d64114053bf70574",
+    "live_catalog_version": "V202612130146",
+    "live_pristine_manifest_sha256": "e22c081fa21ff73f499d5fd109acb14acdb3055a9c433c08efb3bb86715e4ba7",
+    "live_pristine_manifest_crc32_le": "233d181a",
+    "live_pristine_manifest_size": 845625,
+    "local_raw_archive_note": "Raw bundles and APK archived locally outside git; 9,474/9,475 bundles MD5+size verified (only 1 non-config zrdg-superseded DeviceQuality Lua code bundle uncached).",
+    "verified_bundle_counts": {
+      "BundleFiles": 4874,
+      "UnpackBundleFiles": 2334,
+      "apk": 2266
+    },
+    "verified_total": 9474,
+    "total_bundles": 9475,
+    "total_assets": 19736,
+    "missing_non_config_bundles": [
+      {
+        "name": "p1_assets_gameassets_aa_asset_lua_ability_tools_device.bundle",
+        "hash": "b62a2ba55da80ad2d2272c34cc3a92f1",
+        "size": 8494,
+        "tags": [
+          "builtin"
+        ]
+      }
+    ]
+  },
+  "historical_manifests_observed": [
+    {
+      "version": "V202611261500",
+      "bytes_size": 818456,
+      "origin": "apk_bundled"
+    },
+    {
+      "version": "V202612011651",
+      "bytes_size": 835811,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612021529",
+      "bytes_size": 839429,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612021743",
+      "bytes_size": 839454,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612031800",
+      "bytes_size": 838926,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612041433",
+      "bytes_size": 839456,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612051532",
+      "bytes_size": 838901,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612071849",
+      "bytes_size": 838904,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612081142",
+      "bytes_size": 838937,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612091455",
+      "bytes_size": 845040,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612091734",
+      "bytes_size": 845039,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612092137",
+      "bytes_size": 845026,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612101447",
+      "bytes_size": 845031,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612111900",
+      "bytes_size": 845032,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612121858",
+      "bytes_size": 845019,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612130146",
+      "bytes_size": 845023,
+      "origin": "post_launch_cdn"
+    }
+  ],
+  "catalog_composition": {
+    "bundled_bundle_tags": {
+      "assembly": 13,
+      "builtin": 5549,
+      "patch": 4862,
+      "prelogin": 24,
+      "season1": 771
+    },
+    "live_bundle_tags": {
+      "assembly": 13,
+      "builtin": 5493,
+      "patch": 4953,
+      "prelogin": 24,
+      "season1": 775
+    },
+    "all_live_bundles_bytes": 1734676180,
+    "all_live_by_category": {
+      "other": {
+        "bundles": 1493,
+        "bytes": 667753776
+      },
+      "ui_sprite": {
+        "bundles": 3316,
+        "bytes": 475938408
+      },
+      "prefab": {
+        "bundles": 2247,
+        "bytes": 455513723
+      },
+      "ui_panel": {
+        "bundles": 249,
+        "bytes": 53751222
+      },
+      "audio": {
+        "bundles": 17,
+        "bytes": 29180771
+      },
+      "worldmap": {
+        "bundles": 73,
+        "bytes": 16679582
+      },
+      "lang_json": {
+        "bundles": 451,
+        "bytes": 13584072
+      },
+      "lua_code": {
+        "bundles": 843,
+        "bytes": 13421382
+      },
+      "lua_config": {
+        "bundles": 757,
+        "bytes": 4915488
+      },
+      "assembly": {
+        "bundles": 14,
+        "bytes": 3868708
+      },
+      "other_json": {
+        "bundles": 15,
+        "bytes": 69048
+      }
+    },
+    "post_launch_downloaded_total": {
+      "bundles": 4875,
+      "bytes": 973357079,
+      "by_category": {
+        "ui_sprite": {
+          "bundles": 2659,
+          "bytes": 375207734
+        },
+        "other": {
+          "bundles": 555,
+          "bytes": 261364475
+        },
+        "prefab": {
+          "bundles": 771,
+          "bytes": 242871817
+        },
+        "ui_panel": {
+          "bundles": 211,
+          "bytes": 51628934
+        },
+        "lang_json": {
+          "bundles": 342,
+          "bytes": 12595828
+        },
+        "worldmap": {
+          "bundles": 12,
+          "bytes": 12177966
+        },
+        "audio": {
+          "bundles": 7,
+          "bytes": 8776261
+        },
+        "lua_code": {
+          "bundles": 189,
+          "bytes": 5378172
+        },
+        "assembly": {
+          "bundles": 4,
+          "bytes": 1785734
+        },
+        "lua_config": {
+          "bundles": 118,
+          "bytes": 1531182
+        },
+        "other_json": {
+          "bundles": 7,
+          "bytes": 38976
+        }
+      }
+    },
+    "pure_post_launch_never_in_apk": {
+      "bundles": 3924,
+      "bytes": 787266512,
+      "assets": 4285,
+      "by_category": {
+        "ui_sprite": {
+          "bundles": 2655,
+          "bytes": 374497614
+        },
+        "prefab": {
+          "bundles": 724,
+          "bytes": 211176297
+        },
+        "other": {
+          "bundles": 486,
+          "bytes": 180475749
+        },
+        "audio": {
+          "bundles": 7,
+          "bytes": 8776261
+        },
+        "worldmap": {
+          "bundles": 11,
+          "bytes": 7657158
+        },
+        "ui_panel": {
+          "bundles": 31,
+          "bytes": 4639175
+        },
+        "lua_code": {
+          "bundles": 5,
+          "bytes": 35305
+        },
+        "lua_config": {
+          "bundles": 5,
+          "bytes": 8953
+        }
+      },
+      "top_asset_prefixes": [
+        {
+          "prefix": "UI_Sprite/Others/Event",
+          "assets": 330
+        },
+        {
+          "prefix": "UI_Sprite/Others/Activity",
+          "assets": 236
+        },
+        {
+          "prefix": "UI_Sprite/Others/Common",
+          "assets": 84
+        },
+        {
+          "prefix": "UI_Sprite/GiftIcon/Activity",
+          "assets": 82
+        },
+        {
+          "prefix": "UI_Sprite/Banner/FAQ",
+          "assets": 76
+        },
+        {
+          "prefix": "UI_Sprite/Others/Season",
+          "assets": 71
+        },
+        {
+          "prefix": "UI_Sprite/Others/HeroCard",
+          "assets": 70
+        },
+        {
+          "prefix": "UI_Sprite/Others/WorkerHalf",
+          "assets": 70
+        },
+        {
+          "prefix": "UI_Sprite/Others/Mall",
+          "assets": 65
+        },
+        {
+          "prefix": "Prefab/Effect/Battle_Effect",
+          "assets": 63
+        },
+        {
+          "prefix": "UI_Sprite/Banner/Mall",
+          "assets": 63
+        },
+        {
+          "prefix": "WorldMap/Prefab/Decorations",
+          "assets": 57
+        },
+        {
+          "prefix": "UI_Sprite/Others/Icon",
+          "assets": 54
+        },
+        {
+          "prefix": "UI_Sprite/Others/MonsterHalf",
+          "assets": 53
+        },
+        {
+          "prefix": "WorldMap/Prefab/Unit",
+          "assets": 51
+        },
+        {
+          "prefix": "UI_Sprite/Others/Escort",
+          "assets": 47
+        },
+        {
+          "prefix": "UI_Sprite/Others/PlayerHead",
+          "assets": 47
+        },
+        {
+          "prefix": "UI_Panel/Event/ThemeEvent",
+          "assets": 40
+        },
+        {
+          "prefix": "UI_Sprite/Banner/Activity",
+          "assets": 40
+        },
+        {
+          "prefix": "UI_Sprite/Banner/March",
+          "assets": 40
+        },
+        {
+          "prefix": "UI_Sprite/Others/March",
+          "assets": 38
+        },
+        {
+          "prefix": "UI_Sprite/Others/Arena",
+          "assets": 37
+        },
+        {
+          "prefix": "UI_Sprite/Others/Chat",
+          "assets": 34
+        },
+        {
+          "prefix": "UI_Sprite/Bg/Activity",
+          "assets": 33
+        },
+        {
+          "prefix": "UI_Sprite/Others/CityWarfare",
+          "assets": 33
+        },
+        {
+          "prefix": "UI_Sprite/Banner/Season",
+          "assets": 32
+        },
+        {
+          "prefix": "UI_Sprite/Others/SecretCommand",
+          "assets": 30
+        },
+        {
+          "prefix": "UI_Sprite/Others/UAVSkillChip",
+          "assets": 30
+        },
+        {
+          "prefix": "Prefab/Spine_UI/Emote",
+          "assets": 29
+        },
+        {
+          "prefix": "UI_Panel/Chat/Item",
+          "assets": 29
+        },
+        {
+          "prefix": "UI_Sprite/Others/Alliance",
+          "assets": 29
+        },
+        {
+          "prefix": "UI_Sprite/Others/ChampionsDuel",
+          "assets": 29
+        },
+        {
+          "prefix": "Prefab/AFKBattle/AFKEffects",
+          "assets": 28
+        },
+        {
+          "prefix": "UI_Sprite/Banner/Radar",
+          "assets": 27
+        },
+        {
+          "prefix": "Prefab/Effect/Map_Effect",
+          "assets": 26
+        },
+        {
+          "prefix": "UI_Sprite/Others/GoldenEggRedPacket",
+          "assets": 25
+        },
+        {
+          "prefix": "Prefab/AFKBattle/AFKBattleModelPrefabs",
+          "assets": 24
+        },
+        {
+          "prefix": "UI_Sprite/Banner/Obelisk",
+          "assets": 23
+        },
+        {
+          "prefix": "UI_Sprite/Others/Building",
+          "assets": 23
+        },
+        {
+          "prefix": "UI_Panel/Activity/ChampionsDuel",
+          "assets": 22
+        }
+      ]
+    },
+    "hot_updated_builtin_bundles": {
+      "bundles": 951,
+      "bytes": 186090567,
+      "by_category": {
+        "other": {
+          "bundles": 69,
+          "bytes": 80888726
+        },
+        "ui_panel": {
+          "bundles": 180,
+          "bytes": 46989759
+        },
+        "prefab": {
+          "bundles": 47,
+          "bytes": 31695520
+        },
+        "lang_json": {
+          "bundles": 342,
+          "bytes": 12595828
+        },
+        "lua_code": {
+          "bundles": 184,
+          "bytes": 5342867
+        },
+        "worldmap": {
+          "bundles": 1,
+          "bytes": 4520808
+        },
+        "assembly": {
+          "bundles": 4,
+          "bytes": 1785734
+        },
+        "lua_config": {
+          "bundles": 113,
+          "bytes": 1522229
+        },
+        "ui_sprite": {
+          "bundles": 4,
+          "bytes": 710120
+        },
+        "other_json": {
+          "bundles": 7,
+          "bytes": 38976
+        }
+      }
+    }
+  },
+  "config_and_localization_diffs": {
+    "lua_configs_old": 752,
+    "lua_configs_live": 757,
+    "lua_configs_added": 5,
+    "lua_configs_changed_parsed": 110,
+    "added_tables": [
+      "DrawItem",
+      "EquipmentUpgradePack",
+      "Fireworks",
+      "ReplacementRewards",
+      "RewardReplacementButtonDisplayRules"
+    ],
+    "changed_tables": [
+      {
+        "table": "Item",
+        "old_rows": 1708,
+        "live_rows": 1746,
+        "added": 38,
+        "removed": 0,
+        "changed": 1708
+      },
+      {
+        "table": "RadarTask",
+        "old_rows": 1723,
+        "live_rows": 1723,
+        "added": 0,
+        "removed": 0,
+        "changed": 1004
+      },
+      {
+        "table": "ModelConfigLv2",
+        "old_rows": 710,
+        "live_rows": 710,
+        "added": 0,
+        "removed": 0,
+        "changed": 710
+      },
+      {
+        "table": "ModelConfigLv3",
+        "old_rows": 654,
+        "live_rows": 654,
+        "added": 0,
+        "removed": 0,
+        "changed": 654
+      },
+      {
+        "table": "SlgMonsterInfo",
+        "old_rows": 1291,
+        "live_rows": 1291,
+        "added": 0,
+        "removed": 0,
+        "changed": 633
+      },
+      {
+        "table": "SlgRallyInfo",
+        "old_rows": 1002,
+        "live_rows": 1002,
+        "added": 0,
+        "removed": 0,
+        "changed": 585
+      },
+      {
+        "table": "ModelConfigLv4",
+        "old_rows": 582,
+        "live_rows": 582,
+        "added": 0,
+        "removed": 0,
+        "changed": 582
+      },
+      {
+        "table": "ModelConfigLv5",
+        "old_rows": 396,
+        "live_rows": 396,
+        "added": 0,
+        "removed": 0,
+        "changed": 396
+      },
+      {
+        "table": "ActivityDisplay",
+        "old_rows": 363,
+        "live_rows": 376,
+        "added": 13,
+        "removed": 0,
+        "changed": 363
+      },
+      {
+        "table": "CanChooseBoxItem",
+        "old_rows": 221,
+        "live_rows": 221,
+        "added": 0,
+        "removed": 0,
+        "changed": 221
+      },
+      {
+        "table": "ModelConfigLv6",
+        "old_rows": 115,
+        "live_rows": 115,
+        "added": 0,
+        "removed": 0,
+        "changed": 115
+      },
+      {
+        "table": "DropInfo",
+        "old_rows": 1902,
+        "live_rows": 1991,
+        "added": 89,
+        "removed": 0,
+        "changed": 8
+      },
+      {
+        "table": "BuildingUpgrade",
+        "old_rows": 1314,
+        "live_rows": 1314,
+        "added": 0,
+        "removed": 0,
+        "changed": 93
+      },
+      {
+        "table": "PointSource",
+        "old_rows": 1241,
+        "live_rows": 1318,
+        "added": 78,
+        "removed": 1,
+        "changed": 5
+      },
+      {
+        "table": "BattlePassTask",
+        "old_rows": 812,
+        "live_rows": 839,
+        "added": 27,
+        "removed": 0,
+        "changed": 49
+      },
+      {
+        "table": "EightDaysActTask",
+        "old_rows": 650,
+        "live_rows": 725,
+        "added": 75,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "SecretTask",
+        "old_rows": 70,
+        "live_rows": 70,
+        "added": 0,
+        "removed": 0,
+        "changed": 67
+      },
+      {
+        "table": "BattlePass",
+        "old_rows": 61,
+        "live_rows": 64,
+        "added": 3,
+        "removed": 0,
+        "changed": 61
+      },
+      {
+        "table": "DailyLoginBonusReward",
+        "old_rows": 28,
+        "live_rows": 84,
+        "added": 56,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "GiftBase",
+        "old_rows": 1498,
+        "live_rows": 1526,
+        "added": 28,
+        "removed": 0,
+        "changed": 23
+      },
+      {
+        "table": "BattlePassReward",
+        "old_rows": 1567,
+        "live_rows": 1616,
+        "added": 49,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "ExchangeShop",
+        "old_rows": 764,
+        "live_rows": 810,
+        "added": 46,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "ThemeBundleGift",
+        "old_rows": 285,
+        "live_rows": 320,
+        "added": 35,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "Product",
+        "old_rows": 33,
+        "live_rows": 33,
+        "added": 0,
+        "removed": 0,
+        "changed": 33
+      },
+      {
+        "table": "Task",
+        "old_rows": 2268,
+        "live_rows": 2268,
+        "added": 0,
+        "removed": 0,
+        "changed": 31
+      },
+      {
+        "table": "GoToTarget",
+        "old_rows": 1303,
+        "live_rows": 1332,
+        "added": 29,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "TargetReward",
+        "old_rows": 1083,
+        "live_rows": 1111,
+        "added": 28,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "ActivityBase",
+        "old_rows": 622,
+        "live_rows": 646,
+        "added": 24,
+        "removed": 0,
+        "changed": 3
+      },
+      {
+        "table": "SelectGift",
+        "old_rows": 185,
+        "live_rows": 210,
+        "added": 25,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "UnionCityColor",
+        "old_rows": 216,
+        "live_rows": 240,
+        "added": 24,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "EliminatingLevelData",
+        "old_rows": 42,
+        "live_rows": 62,
+        "added": 20,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "EliminatingRefreshRule",
+        "old_rows": 138,
+        "live_rows": 158,
+        "added": 20,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "BlackMarketTreasureCombine",
+        "old_rows": 0,
+        "live_rows": 19,
+        "added": 19,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "AbyssBossDamageReward",
+        "old_rows": 18,
+        "live_rows": 18,
+        "added": 0,
+        "removed": 0,
+        "changed": 18
+      },
+      {
+        "table": "GuideStep",
+        "old_rows": 1241,
+        "live_rows": 1256,
+        "added": 15,
+        "removed": 0,
+        "changed": 2
+      },
+      {
+        "table": "EliminatingObject",
+        "old_rows": 50,
+        "live_rows": 66,
+        "added": 16,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "Language",
+        "old_rows": 16,
+        "live_rows": 16,
+        "added": 0,
+        "removed": 0,
+        "changed": 16
+      },
+      {
+        "table": "BlackMarketTreasureDailyReward",
+        "old_rows": 0,
+        "live_rows": 15,
+        "added": 15,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "DawnBreakLevel",
+        "old_rows": 15,
+        "live_rows": 15,
+        "added": 0,
+        "removed": 0,
+        "changed": 15
+      },
+      {
+        "table": "GetSource",
+        "old_rows": 267,
+        "live_rows": 276,
+        "added": 9,
+        "removed": 0,
+        "changed": 2
+      },
+      {
+        "table": "UnionStarPointsDescription",
+        "old_rows": 10,
+        "live_rows": 11,
+        "added": 1,
+        "removed": 0,
+        "changed": 10
+      },
+      {
+        "table": "ActivityGetItem",
+        "old_rows": 71,
+        "live_rows": 81,
+        "added": 10,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "Badge",
+        "old_rows": 14,
+        "live_rows": 24,
+        "added": 10,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "DropOpen",
+        "old_rows": 79,
+        "live_rows": 89,
+        "added": 10,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "HeroAppearance",
+        "old_rows": 9,
+        "live_rows": 10,
+        "added": 1,
+        "removed": 0,
+        "changed": 9
+      },
+      {
+        "table": "ActivityTarget",
+        "old_rows": 229,
+        "live_rows": 237,
+        "added": 8,
+        "removed": 0,
+        "changed": 1
+      },
+      {
+        "table": "AllianceGoldLeague",
+        "old_rows": 10,
+        "live_rows": 9,
+        "added": 0,
+        "removed": 1,
+        "changed": 8
+      },
+      {
+        "table": "BlackMarketTreasureSymbol",
+        "old_rows": 0,
+        "live_rows": 9,
+        "added": 9,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "HeroBenefitDisplay",
+        "old_rows": 192,
+        "live_rows": 201,
+        "added": 9,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "ItemGetSource",
+        "old_rows": 657,
+        "live_rows": 666,
+        "added": 9,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "LeaderBoard",
+        "old_rows": 441,
+        "live_rows": 445,
+        "added": 6,
+        "removed": 2,
+        "changed": 1
+      },
+      {
+        "table": "MechCity",
+        "old_rows": 486,
+        "live_rows": 486,
+        "added": 0,
+        "removed": 0,
+        "changed": 8
+      },
+      {
+        "table": "Parameter",
+        "old_rows": 880,
+        "live_rows": 887,
+        "added": 7,
+        "removed": 0,
+        "changed": 1
+      },
+      {
+        "table": "SlotCombineReward",
+        "old_rows": 19,
+        "live_rows": 19,
+        "added": 0,
+        "removed": 0,
+        "changed": 8
+      },
+      {
+        "table": "NewHeroSkill",
+        "old_rows": 1446,
+        "live_rows": 1446,
+        "added": 0,
+        "removed": 0,
+        "changed": 6
+      },
+      {
+        "table": "SlotSymbol",
+        "old_rows": 6,
+        "live_rows": 6,
+        "added": 0,
+        "removed": 0,
+        "changed": 6
+      },
+      {
+        "table": "ConstructionBase",
+        "old_rows": 4,
+        "live_rows": 5,
+        "added": 1,
+        "removed": 0,
+        "changed": 4
+      },
+      {
+        "table": "ConstructionDonationDisplay",
+        "old_rows": 18,
+        "live_rows": 23,
+        "added": 5,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "FunctionUnlock",
+        "old_rows": 237,
+        "live_rows": 241,
+        "added": 4,
+        "removed": 0,
+        "changed": 1
+      },
+      {
+        "table": "HeroInfo",
+        "old_rows": 351,
+        "live_rows": 351,
+        "added": 0,
+        "removed": 0,
+        "changed": 5
+      },
+      {
+        "table": "MapSkinInfo",
+        "old_rows": 102,
+        "live_rows": 106,
+        "added": 4,
+        "removed": 0,
+        "changed": 1
+      },
+      {
+        "table": "SelectGiftBasic",
+        "old_rows": 37,
+        "live_rows": 42,
+        "added": 5,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "ThemeGiftBase",
+        "old_rows": 42,
+        "live_rows": 47,
+        "added": 5,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "TriggerGift",
+        "old_rows": 900,
+        "live_rows": 900,
+        "added": 0,
+        "removed": 0,
+        "changed": 5
+      },
+      {
+        "table": "ConstructionLevelReward",
+        "old_rows": 20,
+        "live_rows": 24,
+        "added": 4,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "DailyLoginBonusBase",
+        "old_rows": 2,
+        "live_rows": 6,
+        "added": 4,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "EliminatingBase",
+        "old_rows": 3,
+        "live_rows": 4,
+        "added": 1,
+        "removed": 0,
+        "changed": 3
+      },
+      {
+        "table": "ItemPackType",
+        "old_rows": 93,
+        "live_rows": 97,
+        "added": 4,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "PopUpDisplay",
+        "old_rows": 71,
+        "live_rows": 74,
+        "added": 3,
+        "removed": 0,
+        "changed": 1
+      },
+      {
+        "table": "ShopBase",
+        "old_rows": 11,
+        "live_rows": 15,
+        "added": 4,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "SlotDailyTask",
+        "old_rows": 15,
+        "live_rows": 15,
+        "added": 0,
+        "removed": 0,
+        "changed": 4
+      },
+      {
+        "table": "ChatTrigger",
+        "old_rows": 10,
+        "live_rows": 13,
+        "added": 3,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "MailTemplate",
+        "old_rows": 732,
+        "live_rows": 734,
+        "added": 2,
+        "removed": 0,
+        "changed": 1
+      },
+      {
+        "table": "SlotActivityParm",
+        "old_rows": 8,
+        "live_rows": 8,
+        "added": 0,
+        "removed": 0,
+        "changed": 3
+      },
+      {
+        "table": "SlotChestCard",
+        "old_rows": 6,
+        "live_rows": 6,
+        "added": 0,
+        "removed": 0,
+        "changed": 3
+      },
+      {
+        "table": "ZoneContestRewardGroup",
+        "old_rows": 3,
+        "live_rows": 3,
+        "added": 0,
+        "removed": 0,
+        "changed": 3
+      },
+      {
+        "table": "ABTestLabel",
+        "old_rows": 44,
+        "live_rows": 46,
+        "added": 2,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "ActivityRedemptionInfo",
+        "old_rows": 22,
+        "live_rows": 24,
+        "added": 2,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "ArenaActivityShop",
+        "old_rows": 40,
+        "live_rows": 42,
+        "added": 2,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "ChatTemplate",
+        "old_rows": 122,
+        "live_rows": 124,
+        "added": 2,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "ComprehensiveIconCfg",
+        "old_rows": 53,
+        "live_rows": 55,
+        "added": 2,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "FunctionButtonCfg",
+        "old_rows": 48,
+        "live_rows": 50,
+        "added": 2,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "Like",
+        "old_rows": 16,
+        "live_rows": 18,
+        "added": 2,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "MarchSkin",
+        "old_rows": 5,
+        "live_rows": 6,
+        "added": 1,
+        "removed": 0,
+        "changed": 1
+      },
+      {
+        "table": "PopUpCondition",
+        "old_rows": 25,
+        "live_rows": 27,
+        "added": 2,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "PopUpList",
+        "old_rows": 57,
+        "live_rows": 59,
+        "added": 2,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "ReturnGift",
+        "old_rows": 436,
+        "live_rows": 436,
+        "added": 0,
+        "removed": 0,
+        "changed": 2
+      },
+      {
+        "table": "StringParameter",
+        "old_rows": 243,
+        "live_rows": 244,
+        "added": 1,
+        "removed": 0,
+        "changed": 1
+      },
+      {
+        "table": "ABTestGroup",
+        "old_rows": 22,
+        "live_rows": 23,
+        "added": 1,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "ActivityGetItemLimit",
+        "old_rows": 12,
+        "live_rows": 13,
+        "added": 1,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "Activity_TotalRecharge",
+        "old_rows": 9,
+        "live_rows": 10,
+        "added": 1,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "BlackMarketTreasureBase",
+        "old_rows": 0,
+        "live_rows": 1,
+        "added": 1,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "DailyGiftPackDescription",
+        "old_rows": 1,
+        "live_rows": 1,
+        "added": 0,
+        "removed": 0,
+        "changed": 1
+      },
+      {
+        "table": "EffectConfig",
+        "old_rows": 236,
+        "live_rows": 237,
+        "added": 1,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "EightDays",
+        "old_rows": 9,
+        "live_rows": 10,
+        "added": 1,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "EmergencyDisplay",
+        "old_rows": 19,
+        "live_rows": 19,
+        "added": 0,
+        "removed": 0,
+        "changed": 1
+      },
+      {
+        "table": "Emoji",
+        "old_rows": 14,
+        "live_rows": 15,
+        "added": 1,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "GiftSet",
+        "old_rows": 6,
+        "live_rows": 7,
+        "added": 1,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "ItemIcon",
+        "old_rows": 55,
+        "live_rows": 56,
+        "added": 1,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "ItemLimit",
+        "old_rows": 11,
+        "live_rows": 12,
+        "added": 1,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "MailTab",
+        "old_rows": 47,
+        "live_rows": 48,
+        "added": 1,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "MapEmoji",
+        "old_rows": 13,
+        "live_rows": 14,
+        "added": 1,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "ModelConfigBase",
+        "old_rows": 321,
+        "live_rows": 321,
+        "added": 0,
+        "removed": 0,
+        "changed": 1
+      },
+      {
+        "table": "ModelConfigLv1",
+        "old_rows": 307,
+        "live_rows": 307,
+        "added": 0,
+        "removed": 0,
+        "changed": 1
+      },
+      {
+        "table": "PointCoin",
+        "old_rows": 10,
+        "live_rows": 11,
+        "added": 1,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "SlotFestivalPackaging",
+        "old_rows": 3,
+        "live_rows": 4,
+        "added": 1,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "UnionStarBase",
+        "old_rows": 19,
+        "live_rows": 19,
+        "added": 0,
+        "removed": 0,
+        "changed": 1
+      },
+      {
+        "table": "WelfareCenter",
+        "old_rows": 19,
+        "live_rows": 20,
+        "added": 1,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "table": "WorldObjects",
+        "old_rows": 126,
+        "live_rows": 126,
+        "added": 0,
+        "removed": 0,
+        "changed": 1
+      },
+      {
+        "table": "WorldSeason",
+        "old_rows": 13,
+        "live_rows": 14,
+        "added": 1,
+        "removed": 0,
+        "changed": 0
+      }
+    ],
+    "english_lang_diffs": [
+      {
+        "file": "lang_alliance_en.json",
+        "old_keys": 696,
+        "live_keys": 697,
+        "added": 1,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "file": "lang_annou_en.json",
+        "old_keys": 546,
+        "live_keys": 613,
+        "added": 67,
+        "removed": 0,
+        "changed": 47
+      },
+      {
+        "file": "lang_battle_en.json",
+        "old_keys": 97,
+        "live_keys": 101,
+        "added": 4,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "file": "lang_building_en.json",
+        "old_keys": 1241,
+        "live_keys": 1248,
+        "added": 20,
+        "removed": 13,
+        "changed": 10
+      },
+      {
+        "file": "lang_button_en.json",
+        "old_keys": 114,
+        "live_keys": 115,
+        "added": 1,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "file": "lang_chat_en.json",
+        "old_keys": 168,
+        "live_keys": 168,
+        "added": 0,
+        "removed": 0,
+        "changed": 1
+      },
+      {
+        "file": "lang_client_en.json",
+        "old_keys": 1483,
+        "live_keys": 1519,
+        "added": 36,
+        "removed": 0,
+        "changed": 8
+      },
+      {
+        "file": "lang_hero_en.json",
+        "old_keys": 545,
+        "live_keys": 549,
+        "added": 4,
+        "removed": 0,
+        "changed": 1
+      },
+      {
+        "file": "lang_hmi_en.json",
+        "old_keys": 8536,
+        "live_keys": 9050,
+        "added": 514,
+        "removed": 0,
+        "changed": 97
+      },
+      {
+        "file": "lang_hotUpdate_en.json",
+        "old_keys": 2,
+        "live_keys": 16,
+        "added": 15,
+        "removed": 1,
+        "changed": 0
+      },
+      {
+        "file": "lang_item_en.json",
+        "old_keys": 1578,
+        "live_keys": 1624,
+        "added": 46,
+        "removed": 0,
+        "changed": 29
+      },
+      {
+        "file": "lang_mail_en.json",
+        "old_keys": 929,
+        "live_keys": 954,
+        "added": 25,
+        "removed": 0,
+        "changed": 14
+      },
+      {
+        "file": "lang_map_en.json",
+        "old_keys": 1269,
+        "live_keys": 1280,
+        "added": 11,
+        "removed": 0,
+        "changed": 5
+      },
+      {
+        "file": "lang_operation_en.json",
+        "old_keys": 1737,
+        "live_keys": 1746,
+        "added": 9,
+        "removed": 0,
+        "changed": 24
+      },
+      {
+        "file": "lang_pack_en.json",
+        "old_keys": 697,
+        "live_keys": 729,
+        "added": 32,
+        "removed": 0,
+        "changed": 1
+      },
+      {
+        "file": "lang_prompt_en.json",
+        "old_keys": 96,
+        "live_keys": 99,
+        "added": 3,
+        "removed": 0,
+        "changed": 0
+      },
+      {
+        "file": "lang_rookie_en.json",
+        "old_keys": 88,
+        "live_keys": 88,
+        "added": 0,
+        "removed": 0,
+        "changed": 37
+      },
+      {
+        "file": "lang_task_en.json",
+        "old_keys": 216,
+        "live_keys": 216,
+        "added": 0,
+        "removed": 0,
+        "changed": 4
+      },
+      {
+        "file": "lang_tips_en.json",
+        "old_keys": 153,
+        "live_keys": 155,
+        "added": 2,
+        "removed": 0,
+        "changed": 0
+      }
+    ],
+    "other_json_diffs": [
+      "Language.json",
+      "ModelConfigLv1.json",
+      "ModelConfigLv2.json",
+      "ModelConfigLv3.json",
+      "ModelConfigLv4.json",
+      "ModelConfigLv5.json",
+      "ModelConfigLv6.json"
+    ],
+    "lua_configs_byte_changed": 112,
+    "lua_configs_changed_unparsed": [
+      "DialogNpc"
+    ],
+    "lua_configs_unchanged_unparsed": [
+      "SlgArmyAttr",
+      "SlgMonsterAttr"
+    ],
+    "lua_configs_bundle_hash_only_changed": [
+      "WorldPlayerBirthS2"
+    ],
+    "lua_configs_metadata_only_changed": [
+      "MonopolyAreaEffect"
+    ]
+  },
+  "notable_live_changes": {
+    "mech_city_hp_reductions": [
+      {
+        "id": 10149,
+        "level": 5,
+        "season_template": 1,
+        "name": "Fortress Arsenal",
+        "old_hp": 500000,
+        "live_hp": 450000
+      },
+      {
+        "id": 10171,
+        "level": 6,
+        "season_template": 1,
+        "name": "Military Airfield",
+        "old_hp": 1000000,
+        "live_hp": 500000
+      },
+      {
+        "id": 10173,
+        "level": 5,
+        "season_template": 1,
+        "name": "Fortress Arsenal",
+        "old_hp": 500000,
+        "live_hp": 450000
+      },
+      {
+        "id": 10187,
+        "level": 5,
+        "season_template": 1,
+        "name": "Fortress Arsenal",
+        "old_hp": 500000,
+        "live_hp": 450000
+      },
+      {
+        "id": 10209,
+        "level": 6,
+        "season_template": 1,
+        "name": "Nuclear Power Plant",
+        "old_hp": 1000000,
+        "live_hp": 500000
+      },
+      {
+        "id": 10231,
+        "level": 6,
+        "season_template": 1,
+        "name": "Missile Launch Base",
+        "old_hp": 1000000,
+        "live_hp": 500000
+      },
+      {
+        "id": 10233,
+        "level": 5,
+        "season_template": 1,
+        "name": "Fortress Arsenal",
+        "old_hp": 500000,
+        "live_hp": 450000
+      },
+      {
+        "id": 10249,
+        "level": 5,
+        "season_template": 1,
+        "name": "Fortress Arsenal",
+        "old_hp": 500000,
+        "live_hp": 450000
+      }
+    ],
+    "ur_aria_skill_cd_updates": [
+      {
+        "id": 3100320,
+        "group_id": 3100320,
+        "old_cd_ms": 9000,
+        "live_cd_ms": 10000
+      },
+      {
+        "id": 3100321,
+        "group_id": 3100320,
+        "old_cd_ms": 9000,
+        "live_cd_ms": 10000
+      },
+      {
+        "id": 3100322,
+        "group_id": 3100320,
+        "old_cd_ms": 9000,
+        "live_cd_ms": 10000
+      },
+      {
+        "id": 3100323,
+        "group_id": 3100320,
+        "old_cd_ms": 9000,
+        "live_cd_ms": 10000
+      },
+      {
+        "id": 3100324,
+        "group_id": 3100320,
+        "old_cd_ms": 9000,
+        "live_cd_ms": 10000
+      },
+      {
+        "id": 3100325,
+        "group_id": 3100320,
+        "old_cd_ms": 9000,
+        "live_cd_ms": 10000
+      }
+    ],
+    "ur_aria_display_cd_in_HeroSkillDes": 9.1,
+    "hero_appearance_updates": [
+      {
+        "id": 300061,
+        "status": "updated",
+        "hero_id": 30006,
+        "old_hero_icon": "Icon_Hero_MarilynMonroe",
+        "live_hero_icon": "Icon_Hero_Monroe_Middle",
+        "old_select_icon": "UI_Sprite/Others/HeroCard/Pic_Hero_Monroe_List.png",
+        "live_select_icon": "UI_Sprite/Others/HeroCard/Pic_Hero_Monroe_Middle_List.png"
+      },
+      {
+        "id": 300062,
+        "status": "updated",
+        "hero_id": 30006,
+        "old_hero_icon": "Icon_Hero_MarilynMonroe",
+        "live_hero_icon": "Icon_Hero_Monroe_Middle",
+        "old_select_icon": "UI_Sprite/Others/HeroCard/Pic_Hero_Monroe_List.png",
+        "live_select_icon": "UI_Sprite/Others/HeroCard/Pic_Hero_Monroe_Middle_List.png"
+      },
+      {
+        "id": 300063,
+        "status": "updated",
+        "hero_id": 30006,
+        "old_hero_icon": "Icon_Hero_SuperMarilynMonroe",
+        "live_hero_icon": "Icon_Hero_Monroe_Weapons",
+        "old_select_icon": "UI_Sprite/Others/HeroCard/Pic_Hero_SuperMonroe_List.png",
+        "live_select_icon": "UI_Sprite/Others/HeroCard/Pic_Hero_Monroe_Weapons_List.png"
+      },
+      {
+        "id": 300064,
+        "status": "added",
+        "hero_id": 30006,
+        "name": "Monroe-Wilderness Hunter",
+        "hero_icon": "Icon_Hero_Monroe_Skin01",
+        "select_icon": "UI_Sprite/Others/HeroCard/Pic_Hero_Monroe_Skin01_List.png"
+      },
+      {
+        "id": 500061,
+        "status": "updated",
+        "hero_id": 50006,
+        "old_hero_icon": "Icon_Hero_Leah",
+        "live_hero_icon": "Icon_Hero_Leah_Middle",
+        "old_select_icon": "UI_Sprite/Others/HeroCard/Pic_Hero_Leah_List.png",
+        "live_select_icon": "UI_Sprite/Others/HeroCard/Pic_Hero_Leah_Middle_List.png"
+      },
+      {
+        "id": 500062,
+        "status": "updated",
+        "hero_id": 50006,
+        "old_hero_icon": "Icon_Hero_Leah",
+        "live_hero_icon": "Icon_Hero_Leah_Middle",
+        "old_select_icon": "UI_Sprite/Others/HeroCard/Pic_Hero_Leah_List.png",
+        "live_select_icon": "UI_Sprite/Others/HeroCard/Pic_Hero_Leah_Middle_List.png"
+      },
+      {
+        "id": 500063,
+        "status": "updated",
+        "hero_id": 50006,
+        "old_hero_icon": "Icon_Hero_SuperLeah",
+        "live_hero_icon": "Icon_Hero_Leah_Weapons",
+        "old_select_icon": "UI_Sprite/Others/HeroCard/Pic_Hero_SuperLeah_List.png",
+        "live_select_icon": "UI_Sprite/Others/HeroCard/Pic_Hero_Leah_Weapons_List.png"
+      },
+      {
+        "id": 500111,
+        "status": "updated",
+        "hero_id": 50011,
+        "old_hero_icon": "Icon_Hero_Yana",
+        "live_hero_icon": "Icon_Hero_Yana_Middle",
+        "old_select_icon": "UI_Sprite/Others/HeroCard/Pic_Hero_Yana_List.png",
+        "live_select_icon": "UI_Sprite/Others/HeroCard/Pic_Hero_Yana_Middle_List.png"
+      },
+      {
+        "id": 500112,
+        "status": "updated",
+        "hero_id": 50011,
+        "old_hero_icon": "Icon_Hero_Yana",
+        "live_hero_icon": "Icon_Hero_Yana_Middle",
+        "old_select_icon": "UI_Sprite/Others/HeroCard/Pic_Hero_Yana_List.png",
+        "live_select_icon": "UI_Sprite/Others/HeroCard/Pic_Hero_Yana_Middle_List.png"
+      },
+      {
+        "id": 500113,
+        "status": "updated",
+        "hero_id": 50011,
+        "old_hero_icon": "Icon_Hero_SuperYana",
+        "live_hero_icon": "Icon_Hero_Yana_Weapons",
+        "old_select_icon": "UI_Sprite/Others/HeroCard/Pic_Hero_SuperYana_List.png",
+        "live_select_icon": "UI_Sprite/Others/HeroCard/Pic_Hero_Yana_Weapons_List.png"
+      }
+    ],
+    "hero_benefit_display_added_ids": [
+      4042,
+      4052,
+      4062,
+      4082,
+      4092,
+      4102,
+      4112,
+      4122,
+      4132
+    ],
+    "season2_building_upgrade_cost_order_swaps": {
+      "building_ids": [
+        621002,
+        621003,
+        621004
+      ],
+      "changed_rows": 93,
+      "note": "Swapped resource cost order between Uranium (type 211) and Antibody (type 212) across levels 0..30 (31 rows per building); quantities unchanged."
+    },
+    "world_season_added": [
+      {
+        "id": 10010,
+        "season": 1,
+        "seasonTemplate": 1,
+        "season_milestone": 2,
+        "name": "Map_base_color_text1",
+        "desc": "79032324",
+        "sever": "146,150,145,148,147,152,154,156;158,151,159,149,155,153,157,160",
+        "matchParam": 8,
+        "battleDay": "3,6",
+        "battleTime": "4,5;12,13;20,21",
+        "armisticeDay": "",
+        "castleAtkDay": "6",
+        "season_map": "1",
+        "Map": "",
+        "season_building": 1001,
+        "season_city": "",
+        "matchTime": "2026-12-10 00:00:00",
+        "preTime": "2026-12-14 00:00:00",
+        "startTime": "2026-12-28 00:00:00",
+        "endTime": "2027-02-15 00:00:00",
+        "extraTime": "2027-02-22 00:00:00",
+        "seasonRewardGroupId": 10001,
+        "shop_id": "",
+        "skillPointsItem": "item_Skill_Points_s1",
+        "skillPointsItemMaxTimes": 10,
+        "declareWarDailyMaxTimes": 2,
+        "cityOccupyTotal": 4,
+        "strongholdOccupyDaily": 2,
+        "strongholdOccupyTotal": 3,
+        "crossBuildingSmallMax": 3,
+        "crossBuildingBigMax": 4,
+        "professionItemBP": 1000001
+      }
+    ],
+    "alliance_gold_league": {
+      "old_rows": 10,
+      "live_rows": 9,
+      "removed_ids": [
+        10
+      ],
+      "updated_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "dawn_break_level": {
+      "rows_changed": 15,
+      "added_field": "oneTimeSoldier",
+      "value": 99
+    },
+    "parameter_changes": [
+      {
+        "id": "FireworkBroadcastCD",
+        "status": "added",
+        "live_value": 30
+      },
+      {
+        "id": "FireworkGoto",
+        "status": "added",
+        "live_value": 400052
+      },
+      {
+        "id": "armyCountReductionPara",
+        "status": "changed",
+        "old_value": 1,
+        "live_value": 0.6
+      },
+      {
+        "id": "notice_switch_account_day_max",
+        "status": "added",
+        "live_value": 7
+      },
+      {
+        "id": "notice_switch_account_day_min",
+        "status": "added",
+        "live_value": 1
+      },
+      {
+        "id": "notice_switch_base_lv_limit",
+        "status": "added",
+        "live_value": 4
+      },
+      {
+        "id": "notice_switch_cd_time",
+        "status": "added",
+        "live_value": 300
+      },
+      {
+        "id": "notice_switch_daily_time_limit",
+        "status": "added",
+        "live_value": 4
+      }
+    ],
+    "black_market_treasure_populated": {
+      "BlackMarketTreasureBase": {
+        "old_rows": 0,
+        "live_rows": 1
+      },
+      "BlackMarketTreasureCombine": {
+        "old_rows": 0,
+        "live_rows": 19
+      },
+      "BlackMarketTreasureDailyReward": {
+        "old_rows": 0,
+        "live_rows": 15
+      },
+      "BlackMarketTreasureSymbol": {
+        "old_rows": 0,
+        "live_rows": 9
+      }
+    },
+    "new_tables": {
+      "DrawItem": {
+        "row_count": 16,
+        "rows": [
+          {
+            "id": 1001,
+            "group": 1001,
+            "itemId": "item_decorations_universal",
+            "weight": 1000,
+            "quantity": 1,
+            "grandPrize": 1
+          },
+          {
+            "id": 1002,
+            "group": 1001,
+            "itemId": "item_decorations_universal",
+            "weight": 1000,
+            "quantity": 10,
+            "grandPrize": 0
+          },
+          {
+            "id": 1003,
+            "group": 1001,
+            "itemId": "item_decorations_universal",
+            "weight": 1000,
+            "quantity": 10,
+            "grandPrize": 0
+          },
+          {
+            "id": 1004,
+            "group": 1001,
+            "itemId": "item_decorations_universal",
+            "weight": 1000,
+            "quantity": 5,
+            "grandPrize": 0
+          },
+          {
+            "id": 1005,
+            "group": 1001,
+            "itemId": "item_decorations_universal",
+            "weight": 1000,
+            "quantity": 9,
+            "grandPrize": 0
+          },
+          {
+            "id": 1006,
+            "group": 1001,
+            "itemId": "item_decorations_universal",
+            "weight": 1000,
+            "quantity": 5,
+            "grandPrize": 0
+          },
+          {
+            "id": 1007,
+            "group": 1001,
+            "itemId": "item_decorations_universal",
+            "weight": 1000,
+            "quantity": 5,
+            "grandPrize": 0
+          },
+          {
+            "id": 1008,
+            "group": 1001,
+            "itemId": "item_decorations_universal",
+            "weight": 1000,
+            "quantity": 5,
+            "grandPrize": 0
+          },
+          {
+            "id": 1010,
+            "group": 1002,
+            "itemId": "item_decorations_universal",
+            "weight": 1,
+            "quantity": 1,
+            "grandPrize": 1
+          },
+          {
+            "id": 1011,
+            "group": 1001,
+            "itemId": "item_decorations_universal",
+            "weight": 1000,
+            "quantity": 10,
+            "grandPrize": 0
+          },
+          {
+            "id": 1012,
+            "group": 1001,
+            "itemId": "item_decorations_universal",
+            "weight": 400,
+            "quantity": 4,
+            "grandPrize": 0
+          },
+          {
+            "id": 1013,
+            "group": 1001,
+            "itemId": "item_decorations_universal",
+            "weight": 100,
+            "quantity": 1,
+            "grandPrize": 0
+          },
+          {
+            "id": 1014,
+            "group": 1001,
+            "itemId": "item_decorations_universal",
+            "weight": 500,
+            "quantity": 2,
+            "grandPrize": 0
+          },
+          {
+            "id": 1015,
+            "group": 1001,
+            "itemId": "item_decorations_universal",
+            "weight": 1000,
+            "quantity": 1,
+            "grandPrize": 0
+          },
+          {
+            "id": 1016,
+            "group": 1001,
+            "itemId": "item_decorations_universal",
+            "weight": 1000,
+            "quantity": 1,
+            "grandPrize": 0
+          },
+          {
+            "id": 1017,
+            "group": 1001,
+            "itemId": "item_decorations_universal",
+            "weight": 1000,
+            "quantity": 10,
+            "grandPrize": 0
+          }
+        ]
+      },
+      "EquipmentUpgradePack": {
+        "row_count": 1,
+        "rows": [
+          {
+            "id": 101001,
+            "quickBuyGiftID": [
+              900903008
+            ]
+          }
+        ]
+      },
+      "Fireworks": {
+        "row_count": 3,
+        "rows": [
+          {
+            "id": 1,
+            "itemKey": "item_firework_01",
+            "effectResource": "Prefab/Effect/Map_Effect/EF_Map_FireWorke_LV1.prefab",
+            "duration": 11,
+            "maxGiftNum": 10,
+            "doubleGiftPax": 1,
+            "availableTime": 86400,
+            "chatTriggerID": 11
+          },
+          {
+            "id": 2,
+            "itemKey": "item_firework_02",
+            "effectResource": "Prefab/Effect/Map_Effect/EF_Map_FireWorke_LV2.prefab",
+            "duration": 11,
+            "maxGiftNum": 15,
+            "doubleGiftPax": 1,
+            "availableTime": 86400,
+            "chatTriggerID": 12
+          },
+          {
+            "id": 3,
+            "itemKey": "item_firework_03",
+            "effectResource": "Prefab/Effect/Map_Effect/EF_Map_FireWorke_LV3.prefab",
+            "duration": 11,
+            "maxGiftNum": 15,
+            "doubleGiftPax": 1,
+            "availableTime": 86400,
+            "chatTriggerID": 13
+          }
+        ]
+      },
+      "ReplacementRewards": {
+        "row_count": 30,
+        "rows": [
+          {
+            "id": 1001,
+            "groupId": 1001,
+            "item": "item_Material_universalFragment_5",
+            "count1": 10,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 10
+          },
+          {
+            "id": 1002,
+            "groupId": 1001,
+            "item": "item_Material_universalFragment_5",
+            "count1": 10,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 10
+          },
+          {
+            "id": 1003,
+            "groupId": 1001,
+            "item": "item_Material_universalFragment_5",
+            "count1": 20,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 20
+          },
+          {
+            "id": 1004,
+            "groupId": 1001,
+            "item": "item_Material_universalFragment_5",
+            "count1": 40,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 40
+          },
+          {
+            "id": 1005,
+            "groupId": 1001,
+            "item": "item_Material_universalFragment_5",
+            "count1": 4,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 4
+          },
+          {
+            "id": 1102,
+            "groupId": 1002,
+            "item": "item_Material_universalFragment_5",
+            "count1": 14,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 14
+          },
+          {
+            "id": 1103,
+            "groupId": 1002,
+            "item": "item_Material_universalFragment_5",
+            "count1": 20,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 20
+          },
+          {
+            "id": 1104,
+            "groupId": 1002,
+            "item": "item_Material_universalFragment_5",
+            "count1": 20,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 20
+          },
+          {
+            "id": 1105,
+            "groupId": 1002,
+            "item": "item_Material_universalFragment_5",
+            "count1": 40,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 40
+          },
+          {
+            "id": 1106,
+            "groupId": 1002,
+            "item": "item_Material_universalFragment_5",
+            "count1": 40,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 40
+          },
+          {
+            "id": 1107,
+            "groupId": 1002,
+            "item": "item_Material_universalFragment_5",
+            "count1": 40,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 40
+          },
+          {
+            "id": 1108,
+            "groupId": 1002,
+            "item": "item_Material_universalFragment_5",
+            "count1": 60,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 60
+          },
+          {
+            "id": 1109,
+            "groupId": 1002,
+            "item": "item_Material_universalFragment_5",
+            "count1": 60,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 60
+          },
+          {
+            "id": 1110,
+            "groupId": 1002,
+            "item": "item_Material_universalFragment_5",
+            "count1": 100,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 100
+          },
+          {
+            "id": 1201,
+            "groupId": 1003,
+            "item": "item_Material_universalFragment_5",
+            "count1": 2,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 2
+          },
+          {
+            "id": 1202,
+            "groupId": 1003,
+            "item": "item_Material_universalFragment_5",
+            "count1": 6,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 6
+          },
+          {
+            "id": 1203,
+            "groupId": 1003,
+            "item": "item_Material_universalFragment_5",
+            "count1": 14,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 14
+          },
+          {
+            "id": 1204,
+            "groupId": 1003,
+            "item": "item_Material_universalFragment_5",
+            "count1": 20,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 20
+          },
+          {
+            "id": 1205,
+            "groupId": 1003,
+            "item": "item_Material_universalFragment_5",
+            "count1": 20,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 20
+          },
+          {
+            "id": 1206,
+            "groupId": 1003,
+            "item": "item_Material_universalFragment_5",
+            "count1": 40,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 40
+          },
+          {
+            "id": 1301,
+            "groupId": 1004,
+            "item": "item_Material_universalFragment_5",
+            "count1": 5,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 5
+          },
+          {
+            "id": 1302,
+            "groupId": 1004,
+            "item": "item_Material_universalFragment_5",
+            "count1": 5,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 5
+          },
+          {
+            "id": 1303,
+            "groupId": 1004,
+            "item": "item_Material_universalFragment_5",
+            "count1": 10,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 10
+          },
+          {
+            "id": 1304,
+            "groupId": 1004,
+            "item": "item_Material_universalFragment_5",
+            "count1": 20,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 20
+          },
+          {
+            "id": 1305,
+            "groupId": 1004,
+            "item": "item_Material_universalFragment_5",
+            "count1": 20,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 20
+          },
+          {
+            "id": 1306,
+            "groupId": 1004,
+            "item": "item_Material_universalFragment_5",
+            "count1": 30,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 30
+          },
+          {
+            "id": 1401,
+            "groupId": 1005,
+            "item": "item_Material_universalFragment_5",
+            "count1": 10,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 10
+          },
+          {
+            "id": 1402,
+            "groupId": 1005,
+            "item": "item_Material_universalFragment_5",
+            "count1": 10,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 10
+          },
+          {
+            "id": 1403,
+            "groupId": 1005,
+            "item": "item_Material_universalFragment_5",
+            "count1": 20,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 20
+          },
+          {
+            "id": 1404,
+            "groupId": 1005,
+            "item": "item_Material_universalFragment_5",
+            "count1": 40,
+            "replacementItemId": "item_exclusiveWeapon_hero_optional",
+            "count2": 40
+          }
+        ]
+      },
+      "RewardReplacementButtonDisplayRules": {
+        "row_count": 5,
+        "rows": [
+          {
+            "id": 1001,
+            "buttonDisplayTime": 604800,
+            "displayStyle": 1,
+            "showButton": true
+          },
+          {
+            "id": 1002,
+            "buttonDisplayTime": 604800,
+            "displayStyle": 1,
+            "showButton": true
+          },
+          {
+            "id": 1003,
+            "buttonDisplayTime": 604800,
+            "displayStyle": 1,
+            "showButton": true
+          },
+          {
+            "id": 1004,
+            "buttonDisplayTime": 604800,
+            "displayStyle": 1,
+            "showButton": true
+          },
+          {
+            "id": 1005,
+            "buttonDisplayTime": 604800,
+            "displayStyle": 1,
+            "showButton": true
+          }
+        ]
+      }
+    }
+  },
+  "repo_coverage_audit": {
+    "total_lua_config_tables": 757,
+    "pinned_lua_config_tables_count": 79,
+    "pinned_lua_config_tables": [
+      "ActivityTarget",
+      "ActivityTempleBattleBuff",
+      "ActivityTempleBattleKingDecree",
+      "ActivityTempleBattleTitle",
+      "AllianceCompetitionParameters",
+      "AllianceCompetitionReward",
+      "AllianceCompetitionStage",
+      "ArmyTypeAttr",
+      "BFCastleBase",
+      "Building",
+      "BuildingCountLimit",
+      "BuildingLevel",
+      "BuildingUpgrade",
+      "CastleBox",
+      "CollegeTech",
+      "CollegeTechLevel",
+      "CollegeTechType",
+      "DecorateBuy",
+      "DecorateQuality",
+      "DecorateUpgrade",
+      "DefineBenefit",
+      "EquipmentBase",
+      "EquipmentPromotion",
+      "EquipmentStrengthen",
+      "HeroCamp",
+      "HeroCampAttr",
+      "HeroExclusive",
+      "HeroExclusiveGearLevel",
+      "HeroExclusiveGearStrengthen",
+      "HeroInfo",
+      "HeroLevel",
+      "HeroSkillDes",
+      "HeroStar",
+      "HonorWall",
+      "HqBenefitInfo",
+      "Item",
+      "MechCity",
+      "MechCityLevel",
+      "MechCityReward",
+      "NewCardsPool",
+      "NewCardsPoolInfo",
+      "NewHeroSkill",
+      "NewHeroSkillLevel",
+      "PointSource",
+      "PointSourceGroup",
+      "ProfessionSkill",
+      "ProfessionSkillLevel",
+      "RadarChallengeLv",
+      "RadarDigSpeed",
+      "RadarLevel",
+      "RadarTask",
+      "ResourceInfo",
+      "ResourceSearch",
+      "SeasonAllianceBuildingLevel",
+      "SeasonProfessionInfo",
+      "SeasonVirusLayer",
+      "SoldierAttr",
+      "SoldierRestraint",
+      "SoldierType",
+      "TargetReward",
+      "TrendWorld",
+      "UavAdvance",
+      "UavAdvanceIncreaseSkill",
+      "UavComponent",
+      "UavLevel",
+      "UavModuleStar",
+      "UavModuleSynthesis",
+      "UnionGiftCfg",
+      "UnionGiftLevelCfg",
+      "UnionTech",
+      "UnionTechType",
+      "UnionTechUpgrade",
+      "VipInfo",
+      "VipLogin",
+      "VipPrivilege",
+      "VipRadarWorkerInfo",
+      "VirusResistanceLowDamage",
+      "Worker",
+      "WorkerStar"
+    ],
+    "top_unmined_tables_50plus_rows": [
+      {
+        "table": "ExpeditionLevel",
+        "rows": 3000
+      },
+      {
+        "table": "QueenRevengeDifficultyMonster",
+        "rows": 2892
+      },
+      {
+        "table": "Task",
+        "rows": 2268
+      },
+      {
+        "table": "RadarEvent",
+        "rows": 2178
+      },
+      {
+        "table": "DropInfo",
+        "rows": 1991
+      },
+      {
+        "table": "BattlePassReward",
+        "rows": 1616
+      },
+      {
+        "table": "GiftBase",
+        "rows": 1526
+      },
+      {
+        "table": "MechCityGuard",
+        "rows": 1365
+      },
+      {
+        "table": "GoToTarget",
+        "rows": 1332
+      },
+      {
+        "table": "SlgMonsterInfo",
+        "rows": 1291
+      },
+      {
+        "table": "GuideStep",
+        "rows": 1256
+      },
+      {
+        "table": "MatchLevelData",
+        "rows": 1186
+      },
+      {
+        "table": "SoundConfig",
+        "rows": 1087
+      },
+      {
+        "table": "UnionGiftRewardCfg",
+        "rows": 1034
+      },
+      {
+        "table": "SlgRallyInfo",
+        "rows": 1002
+      },
+      {
+        "table": "TriggerGift",
+        "rows": 900
+      },
+      {
+        "table": "Parameter",
+        "rows": 887
+      },
+      {
+        "table": "SeasonTask",
+        "rows": 869
+      },
+      {
+        "table": "BattlePassTask",
+        "rows": 839
+      },
+      {
+        "table": "ExchangeShop",
+        "rows": 810
+      },
+      {
+        "table": "MailTemplate",
+        "rows": 734
+      },
+      {
+        "table": "NewHeroSkillEffect",
+        "rows": 726
+      },
+      {
+        "table": "EightDaysActTask",
+        "rows": 725
+      },
+      {
+        "table": "ModelConfigLv2",
+        "rows": 710
+      },
+      {
+        "table": "ItemGetSource",
+        "rows": 666
+      },
+      {
+        "table": "ModelConfigLv3",
+        "rows": 654
+      },
+      {
+        "table": "HangUpLevelReward",
+        "rows": 647
+      },
+      {
+        "table": "ActivityBase",
+        "rows": 646
+      },
+      {
+        "table": "Dialog",
+        "rows": 623
+      },
+      {
+        "table": "ModelConfigLv4",
+        "rows": 582
+      },
+      {
+        "table": "ProfessionCardsPool",
+        "rows": 530
+      },
+      {
+        "table": "LeaderBoard",
+        "rows": 445
+      },
+      {
+        "table": "ReturnGift",
+        "rows": 436
+      },
+      {
+        "table": "EscortReward",
+        "rows": 409
+      },
+      {
+        "table": "FlipCard",
+        "rows": 402
+      },
+      {
+        "table": "ModelConfigLv5",
+        "rows": 396
+      },
+      {
+        "table": "ActivityDisplay",
+        "rows": 376
+      },
+      {
+        "table": "DoomsdayExpeditionLevel",
+        "rows": 360
+      },
+      {
+        "table": "QueenRevengeDifficultyTimes",
+        "rows": 360
+      },
+      {
+        "table": "ModelConfigBase",
+        "rows": 321
+      },
+      {
+        "table": "ThemeBundleGift",
+        "rows": 320
+      },
+      {
+        "table": "AirDropBox",
+        "rows": 308
+      },
+      {
+        "table": "ModelConfigLv1",
+        "rows": 307
+      },
+      {
+        "table": "GetSource",
+        "rows": 276
+      },
+      {
+        "table": "HeroRoadPersonalDifficult",
+        "rows": 270
+      },
+      {
+        "table": "StringParameter",
+        "rows": 244
+      },
+      {
+        "table": "FunctionUnlock",
+        "rows": 241
+      },
+      {
+        "table": "UnionCityColor",
+        "rows": 240
+      },
+      {
+        "table": "EffectConfig",
+        "rows": 237
+      },
+      {
+        "table": "MonsterRefresh",
+        "rows": 230
+      },
+      {
+        "table": "CanChooseBoxItem",
+        "rows": 221
+      },
+      {
+        "table": "MonopolyEvent",
+        "rows": 221
+      },
+      {
+        "table": "RallyRefresh",
+        "rows": 210
+      },
+      {
+        "table": "SelectGift",
+        "rows": 210
+      },
+      {
+        "table": "HeroBenefitDisplay",
+        "rows": 201
+      },
+      {
+        "table": "EscortCartPersonal",
+        "rows": 180
+      },
+      {
+        "table": "SeasonBloodPoolLegionReward",
+        "rows": 180
+      },
+      {
+        "table": "SeasonBloodPoolLegionWave",
+        "rows": 180
+      },
+      {
+        "table": "ZombieAttCityWave",
+        "rows": 180
+      },
+      {
+        "table": "PlayerBenefitDisplay",
+        "rows": 177
+      },
+      {
+        "table": "UnionConst",
+        "rows": 172
+      },
+      {
+        "table": "EliminatingRefreshRule",
+        "rows": 158
+      },
+      {
+        "table": "ExpeditionDifficult",
+        "rows": 150
+      },
+      {
+        "table": "FrontLinePushLevel",
+        "rows": 150
+      },
+      {
+        "table": "RadarEventJudgeTag",
+        "rows": 140
+      },
+      {
+        "table": "WorldMapDecoration",
+        "rows": 137
+      },
+      {
+        "table": "WorldObjects",
+        "rows": 126
+      },
+      {
+        "table": "ChatTemplate",
+        "rows": 124
+      },
+      {
+        "table": "ActivityMagicBoxTurntable",
+        "rows": 120
+      },
+      {
+        "table": "AllianceBossRewardTimes",
+        "rows": 120
+      },
+      {
+        "table": "WeekendBossTask",
+        "rows": 120
+      },
+      {
+        "table": "MonopolySceneEffect",
+        "rows": 117
+      },
+      {
+        "table": "ABTestLevel",
+        "rows": 116
+      },
+      {
+        "table": "ModelConfigLv6",
+        "rows": 115
+      },
+      {
+        "table": "CityWall",
+        "rows": 113
+      },
+      {
+        "table": "ZombieAttCityReward",
+        "rows": 111
+      },
+      {
+        "table": "AbyssBossTask",
+        "rows": 108
+      },
+      {
+        "table": "FAQInformationSpecial",
+        "rows": 108
+      },
+      {
+        "table": "SoundResLocalization",
+        "rows": 108
+      },
+      {
+        "table": "MapSkinInfo",
+        "rows": 106
+      },
+      {
+        "table": "HeroGrowthTask",
+        "rows": 105
+      },
+      {
+        "table": "QuickAccount",
+        "rows": 102
+      },
+      {
+        "table": "CommonPartySpeed",
+        "rows": 101
+      },
+      {
+        "table": "MatchStageReward",
+        "rows": 100
+      },
+      {
+        "table": "SeasonAchievements",
+        "rows": 100
+      },
+      {
+        "table": "WorldPlayerBirth",
+        "rows": 100
+      },
+      {
+        "table": "ItemPackType",
+        "rows": 97
+      },
+      {
+        "table": "AEArenaSeasonReward",
+        "rows": 96
+      },
+      {
+        "table": "ActivityRallyMonsterRefresh",
+        "rows": 92
+      },
+      {
+        "table": "EscortParameter",
+        "rows": 92
+      },
+      {
+        "table": "MechCityWarPersonalCompetition",
+        "rows": 92
+      },
+      {
+        "table": "BingTaskTask",
+        "rows": 90
+      },
+      {
+        "table": "DropOpen",
+        "rows": 89
+      },
+      {
+        "table": "SeasonVirusTask",
+        "rows": 87
+      },
+      {
+        "table": "DailyLoginBonusReward",
+        "rows": 84
+      },
+      {
+        "table": "ActivityGetItem",
+        "rows": 81
+      },
+      {
+        "table": "MonsterSpawnLogicGroup",
+        "rows": 80
+      },
+      {
+        "table": "QueenRevengeCityRule",
+        "rows": 75
+      },
+      {
+        "table": "QueenRevengeDifficulty",
+        "rows": 75
+      },
+      {
+        "table": "PopUpDisplay",
+        "rows": 74
+      },
+      {
+        "table": "ActivityMainlandParameter",
+        "rows": 72
+      },
+      {
+        "table": "DoomsdayExpeditionReward",
+        "rows": 72
+      },
+      {
+        "table": "ActivityTempleBattleParameter",
+        "rows": 71
+      },
+      {
+        "table": "SecretTask",
+        "rows": 70
+      },
+      {
+        "table": "ChainBattlePreparation",
+        "rows": 69
+      },
+      {
+        "table": "FightSettle",
+        "rows": 69
+      },
+      {
+        "table": "EliminatingObject",
+        "rows": 66
+      },
+      {
+        "table": "BattlePass",
+        "rows": 64
+      },
+      {
+        "table": "AttackBossBox",
+        "rows": 63
+      },
+      {
+        "table": "Formula",
+        "rows": 63
+      },
+      {
+        "table": "EliminatingLevelData",
+        "rows": 62
+      },
+      {
+        "table": "FAQInformationStep",
+        "rows": 62
+      },
+      {
+        "table": "SelectGiftRewardPool",
+        "rows": 61
+      },
+      {
+        "table": "ActivitySecretShop",
+        "rows": 60
+      },
+      {
+        "table": "AllianceTargetGroup",
+        "rows": 60
+      },
+      {
+        "table": "PersonalTargetGroup",
+        "rows": 60
+      },
+      {
+        "table": "WeekendBoss",
+        "rows": 60
+      },
+      {
+        "table": "PopUpList",
+        "rows": 59
+      },
+      {
+        "table": "MarchCoefficient",
+        "rows": 57
+      },
+      {
+        "table": "VolcanoResourceTime",
+        "rows": 57
+      },
+      {
+        "table": "ItemIcon",
+        "rows": 56
+      },
+      {
+        "table": "RandomShopGoods",
+        "rows": 56
+      },
+      {
+        "table": "WorldPlayerBirthS1",
+        "rows": 56
+      },
+      {
+        "table": "WorldPlayerBirthS2",
+        "rows": 56
+      },
+      {
+        "table": "ComprehensiveIconCfg",
+        "rows": 55
+      },
+      {
+        "table": "BingTaskBox",
+        "rows": 54
+      },
+      {
+        "table": "MarchZoomSwitch",
+        "rows": 54
+      },
+      {
+        "table": "MonsterKillBurnRally",
+        "rows": 54
+      },
+      {
+        "table": "ChampionDuelTask",
+        "rows": 53
+      },
+      {
+        "table": "ActivityMagicBoxPointReward",
+        "rows": 52
+      },
+      {
+        "table": "EmergencyGroupRewards",
+        "rows": 51
+      },
+      {
+        "table": "ActivityMainlandOilWell",
+        "rows": 50
+      },
+      {
+        "table": "FunctionButtonCfg",
+        "rows": 50
+      },
+      {
+        "table": "ProfessionLevel",
+        "rows": 50
+      }
+    ]
+  }
+}

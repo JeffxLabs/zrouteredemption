@@ -50,7 +50,10 @@ def main(src, lang_item, out):
             exp_sources.append({"point_source": sid, "exp": int(bean["param3"]), "points": s["pointValue"], "boost_benefit": (s["benefitIds"] or [None])[0]})
     progression = json.loads((ROOT / "data/progression.json").read_text())
     buff = next(t for t in progression["research"] if t["id"] == 9005)
-    catalog = "V202611261500" if (src / "HeroLevel.lua").read_bytes().startswith(b'\x1bLua') else "V202610032200"
+    if (src / "HeroLevel.lua").read_bytes().startswith(b'\x1bLua'):
+        catalog = json.loads((ROOT / "data/build-362-sources.json").read_text())["source"]["catalog_version"]
+    else:
+        catalog = "V202610032200"
     result = {
         "source": f"HeroLevel, BFCastleBase, CastleBox, Item, PointSource, ActivityTarget (catalog {catalog})",
         "levels": levels,

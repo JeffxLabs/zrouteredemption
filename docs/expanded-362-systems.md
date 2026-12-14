@@ -1,6 +1,6 @@
 # Expanded Build 362 Systems
 
-All six expanded datasets and five interactive tools come from the verified global Android client **1.44.05 (build 362)**, bundled catalog `P1_V202611261500` (pinned in [`data/build-362-expanded-sources.json`](../data/build-362-expanded-sources.json)). Play Store later listed `1.45.01`, which was not retrieved locally; all values here reflect build `362` and may differ from live server-side tuning.
+All six expanded datasets and five interactive tools come from the verified global Android client **1.44.05 (build 362)** and its live post-launch downloaded catalog `P1_V202612130146` (base bundled catalog `P1_V202611261500`; pinned in [`data/build-362-expanded-sources.json`](../data/build-362-expanded-sources.json)). Play Store later listed `1.45.01`, which was not retrieved locally; all values here reflect build `362` + `V202612130146` and may differ from server-side switches or later APK releases.
 
 ## Datasets & Generators
 
@@ -24,10 +24,10 @@ All six expanded datasets and five interactive tools come from the verified glob
 
 ## Reproduce & Verify
 
-With the matching global 362 splits and local `ZR_TABLE_KEY` outside the repository:
+With the matching private local archive and `ZR_TABLE_KEY` outside the repository:
 
 ```sh
-uv run --with UnityPy==1.25.4 --with pycryptodome python tools/prepare_362_expanded_inputs.py /private/splits /private/expanded-362
-python3 tools/build_expanded_362.py /private/expanded-362
+uv run --with UnityPy==1.25.4 --with pycryptodome python tools/prepare_live_inputs.py expanded /private/zroute-archive /private/expanded-live
+python3 tools/build_expanded_362.py /private/expanded-live
 node tools/check_expanded_362.mjs
 ```

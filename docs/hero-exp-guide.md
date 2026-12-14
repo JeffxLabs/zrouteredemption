@@ -1,6 +1,6 @@
 # Hero EXP guide
 
-Facts from the client tables (catalog V202611261500): `HeroLevel` (EXP per level), `BFCastleBase` (hero level cap per HQ level), `CastleBox` (Hero EXP chest contents), `Item`, and `PointSource`/`ActivityTarget` (Alliance Competition). Generated from [`data/hero_exp.json`](../data/hero_exp.json). Use the [Hero EXP calculator](https://jeffxlabs.github.io/zrouteredemption/hero-exp/) for any range.
+Facts from the client tables (catalog V202612130146): `HeroLevel` (EXP per level), `BFCastleBase` (hero level cap per HQ level), `CastleBox` (Hero EXP chest contents), `Item`, and `PointSource`/`ActivityTarget` (Alliance Competition). Generated from [`data/hero_exp.json`](../data/hero_exp.json). Use the [Hero EXP calculator](https://jeffxlabs.github.io/zrouteredemption/hero-exp/) for any range.
 
 ## Key numbers
 
