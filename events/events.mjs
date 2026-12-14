@@ -1,4 +1,5 @@
-import { esc, fmtNum, loadItemIcons, rewardChipsHtml, rarityBadgeHtml } from '../assets/tool-kit.mjs';
+import { esc, fmtNum, fmtDur, loadItemIcons, rewardChipsHtml, rarityBadgeHtml } from '../assets/tool-kit.mjs';
+import { getProfile, onProfileChange, loadPageState, savePageState } from '../assets/profile-store.mjs';
 import {
   multiDrawChance,
   expectedDraws,
@@ -12,8 +13,24 @@ import {
 const $ = id => document.getElementById(id);
 
 let DATA = null;
+let DEEP = null;
 let ICONS = {};
 let shopCurrencyFilter = 'all';
+
+function saveEventsState() {
+  savePageState('events', {
+    bmKeys: $('bm-keys').value,
+    poolKind: $('pool-kind').value,
+    drawCount: $('draw-count').value,
+    repGroup: $('rep-group').value,
+    shopSelect: $('shop-select').value,
+    shopSort: $('shop-sort').value,
+    shopCur: shopCurrencyFilter,
+    escortHq: $('escort-hq').value,
+    escortRarity: $('escort-rarity').value,
+    bpSelect: $('bp-select')?.value,
+  });
+}
 
 function renderBlackMarket() {
   const bm = DATA.black_market;
@@ -152,15 +169,93 @@ function renderEscort() {
   }).join('') || '<tr><td colspan="4">No truck configurations match that HQ / quality filter.</td></tr>';
 }
 
+function renderCasinoAndBoards() {
+  const cb = DEEP?.economy_deep?.casino_and_boards;
+  if (!cb || !$('cb-kpis')) return;
+  const fg = cb.flip_groups?.[0] || { floor_count: 201, max_floor: 200 };
+  $('cb-kpis').innerHTML = `
+    <div class="kpi-card"><small>Slot Coin</small><strong>${esc(cb.slot_coin_item.replace(/^item_/, ''))}</strong><span>${cb.slot_combos.length} payout tiers</span></div>
+    <div class="kpi-card"><small>FlipCard Floors</small><strong>${fg.max_floor} floors</strong><span>${fg.floor_count} tiers · ${cb.flip_optional.length} grand prizes</span></div>
+    <div class="kpi-card"><small>Lucky Board</small><strong>${cb.monopoly_tiles.length} tiles</strong><span>${cb.monopoly_stages.length} score milestones</span></div>
+  `;
+  $('slot-rows').innerHTML = cb.slot_combos.map(s => `<tr>
+    <th scope="row">Combo ${s.combo_type} · Sym #${s.main_symbol}${s.is_box ? ' (Box)' : ''}</th>
+    <td><strong>${s.pct.toFixed(2)}%</strong></td>
+    <td>${rewardChipsHtml(s.rewards, ICONS, '../', 4)}</td>
+  </tr>`).join('');
+  $('flip-rows').innerHTML = [
+    ...cb.flip_optional.map(o => `<tr class="unlocked"><th scope="row">Grand Pick Pool ${o.pool}${o.recommended ? ' (Rec)' : ''}</th><td>${rewardChipsHtml(o.rewards, ICONS, '../', 4)}</td></tr>`),
+    ...cb.flip_basic.map(b => `<tr><th scope="row">Pool ${b.pool} · ${b.pct.toFixed(2)}%</th><td>${rewardChipsHtml(b.rewards, ICONS, '../', 4)}</td></tr>`),
+  ].join('');
+  $('mono-tiles').innerHTML = cb.monopoly_tiles.map(t => `<tr><th scope="row">#${t.id} ${esc(t.name)}</th><td>${esc(t.desc || '—')}</td></tr>`).join('');
+  $('mono-stages').innerHTML = cb.monopoly_stages.map(s => `<tr><th scope="row">${fmtNum(s.score)} pts</th><td>${rewardChipsHtml(s.rewards, ICONS, '../', 5)}</td></tr>`).join('');
+}
+
+function renderBattlePasses() {
+  const passes = DEEP?.economy_deep?.battle_passes;
+  if (!passes || !$('bp-select')) return;
+  const q = $('bp-q').value.trim().toLowerCase();
+  const filtered = passes.filter(p => {
+    if (!q) return true;
+    const itemsTxt = [...p.free_top, ...p.epic_top, ...p.legendary_top].map(i => i.name).join(' ');
+    return `${p.id} ${p.title} ${p.type_label} ${itemsTxt}`.toLowerCase().includes(q);
+  });
+  const curId = $('bp-select').value;
+  $('bp-select').innerHTML = filtered.map(p => `<option value="${p.id}">#${p.id} · ${esc(p.title)} (${p.tiers} tiers)</option>`).join('') || '<option value="">No matching passes</option>';
+  if (filtered.some(p => String(p.id) === String(curId))) $('bp-select').value = curId;
+
+  const sel = filtered.find(p => String(p.id) === String($('bp-select').value)) || filtered[0];
+  if (!sel) {
+    $('bp-detail').innerHTML = '<p class="subtle">No Battle Pass matches that search.</p>';
+    return;
+  }
+  $('bp-detail').innerHTML = `
+    <div class="kpi-grid">
+      <div class="kpi-card"><small>Pass</small><strong>${esc(sel.title)}</strong><span>${esc(sel.type_label)} · ID #${sel.id}</span></div>
+      <div class="kpi-card"><small>Progression</small><strong>${sel.tiers} Tiers</strong><span>Max ${fmtNum(sel.max_points)} pts · ${sel.task_count} tasks</span></div>
+    </div>
+    <div class="workgrid">
+      <div class="formula-card"><h3>Free Track Top Rewards</h3>${rewardChipsHtml(sel.free_top, ICONS, '../', 8)}</div>
+      <div class="formula-card"><h3>Epic Track (Tier 1 Paid)</h3>${rewardChipsHtml(sel.epic_top, ICONS, '../', 8)}</div>
+    </div>
+    ${sel.legendary_top.length ? `<div class="formula-card" style="margin-top:10px"><h3>Legendary Track (Tier 2 Paid)</h3>${rewardChipsHtml(sel.legendary_top, ICONS, '../', 8)}</div>` : ''}
+  `;
+}
+
+function renderTriggerReturn() {
+  const tg = DEEP?.economy_deep?.trigger_gifts;
+  const rg = DEEP?.economy_deep?.return_gifts;
+  if (!tg || !rg || !$('tr-kpis')) return;
+  $('tr-kpis').innerHTML = `
+    <div class="kpi-card"><small>Trigger Packs</small><strong>${fmtNum(tg.total_rows)} configs</strong><span>${tg.popup_enabled_count} immediate popup triggers</span></div>
+    <div class="kpi-card"><small>Return Gifts</small><strong>${fmtNum(rg.total_rows)} configs</strong><span>Cycle windows: ${rg.top_cycles[0]?.cycle || 'day15+'}</span></div>
+  `;
+  $('tg-rows').innerHTML = tg.samples.map(s => `<tr>
+    <th scope="row">${esc(s.name)}</th>
+    <td><code>${esc(s.cycle)}</code> (${fmtDur(s.duration_sec)})</td>
+    <td>${rewardChipsHtml(s.rewards, ICONS, '../', 4)}</td>
+  </tr>`).join('');
+  $('rg-rows').innerHTML = rg.samples.map(s => `<tr>
+    <th scope="row">${esc(s.name)}</th>
+    <td><code>${esc(s.cycle)}</code> (${s.frequency}×)</td>
+    <td>${rewardChipsHtml(s.rewards, ICONS, '../', 4)}</td>
+  </tr>`).join('');
+}
+
 async function init() {
   try {
-    const [res, icons] = await Promise.all([
+    const [res, resDeep, icons] = await Promise.all([
       fetch('../data/events_shops.json'),
+      fetch('../data/deep_systems.json'),
       loadItemIcons('../'),
     ]);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     DATA = await res.json();
+    DEEP = resDeep.ok ? await resDeep.json() : null;
     ICONS = icons;
+
+    const prof = getProfile();
+    const saved = loadPageState('events', {});
 
     const poolOpts = [
       ...DATA.draw_pools.map(p => `<option value="draw:${p.group}">Prize Draw Group ${p.group} (${p.entries.length} rewards)</option>`),
@@ -185,12 +280,25 @@ async function init() {
       <div class="kpi-card"><small>Robbable Per Truck</small><strong>${esc(ep.Personal_Can_Be_Robbed_Count || '—')}</strong></div>
     </div>`;
 
-    $('bm-keys').addEventListener('input', renderBlackMarket);
-    $('pool-kind').addEventListener('change', renderDrawPool);
-    $('draw-count').addEventListener('input', renderDrawPool);
-    $('rep-group').addEventListener('change', renderReplacement);
-    $('shop-select').addEventListener('change', renderShops);
-    $('shop-sort').addEventListener('change', renderShops);
+    if (saved.bmKeys !== undefined) $('bm-keys').value = saved.bmKeys;
+    if (saved.poolKind) $('pool-kind').value = saved.poolKind;
+    if (saved.drawCount !== undefined) $('draw-count').value = saved.drawCount;
+    if (saved.repGroup) $('rep-group').value = saved.repGroup;
+    if (saved.shopSelect) $('shop-select').value = saved.shopSelect;
+    if (saved.shopSort) $('shop-sort').value = saved.shopSort;
+    if (saved.shopCur) {
+      shopCurrencyFilter = saved.shopCur;
+      for (const b of $('shop-pills').querySelectorAll('button')) b.setAttribute('aria-pressed', b.dataset.cur === shopCurrencyFilter);
+    }
+    $('escort-hq').value = saved.escortHq ?? String(prof.hq || 25);
+    if (saved.escortRarity) $('escort-rarity').value = saved.escortRarity;
+
+    $('bm-keys').addEventListener('input', () => { renderBlackMarket(); saveEventsState(); });
+    $('pool-kind').addEventListener('change', () => { renderDrawPool(); saveEventsState(); });
+    $('draw-count').addEventListener('input', () => { renderDrawPool(); saveEventsState(); });
+    $('rep-group').addEventListener('change', () => { renderReplacement(); saveEventsState(); });
+    $('shop-select').addEventListener('change', () => { renderShops(); saveEventsState(); });
+    $('shop-sort').addEventListener('change', () => { renderShops(); saveEventsState(); });
     $('shop-search').addEventListener('input', renderShops);
     $('shop-pills').addEventListener('click', e => {
       const btn = e.target.closest('button[data-cur]');
@@ -198,15 +306,26 @@ async function init() {
       shopCurrencyFilter = btn.dataset.cur;
       for (const b of $('shop-pills').querySelectorAll('button')) b.setAttribute('aria-pressed', b === btn);
       renderShops();
+      saveEventsState();
     });
-    $('escort-hq').addEventListener('input', renderEscort);
-    $('escort-rarity').addEventListener('change', renderEscort);
+    $('escort-hq').addEventListener('input', () => { renderEscort(); saveEventsState(); });
+    $('escort-rarity').addEventListener('change', () => { renderEscort(); saveEventsState(); });
+
+    $('bp-q')?.addEventListener('input', renderBattlePasses);
+    $('bp-select')?.addEventListener('change', () => { renderBattlePasses(); saveEventsState(); });
+    onProfileChange(p => {
+      $('escort-hq').value = String(p.hq || 25);
+      renderEscort();
+    });
 
     renderBlackMarket();
     renderDrawPool();
     renderReplacement();
     renderShops();
     renderEscort();
+    renderCasinoAndBoards();
+    renderBattlePasses();
+    renderTriggerReturn();
     $('status').hidden = true;
     $('app').hidden = false;
   } catch (err) {

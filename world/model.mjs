@@ -39,3 +39,25 @@ export function lookupGoldLeague(matchmaking, serverId) {
     row => Array.isArray(row.servers) && row.servers.includes(sid)
   );
 }
+
+export function classifyCityPowerStatus(recPower, squadPower) {
+  const rec = Math.max(0, Number(recPower) || 0);
+  const mine = Math.max(0, Number(squadPower) || 0);
+  if (!rec) return 'ok';
+  if (mine >= rec) return 'ok';
+  if (mine >= rec * 0.75) return 'near';
+  return 'hard';
+}
+
+export function filterMapCities(cities, { template = 0, level = 0, nerfedOnly = false, query = '' } = {}) {
+  const t = Number(template);
+  const lv = Number(level);
+  const q = String(query || '').trim().toLowerCase();
+  return (cities || []).filter(c => {
+    if (Number.isFinite(t) && c.t !== t) return false;
+    if (lv > 0 && c.lv !== lv) return false;
+    if (nerfedOnly && !c.nerfed_from) return false;
+    if (q && !(`${c.name} ${c.id} lv.${c.lv}`.toLowerCase().includes(q))) return false;
+    return true;
+  });
+}

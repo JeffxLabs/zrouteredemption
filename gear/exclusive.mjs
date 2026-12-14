@@ -1,9 +1,11 @@
+import { esc, fmtNum, fmtDur, progressBarHtml } from '../assets/tool-kit.mjs';
+import { loadPageState, savePageState } from '../assets/profile-store.mjs';
 import { exclusiveLevelCost, strengthenCost, honorWallCost } from './exclusive_model.mjs';
 
 const $ = id => document.getElementById(id);
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 let DATA = null;
+let DEEP = null;
 let selectedHeroId = null;
 
 function levelOptions(max, selected, zeroLabel = '0') {
@@ -12,6 +14,21 @@ function levelOptions(max, selected, zeroLabel = '0') {
     out += `<option value="${i}"${i === selected ? ' selected' : ''}>Lv.${i}</option>`;
   }
   return out;
+}
+
+function saveExState() {
+  savePageState('exclusive', {
+    selectedHeroId,
+    exFrom: $('ex-from').value,
+    exTo: $('ex-to').value,
+    strTrack: $('str-track').value,
+    strFrom: $('str-from').value,
+    strTo: $('str-to').value,
+    hwQuality: $('hw-quality').value,
+    hwExtra: $('hw-extra').checked,
+    hwFrom: $('hw-from').value,
+    hwTo: $('hw-to').value,
+  });
 }
 
 function renderHeroPicker() {
@@ -39,6 +56,16 @@ function renderExclusive() {
   let toLv = Number($('ex-to').value);
   if (toLv < fromLv) { toLv = fromLv; $('ex-to').value = String(toLv); }
   const res = exclusiveLevelCost(DATA, w, fromLv, toLv);
+  const cumTarget = exclusiveLevelCost(DATA, w, 0, toLv);
+  const full30 = exclusiveLevelCost(DATA, w, 0, 30);
+
+  if ($('ex-progress')) {
+    $('ex-progress').innerHTML = progressBarHtml(
+      cumTarget.totalShards,
+      full30.totalShards || 2880,
+      `Target Lv.${toLv} cumulative shards`
+    );
+  }
 
   $('ex-summary').innerHTML = `
     <div><img src="${esc(w.weapon_art)}" alt=""><span>${esc(w.shard_name)} (unlock)<strong>${res.unlockShards.toLocaleString('en-US')}</strong></span></div>
@@ -98,18 +125,89 @@ function renderHonor() {
   `;
 }
 
+function renderUnreleasedIntel() {
+  const box = $('unrel-content');
+  if (!box || !DEEP?.unreleased_and_previews) return;
+  const u = DEEP.unreleased_and_previews;
+  const aria = u.ur_aria_promotion;
+  const dinki = u.pet_dog_dinki;
+  const nora = u.nora_awakening;
+
+  box.innerHTML = `
+    <h3>Upcoming Exclusive Weapons (Stubbed in Live Client)</h3>
+    <div class="intel-grid">
+      ${(u.upcoming_exclusive_weapons || []).map(w => `
+        <div class="intel-card">
+          <img src="../${esc(w.head_icon)}" alt="${esc(w.hero_name)}" loading="lazy">
+          <div>
+            <strong>${esc(w.hero_name)} (${esc(w.army_type)})</strong>
+            <div class="subtle">${esc(w.item_name)}</div>
+            <small><code>${esc(w.item_id)}</code></small>
+          </div>
+        </div>
+      `).join('')}
+    </div>
+    <div class="workgrid" style="margin-top:14px">
+      <div class="formula-card">
+        <h3>SSR → UR Promotion: ${esc(aria.name)}</h3>
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
+          <img src="../${esc(aria.ssr_head)}" width="44" height="44" alt="SSR Aria" style="border-radius:8px">
+          <span>→</span>
+          <img src="../${esc(aria.ur_head)}" width="48" height="48" alt="UR Aria" style="border-radius:8px;border:2px solid #f5b301">
+          <div class="subtle">ID <code>#${aria.ur_id}</code> · Max Honor Lv.${aria.max_honor_level}</div>
+        </div>
+        <p class="subtle">${esc(aria.note)}</p>
+        <div class="stat"><span>Base Stats</span><b>HP ${fmtNum(aria.base_stats.hp)} · ATK ${fmtNum(aria.base_stats.atk)} · DEF ${fmtNum(aria.base_stats.def)}</b></div>
+      </div>
+      <div class="formula-card">
+        <h3>Camp Pet Dog: ${esc(dinki.name)} &amp; Nora Awakening</h3>
+        <p class="subtle"><strong>${esc(dinki.name)}</strong> (${esc(dinki.source_event)}): alternates <strong>${fmtDur(dinki.rest_duration_sec)}</strong> rest and <strong>${fmtDur(dinki.search_duration_sec)}</strong> supply search. Petting cuts rest by <strong>30m</strong> (${dinki.interactions.length} triggers).</p>
+        <p class="subtle"><strong>Nora Awakening (Hero #${nora.hero_id}):</strong> Collect ${(nora.items || []).map(x => esc(x.name)).join(', ')} to heal and recruit Nora.</p>
+      </div>
+    </div>
+    <h3 style="margin-top:14px">Unreleased UR Hero Stubs (<code>HeroInfo.lua</code>)</h3>
+    <div style="overflow-x:auto"><table><thead><tr><th>ID</th><th>Name</th><th>Quality</th><th>Class</th><th>Base Stats</th><th>Status</th></tr></thead><tbody>
+      ${(u.unreleased_heroes || []).map(h => `<tr>
+        <th scope="row"><code>#${h.id}</code></th>
+        <td><strong>${esc(h.name)}</strong></td>
+        <td><span class="q-badge q${h.quality}">UR Q${h.quality}</span></td>
+        <td>${esc(h.army_type)}</td>
+        <td>HP ${fmtNum(h.base_hp)} / ATK ${fmtNum(h.base_atk)}</td>
+        <td>${h.is_named ? 'Named placeholder stub' : 'Unnamed Q5 stub'}</td>
+      </tr>`).join('')}
+    </tbody></table></div>
+  `;
+}
+
 async function init() {
   try {
-    const res = await fetch('../data/exclusive_honor.json');
+    const [res, resDeep] = await Promise.all([
+      fetch('../data/exclusive_honor.json'),
+      fetch('../data/deep_systems.json'),
+    ]);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     DATA = await res.json();
-    selectedHeroId = DATA.exclusive_weapons[0]?.hero_id || 30006;
+    DEEP = resDeep.ok ? await resDeep.json() : null;
 
+    selectedHeroId = DATA.exclusive_weapons[0]?.hero_id || 30006;
     $('ex-from').innerHTML = levelOptions(30, 0, 'Locked (0)');
     $('ex-to').innerHTML = levelOptions(30, 30, 'Locked (0)');
     $('str-track').innerHTML = DATA.exclusive_strengthen.tracks.map(t => `<option value="${t.type}">${esc(t.benefit_name)}</option>`).join('');
 
-    // Honor wall bracket summary
+    const saved = loadPageState('exclusive', {});
+    if (saved.selectedHeroId && DATA.exclusive_weapons.some(w => w.hero_id === Number(saved.selectedHeroId))) {
+      selectedHeroId = Number(saved.selectedHeroId);
+    }
+    if (saved.exFrom !== undefined) $('ex-from').value = saved.exFrom;
+    if (saved.exTo !== undefined) $('ex-to').value = saved.exTo;
+    if (saved.strTrack !== undefined) $('str-track').value = saved.strTrack;
+    if (saved.strFrom !== undefined) $('str-from').value = saved.strFrom;
+    if (saved.strTo !== undefined) $('str-to').value = saved.strTo;
+    if (saved.hwQuality !== undefined) $('hw-quality').value = saved.hwQuality;
+    if (saved.hwExtra !== undefined) $('hw-extra').checked = Boolean(saved.hwExtra);
+    if (saved.hwFrom !== undefined) $('hw-from').value = saved.hwFrom;
+    if (saved.hwTo !== undefined) $('hw-to').value = saved.hwTo;
+
     const brackets = [[1, 100], [101, 200], [201, 300], [301, 600]];
     $('hw-brackets').innerHTML = brackets.map(([a, b]) => {
       const r0 = DATA.honor_wall.rows[a - 1];
@@ -132,20 +230,28 @@ async function init() {
       selectedHeroId = Number(btn.dataset.hero);
       renderHeroPicker();
       renderExclusive();
+      saveExState();
     });
-    $('ex-from').addEventListener('change', renderExclusive);
-    $('ex-to').addEventListener('change', renderExclusive);
-    for (const id of ['str-track', 'str-from', 'str-to']) $(id).addEventListener('input', renderStrengthen);
-    for (const id of ['hw-quality', 'hw-extra', 'hw-from', 'hw-to']) $(id).addEventListener('input', renderHonor);
+    document.querySelectorAll('[data-ex-preset]').forEach(btn => btn.addEventListener('click', () => {
+      $('ex-to').value = btn.dataset.exPreset;
+      renderExclusive();
+      saveExState();
+    }));
+    $('ex-from').addEventListener('change', () => { renderExclusive(); saveExState(); });
+    $('ex-to').addEventListener('change', () => { renderExclusive(); saveExState(); });
+    for (const id of ['str-track', 'str-from', 'str-to']) $(id).addEventListener('input', () => { renderStrengthen(); saveExState(); });
+    for (const id of ['hw-quality', 'hw-extra', 'hw-from', 'hw-to']) $(id).addEventListener('input', () => { renderHonor(); saveExState(); });
     document.querySelectorAll('[data-hw-preset]').forEach(btn => btn.addEventListener('click', () => {
       $('hw-to').value = btn.dataset.hwPreset;
       renderHonor();
+      saveExState();
     }));
 
     renderHeroPicker();
     renderExclusive();
     renderStrengthen();
     renderHonor();
+    renderUnreleasedIntel();
     $('status').hidden = true;
     $('app').hidden = false;
   } catch (err) {

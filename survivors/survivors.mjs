@@ -1,4 +1,5 @@
 import { QUALITY_LABELS, starLabel, formatBenefitValue, getCurveRow, upgradeCost, rosterTotals, producerRoiHref } from './model.mjs';
+import { loadPageState, savePageState } from '../assets/profile-store.mjs';
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -171,8 +172,12 @@ async function init() {
       renderList();
       renderPlanner();
     });
-    $('from-star').addEventListener('change', renderPlanner);
-    $('to-star').addEventListener('change', renderPlanner);
+    $('from-star').addEventListener('change', () => { renderPlanner(); savePageState('survivors', { selectedId, fromStar: $('from-star').value, toStar: $('to-star').value }); });
+    $('to-star').addEventListener('change', () => { renderPlanner(); savePageState('survivors', { selectedId, fromStar: $('from-star').value, toStar: $('to-star').value }); });
+    const savedSurv = loadPageState('survivors', {});
+    if (savedSurv.selectedId && DATA.survivors.some(x => x.id === Number(savedSurv.selectedId))) selectedId = Number(savedSurv.selectedId);
+    if (savedSurv.fromStar !== undefined) $('from-star').value = savedSurv.fromStar;
+    if (savedSurv.toStar !== undefined) $('to-star').value = savedSurv.toStar;
 
     $('add-to-roster').addEventListener('click', () => {
       const star = Number($('roster-add-star').value);

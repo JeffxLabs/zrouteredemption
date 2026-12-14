@@ -1,4 +1,5 @@
 import { esc, fmtNum, fmtDur, loadItemIcons, rewardChipsHtml } from '../assets/tool-kit.mjs';
+import { getProfile, onProfileChange, loadPageState, savePageState } from '../assets/profile-store.mjs';
 import { batchSoldierCost, vipDelta, decoLevelLabel, decoUpgradeCost, soldiersForVsPoints } from './model.mjs';
 
 const $ = id => document.getElementById(id);
@@ -129,8 +130,16 @@ async function init() {
     DATA = await res.json();
     ICONS = icons;
 
+    const prof = getProfile();
+    const saved = loadPageState('troops', {});
+
     // Soldiers table + selects
-    $('sol-tier').innerHTML = DATA.soldiers.tiers.map(t => `<option value="${t.level}"${t.level === 10 ? ' selected' : ''}>${esc(t.name)} (Camp Lv.${t.unlock_camp_level})</option>`).join('');
+    $('sol-tier').innerHTML = DATA.soldiers.tiers.map(t => `<option value="${t.level}"${t.level === (Number(saved.solTier) || prof.troopTier || 10) ? ' selected' : ''}>${esc(t.name)} (Camp Lv.${t.unlock_camp_level})</option>`).join('');
+    if (saved.solMode) $('sol-mode').value = saved.solMode;
+    if (saved.solCount !== undefined) $('sol-count').value = saved.solCount;
+    $('sol-speed').value = saved.solSpeed ?? String(prof.trainSpeed || 0);
+    if (saved.solVsTarget !== undefined) $('sol-vs-target').value = saved.solVsTarget;
+    if (saved.solVsBuff !== undefined) $('sol-vs-buff').value = saved.solVsBuff;
     $('soldier-rows').innerHTML = DATA.soldiers.tiers.map(t => {
       const img = t.icon ? `<img class="inline-ico" src="../assets/troops/${esc(t.icon)}" width="28" height="28" alt="" loading="lazy">` : '';
       return `<tr>
@@ -153,8 +162,8 @@ async function init() {
     </tr>`).join('');
 
     // VIP selects + matrix
-    $('vip-from').innerHTML = DATA.vip.levels.map(v => `<option value="${v.level}">VIP ${v.level} (${fmtNum(v.exp)} pts)</option>`).join('');
-    $('vip-to').innerHTML = DATA.vip.levels.map(v => `<option value="${v.level}"${v.level === 12 ? ' selected' : ''}>VIP ${v.level} (${fmtNum(v.exp)} pts)</option>`).join('');
+    $('vip-from').innerHTML = DATA.vip.levels.map(v => `<option value="${v.level}"${v.level === (Number(saved.vipFrom ?? prof.vip) || 0) ? ' selected' : ''}>VIP ${v.level} (${fmtNum(v.exp)} pts)</option>`).join('');
+    $('vip-to').innerHTML = DATA.vip.levels.map(v => `<option value="${v.level}"${v.level === (Number(saved.vipTo) || 12) ? ' selected' : ''}>VIP ${v.level} (${fmtNum(v.exp)} pts)</option>`).join('');
     $('vip-matrix').innerHTML = DATA.vip.levels.map(v => `<tr>
       <th scope="row">VIP ${v.level}</th>
       <td>${fmtNum(v.exp)}</td>
@@ -166,8 +175,25 @@ async function init() {
     selectedDecoId = DATA.decorations.items[0]?.id || null;
     populateDecoSteps();
 
-    for (const id of ['sol-tier', 'sol-mode', 'sol-count', 'sol-speed', 'sol-vs-target', 'sol-vs-buff']) $(id).addEventListener('input', renderSoldiers);
-    for (const id of ['vip-from', 'vip-to']) $(id).addEventListener('change', renderVip);
+    const saveTroops = () => savePageState('troops', {
+      solTier: $('sol-tier').value,
+      solMode: $('sol-mode').value,
+      solCount: $('sol-count').value,
+      solSpeed: $('sol-speed').value,
+      solVsTarget: $('sol-vs-target').value,
+      solVsBuff: $('sol-vs-buff').value,
+      vipFrom: $('vip-from').value,
+      vipTo: $('vip-to').value,
+    });
+    for (const id of ['sol-tier', 'sol-mode', 'sol-count', 'sol-speed', 'sol-vs-target', 'sol-vs-buff']) $(id).addEventListener('input', () => { renderSoldiers(); saveTroops(); });
+    for (const id of ['vip-from', 'vip-to']) $(id).addEventListener('change', () => { renderVip(); saveTroops(); });
+    onProfileChange(p => {
+      $('sol-tier').value = String(p.troopTier || 10);
+      $('sol-speed').value = String(p.trainSpeed || 0);
+      $('vip-from').value = String(p.vip || 0);
+      renderSoldiers();
+      renderVip();
+    });
     for (const id of ['deco-quality', 'deco-search']) $(id).addEventListener('input', renderDecoList);
     $('deco-rows').addEventListener('click', e => {
       const btn = e.target.closest('.pick-deco');

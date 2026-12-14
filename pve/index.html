@@ -1,7 +1,7 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>PvE, Monsters &amp; Rallies · ZR:Reference</title><meta name="description" content="All 1,081 world monsters and 1,002 alliance rallies with stamina efficiency, squad power comparisons, item drops, Dawn Break, Abyss Boss, Zombie Siege, and Queen's Revenge."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><style>.table-scroll{overflow-x:auto;max-height:420px;overflow-y:auto}.table-scroll th{position:sticky;top:0;background:var(--s1)}.mob-cell{display:inline-flex;align-items:center;gap:8px}.mob-thumb{width:36px;height:36px;border-radius:6px;object-fit:cover;object-position:top;background:var(--s2);flex:none}.fieldmain td:last-child,.fieldmain th:last-child{text-align:left}</style></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>PvE, Monsters &amp; Rallies · ZR:Reference</title><meta name="description" content="All 1,081 world monsters and 1,002 alliance rallies with stamina efficiency, squad power comparisons, item drops, Dawn Break, Abyss Boss, Zombie Siege, and Queen's Revenge."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><link rel="stylesheet" href="../assets/site-shell.css"><style>.table-scroll{overflow-x:auto;max-height:420px;overflow-y:auto}.table-scroll th{position:sticky;top:0;background:var(--s1)}.mob-cell{display:inline-flex;align-items:center;gap:8px}.mob-thumb{width:36px;height:36px;border-radius:6px;object-fit:cover;object-position:top;background:var(--s2);flex:none}.fieldmain td:last-child,.fieldmain th:last-child{text-align:left}</style></head><body>
 <header class="fieldbar"><a class="brand" href="../"><img src="../assets/ui/chips.webp" width="22" height="22" alt="">ZR:Reference</a><nav aria-label="Related tools"><a href="../svs/">SvS Events</a><a href="../heroes/">Heroes</a><a href="../events/">Events &amp; Shops</a><a href="../world/">World &amp; Odds</a></nav><button id="theme-toggle" class="icon-btn" aria-label="Switch theme"></button></header>
 <main class="fieldmain"><header class="cover gear-cover"><div><p class="kicker">Combat &amp; PvE encyclopedia · Build 362</p><h1>PvE, Monsters &amp; Rallies</h1><p>Filter and sort 1,081 world monsters and 1,002 alliance rallies by stamina efficiency and squad power, plus Dawn Break, Abyss Boss, Zombie Siege, and Queen’s Revenge.</p></div><img src="../assets/pve/Pic_zombie_01.webp" width="146" height="146" alt="Zombie boss portrait"></header>
-<nav class="jump" aria-label="Page sections"><a href="#monsters">World Monsters</a><a href="#rallies">Alliance Rallies</a><a href="#dawn-abyss">Dawn Break &amp; Abyss Boss</a><a href="#siege-queen">Zombie Siege &amp; Queen’s Revenge</a></nav>
+<nav class="jump" aria-label="Page sections"><a href="#monsters">World Monsters</a><a href="#rallies">Alliance Rallies</a><a href="#doomsday-curve">Doomsday 360 &amp; AFK</a><a href="#frostforge">Frostforge 180 &amp; Radar</a><a href="#dawn-abyss">Dawn Break &amp; Abyss Boss</a><a href="#siege-queen">Zombie Siege &amp; Queen’s Revenge</a></nav>
 <p id="status" role="status">Loading V202612130146 PvE monster, rally, siege, and boss tables…</p><noscript>This interactive reference requires JavaScript.</noscript>
 <div id="app" hidden>
 <section class="panel"><p class="kicker">Squad Readiness &amp; Global Sort</p>
@@ -62,5 +62,40 @@
   <div class="table-scroll"><table aria-label="Queen's Revenge city difficulties"><thead><tr><th>Order</th><th>City ID</th><th>Lv</th><th>Diff Group</th><th>Atk / Def Cap</th><th>Chest ID</th></tr></thead><tbody id="queen-rows"></tbody></table></div></div>
 </div>
 </section>
+
+<section id="doomsday-curve" class="panel"><p class="kicker">05 / Doomsday Expedition (360) &amp; AFK HangUp (647)</p><h2>Expedition Power Curve, FrontLine Push &amp; AFK Idle Loot</h2>
+<div class="workgrid">
+  <div>
+    <h3>Doomsday Expedition (360 Stages)</h3>
+    <div id="dd-kpis" class="kpi-grid"></div>
+    <div id="dd-chart" class="map-stage" style="padding:12px"></div>
+    <label style="margin-top:10px">Filter Doomsday stages (min stage)<input id="dd-min-stage" type="number" min="1" max="360" step="10" value="1"></label>
+    <div class="table-scroll" style="max-height:260px"><table aria-label="Doomsday Expedition stages"><thead><tr><th>Stage</th><th>Recommended Power</th><th>Quick-Clear (1.2×)</th><th>Status</th></tr></thead><tbody id="dd-rows"></tbody></table></div>
+  </div>
+  <div>
+    <h3 id="afk-hangup">AFK Idle HangUp Calculator (647 Stages)</h3>
+    <div class="fields">
+      <label>Campaign HangUp Stage (1–647)<input id="hu-stage" type="number" min="1" max="647" step="1" value="150"></label>
+      <label>Idle Hours (cap 8h)<input id="hu-hours" type="number" min="1" max="8" step="0.5" value="8"></label>
+    </div>
+    <div id="hu-kpis" class="kpi-grid"></div>
+    <details style="margin-top:12px"><summary>FrontLine Push Chapters 1–15 (HQ 16–30 Gates) &amp; Campaign Overview</summary>
+      <p id="exp-summary" class="subtle" style="margin-top:8px"></p>
+      <div class="table-scroll" style="max-height:260px"><table aria-label="FrontLine Push chapters"><thead><tr><th>Chapter</th><th>Min HQ</th><th>Stages</th><th>Chapter Rewards</th></tr></thead><tbody id="fl-rows"></tbody></table></div>
+    </details>
+  </div>
 </div>
-<footer>Global 1.44.05 / 362 · Live catalog V202612130146 · <a href="../docs/post-launch-download-analysis.md">Post-launch analysis</a> · <a href="../">All tools</a></footer></main><script src="../assets/app.js"></script><script src="../assets/field-offline.js"></script><script type="module" src="./pve.mjs"></script></body></html>
+</section>
+
+<section id="frostforge" class="panel"><p class="kicker">06 / Season 2 Frostforge Legion (180 Waves) &amp; Radar Narratives (2,178 Nodes)</p><h2>Frostforge Alliance Defense Waves &amp; Exploration</h2>
+<div class="fields">
+  <label>Frostforge Wave Group<select id="ff-group"></select></label>
+  <div id="radar-summary-kpi" class="kpi-grid" style="margin:0"></div>
+</div>
+<div class="workgrid" style="margin-top:10px">
+  <div class="table-scroll"><table aria-label="Frostforge wave milestone rewards"><thead><tr><th>Wave</th><th>Interval</th><th>Rewards</th></tr></thead><tbody id="ff-rows"></tbody></table></div>
+  <div class="table-scroll"><table aria-label="Radar narrative sample events"><thead><tr><th>Event Group</th><th>Storyline</th><th>Nodes</th></tr></thead><tbody id="rad-story-rows"></tbody></table></div>
+</div>
+</section>
+</div>
+<footer>Global 1.44.05 / 362 · Live catalog V202612130146 · <a href="../docs/post-launch-download-analysis.md">Post-launch analysis</a> · <a href="../">All tools</a></footer></main><script src="../assets/app.js"></script><script src="../assets/field-offline.js"></script><script type="module" src="../assets/site-shell.mjs"></script><script type="module" src="./pve.mjs"></script></body></html>

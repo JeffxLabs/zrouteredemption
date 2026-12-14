@@ -67,3 +67,36 @@ export function scorePveEfficiency(entry, myPower = 0) {
     powerStatus,
   };
 }
+
+export function analyzeDoomsdayProgress(stages = [], squadPower = 0) {
+  const mine = Math.max(0, Number(squadPower) || 0);
+  let highestClear = 0;
+  let highestQuick = 0;
+  let nextBottleneck = null;
+  for (const row of stages) {
+    const [stage, rec, quickMult = 1.2] = row;
+    if (mine >= rec) highestClear = stage;
+    else if (!nextBottleneck) nextBottleneck = { stage, rec, quick: Math.ceil(rec * quickMult) };
+    if (mine >= rec * quickMult) highestQuick = stage;
+  }
+  return {
+    totalStages: stages.length,
+    highestClear,
+    highestQuick,
+    nextBottleneck,
+  };
+}
+
+export function calcHangupYield(hangupRow, hours = 8, maxHours = 8) {
+  if (!hangupRow) return { stage: 0, hours: 0, food: 0, metal: 0, oil: 0, heroExp: 0 };
+  const [stage, foodHr = 0, metalHr = 0, oilHr = 0, expHr = 0] = hangupRow;
+  const clamped = Math.max(0, Math.min(maxHours, Number(hours) || 0));
+  return {
+    stage,
+    hours: clamped,
+    food: Math.round(foodHr * clamped),
+    metal: Math.round(metalHr * clamped),
+    oil: Math.round(oilHr * clamped),
+    heroExp: Math.round(expHr * clamped),
+  };
+}

@@ -1,12 +1,14 @@
-import { loadItemIcons, rewardChipsHtml } from '../assets/tool-kit.mjs';
-import { digSpeedMultiplier, pullSuccessChance, filterCityGroups, lookupServerSeasons, lookupGoldLeague } from './model.mjs';
+import { loadItemIcons, rewardChipsHtml, esc, fmtNum, fmtCompact } from '../assets/tool-kit.mjs';
+import { getProfile, onProfileChange, loadPageState, savePageState } from '../assets/profile-store.mjs';
+import { digSpeedMultiplier, pullSuccessChance, filterCityGroups, lookupServerSeasons, lookupGoldLeague, classifyCityPowerStatus, filterMapCities } from './model.mjs';
 
 const $ = id => document.getElementById(id);
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 let DATA = null;
 let MATCHMAKING = null;
+let WMAP = null;
 let ICONS = {};
+let selectedCityId = null;
 
 function fmtDur(sec) {
   return window.ZR?.duration ? window.ZR.duration(sec) : `${Math.round(sec)}s`;
@@ -16,6 +18,156 @@ function fmtCapBenefit(defs, b) {
   const def = defs[String(b.type)];
   if (def?.param_type === 1) return `${def.name} +${Math.round(b.value * 10000) / 100}%`;
   return `${def?.name || b.type} +${b.value}`;
+}
+
+function saveWorldState() {
+  savePageState('world', {
+    wmTemplate: $('wm-template').value,
+    wmLevel: $('wm-level').value,
+    wmZoom: $('wm-zoom').value,
+    wmNerfed: $('wm-nerfed-only').checked,
+    wmShowAdj: $('wm-show-adj').checked,
+    wmColorPwr: $('wm-color-pwr').checked,
+    mcSeason: $('mc-season').value,
+    mcKind: $('mc-kind').value,
+    mcNerfed: $('mc-nerfed').checked,
+    digPax: $('dig-pax').value,
+    poolSelect: $('pool-select').value,
+    poolTickets: $('pool-tickets').value,
+    serverId: $('server-id').value,
+    selectedCityId,
+  });
+}
+
+function renderWorldMap() {
+  if (!WMAP) return;
+  const template = Number($('wm-template').value || 0);
+  const level = Number($('wm-level').value || 0);
+  const nerfedOnly = $('wm-nerfed-only').checked;
+  const showAdj = $('wm-show-adj').checked;
+  const colorByPwr = $('wm-color-pwr').checked;
+  const query = $('wm-search').value.trim();
+  const zoom = Number($('wm-zoom').value || 1);
+
+  const prof = getProfile();
+  const squadPower = (prof.squadPowerM || 12) * 1e6;
+
+  const allTemplateCities = WMAP.cities.filter(c => c.t === template);
+  const byId = new Map(allTemplateCities.map(c => [c.id, c]));
+  const visible = filterMapCities(WMAP.cities, { template, level, nerfedOnly, query });
+  const visibleSet = new Set(visible.map(c => c.id));
+
+  let sel = byId.get(Number(selectedCityId));
+  if (!sel || !visibleSet.has(sel.id)) {
+    sel = visible.find(c => c.nerfed_from) || visible[0] || allTemplateCities[0];
+    selectedCityId = sel ? sel.id : null;
+  }
+
+  // ViewBox zooms toward selected city or map center (500,500)
+  const vbW = 1000 / zoom;
+  const vbH = 1000 / zoom;
+  const cx = sel && zoom > 1 ? sel.x : 500;
+  const cy = sel && zoom > 1 ? (1000 - sel.y) : 500;
+  const vx = Math.max(0, Math.min(1000 - vbW, cx - vbW / 2));
+  const vy = Math.max(0, Math.min(1000 - vbH, cy - vbH / 2));
+
+  let adjSvg = '';
+  if (showAdj) {
+    const drawn = new Set();
+    const lines = [];
+    for (const c of visible) {
+      for (const nid of (c.adj || [])) {
+        const nb = byId.get(nid);
+        if (!nb) continue;
+        const key = c.id < nid ? `${c.id}-${nid}` : `${nid}-${c.id}`;
+        if (drawn.has(key)) continue;
+        drawn.add(key);
+        const hi = sel && (sel.id === c.id || sel.id === nid);
+        lines.push(`<line x1="${c.x}" y1="${1000 - c.y}" x2="${nb.x}" y2="${1000 - nb.y}" stroke="${hi ? '#5ab4ff' : '#678da3'}" stroke-opacity="${hi ? '0.85' : '0.22'}" stroke-width="${hi ? 3.5 : 1.4}" />`);
+      }
+    }
+    adjSvg = lines.join('');
+  }
+
+  const pwrColor = { ok: '#45c176', near: '#f3a83b', hard: '#f05454' };
+  const lvColor = ['#64748b', '#38bdf8', '#22c55e', '#3b82f6', '#a855f7', '#f59e0b', '#ef4444', '#ec4899', '#eab308', '#fb7185', '#f43f5e'];
+  const dotsSvg = allTemplateCities.map(c => {
+    const isVis = visibleSet.has(c.id);
+    const isSel = sel && sel.id === c.id;
+    const status = classifyCityPowerStatus(c.rec_power, squadPower);
+    const fill = colorByPwr ? pwrColor[status] : (lvColor[c.lv] || '#5ab4ff');
+    const r = 7 + c.lv * 1.65;
+    const py = 1000 - c.y;
+    const ring = c.nerfed_from
+      ? `<circle cx="${c.x}" cy="${py}" r="${(r + 6).toFixed(1)}" fill="none" stroke="#f5b301" stroke-width="2.5" stroke-dasharray="4 3" />`
+      : '';
+    return `<g class="map-node" data-city-id="${c.id}" opacity="${isVis ? (isSel ? '1' : '0.88') : '0.16'}">
+      ${ring}
+      <circle cx="${c.x}" cy="${py}" r="${r.toFixed(1)}" fill="${fill}" stroke="${isSel ? '#ffffff' : '#0b131d'}" stroke-width="${isSel ? '4.5' : '1.4'}" />
+      ${c.lv >= 5 || isSel || c.nerfed_from ? `<text x="${c.x}" y="${(py + 3.5).toFixed(1)}" text-anchor="middle" fill="#fff" font-size="${c.lv >= 6 ? 11 : 9.5}" font-weight="800">${c.lv}</text>` : ''}
+    </g>`;
+  }).join('');
+
+  let inspectorHtml = '<p class="subtle">No cities match this filter.</p>';
+  if (sel) {
+    const status = classifyCityPowerStatus(sel.rec_power, squadPower);
+    const statusLabel = status === 'ok' ? 'Ready (Your squad meets rec.)' : status === 'near' ? 'Stretch (Within 25%)' : 'High Risk (Needs rally/buffs)';
+    const adjChips = (sel.adj || []).map(nid => {
+      const nb = byId.get(nid);
+      if (!nb) return '';
+      return `<button type="button" class="seg-btn" data-jump-city="${nb.id}">Lv.${nb.lv} ${esc(nb.name)}</button>`;
+    }).join('');
+    const nerfLine = sel.nerfed_from
+      ? `<div class="stat"><span>V202612130146 HP Nerf</span><b class="pwr-near"><s>${fmtNum(sel.nerfed_from)}</s> → ${fmtNum(sel.hp)}</b></div>`
+      : `<div class="stat"><span>Durability (HP)</span><b>${fmtNum(sel.hp)}</b></div>`;
+
+    inspectorHtml = `
+      <h3>${esc(sel.name)} <span class="q-badge q${Math.min(6, sel.lv)}">Lv.${sel.lv}</span></h3>
+      <p class="subtle">ID <code>#${sel.id}</code> · Coords <strong>(${sel.x}, ${sel.y})</strong> · Zone ${sel.area} · ${sel.t === 1 ? 'Season 1' : 'Standard'}</p>
+      <div class="stat"><span>vs Your Squad (${prof.squadPowerM}M)</span><b class="pwr-${status}">${esc(statusLabel)}</b></div>
+      <div class="stat"><span>Recommended Power</span><b>${fmtNum(sel.rec_power)}</b></div>
+      ${nerfLine}
+      <div class="stat"><span>Territory Buff</span><b>${esc(sel.benefit)}</b></div>
+      <div class="stat"><span>Max March / Defense</span><b>${sel.max_march} squads · Def ${fmtNum(sel.def_power || sel.rec_power)}</b></div>
+      ${adjChips ? `<div style="margin-top:10px"><small style="display:block;margin-bottom:5px;color:var(--muted)">Connected Adjacent Cities (click to jump):</small><div class="pill-tabs" style="margin:0">${adjChips}</div></div>` : ''}
+    `;
+  }
+
+  $('wm-map-shell').innerHTML = `
+    <div class="map-stage">
+      <svg viewBox="${vx.toFixed(1)} ${vy.toFixed(1)} ${vbW.toFixed(1)} ${vbH.toFixed(1)}" aria-label="486 Mech Cities World Map">
+        <rect x="0" y="0" width="1000" height="1000" fill="none" stroke="#678da3" stroke-opacity=".3" stroke-width="2" />
+        <line x1="500" y1="0" x2="500" y2="1000" stroke="#678da3" stroke-opacity=".16" stroke-dasharray="8 8" />
+        <line x1="0" y1="500" x2="1000" y2="500" stroke="#678da3" stroke-opacity=".16" stroke-dasharray="8 8" />
+        <circle cx="500" cy="500" r="14" fill="none" stroke="#f5b301" stroke-opacity=".45" stroke-width="2" />
+        ${adjSvg}
+        ${dotsSvg}
+      </svg>
+      <div class="map-legend">
+        <span><i style="background:#45c176"></i>Squad Ready</span>
+        <span><i style="background:#f3a83b"></i>Within 25%</span>
+        <span><i style="background:#f05454"></i>Under-Power</span>
+        <span><i style="background:transparent;border:2px dashed #f5b301"></i>8 Nerfed Cities</span>
+        <span>Showing ${visible.length} / ${allTemplateCities.length}</span>
+      </div>
+    </div>
+    <div class="map-inspector">${inspectorHtml}</div>
+  `;
+
+  $('wm-map-shell').querySelectorAll('[data-city-id]').forEach(el => {
+    el.addEventListener('click', () => {
+      selectedCityId = Number(el.dataset.cityId);
+      renderWorldMap();
+      saveWorldState();
+    });
+  });
+  $('wm-map-shell').querySelectorAll('[data-jump-city]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      selectedCityId = Number(btn.dataset.jumpCity);
+      renderWorldMap();
+      saveWorldState();
+    });
+  });
 }
 
 function renderRadarCalc() {
@@ -124,17 +276,33 @@ function renderPool() {
   </tr>`).join('');
 }
 
+function handleHashCity() {
+  const m = location.hash.match(/^#city-(\d+)$/);
+  if (!m || !WMAP) return;
+  const target = WMAP.cities.find(c => c.id === Number(m[1]));
+  if (target) {
+    $('wm-template').value = String(target.t);
+    $('wm-level').value = '0';
+    $('wm-nerfed-only').checked = false;
+    $('wm-search').value = '';
+    selectedCityId = target.id;
+    renderWorldMap();
+  }
+}
+
 async function init() {
   try {
-    const [resWorld, resMatch, icons] = await Promise.all([
+    const [resWorld, resMatch, resMap, icons] = await Promise.all([
       fetch('../data/world_systems.json'),
       fetch('../data/world_matchmaking.json'),
+      fetch('../data/world_maps.json'),
       loadItemIcons('../'),
     ]);
     if (!resWorld.ok) throw new Error(`HTTP ${resWorld.status}`);
     if (!resMatch.ok) throw new Error(`HTTP ${resMatch.status}`);
     DATA = await resWorld.json();
     MATCHMAKING = await resMatch.json();
+    WMAP = resMap.ok ? await resMap.json() : null;
     ICONS = icons;
 
     const capDefs = DATA.capitol.benefit_defs;
@@ -165,6 +333,17 @@ async function init() {
       <td>${m.rally_limit}</td>
       <td>${m.alliance_reward_count}× ${esc(m.alliance_reward_item || '')} (Cross: ${m.cross_reward_count})</td>
     </tr>`).join('');
+
+    if (WMAP && $('wm-guards')) {
+      $('wm-guards').innerHTML = (WMAP.guard_profiles || []).map(g => `<tr>
+        <th scope="row">${g.group}</th>
+        <td>${esc(g.sample_monster)}</td>
+        <td>${g.squads}</td>
+        <td>${fmtNum(g.total_hp)}</td>
+        <td>${g.virus_num || 0}</td>
+        <td>${fmtCompact(g.min_rec_power)}–${fmtCompact(g.max_rec_power)}</td>
+      </tr>`).join('');
+    }
 
     $('radar-levels').innerHTML = DATA.radar.levels.map(r => `<tr>
       <th scope="row">Lv.${r.level}</th>
@@ -202,28 +381,57 @@ async function init() {
       <td>${rewardChipsHtml(z.rewards, ICONS, '../', 8)}</td>
     </tr>`).join('');
 
-    $('mc-season').addEventListener('change', renderCityGroups);
-    $('mc-kind').addEventListener('change', renderCityGroups);
-    $('mc-nerfed').addEventListener('change', renderCityGroups);
-    $('dig-pax').addEventListener('input', renderRadarCalc);
-    $('pool-select').addEventListener('change', renderPool);
-    $('pool-tickets').addEventListener('input', renderPool);
-    $('server-id').addEventListener('input', renderServerLookup);
+    // Restore saved state
+    const saved = loadPageState('world', {});
+    if (saved.wmTemplate !== undefined) $('wm-template').value = saved.wmTemplate;
+    if (saved.wmLevel !== undefined) $('wm-level').value = saved.wmLevel;
+    if (saved.wmZoom !== undefined) $('wm-zoom').value = saved.wmZoom;
+    if (saved.wmNerfed !== undefined) $('wm-nerfed-only').checked = Boolean(saved.wmNerfed);
+    if (saved.wmShowAdj !== undefined) $('wm-show-adj').checked = Boolean(saved.wmShowAdj);
+    if (saved.wmColorPwr !== undefined) $('wm-color-pwr').checked = Boolean(saved.wmColorPwr);
+    if (saved.mcSeason !== undefined) $('mc-season').value = saved.mcSeason;
+    if (saved.mcKind !== undefined) $('mc-kind').value = saved.mcKind;
+    if (saved.mcNerfed !== undefined) $('mc-nerfed').checked = Boolean(saved.mcNerfed);
+    if (saved.digPax !== undefined) $('dig-pax').value = saved.digPax;
+    if (saved.poolSelect !== undefined) $('pool-select').value = saved.poolSelect;
+    if (saved.poolTickets !== undefined) $('pool-tickets').value = saved.poolTickets;
+    if (saved.serverId !== undefined) $('server-id').value = saved.serverId;
+    if (saved.selectedCityId) selectedCityId = Number(saved.selectedCityId);
+
+    for (const id of ['wm-template', 'wm-level', 'wm-zoom', 'wm-nerfed-only', 'wm-show-adj', 'wm-color-pwr']) {
+      $(id).addEventListener('change', () => { renderWorldMap(); saveWorldState(); });
+    }
+    $('wm-search').addEventListener('input', renderWorldMap);
+
+    $('mc-season').addEventListener('change', () => { renderCityGroups(); saveWorldState(); });
+    $('mc-kind').addEventListener('change', () => { renderCityGroups(); saveWorldState(); });
+    $('mc-nerfed').addEventListener('change', () => { renderCityGroups(); saveWorldState(); });
+    $('dig-pax').addEventListener('input', () => { renderRadarCalc(); saveWorldState(); });
+    $('pool-select').addEventListener('change', () => { renderPool(); saveWorldState(); });
+    $('pool-tickets').addEventListener('input', () => { renderPool(); saveWorldState(); });
+    $('server-id').addEventListener('input', () => { renderServerLookup(); saveWorldState(); });
     for (const btn of document.querySelectorAll('.server-preset')) {
       btn.addEventListener('click', () => {
         $('server-id').value = btn.dataset.server;
         renderServerLookup();
+        saveWorldState();
       });
     }
 
+    onProfileChange(() => renderWorldMap());
+    window.addEventListener('hashchange', handleHashCity);
+
+    renderWorldMap();
+    handleHashCity();
     renderCityGroups();
     renderRadarCalc();
     renderPool();
     renderServerLookup();
+
     $('status').hidden = true;
     $('app').hidden = false;
   } catch (err) {
-    $('status').textContent = `Could not load world systems data: ${err.message}`;
+    $('status').textContent = `Could not load world tables: ${err.message}`;
   }
 }
 

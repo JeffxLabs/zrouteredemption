@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>SvS &amp; Cross-State War Events · ZR:Reference</title><meta name="description" content="Complete SvS reference from live V202612130146: Mad Vein (Volcano) Jutium yields, 9 chests and wave schedule, Capitol Conquest, Clash of Eight Nations, Pandora 30v30, Rust City 5v5, Gold League, Champion Duel odds, Arms Race, Arena, and Secret Commands."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><style>.table-scroll{overflow-x:auto;max-height:420px;overflow-y:auto}.table-scroll th{position:sticky;top:0;background:var(--s1)}.guide-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:12px 0}.guide-tile{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--s2)}.guide-tile img{width:100%;height:120px;object-fit:cover;display:block}.guide-tile p{margin:0;padding:8px 10px;font-size:.84rem;color:var(--muted)}.fieldmain td:last-child,.fieldmain th:last-child{text-align:left}</style></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>SvS &amp; Cross-State War Events · ZR:Reference</title><meta name="description" content="Complete SvS reference from live V202612130146: Mad Vein (Volcano) Jutium yields, 9 chests and wave schedule, Capitol Conquest, Clash of Eight Nations, Pandora 30v30, Rust City 5v5, Gold League, Champion Duel odds, Arms Race, Arena, and Secret Commands."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><link rel="stylesheet" href="../assets/site-shell.css"><style>.table-scroll{overflow-x:auto;max-height:420px;overflow-y:auto}.table-scroll th{position:sticky;top:0;background:var(--s1)}.guide-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:12px 0}.guide-tile{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--s2)}.guide-tile img{width:100%;height:120px;object-fit:cover;display:block}.guide-tile p{margin:0;padding:8px 10px;font-size:.84rem;color:var(--muted)}.fieldmain td:last-child,.fieldmain th:last-child{text-align:left}</style></head><body>
 <header class="fieldbar"><a class="brand" href="../"><img src="../assets/ui/chips.webp" width="22" height="22" alt="">ZR:Reference</a><nav aria-label="Related tools"><a href="../world/">World &amp; Odds</a><a href="../events/">Events &amp; Shops</a><a href="../alliance/">VS Duel</a><a href="../pve/">PvE &amp; Rallies</a></nav><button id="theme-toggle" class="icon-btn" aria-label="Switch theme"></button></header>
 <main class="fieldmain"><header class="cover gear-cover"><div><p class="kicker">Cross-state &amp; SvS guide · V202612130146</p><h1>SvS &amp; War Events</h1><p>Exhaustive client-verified tables for Mad Vein, Capitol Conquest, Clash of Eight Nations, Battlefield: Pandora (30v30), Battlefield: Rust City (5v5), Doomsday Showdown (Gold League), Champion Duel, Arms Race, Arena, and Secret Commands.</p></div><img src="../assets/svs/volcano-explosion.webp" width="195" height="110" alt="Mad Vein volcanic eruption"></header>
 <nav class="jump" aria-label="Page sections"><a href="#mad-vein">Mad Vein</a><a href="#capitol">Capitol &amp; 8 Nations</a><a href="#pandora">Pandora 30v30</a><a href="#rust-city">Rust City 5v5</a><a href="#gold-league">Gold League</a><a href="#champion-duel">Champion Duel</a><a href="#recurring">Arms Race &amp; Modes</a></nav>
@@ -17,6 +17,8 @@
   <div id="mv-sources" class="art-grid"></div>
   <div id="mv-stages" class="pill-tabs"></div>
   <div id="mv-notes" class="subtle" style="margin:8px 0 14px"></div>
+  <h3>Interactive Concentric Radar Map &amp; Client Rules</h3>
+  <div id="mv-map-shell" class="map-shell"></div>
 
   <h3>Interactive Jutium Coin &amp; 9-Chest Planner</h3>
   <div class="workgrid">
@@ -63,6 +65,8 @@
   <h2>Cross-state Capitol siege, occupation tiers &amp; Warzone points</h2>
   <div class="banner-strip"><img src="../assets/svs/capitol-banner.webp" alt="Capitol Conquest" loading="lazy"><div class="cap">Capitol Conquest &amp; Expedition Frenzy — 15-minute War Frenzy window, center Capitol + 4 defensive Turrets.</div></div>
   <div id="cap-kpis" class="kpi-grid"></div>
+  <div id="cap-map-shell" class="map-shell"></div>
+  <div id="cap-hidden-rules" class="kpi-grid"></div>
   <div class="workgrid">
     <div><h3>Occupation Power Tiers (7)</h3><div class="table-scroll"><table aria-label="Capitol occupation tiers"><thead><tr><th>Tier</th><th>Min–Max Score</th><th>Capitol Pts/s</th><th>Turret 1/2/3 Pts/s</th></tr></thead><tbody id="cap-tiers"></tbody></table></div></div>
     <div><h3>Target Milestones (5) &amp; Leaderboard Rewards</h3><div class="table-scroll"><table aria-label="Capitol target and leaderboard rewards"><thead><tr><th>Goal / Rank</th><th>Rewards</th></tr></thead><tbody id="cap-rewards"></tbody></table></div></div>
@@ -87,6 +91,7 @@
   <p class="kicker">03 / Battlefield: Pandora (30v30 Alliance Arena)</p>
   <h2>Interactive fort-hold simulator &amp; win/loss reward tiers</h2>
   <div class="banner-strip"><img src="../assets/svs/pandora-banner.webp" alt="Battlefield: Pandora" loading="lazy"><div class="cap">30v30 Visper Institute arena — Special Drill Grounds normalize march setup; 50 Oil Wells open at the 13:00 mark.</div></div>
+  <div id="pan-map-shell" class="map-shell"></div>
   <div class="workgrid">
     <div>
       <label>Hold duration (minutes)<input id="pan-min" type="number" min="1" max="60" step="1" value="15"></label>
@@ -105,7 +110,8 @@
 
 <section id="rust-city" class="panel">
   <p class="kicker">04 / Battlefield: Rust City (5v5 Squad Battle)</p>
-  <h2>15 map structures, 13 post-match badges &amp; score thresholds</h2>
+  <h2>15 map structures, interactive 5v5 tactical map &amp; 13 badges</h2>
+  <div id="rust-map-shell" class="map-shell"></div>
   <div id="rust-badges" class="art-grid"></div>
   <div class="workgrid">
     <div class="table-scroll"><table aria-label="Rust City structures"><thead><tr><th>Structure</th><th>Coords</th><th>Shield</th><th>Union Safe / Plunder Pts</th><th>Personal Defend / Break</th></tr></thead><tbody id="rust-forts"></tbody></table></div>
@@ -187,4 +193,4 @@
 </section>
 
 </div>
-<footer>Global 1.44.05 / 362 · Live catalog V202612130146 · <a href="../docs/post-launch-download-analysis.md">Post-launch analysis</a> · <a href="../">All tools</a></footer></main><script src="../assets/app.js"></script><script src="../assets/field-offline.js"></script><script type="module" src="./svs.mjs"></script></body></html>
+<footer>Global 1.44.05 / 362 · Live catalog V202612130146 · <a href="../docs/post-launch-download-analysis.md">Post-launch analysis</a> · <a href="../">All tools</a></footer></main><script src="../assets/app.js"></script><script src="../assets/field-offline.js"></script><script type="module" src="../assets/site-shell.mjs"></script><script type="module" src="./svs.mjs"></script></body></html>

@@ -114,3 +114,29 @@ export function filterSecretTasks(tasks, { minLevel = 1, maxLevel = 10, quality 
     return true;
   });
 }
+
+export function calcRustCityProjection(forts, selectedFortIds, holdMinutes = 10, airdrops = 0) {
+  const chosen = new Set((selectedFortIds || []).map(Number));
+  const mins = Math.max(0, Number(holdMinutes) || 0);
+  const sec = mins * 60;
+  let unionSafePerSec = 0;
+  let unionPlunderPerSec = 0;
+  let defendBonus = 0;
+  for (const f of (forts || [])) {
+    if (!chosen.has(Number(f.id))) continue;
+    unionSafePerSec += Number(f.union_safe) || 0;
+    unionPlunderPerSec += Number(f.union_plunderable) || 0;
+    defendBonus += Number(f.personal_defend) || 0;
+  }
+  const drops = Math.max(0, Math.floor(Number(airdrops) || 0));
+  const battleFort = (forts || [])[0] || {};
+  const airdropPersonal = drops * (Number(battleFort.personal_airdrop) || 400);
+  const airdropUnion = drops * (Number(battleFort.union_airdrop) || 0);
+  return {
+    fortCount: chosen.size,
+    unionSafePoints: Math.round(unionSafePerSec * sec) + airdropUnion,
+    unionPlunderablePoints: Math.round(unionPlunderPerSec * sec),
+    unionTotalPoints: Math.round((unionSafePerSec + unionPlunderPerSec) * sec) + airdropUnion,
+    personalEstimate: defendBonus + airdropPersonal,
+  };
+}

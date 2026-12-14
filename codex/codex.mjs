@@ -1,4 +1,5 @@
 import { esc, fmtNum, rarityBadgeHtml } from '../assets/tool-kit.mjs';
+import { getProfile, onProfileChange, loadPageState, savePageState } from '../assets/profile-store.mjs';
 import {
   sumOwnedCosmeticBenefits,
   calcSpeedupDiamonds,
@@ -9,13 +10,18 @@ import {
   calcAllianceCapacity,
   calcScoutCost,
   calcInstanceDamageMod,
+  calcHeroPowerFormula,
+  calcArenaElo,
+  calcDamageSoftCap,
 } from './model.mjs';
 
 const $ = id => document.getElementById(id);
 const STORAGE_KEY = 'zr_owned_cosmetics_v1';
 
 let DATA = null;
+let DEEP = null;
 let ownedIds = new Set();
+let hqFilter = 'all';
 
 function loadOwned() {
   try {
@@ -30,12 +36,63 @@ function saveOwned() {
   try { localStorage.setItem(STORAGE_KEY, JSON.stringify([...ownedIds])); } catch (_) {}
 }
 
+function saveCodexState() {
+  savePageState('codex', {
+    hqFilter,
+    faqSelect: $('faq-select').value,
+    cosCat: $('cos-cat').value,
+    formulaCat: $('formula-cat').value,
+    profPool: $('prof-pool').value,
+  });
+}
+
 function fmtBenefits(list) {
   if (!list || !list.length) return '—';
   return list.map(b => {
     const val = b.param_type === 1 ? `+${(Math.round(b.value * 10000) / 100)}%` : `+${fmtNum(b.value)}`;
     return `${esc(b.name)} ${val}`;
   }).join(' · ');
+}
+
+function renderHqRoadmap() {
+  const rm = DEEP?.hq_roadmap;
+  if (!rm || !$('hq-timeline')) return;
+  const prof = getProfile();
+  const curHq = prof.hq || 25;
+  const curRow = rm.levels.find(x => x.hq === curHq) || rm.levels[0];
+
+  $('hq-summary').innerHTML = `
+    <div class="kpi-card"><small>Your Profile HQ</small><strong>HQ Lv.${curHq}</strong><span>Synced with Commander Profile</span></div>
+    <div class="kpi-card"><small>Hero Lv Cap</small><strong>Lv.${curRow.hero_lv_cap}</strong><span>Max hero level at HQ ${curHq}</span></div>
+    <div class="kpi-card"><small>Alliance Helps</small><strong>${curRow.help_max_count} helps</strong><span>UI gates at HQ ${curHq}: ${curRow.ui_unlocks}</span></div>
+  `;
+
+  const rows = rm.levels.filter(l => {
+    if (hqFilter === 'unlocked') return l.hq <= curHq;
+    if (hqFilter === 'next') return l.hq > curHq && l.hq <= curHq + 5;
+    return true;
+  });
+
+  $('hq-timeline').innerHTML = rows.map(l => {
+    const cls = l.hq === curHq ? ' current' : (l.hq === curHq + 1 ? ' next' : '');
+    const bldTags = (l.buildings || []).map(b => `<span class="q-badge q3">${esc(b.name)}</span>`).join(' ');
+    const msList = (l.milestones || []).map(m => esc(m)).join(' · ');
+    return `<div class="roadmap-tier${cls}">
+      <div class="roadmap-hq">HQ ${l.hq}<small>Hero Lv.${l.hero_lv_cap}</small><small>${l.help_max_count} helps</small></div>
+      <div>
+        <div>${bldTags || '<span class="subtle">Tier stat &amp; cap upgrade</span>'}</div>
+        ${msList ? `<p class="subtle" style="margin:4px 0 0">${msList}</p>` : ''}
+      </div>
+    </div>`;
+  }).join('') || '<p class="subtle">You are already at Max HQ 30.</p>';
+
+  $('server-day-rows').innerHTML = (rm.server_days || []).map(sd => `
+    <div class="diff-card">
+      <span class="diff-pill ${prof.serverDay >= sd.day ? 'RETHEME' : 'BALANCE'}">Day ${sd.day}${prof.serverDay >= sd.day ? ' · Active' : ''}</span>
+      <h4>${esc(sd.label)}</h4>
+      <p class="subtle" style="margin:4px 0 0">${esc(sd.detail)}</p>
+    </div>
+  `).join('');
 }
 
 function renderFaq() {
@@ -120,6 +177,76 @@ function renderFormulasCalc() {
   const diff = Number($('f-inst-diff').value) || 0;
   const mod = calcInstanceDamageMod(diff);
   $('f-inst-out').textContent = `Damage Bonus +${(mod.bonus * 100).toFixed(0)}% · Damage Reduction +${(mod.reduction * 100).toFixed(0)}%`;
+
+  // Hero Power, Arena Elo, Soft Cap
+  const hp = calcHeroPowerFormula({
+    heroLv: $('fc-hp-lv').value,
+    starCount: $('fc-hp-stars').value,
+    skillTotalLv: $('fc-hp-skills').value,
+    tierWeight: $('fc-hp-mult').value,
+  });
+  const base5 = calcHeroPowerFormula({
+    heroLv: $('fc-hp-lv').value,
+    starCount: 5,
+    skillTotalLv: $('fc-hp-skills').value,
+    tierWeight: $('fc-hp-mult').value,
+  });
+  $('fc-hp-out').innerHTML = `Projected Hero Power: <strong>${fmtNum(hp)}</strong> <small>(5★ baseline: ${fmtNum(base5)})</small>`;
+
+  const ar = calcArenaElo($('fc-ar-self').value, $('fc-ar-opp').value);
+  $('fc-ar-out').innerHTML = `Victory: <strong>+${ar.winGain} pts</strong> · Defeat: <strong>-${ar.lossDrop} pts</strong>`;
+
+  const rawD = Number($('fc-sc-dmg').value) || 0;
+  const softD = calcDamageSoftCap(rawD);
+  $('fc-sc-out').innerHTML = `Score: <strong>${fmtNum(softD)}</strong> (${rawD > 20000 ? `${Math.round(softD * 100 / rawD)}% of linear above 20K` : '100% linear'})`;
+}
+
+function renderFormulaTable() {
+  const rows = DEEP?.formulas_full || DATA.formulas.map(f => ({
+    id: f.id,
+    category: 'Core',
+    title: f.name,
+    explanation: f.summary,
+    formula: f.expression,
+    legacy_engine: false,
+  }));
+  const cat = $('formula-cat').value;
+  const q = $('formula-q').value.trim().toLowerCase();
+  const filtered = rows.filter(f => {
+    if (cat !== 'all' && f.category !== cat) return false;
+    if (q && !`${f.id} ${f.category} ${f.title} ${f.explanation} ${f.formula}`.toLowerCase().includes(q)) return false;
+    return true;
+  });
+  $('formula-rows').innerHTML = filtered.map(f => `<tr>
+    <th scope="row" id="formula-${f.id}">${f.id}</th>
+    <td><span class="q-badge ${f.legacy_engine ? 'q1' : 'q3'}">${esc(f.category)}</span></td>
+    <td><strong>${esc(f.title)}</strong><div class="subtle">${esc(f.explanation)}</div></td>
+    <td><code>${esc(f.formula)}</code></td>
+  </tr>`).join('') || '<tr><td colspan="4">No formulas match that filter.</td></tr>';
+}
+
+function renderPatchDiff() {
+  const pd = DEEP?.patch_diff;
+  if (!pd || !$('diff-cards')) return;
+  $('diff-cards').innerHTML = (pd.highlights || []).map(h => {
+    const cls = h.tag.split(/\s+/)[0].replace(/[^A-Z]/g, '');
+    return `<article class="diff-card">
+      <span class="diff-pill ${cls}">${esc(h.tag)}</span>
+      <h3>${esc(h.title)}</h3>
+      <p class="subtle" style="margin:0">${esc(h.detail)}</p>
+    </article>`;
+  }).join('');
+
+  const nerfs = (pd.nerfed_cities || []).map(n =>
+    `<li><strong>Lv.${n.level} ${esc(n.name)}</strong> (${n.count}×): <s>${fmtNum(n.old_hp)}</s> → <strong>${fmtNum(n.new_hp)} HP</strong> (IDs: <code>${n.city_ids.join(', ')}</code>)</li>`
+  ).join('');
+  const ab = pd.ab_summary || {};
+  $('diff-details').innerHTML = `
+    <p><strong>8 Nerfed Mech Cities in <code>V202612130146</code>:</strong></p>
+    <ul>${nerfs}</ul>
+    <p><strong>Active Geo &amp; Feature A/B Tests (${ab.group_count} groups / ${ab.label_count} slices):</strong></p>
+    <ul>${(ab.notable_buckets || []).map(b => `<li>Group <code>${b.group}</code> (${esc(b.target)}): ${esc(b.purpose)}</li>`).join('')}</ul>
+  `;
 }
 
 function renderProfPool() {
@@ -136,13 +263,19 @@ function renderProfPool() {
 
 async function init() {
   try {
-    const res = await fetch('../data/codex_systems.json');
+    const [res, resDeep] = await Promise.all([
+      fetch('../data/codex_systems.json'),
+      fetch('../data/deep_systems.json'),
+    ]);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     DATA = await res.json();
+    DEEP = resDeep.ok ? await resDeep.json() : null;
     loadOwned();
 
-    $('faq-select').innerHTML = DATA.faq_guides.map(g => `<option value="${g.id}">${esc(g.title)} (${g.steps.length} steps)</option>`).join('');
+    const saved = loadPageState('codex', {});
+    if (saved.hqFilter) hqFilter = saved.hqFilter;
 
+    $('faq-select').innerHTML = DATA.faq_guides.map(g => `<option value="${g.id}">${esc(g.title)} (${g.steps.length} steps)</option>`).join('');
     const cosCats = [...new Set(DATA.cosmetics.map(c => c.category))].sort();
     $('cos-cat').innerHTML = `<option value="all">All categories (${DATA.cosmetics.length})</option>`
       + cosCats.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
@@ -170,20 +303,33 @@ async function init() {
       <td>${Math.round(f.available_sec / 3600)}h</td>
     </tr>`).join('');
 
-    $('formula-rows').innerHTML = DATA.formulas.map(f => `<tr>
-      <th scope="row">${f.id}</th>
-      <td>${esc(f.name)}</td>
-      <td>${esc(f.summary)}</td>
-      <td><code>${esc(f.expression)}</code></td>
-    </tr>`).join('');
+    const allFormulas = DEEP?.formulas_full || DATA.formulas;
+    const fCats = [...new Set(allFormulas.map(f => f.category || 'Core'))];
+    $('formula-cat').innerHTML = `<option value="all">All categories (${allFormulas.length})</option>`
+      + fCats.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
 
     $('prof-summary').innerHTML = `<div class="kpi-grid">${DATA.profession_card_pools.map(p => `
       <div class="kpi-card"><small>Pool #${p.pool_no}</small><strong>${p.entry_count} entries</strong><span>Total weight ${fmtNum(p.total_weight)}</span></div>
     `).join('')}</div>`;
     $('prof-pool').innerHTML = DATA.profession_card_pools.map(p => `<option value="${p.pool_no}">Pool #${p.pool_no} (${p.entry_count} entries, top ${p.top_entries.length})</option>`).join('');
 
-    $('faq-select').addEventListener('change', renderFaq);
-    $('cos-cat').addEventListener('change', renderCosmetics);
+    if (saved.faqSelect) $('faq-select').value = saved.faqSelect;
+    if (saved.cosCat) $('cos-cat').value = saved.cosCat;
+    if (saved.formulaCat) $('formula-cat').value = saved.formulaCat;
+    if (saved.profPool) $('prof-pool').value = saved.profPool;
+
+    $('hq-filter-tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.hqf === hqFilter));
+    $('hq-filter-tabs').addEventListener('click', e => {
+      const btn = e.target.closest('button[data-hqf]');
+      if (!btn) return;
+      hqFilter = btn.dataset.hqf;
+      $('hq-filter-tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === btn));
+      renderHqRoadmap();
+      saveCodexState();
+    });
+
+    $('faq-select').addEventListener('change', () => { renderFaq(); saveCodexState(); });
+    $('cos-cat').addEventListener('change', () => { renderCosmetics(); saveCodexState(); });
     $('cos-q').addEventListener('input', renderCosmetics);
     $('cos-owned-only').addEventListener('change', renderCosmetics);
     $('cos-rows').addEventListener('change', e => {
@@ -221,16 +367,23 @@ async function init() {
       renderFormulasCalc();
     });
 
-    for (const id of ['f-speed-min', 'f-res-kind', 'f-res-amt', 'f-fort-base', 'f-fort-cnt', 'f-vip-days', 'f-vip-streak', 'f-all-tech', 'f-scout-lv', 'f-inst-diff']) {
+    for (const id of ['f-speed-min', 'f-res-kind', 'f-res-amt', 'f-fort-base', 'f-fort-cnt', 'f-vip-days', 'f-vip-streak', 'f-all-tech', 'f-scout-lv', 'f-inst-diff', 'fc-hp-lv', 'fc-hp-stars', 'fc-hp-skills', 'fc-hp-mult', 'fc-ar-self', 'fc-ar-opp', 'fc-sc-dmg']) {
       $(id).addEventListener('input', renderFormulasCalc);
       $(id).addEventListener('change', renderFormulasCalc);
     }
-    $('prof-pool').addEventListener('change', renderProfPool);
+    $('formula-cat').addEventListener('change', () => { renderFormulaTable(); saveCodexState(); });
+    $('formula-q').addEventListener('input', renderFormulaTable);
+    $('prof-pool').addEventListener('change', () => { renderProfPool(); saveCodexState(); });
 
+    onProfileChange(() => renderHqRoadmap());
+
+    renderHqRoadmap();
     renderFaq();
     renderCosmeticTotals();
     renderCosmetics();
     renderFormulasCalc();
+    renderFormulaTable();
+    renderPatchDiff();
     renderProfPool();
     $('status').hidden = true;
     $('app').hidden = false;

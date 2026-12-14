@@ -1,7 +1,7 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>Events, Odds &amp; Shops · ZR:Reference</title><meta name="description" content="Black Market Treasure weights, key budget EV estimator and combos, Prize Draw and Turntable 50%/90% confidence odds, 7-day Reward Replacement tiers, 42 exchange shops, and Escort Truck rewards."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><style>.table-scroll{overflow-x:auto;max-height:420px;overflow-y:auto}.table-scroll th{position:sticky;top:0;background:var(--s1)}</style></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>Events, Odds &amp; Shops · ZR:Reference</title><meta name="description" content="Black Market Treasure weights, key budget EV estimator and combos, Prize Draw and Turntable 50%/90% confidence odds, 7-day Reward Replacement tiers, 42 exchange shops, and Escort Truck rewards."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><link rel="stylesheet" href="../assets/site-shell.css"><style>.table-scroll{overflow-x:auto;max-height:420px;overflow-y:auto}.table-scroll th{position:sticky;top:0;background:var(--s1)}</style></head><body>
 <header class="fieldbar"><a class="brand" href="../"><img src="../assets/ui/chips.webp" width="22" height="22" alt="">ZR:Reference</a><nav aria-label="Related tools"><a href="../svs/">SvS Events</a><a href="../world/">World &amp; Odds</a><a href="../pve/">PvE &amp; Rallies</a><a href="../codex/">Codex &amp; Formulas</a></nav><button id="theme-toggle" class="icon-btn" aria-label="Switch theme"></button></header>
 <main class="fieldmain"><header class="cover gear-cover"><div><p class="kicker">Live catalog V202612130146 · Build 362</p><h1>Events, Odds &amp; Shops</h1><p>Inspect Black Market Treasure symbol weights and combo EV, price multi-draw turntable 50% and 90% confidence pulls, browse 42 in-game shops, and calculate daily 4-cart Escort Truck yields.</p></div><img src="../assets/events/black-market-key.webp" width="128" height="128" alt="Black Market Key"></header>
-<nav class="jump" aria-label="Page sections"><a href="#black-market">Black Market</a><a href="#draw-odds">Draws &amp; Turntable</a><a href="#replacement">Reward Replacement</a><a href="#shops">42 Exchange Shops</a><a href="#escort">Escort Trucks</a></nav>
+<nav class="jump" aria-label="Page sections"><a href="#black-market">Black Market</a><a href="#draw-odds">Draws &amp; Turntable</a><a href="#casino-boards">Casino, FlipCard &amp; Board</a><a href="#battle-passes">Battle Passes (62)</a><a href="#shops">42 Exchange Shops</a><a href="#escort">Escort Trucks</a><a href="#trigger-return">Trigger &amp; Return Packs</a></nav>
 <p id="status" role="status">Loading V202612130146 event, pool, shop, and escort tables…</p><noscript>This interactive tool requires JavaScript.</noscript>
 <div id="app" hidden>
 <section id="black-market" class="panel"><p class="kicker">01 / Black Market Treasure</p><h2>Symbols, key EV estimator &amp; combo payouts</h2>
@@ -60,5 +60,47 @@
 </div>
 <div class="table-scroll"><table aria-label="Escort truck rewards"><thead><tr><th>Truck Tier</th><th>HQ Bracket</th><th>Per-Cart Rewards</th><th>Daily 4-Cart Yield</th></tr></thead><tbody id="escort-rows"></tbody></table></div>
 </section>
+
+<section id="casino-boards" class="panel"><p class="kicker">06 / Casino, FlipCard &amp; Lucky Board Odds</p><h2>Slot combos, FlipCard (200 floors) &amp; Monopoly board tiles</h2>
+<div id="cb-kpis" class="kpi-grid"></div>
+<div class="workgrid">
+  <div>
+    <h3>Slot Machine Combos (<code>SlotCombineReward</code>)</h3>
+    <div class="table-scroll"><table aria-label="Slot machine combo odds"><thead><tr><th>Type / Sym</th><th>Client Odds</th><th>Rewards</th></tr></thead><tbody id="slot-rows"></tbody></table></div>
+  </div>
+  <div>
+    <h3>FlipCard Pool &amp; Grand Prizes (<code>FlipCard</code>)</h3>
+    <div class="table-scroll"><table aria-label="FlipCard basic and optional rewards"><thead><tr><th>Pool / Chance</th><th>Rewards</th></tr></thead><tbody id="flip-rows"></tbody></table></div>
+  </div>
 </div>
-<footer>Global 1.44.05 / 362 · Live catalog V202612130146 · <a href="../docs/post-launch-download-analysis.md">Post-launch analysis</a> · <a href="../">All tools</a></footer></main><script src="../assets/app.js"></script><script src="../assets/field-offline.js"></script><script type="module" src="./events.mjs"></script></body></html>
+<details style="margin-top:12px"><summary>Lucky Board Monopoly Tiles (26) &amp; Stage Score Milestones (7)</summary>
+  <div class="workgrid" style="margin-top:10px">
+    <div class="table-scroll"><table aria-label="Monopoly board tiles"><thead><tr><th>Tile</th><th>Effect / Description</th></tr></thead><tbody id="mono-tiles"></tbody></table></div>
+    <div class="table-scroll"><table aria-label="Monopoly stage rewards"><thead><tr><th>Score</th><th>Rewards</th></tr></thead><tbody id="mono-stages"></tbody></table></div>
+  </div>
+</details>
+</section>
+
+<section id="battle-passes" class="panel"><p class="kicker">07 / Battle Pass Explorer (62 Populated Passes)</p><h2>Free vs. Epic vs. Legendary Pass Track Comparison</h2>
+<div class="fields">
+  <label>Search Battle Pass<input id="bp-q" type="search" placeholder="Filter by title, type, hero shard…"></label>
+  <label>Select Pass<select id="bp-select"></select></label>
+</div>
+<div id="bp-detail"></div>
+</section>
+
+<section id="trigger-return" class="panel"><p class="kicker">08 / Pop-up Trigger Packs (900) &amp; Comeback Return Gifts (436)</p><h2>Pack triggers &amp; returning-player incentives</h2>
+<div id="tr-kpis" class="kpi-grid"></div>
+<div class="workgrid">
+  <div>
+    <h3>Notable Trigger Pack Samples (<code>TriggerGift</code>)</h3>
+    <div class="table-scroll"><table aria-label="Trigger pack samples"><thead><tr><th>Pack</th><th>Cycle / Window</th><th>Rewards</th></tr></thead><tbody id="tg-rows"></tbody></table></div>
+  </div>
+  <div>
+    <h3>Comeback Return Gift Cycles (<code>ReturnGift</code>)</h3>
+    <div class="table-scroll"><table aria-label="Return gift samples"><thead><tr><th>Pack</th><th>Cycle</th><th>Rewards</th></tr></thead><tbody id="rg-rows"></tbody></table></div>
+  </div>
+</div>
+</section>
+</div>
+<footer>Global 1.44.05 / 362 · Live catalog V202612130146 · <a href="../docs/post-launch-download-analysis.md">Post-launch analysis</a> · <a href="../">All tools</a></footer></main><script src="../assets/app.js"></script><script src="../assets/field-offline.js"></script><script type="module" src="../assets/site-shell.mjs"></script><script type="module" src="./events.mjs"></script></body></html>

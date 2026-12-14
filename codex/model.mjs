@@ -71,3 +71,27 @@ export function calcInstanceDamageMod(diff) {
     reduction: Math.min(Math.max(0, d * 0.01), 0.5),
   };
 }
+
+export function calcHeroPowerFormula({ heroLv = 120, starCount = 5, skillTotalLv = 20, tierWeight = 1, baseStatSum = 0 } = {}) {
+  const lv = Math.max(1, Number(heroLv) || 1);
+  const stars = Math.max(0, Number(starCount) || 0);
+  const skills = Math.max(0, Number(skillTotalLv) || 0);
+  const mult = Math.max(1, Number(tierWeight) || 1);
+  const base = Math.max(0, Number(baseStatSum) || 0);
+  const core = Math.floor(base + (lv * 3500 + skills * 35000 + stars * 26000) * mult);
+  return Math.floor(core * Math.pow(1.25, Math.max(0, stars - 5)));
+}
+
+export function calcArenaElo(selfPts = 1000, oppPts = 1100) {
+  const me = Number(selfPts) || 0;
+  const opp = Number(oppPts) || 0;
+  return {
+    winGain: Math.ceil(20 + (opp - me) / 13.0),
+    lossDrop: Math.ceil(20 - (opp - me) / 19.5),
+  };
+}
+
+export function calcDamageSoftCap(rawDamage = 50000) {
+  const dmg = Math.max(0, Number(rawDamage) || 0);
+  return Math.round(Math.min(dmg, 20000 + Math.pow(Math.max(0, dmg - 20000), 0.8)));
+}

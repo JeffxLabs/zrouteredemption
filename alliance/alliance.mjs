@@ -1,24 +1,45 @@
-import { loadItemIcons, rewardChipsHtml, progressBarHtml } from '../assets/tool-kit.mjs';
-import { calcVsDay, selectVsWeeklyRewards } from './model.mjs';
+import { loadItemIcons, rewardChipsHtml, progressBarHtml, esc, fmtNum, fmtCompact, fmtDur } from '../assets/tool-kit.mjs';
+import { getProfile, onProfileChange, loadPageState, savePageState } from '../assets/profile-store.mjs';
+import { calcVsDay, selectVsWeeklyRewards, getGiftDropPool, calcAmbushChests } from './model.mjs';
 
 const $ = id => document.getElementById(id);
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 let DATA = null;
+let DEEP = null;
 let ICONS = {};
 let activeDay = 1;
 let activeTreeId = 1;
 let activeTechId = null;
 const vsCounts = {};
 
-function fmtDur(sec) {
-  return window.ZR?.duration ? window.ZR.duration(sec) : `${Math.round(sec)}s`;
+function saveAllianceState() {
+  savePageState('alliance', {
+    activeDay,
+    activeTreeId,
+    activeTechId,
+    vsGlobalBuff: $('vs-global-buff').value,
+    vsSeason: $('vs-season').checked,
+    giftChestId: $('gift-chest-select').value,
+    giftLv: $('gift-lv-input').value,
+    ambushLv: $('ambush-lv').value,
+    ambushDmg: $('ambush-dmg').value,
+  });
 }
 
 function fmtBenefit(defs, b) {
   const def = defs[String(b.type)];
   if (def?.param_type === 1) return `${def.name} +${Math.round(b.value * 10000) / 100}%`;
   return `${def?.name || b.type} +${Number(b.value).toLocaleString('en-US')}`;
+}
+
+function renderVsMatchIntel() {
+  const r = DEEP?.matchmaking_and_rules?.vs_duel;
+  if (!r || !$('vs-match-kpis')) return;
+  $('vs-match-kpis').innerHTML = `
+    <div class="kpi-card"><small>VS Matchmaking Key</small><strong>Troop Power ×${r.troop_power_weight}</strong><span>Active / Spend / Total Power weights = ${r.active_weight}</span></div>
+    <div class="kpi-card"><small>Matching Window</small><strong>±${r.troop_power_range_pct}%</strong><span>No rematch within ${r.ban_cycles} cycles</span></div>
+    <div class="kpi-card"><small>Rec. Tech Bonus</small><strong>+${r.recommended_tech_bonus_pct}%</strong><span>Extra donation gain on Starred Tech</span></div>
+  `;
 }
 
 function renderVsDayTabs() {
@@ -113,20 +134,77 @@ function renderTechTree() {
     </tbody></table></div>`;
 }
 
+function renderGiftOdds() {
+  const ag = DEEP?.alliance_gifts;
+  if (!ag || !$('gift-chest-select')) return;
+  const chestId = $('gift-chest-select').value;
+  const lv = Math.max(1, Math.min(40, Math.round(Number($('gift-lv-input').value) || 1)));
+  $('gift-lv-input').value = String(lv);
+  const chest = ag.chests.find(c => String(c.id) === String(chestId)) || ag.chests[0];
+  const lvInfo = ag.levels.find(x => x.level === lv) || ag.levels[0];
+  const pool = getGiftDropPool(ag.drop_rates, chest?.id, lv);
+
+  $('gift-odds-meta').innerHTML = `
+    <div class="kpi-card"><small>Selected Chest</small><strong>${esc(chest?.name || 'Chest')}</strong><span>+${fmtNum(chest?.exp || 0)} Gift EXP · Q${chest?.quality || 1}</span></div>
+    <div class="kpi-card"><small>Gift Level ${lv}</small><strong>${fmtCompact(lvInfo?.exp || 0)} EXP</strong><span>${pool.length} possible drop rows</span></div>
+  `;
+  $('gift-odds-rows').innerHTML = pool.map(e => `<tr>
+    <th scope="row"><strong>${e.pct.toFixed(2)}%</strong> <small>(w=${e.rate})</small></th>
+    <td>${rewardChipsHtml(e.rewards, ICONS, '../', 6)}</td>
+  </tr>`).join('') || '<tr><td colspan="2">No drop rows for this chest.</td></tr>';
+}
+
+function renderAmbushCalc() {
+  const ab = DEEP?.alliance_ambush;
+  if (!ab || !$('ambush-lv')) return;
+  const lvNum = Number($('ambush-lv').value || 1);
+  const row = ab.levels.find(x => x.lv === lvNum) || ab.levels[0];
+  const dmg = Math.max(0, Number($('ambush-dmg').value) || 0);
+  const res = calcAmbushChests(row, dmg);
+  const maxBp = res.breakpoints.length ? res.breakpoints[res.breakpoints.length - 1].damage : 1;
+
+  $('ambush-out').innerHTML = `
+    <div class="kpi-grid">
+      <div class="kpi-card"><small>Chests Earned</small><strong>${res.chestsEarned} / ${res.maxChests}</strong><span>${res.neededForNext ? `${fmtCompact(res.neededForNext)} dmg to Chest #${res.nextChest}` : 'Max 10 chests earned'}</span></div>
+      <div class="kpi-card"><small>Score Multiplier</small><strong>${row.score_multiplier}×</strong><span>Score est: ${fmtCompact(res.scoreEstimate)}</span></div>
+      <div class="kpi-card"><small>Unlock Requirement</small><strong>Day ${row.server_open_day}+</strong><span>${row.season ? `Season ${row.season}+` : 'Pre-Season+'}</span></div>
+    </div>
+    ${progressBarHtml(dmg, maxBp, `Progress to ${res.maxChests} chests on Ambush Lv.${row.lv}`)}
+  `;
+  $('ambush-bps').innerHTML = res.breakpoints.map(bp => {
+    const hit = dmg >= bp.damage;
+    return `<tr class="${hit ? 'unlocked' : ''}">
+      <th scope="row">Chest ${bp.chests}</th>
+      <td>${fmtNum(bp.damage)} (${fmtCompact(bp.damage)})</td>
+      <td>${hit ? 'Unlocked' : `Need +${fmtCompact(bp.damage - dmg)}`}</td>
+    </tr>`;
+  }).join('');
+}
+
 async function init() {
   try {
-    const [res, icons] = await Promise.all([
+    const [res, resDeep, icons] = await Promise.all([
       fetch('../data/alliance_systems.json'),
+      fetch('../data/deep_systems.json'),
       loadItemIcons('../'),
     ]);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     DATA = await res.json();
+    DEEP = resDeep.ok ? await resDeep.json() : null;
     ICONS = icons;
 
+    const prof = getProfile();
+    const saved = loadPageState('alliance', {});
+    if (saved.activeDay) activeDay = Number(saved.activeDay) || 1;
+    if (saved.activeTreeId) activeTreeId = Number(saved.activeTreeId) || 1;
+    if (saved.activeTechId) activeTechId = Number(saved.activeTechId) || null;
+    if (saved.vsGlobalBuff !== undefined) $('vs-global-buff').value = saved.vsGlobalBuff;
+    if (saved.vsSeason !== undefined) $('vs-season').checked = Boolean(saved.vsSeason);
+
+    renderVsMatchIntel();
     renderVsDayTabs();
     renderVsBuffInputs();
     renderVsDay();
-
     renderTechTree();
 
     $('gift-levels').innerHTML = DATA.alliance_gifts.levels.map(g => `<tr>
@@ -143,6 +221,33 @@ async function init() {
       <td>${esc(g.desc)}</td>
     </tr>`).join('');
 
+    if (DEEP?.alliance_gifts) {
+      $('gift-chest-select').innerHTML = DEEP.alliance_gifts.chests.map(c =>
+        `<option value="${c.id}">#${c.id} · ${esc(c.name)} (Q${c.quality}, +${c.exp} EXP)</option>`
+      ).join('');
+      $('gift-lv-input').value = saved.giftLv ?? String(prof.giftLevel || 15);
+      if (saved.giftChestId) $('gift-chest-select').value = saved.giftChestId;
+      renderGiftOdds();
+    }
+
+    if (DEEP?.alliance_ambush) {
+      const ab = DEEP.alliance_ambush;
+      const c = ab.constants;
+      $('ambush-rules').innerHTML = `
+        <div class="kpi-card"><small>Open Gate</small><strong>${c.open_member_count} members</strong><span>Join ≥${c.join_less_hour}h ago</span></div>
+        <div class="kpi-card"><small>Window</small><strong>${fmtDur(c.challenge_duration_sec)}</strong><span>Auto-join ≤${c.auto_join_distance} tiles (${c.auto_join_daily_times}/d)</span></div>
+        <div class="kpi-card"><small>Double Dmg Count</small><strong>${c.double_damage_num} hits</strong><span>Bonus window cap</span></div>
+      `;
+      const seasonNum = prof.season === 'S0' ? 0 : (prof.season === 'S2' ? 2 : 1);
+      $('ambush-lv').innerHTML = ab.levels.map(l => {
+        const avail = prof.serverDay >= l.server_open_day && seasonNum >= l.season;
+        return `<option value="${l.lv}">Lv.${l.lv} (${l.score_multiplier}× · Day ${l.server_open_day}+${avail ? ' · Unlocked' : ''})</option>`;
+      }).join('');
+      if (saved.ambushLv) $('ambush-lv').value = saved.ambushLv;
+      if (saved.ambushDmg !== undefined) $('ambush-dmg').value = saved.ambushDmg;
+      renderAmbushCalc();
+    }
+
     $('vs-day-tabs').addEventListener('click', e => {
       const btn = e.target.closest('[data-day]');
       if (!btn) return;
@@ -150,9 +255,10 @@ async function init() {
       renderVsDayTabs();
       renderVsBuffInputs();
       renderVsDay();
+      saveAllianceState();
     });
-    $('vs-season').addEventListener('change', renderVsDay);
-    $('vs-global-buff').addEventListener('input', renderVsDay);
+    $('vs-season').addEventListener('change', () => { renderVsDay(); saveAllianceState(); });
+    $('vs-global-buff').addEventListener('input', () => { renderVsDay(); saveAllianceState(); });
     $('vs-specific-buffs').addEventListener('input', renderVsDay);
     $('vs-sources').addEventListener('input', e => {
       const inp = e.target.closest('.vs-qty');
@@ -170,12 +276,32 @@ async function init() {
       if (!btn) return;
       activeTreeId = Number(btn.dataset.tree);
       renderTechTree();
+      saveAllianceState();
     });
     $('ut-list').addEventListener('click', e => {
       const btn = e.target.closest('[data-tech]');
       if (!btn) return;
       activeTechId = Number(btn.dataset.tech);
       renderTechTree();
+      saveAllianceState();
+    });
+
+    $('gift-chest-select')?.addEventListener('change', () => { renderGiftOdds(); saveAllianceState(); });
+    $('gift-lv-input')?.addEventListener('input', () => { renderGiftOdds(); saveAllianceState(); });
+    $('ambush-lv')?.addEventListener('change', () => { renderAmbushCalc(); saveAllianceState(); });
+    $('ambush-dmg')?.addEventListener('input', () => { renderAmbushCalc(); saveAllianceState(); });
+    document.querySelectorAll('[data-admg]').forEach(btn => btn.addEventListener('click', () => {
+      $('ambush-dmg').value = btn.dataset.admg;
+      renderAmbushCalc();
+      saveAllianceState();
+    }));
+
+    onProfileChange(p => {
+      if ($('gift-lv-input')) {
+        $('gift-lv-input').value = String(p.giftLevel || 15);
+        renderGiftOdds();
+      }
+      renderAmbushCalc();
     });
 
     $('status').hidden = true;
