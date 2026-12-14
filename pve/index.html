@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>PvE, Monsters &amp; Rallies · ZR:Reference</title><meta name="description" content="All 1,081 world monsters and 1,002 alliance rallies with stamina, recommended power, drops, plus Dawn Break, Abyss Boss, Zombie Siege, and Queen's Revenge."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><style>.table-scroll{overflow-x:auto;max-height:420px;overflow-y:auto}.table-scroll th{position:sticky;top:0;background:var(--s1)}.mob-cell{display:inline-flex;align-items:center;gap:8px}.mob-thumb{width:36px;height:36px;border-radius:6px;object-fit:cover;object-position:top;background:var(--s2);flex:none}.fieldmain td:last-child,.fieldmain th:last-child{text-align:left}</style></head><body>
+<header class="fieldbar"><a class="brand" href="../"><img src="../assets/ui/chips.webp" width="22" height="22" alt="">ZR:Reference</a><nav aria-label="Related tools"><a href="../heroes/">Heroes</a><a href="../events/">Events &amp; Shops</a><a href="../world/">World &amp; Odds</a></nav><button id="theme-toggle" class="icon-btn" aria-label="Switch theme"></button></header>
+<main class="fieldmain"><header class="cover gear-cover"><div><p class="kicker">Combat &amp; PvE encyclopedia · Build 362</p><h1>PvE, Monsters &amp; Rallies</h1><p>Filter 1,081 world monsters and 1,002 alliance rallies with stamina costs, recommended power, and drop tables, alongside Dawn Break, Abyss Boss, Zombie Siege, and Queen’s Revenge.</p></div><img src="../assets/pve/Pic_zombie_01.webp" width="146" height="146" alt="Zombie boss portrait"></header>
+<nav class="jump" aria-label="Page sections"><a href="#monsters">World Monsters</a><a href="#rallies">Alliance Rallies</a><a href="#dawn-abyss">Dawn Break &amp; Abyss Boss</a><a href="#siege-queen">Zombie Siege &amp; Queen’s Revenge</a></nav>
+<p id="status" role="status">Loading V202612130146 PvE monster, rally, siege, and boss tables…</p><noscript>This interactive reference requires JavaScript.</noscript>
+<div id="app" hidden>
+<section id="monsters" class="panel"><p class="kicker">01 / World Monsters (SlgMonsterInfo)</p><h2>Filter 1,081 world monsters</h2>
+<div class="fields">
+  <label>Category<select id="mon-cat"><option value="all">All categories</option></select></label>
+  <label>Search monster or reward<input id="mon-q" type="search" placeholder="e.g. Mutant, Giant Invader, Recruit Card"></label>
+  <label>Min level<input id="mon-min" type="number" min="0" max="999" step="1" value="0"></label>
+  <label>Max level<input id="mon-max" type="number" min="0" max="999" step="1" value="999"></label>
+</div>
+<p id="mon-count" class="subtle"></p>
+<div class="table-scroll"><table aria-label="World monsters directory"><thead><tr><th>Monster</th><th>Category</th><th>Lv</th><th>Stamina</th><th>Rec. Power</th><th>Rewards &amp; First Kill</th></tr></thead><tbody id="mon-rows"></tbody></table></div>
+<p id="mon-cap" class="subtle" hidden>Showing the first 120 matching monsters. Narrow category, level range, or search to view others.</p>
+</section>
+
+<section id="rallies" class="panel"><p class="kicker">02 / Alliance Rallies &amp; Elites (SlgRallyInfo)</p><h2>Filter 1,002 rally targets</h2>
+<div class="fields">
+  <label>Category<select id="ral-cat"><option value="all">All categories</option></select></label>
+  <label>Search target or drop<input id="ral-q" type="search" placeholder="e.g. Mutant, Dominator, Combat Chip"></label>
+  <label>Your HQ cap<input id="ral-hq" type="number" min="1" max="35" step="1" value="35"></label>
+  <label>Min / Max level<span style="display:flex;gap:6px"><input id="ral-min" type="number" min="0" max="999" step="1" value="0" aria-label="Minimum rally level"><input id="ral-max" type="number" min="0" max="999" step="1" value="999" aria-label="Maximum rally level"></span></label>
+</div>
+<p id="ral-count" class="subtle"></p>
+<div class="table-scroll"><table aria-label="Alliance rallies directory"><thead><tr><th>Rally Target</th><th>Category</th><th>Lv</th><th>Req HQ</th><th>Stamina</th><th>Rec. Power</th><th>Rally &amp; Joiner Rewards</th></tr></thead><tbody id="ral-rows"></tbody></table></div>
+<p id="ral-cap" class="subtle" hidden>Showing the first 120 matching rallies. Narrow category, level range, or search to view others.</p>
+</section>
+
+<div id="dawn-abyss" class="workgrid">
+  <section class="panel"><p class="kicker">03 / Dawn Break (15 tiers)</p><h2>Reinforcement time windows</h2>
+  <p class="subtle">Live <code>V202612130146</code> tables set <code>one_time_soldier</code> to <strong>99</strong> across all 15 Dawn Break tiers.</p>
+  <div class="table-scroll"><table aria-label="Dawn Break tiers"><thead><tr><th>Tier ID</th><th>Min–Max Time</th><th>Max Soldiers</th><th>Per-Dispatch Cap</th></tr></thead><tbody id="dawn-rows"></tbody></table></div>
+  </section>
+  <section class="panel"><p class="kicker">03b / Abyss Boss (18 tiers)</p><h2>Damage tier rewards</h2>
+  <div class="fields"><label>Reward group<select id="abyss-grp"><option value="all">All groups</option></select></label></div>
+  <div class="table-scroll"><table aria-label="Abyss Boss rewards"><thead><tr><th>Group</th><th>Damage Tier</th><th>Rewards</th></tr></thead><tbody id="abyss-rows"></tbody></table></div>
+  </section>
+</div>
+
+<section id="siege-queen" class="panel"><p class="kicker">04 / Zombie Siege &amp; Queen’s Revenge</p><h2>Siege waves &amp; city challenge rules</h2>
+<div class="fields">
+  <label>Zombie Siege stage<select id="siege-stage"></select></label>
+  <label>Queen’s Revenge diff group<select id="queen-grp"><option value="all">All groups (75 tiers)</option></select></label>
+</div>
+<div class="workgrid">
+  <div><h3>Zombie Siege waves (180 total) &amp; guard rewards</h3>
+  <div class="table-scroll"><table aria-label="Zombie Siege waves"><thead><tr><th>Stage / Wave</th><th>Spawn</th><th>March</th><th>Wait</th></tr></thead><tbody id="siege-wave-rows"></tbody></table></div>
+  <div class="table-scroll" style="margin-top:10px"><table aria-label="Zombie Siege rewards"><thead><tr><th>Stage / Type</th><th>Guard Wave</th><th>Rewards</th></tr></thead><tbody id="siege-reward-rows"></tbody></table></div></div>
+  <div><h3>Queen’s Revenge cities (75 configs)</h3>
+  <div class="table-scroll"><table aria-label="Queen's Revenge city difficulties"><thead><tr><th>Order</th><th>City ID</th><th>Lv</th><th>Diff Group</th><th>Atk / Def Cap</th><th>Chest ID</th></tr></thead><tbody id="queen-rows"></tbody></table></div></div>
+</div>
+</section>
+</div>
+<footer>Global 1.44.05 / 362 · Live catalog V202612130146 · <a href="../docs/post-launch-download-analysis.md">Post-launch analysis</a> · <a href="../">All tools</a></footer></main><script src="../assets/app.js"></script><script src="../assets/field-offline.js"></script><script type="module" src="./pve.mjs"></script></body></html>

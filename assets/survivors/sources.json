@@ -1,0 +1,357 @@
+{
+  "catalog": "V202612130146",
+  "count": 39,
+  "sprites": {
+    "Pic_WorkerHalf_01": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_01.png",
+      "bundle": "22a926fcebd3b2c86ec41e7c16fa9aea",
+      "size": [
+        126,
+        160
+      ],
+      "webp_sha256": "22b37b0a11397eecbaca12e695b50701e1ffbf2f081235ec71e84b29e15457c2"
+    },
+    "Pic_WorkerHalf_02": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_02.png",
+      "bundle": "7eb954533a0cfe547839843e7670615d",
+      "size": [
+        135,
+        160
+      ],
+      "webp_sha256": "13493778df268c741d84000997f7fb78da57bce139affc53cb86feabc5506cd4"
+    },
+    "Pic_WorkerHalf_03": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_03.png",
+      "bundle": "17dda788d4247082366c8073e4db9314",
+      "size": [
+        178,
+        160
+      ],
+      "webp_sha256": "2c9b7cf20c5cc930b737ad720deef1f28f604b273f56364c4f98aa49a2325671"
+    },
+    "Pic_WorkerHalf_04": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_04.png",
+      "bundle": "ca77129ab2e1620cd34076f7ae544672",
+      "size": [
+        137,
+        160
+      ],
+      "webp_sha256": "3f67421b86f3fb2ca990bb294f0b5db2e5fba34faf6c7c2df0eb45c04b39cc1b"
+    },
+    "Pic_WorkerHalf_05": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_05.png",
+      "bundle": "1dde3bd58887b3999eefd4956ef24605",
+      "size": [
+        177,
+        160
+      ],
+      "webp_sha256": "f9127a08ea85ab74516de61b00c70d5e3b26bc77b4ff2807779e054215e6d901"
+    },
+    "Pic_WorkerHalf_06": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_06.png",
+      "bundle": "7523bf55b5071487fa33c816af271bbc",
+      "size": [
+        155,
+        160
+      ],
+      "webp_sha256": "2bf3d44abef35d824aa1ee1d488d52974977e46f291b24f98e1a59d0d856da98"
+    },
+    "Pic_WorkerHalf_07": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_07.png",
+      "bundle": "6e97146b445016d3e709f6ab4234e622",
+      "size": [
+        151,
+        160
+      ],
+      "webp_sha256": "a7fa0709acab8230fe363f5511adff99cdddd33c61d1313d3a8a798fba9a650c"
+    },
+    "Pic_WorkerHalf_08": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_08.png",
+      "bundle": "21c14126519701595d374133b8db4ef0",
+      "size": [
+        156,
+        160
+      ],
+      "webp_sha256": "992b01b0e8ab7a55c82067280603602a9c00930d19c1c44ea1e08124097bb239"
+    },
+    "Pic_WorkerHalf_09": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_09.png",
+      "bundle": "03acf501d4630c01ade9788ebffac53b",
+      "size": [
+        168,
+        160
+      ],
+      "webp_sha256": "3dc7341683bea277f7ec90626621028cfdd66a20eb2097cd2c8da1da21941c6a"
+    },
+    "Pic_WorkerHalf_10": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_10.png",
+      "bundle": "81269dbec7da722373b79b6848fd83f9",
+      "size": [
+        164,
+        160
+      ],
+      "webp_sha256": "223414e0bd79d525244cbe3bfe4acf43af8841cb5d1baae404cfd7bce4041156"
+    },
+    "Pic_WorkerHalf_11": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_11.png",
+      "bundle": "00dc31109b116db5740abc4dec1d52e8",
+      "size": [
+        119,
+        160
+      ],
+      "webp_sha256": "056ff65fe0eacc79056cabaebd849cf442611df1e7852e18cdd187e5c4c7d0ba"
+    },
+    "Pic_WorkerHalf_12": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_12.png",
+      "bundle": "7f68479fa4d5ed6d2ccf23e2fdebf4a3",
+      "size": [
+        137,
+        160
+      ],
+      "webp_sha256": "bad5d2b4c982fcbd046e03234cbd78d194b25b44980764e59c1e129552b8520f"
+    },
+    "Pic_WorkerHalf_13": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_13.png",
+      "bundle": "705d1523197e707193b7ca5c6b216e93",
+      "size": [
+        173,
+        160
+      ],
+      "webp_sha256": "ff60efda5bf0f8d2a8ec80e7c9bd4b6eadb804588ff0c5e2f8e6a44026161569"
+    },
+    "Pic_WorkerHalf_14": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_14.png",
+      "bundle": "dfc29ba730e9308b9d035a1392836984",
+      "size": [
+        120,
+        160
+      ],
+      "webp_sha256": "c00c047b7b19edc5c957e60d17a61e66ab3f93f2d9e40df646134ff1a38164b7"
+    },
+    "Pic_WorkerHalf_15": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_15.png",
+      "bundle": "cb21a7cfa4b9a96dd78fb6820fe63a6d",
+      "size": [
+        135,
+        160
+      ],
+      "webp_sha256": "2855d8c7c4b645534760b4f9c0dfbc583d26029e4fac70e2ca52c322934792b0"
+    },
+    "Pic_WorkerHalf_16": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_16.png",
+      "bundle": "09b226d7ea6ed9c2365db96d7556d4d9",
+      "size": [
+        145,
+        160
+      ],
+      "webp_sha256": "6c4eaa4ae1e6c6cbcd3f6528405fbdafbd50a79fcc2a40965f2b18d90778b1bc"
+    },
+    "Pic_WorkerHalf_17": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_17.png",
+      "bundle": "ead85134030c58aca685d26857870b88",
+      "size": [
+        121,
+        160
+      ],
+      "webp_sha256": "3fb42b2d5abdd9b26ae0b152d6c5759e2b706199de749e38b4f013430b10f47f"
+    },
+    "Pic_WorkerHalf_19": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_19.png",
+      "bundle": "ef37c1c45f2bace1251399191b5527ac",
+      "size": [
+        132,
+        160
+      ],
+      "webp_sha256": "59688e8b991b9a685f8f4a18be125d975c6cecd61beb728abb47081870eb90fc"
+    },
+    "Pic_WorkerHalf_20": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_20.png",
+      "bundle": "f7c18c4d630284d76ec32fe1c71af4ff",
+      "size": [
+        110,
+        160
+      ],
+      "webp_sha256": "bef392f10a4e9105367077c5d8df88127be92751561e07641dc99fc4c271a309"
+    },
+    "Pic_WorkerHalf_21": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_21.png",
+      "bundle": "932ff41e349b3430667cfaf4d2a4b319",
+      "size": [
+        120,
+        160
+      ],
+      "webp_sha256": "840bf2d7e53549613059b183d167e0414e7e7144ccb368c670d57b33c9dd5111"
+    },
+    "Pic_WorkerHalf_22": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_22.png",
+      "bundle": "59c6ce68ba3e6c2259968857494751f6",
+      "size": [
+        132,
+        160
+      ],
+      "webp_sha256": "af1d372778064dff625575f63002ad67bd08669f190b37912d46f1ae2fbe9ce4"
+    },
+    "Pic_WorkerHalf_23": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_23.png",
+      "bundle": "6ccd99d60e865ef4a4d258d1b7975b48",
+      "size": [
+        127,
+        160
+      ],
+      "webp_sha256": "7fa3bce5f4e1693c2adf9208599c848541347eae6b04adfc3204d8157cacdf12"
+    },
+    "Pic_WorkerHalf_24": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_24.png",
+      "bundle": "45f810ec722ea304d26567d9c3016b8d",
+      "size": [
+        128,
+        160
+      ],
+      "webp_sha256": "cc26d2f358a0a217ccd12b1bbf31cbd4bea0fdf6f5223025540aae8c150cfb1c"
+    },
+    "Pic_WorkerHalf_25": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_25.png",
+      "bundle": "88773bfaad36393785477538384c6e4c",
+      "size": [
+        103,
+        160
+      ],
+      "webp_sha256": "907deb21253ee5e9c466a933a1aa28e9e9b250e7b1b9b4bbb1b20e77724aee31"
+    },
+    "Pic_WorkerHalf_26": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_26.png",
+      "bundle": "91f25f37d845e008778abe6a1c33587c",
+      "size": [
+        108,
+        160
+      ],
+      "webp_sha256": "241e8bfebbe22de9829c7af3e524e302e3bee0b980d0b542dd51652924b866f7"
+    },
+    "Pic_WorkerHalf_27": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_27.png",
+      "bundle": "41f83f5e46d8c2b553c1995f58d78096",
+      "size": [
+        134,
+        160
+      ],
+      "webp_sha256": "e74ef6f764e752c0cf50840a6b4ed7a75c749862f2edc2d7611bec2ac6b81b33"
+    },
+    "Pic_WorkerHalf_28": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_28.png",
+      "bundle": "8d12b53d1da4586377266f86f471c909",
+      "size": [
+        122,
+        160
+      ],
+      "webp_sha256": "833253e173f283959e9588d9e672f4ffd4cf45a0161163baed3c41f766999ed3"
+    },
+    "Pic_WorkerHalf_29": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_29.png",
+      "bundle": "7ab5b9b87330b5c410a5241fbe8e5452",
+      "size": [
+        176,
+        160
+      ],
+      "webp_sha256": "1d3355e92a9038ab8c48ccd4447ae0ab42c26c94629598be3932efea28022fd3"
+    },
+    "Pic_WorkerHalf_30": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_30.png",
+      "bundle": "e250374aa2ad4c5fb417f547445b4191",
+      "size": [
+        125,
+        160
+      ],
+      "webp_sha256": "6aa56614f84357de8bd26e0c42eb03328224fcaceb3340a93c54b213c7f9dd28"
+    },
+    "Pic_WorkerHalf_31": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_31.png",
+      "bundle": "64ce19d07697c060d9cd39aff9550a20",
+      "size": [
+        125,
+        160
+      ],
+      "webp_sha256": "e3386d151bc907354ff7a78efb72d19bc8bb9f548909a0935ffa444a629858a5"
+    },
+    "Pic_WorkerHalf_32": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_32.png",
+      "bundle": "69d7ba0313e506daf5d438e2f9d94586",
+      "size": [
+        120,
+        160
+      ],
+      "webp_sha256": "8db3e1184f33a6fdb41e4fcb454bf96307a982615e1d9386e456126907f28ca7"
+    },
+    "Pic_WorkerHalf_34": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_34.png",
+      "bundle": "28d3ee7c288ed6d2015b269013d729ca",
+      "size": [
+        117,
+        160
+      ],
+      "webp_sha256": "f899d6f8ba2cc25ac11428e69deafde8bc603dd7104aace2a14bf9653e986694"
+    },
+    "Pic_WorkerHalf_35": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_35.png",
+      "bundle": "0666abb7c428ba63bd5a18201a6ebaa1",
+      "size": [
+        122,
+        160
+      ],
+      "webp_sha256": "0ded9ad0d9e034349f3dcfbf26529771e214f6c205665c9aba8af1312863a5a1"
+    },
+    "Pic_WorkerHalf_36": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_36.png",
+      "bundle": "3eabe5dc56c13d1f5e156a12b4c277df",
+      "size": [
+        128,
+        160
+      ],
+      "webp_sha256": "143d1c8343dafcc9ae990d93992fc8e7bac707a255fd009d51cb00e2ed51b28b"
+    },
+    "Pic_WorkerHalf_37": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_37.png",
+      "bundle": "704917ddd40b209763b315c987253a56",
+      "size": [
+        109,
+        160
+      ],
+      "webp_sha256": "b8a9f4b7bad37d42fd323ddc1c3218dc3e6a82a481addd345615d1e7b64b8fa1"
+    },
+    "Pic_WorkerHalf_38": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_38.png",
+      "bundle": "e0cf29f66aebdf1c10a38fbfe74b6a3b",
+      "size": [
+        132,
+        160
+      ],
+      "webp_sha256": "7a489959ea54349f5103e3272a039500d3bdc3a7e6a950e8674a29fd326eb0cd"
+    },
+    "Pic_WorkerHalf_39": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_39.png",
+      "bundle": "d3d78a7e3e780ee408d91cb1c577c9fa",
+      "size": [
+        102,
+        160
+      ],
+      "webp_sha256": "9ffcb3ed1d9a49e1fb7bf2a36c6d376b58d8537429e895ccb1967e23b90c6c15"
+    },
+    "Pic_WorkerHalf_41": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_41.png",
+      "bundle": "0a3214beac7849e51bfde8d9f726f9d5",
+      "size": [
+        133,
+        160
+      ],
+      "webp_sha256": "fd9bee2e123fffe58fbd64fe221205f4553bd1bae406dc9157dbaf3132bef44d"
+    },
+    "Pic_WorkerHalf_56": {
+      "address": "UI_Sprite/Others/WorkerHalf/Pic_WorkerHalf_56.png",
+      "bundle": "ab0f873e1d20143cafc3d555d06998da",
+      "size": [
+        175,
+        160
+      ],
+      "webp_sha256": "6ffc02c9f3bb9ccb7938a8111b44eee73b60ffcda82a33f86f28216f975bd0bc"
+    }
+  }
+}

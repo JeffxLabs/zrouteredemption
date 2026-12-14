@@ -1,0 +1,411 @@
+{
+  "catalog": "V202612130146",
+  "count": 45,
+  "sprites": {
+    "Urban_warfare_img_explanation1": {
+      "address": "UI_Sprite/Banner/Explanation/Urban_warfare_img_explanation1.png",
+      "bundle": "17dcc62c154ed081a9a38f257460b753",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "7905f864f910965f6a287735e6b337695d679bb0c7fffabcb5227b1f5e059cfe"
+    },
+    "Urban_warfare_img_explanation2": {
+      "address": "UI_Sprite/Banner/Explanation/Urban_warfare_img_explanation2.png",
+      "bundle": "d6770d34a8aef05dfcc11f76f54b778e",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "6cf73502535552b73be79bcfdb91f3d3b6172171734995fdf7de83eeb4bf93e5"
+    },
+    "Urban_warfare_img_explanation3": {
+      "address": "UI_Sprite/Banner/Explanation/Urban_warfare_img_explanation3.png",
+      "bundle": "c0bbe1f955ca444a54197cb764eb033a",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "b8eb7834eaefd2bc16324627cfe3aaf755a10b0d90b088e4ba1aa21118c632f0"
+    },
+    "Urban_warfare_img_explanation4": {
+      "address": "UI_Sprite/Banner/Explanation/Urban_warfare_img_explanation4.png",
+      "bundle": "c60ef875b294ffff617f053cdfabcf24",
+      "size": [
+        640,
+        277
+      ],
+      "webp_sha256": "cb996add1bdccb21ec11955d9ea267ba2bfb01c92f71b91db29563100902cd95"
+    },
+    "Urban_warfare_img_explanation5": {
+      "address": "UI_Sprite/Banner/Explanation/Urban_warfare_img_explanation5.png",
+      "bundle": "2f97587234622b1470084a36e744848c",
+      "size": [
+        640,
+        277
+      ],
+      "webp_sha256": "822d5d3f4d80cdf75eff29eaec3f4308c030f2b1107e885b97a8349cdebb7e70"
+    },
+    "Urban_warfare_img_explanation6": {
+      "address": "UI_Sprite/Banner/Explanation/Urban_warfare_img_explanation6.png",
+      "bundle": "4254a97fe8a915c8729c7ad8c2fe0147",
+      "size": [
+        640,
+        277
+      ],
+      "webp_sha256": "1fc2b08470d331310401f5f6497e515987f6946637a9d30c98ca5a80b75bf67f"
+    },
+    "map_secret_banner_1": {
+      "address": "UI_Sprite/Banner/Explanation/map_secret_banner_1.png",
+      "bundle": "cd65ebfc5775f2a76df3046690af37ee",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "4a1177ba32a474b9280ce9cbe668a41b6d1c27436ad0e5279aa5ac38140ad190"
+    },
+    "map_secret_banner_2": {
+      "address": "UI_Sprite/Banner/Explanation/map_secret_banner_2.png",
+      "bundle": "64f2d4bab122d0e7a6da698562c56786",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "505c88b37310200eccfe2892432c6ea952125445cf154412b99e3004cfe98d48"
+    },
+    "map_secret_banner_3": {
+      "address": "UI_Sprite/Banner/Explanation/map_secret_banner_3.png",
+      "bundle": "4d6534530cc20a0e7ebd95b0351dc1c1",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "bf2b96ec05d2b100884d796f5112f85fa85ff4c84e65b45b41bba4def5e89be1"
+    },
+    "map_secret_banner_4": {
+      "address": "UI_Sprite/Banner/Explanation/map_secret_banner_4.png",
+      "bundle": "37dbaa8617026cdcdd1e73a6aeacfc8d",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "ff5beb5b27db04d10b08071bfa09a3f7b2381a2a371c7edfe1404e86be698815"
+    },
+    "Window_banner_cityplay_01": {
+      "address": "UI_Sprite/Banner/FAQ/Window_banner_cityplay_01.png",
+      "bundle": "e5bebea6ce641f6441584989df588066",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "1f32e1643e004ccdd3a717cc8aa892ba09d4cc0dfb761de1a2feeab262a32cd4"
+    },
+    "Window_banner_cityplay_02": {
+      "address": "UI_Sprite/Banner/FAQ/Window_banner_cityplay_02.png",
+      "bundle": "76e1872af630b8695f52e0592b7b534a",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "a9739cf5e1c5462717c589609e1a9c02f3036566b3f57604dd7fce369639b095"
+    },
+    "Window_banner_cityplay_03": {
+      "address": "UI_Sprite/Banner/FAQ/Window_banner_cityplay_03.png",
+      "bundle": "681d29c138b4e284c6d23040dd84bdde",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "29aec2991a46c9c74bbb041d58c2c66e246adbf86a96874e71cf632d0e8a7b05"
+    },
+    "Window_banner_cityplay_04": {
+      "address": "UI_Sprite/Banner/FAQ/Window_banner_cityplay_04.png",
+      "bundle": "d0d640ce852156de004444bc9b4724f1",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "ff95a16e62d93d6cd0066a5c01613ee29ee3df1a8b5957f64248c117d660c263"
+    },
+    "Window_banner_outpostgameplay_01": {
+      "address": "UI_Sprite/Banner/FAQ/Window_banner_outpostgameplay_01.png",
+      "bundle": "2c9cbcf92d58005d1fc2bde518a1f8ac",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "5716d33fe2736be993c151e8c00e92f1d327202da6554c2ef84d32044f286a79"
+    },
+    "Window_banner_outpostgameplay_02": {
+      "address": "UI_Sprite/Banner/FAQ/Window_banner_outpostgameplay_02.png",
+      "bundle": "2c75678e9f79e407cffe372dcf2bc64e",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "ef272fda62178aca1eb88566f6134d22e4769432b3591aa2acd5abcf11509c96"
+    },
+    "Window_banner_outpostgameplay_03": {
+      "address": "UI_Sprite/Banner/FAQ/Window_banner_outpostgameplay_03.png",
+      "bundle": "036513b3b95fbf99cafd0cc280603d19",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "56f89dd6b944c6e27788bd80e20abd39c035a20c598123337bca17b7175691ae"
+    },
+    "Window_banner_turretgameplay_01": {
+      "address": "UI_Sprite/Banner/FAQ/Window_banner_turretgameplay_01.png",
+      "bundle": "c49426abe6f6caf0b179f4ec289cbcc0",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "2f19102f49dfcb19f5a7599df06e7c67e7b5bc078782d35ffa8329653a38f000"
+    },
+    "Window_banner_turretgameplay_02": {
+      "address": "UI_Sprite/Banner/FAQ/Window_banner_turretgameplay_02.png",
+      "bundle": "a162e5fa46151aa4e5a97af0fa73432f",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "c6edffd5c945c9d63cac6ac591de85a760142523304da7157519c48a19832e2a"
+    },
+    "Radar_Banner_Collect": {
+      "address": "UI_Sprite/Banner/Radar/Radar_Banner_Collect.png",
+      "bundle": "72220aa87bc09babf8d89f0c309989e4",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "d2d6c11fb47143182a0598579c2e155996967fb17b081822d5708ae65321327c"
+    },
+    "Radar_Banner_Monster": {
+      "address": "UI_Sprite/Banner/Radar/Radar_Banner_Monster.png",
+      "bundle": "ac7f5def7f4617d0167abb7c9b3bcc48",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "6dac646fbfdd3731e81aadb9cadbf5678bd60980c7fb458051fdc18ce93399e6"
+    },
+    "Radar_Banner_Task": {
+      "address": "UI_Sprite/Banner/Radar/Radar_Banner_Task.png",
+      "bundle": "14bb66b413fcc649f3320922d7f8fe84",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "1425de9d292fa909daecf8df8466a54edfa8378a17a33580d5947acacbab3724"
+    },
+    "Radar_Banner_War": {
+      "address": "UI_Sprite/Banner/Radar/Radar_Banner_War.png",
+      "bundle": "53c190c25f83e4542132de060a2f0416",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "7b81beecb50778e437a3bcdff75fc35f4241de6a5e1cbc73ae50f33a1ef0e22f"
+    },
+    "Radar_Banner_Worker_1": {
+      "address": "UI_Sprite/Banner/Radar/Radar_Banner_Worker_1.png",
+      "bundle": "ca0cd425f78e1983e2c8eaa8381784e7",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "07f173f62b30b460f6c927b6f0be6c2070ebc16f78decbf585e2c73fc996463c"
+    },
+    "Radar_Banner_Worker_2": {
+      "address": "UI_Sprite/Banner/Radar/Radar_Banner_Worker_2.png",
+      "bundle": "7172ca6ec266bba0d58b5fb3631a7860",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "9d203a93a1a302487c52f85869e8487ca5f48a00fe41855c63dd4423e67c78a9"
+    },
+    "congressional_battle_window_banner01": {
+      "address": "UI_Sprite/Banner/Temple/congressional_battle_window_banner01.png",
+      "bundle": "1f895c79d853b4ea12880d41b4f57021",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "fd75246083154194c78d5f0857b2de8f96a46aaad79f6d357cf8e0955ca349e4"
+    },
+    "congressional_battle_window_banner02": {
+      "address": "UI_Sprite/Banner/Temple/congressional_battle_window_banner02.png",
+      "bundle": "d45b7db377c6d680d86492ab0d74fe22",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "122b0122dff756b81fdfa96f086508a2525a39da095034957a66ee4972e4b566"
+    },
+    "congressional_battle_window_banner03": {
+      "address": "UI_Sprite/Banner/Temple/congressional_battle_window_banner03.png",
+      "bundle": "c67587e098eaff1249d3d228235146c5",
+      "size": [
+        271,
+        472
+      ],
+      "webp_sha256": "cfd90a2576987e5cdc83ece0887dfc7550c23eae32c5316f7514d732bfcaffcc"
+    },
+    "BurstBattle_banner": {
+      "address": "UI_Sprite/Others/Activity/BurstBattle/BurstBattle_banner.png",
+      "bundle": "6e68dee2341b0bc286829f8e01deffab",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "bb91f287211dfcf9323ec3cc6240798bc00261029ed485e316bf8a6438197d94"
+    },
+    "BurstBattle_banner_01": {
+      "address": "UI_Sprite/Others/Activity/BurstBattle/BurstBattle_banner_01.png",
+      "bundle": "d22ef6f2077c4e2f259dab2fb99eeffa",
+      "size": [
+        640,
+        335
+      ],
+      "webp_sha256": "4353cf4d571842d2d16ebbd0ed34027c4502e944a2bfbf17c49345ad52144354"
+    },
+    "BurstBattle_banner_02": {
+      "address": "UI_Sprite/Others/Activity/BurstBattle/BurstBattle_banner_02.png",
+      "bundle": "77f766a30ed5c405689a5d670c9f9bec",
+      "size": [
+        640,
+        335
+      ],
+      "webp_sha256": "dc663b0eee98d291c95f51de8458db3fa8fb946c0057ada6705148ba0b0e056a"
+    },
+    "BurstBattle_banner_03": {
+      "address": "UI_Sprite/Others/Activity/BurstBattle/BurstBattle_banner_03.png",
+      "bundle": "16c8f9783666c65e8198c44e49e72c82",
+      "size": [
+        640,
+        335
+      ],
+      "webp_sha256": "bc9904af05a87e774da71c493be51abfcdd607810b3414beed0069892310891f"
+    },
+    "BurstBattle_banner_04": {
+      "address": "UI_Sprite/Others/Activity/BurstBattle/BurstBattle_banner_04.png",
+      "bundle": "c602682baec81065cec7b592b4e3575d",
+      "size": [
+        640,
+        335
+      ],
+      "webp_sha256": "d9cc64e23d938a1039929f5466f51da1ec650c6eb27052ae8063418ec62545f6"
+    },
+    "BurstBattle_banner_05": {
+      "address": "UI_Sprite/Others/Activity/BurstBattle/BurstBattle_banner_05.png",
+      "bundle": "0045068297432c9d4a76e486d2b4bb39",
+      "size": [
+        640,
+        335
+      ],
+      "webp_sha256": "752a60fec79b094a88e1987f1d0a4edd6080672242243812dee46af9d9c3c7b3"
+    },
+    "BurstBattle_banner_06": {
+      "address": "UI_Sprite/Others/Activity/BurstBattle/BurstBattle_banner_06.png",
+      "bundle": "bbd01b0a2ad4f9676648ce5830d3727e",
+      "size": [
+        640,
+        335
+      ],
+      "webp_sha256": "e371e5ca7b109291dc7b84e4a501bf18ceebbd9bb1fbb2a5d574eba615363c1c"
+    },
+    "BurstBattle_banner_07": {
+      "address": "UI_Sprite/Others/Activity/BurstBattle/BurstBattle_banner_07.png",
+      "bundle": "cd919a68f4785c9f182a1f3f3b2ffbb1",
+      "size": [
+        640,
+        335
+      ],
+      "webp_sha256": "10b4d3b5b205c216970da22f29999aaea6fd71f402b07d86371ff50fb895905b"
+    },
+    "BurstBattle_banner_08": {
+      "address": "UI_Sprite/Others/Activity/BurstBattle/BurstBattle_banner_08.png",
+      "bundle": "7b5654563770a3829d2347aabb8d4b22",
+      "size": [
+        640,
+        335
+      ],
+      "webp_sha256": "09f9754c2334f0453bd75da3b2ec539820f5898bd5033a99afcb87347267b020"
+    },
+    "BurstBattle_banner_09": {
+      "address": "UI_Sprite/Others/Activity/BurstBattle/BurstBattle_banner_09.png",
+      "bundle": "e4f055a88f933c61643114b8bb9d7499",
+      "size": [
+        640,
+        335
+      ],
+      "webp_sha256": "8c37648763557145253961070019d8af1323317ac705a4cb2a131ce79112255b"
+    },
+    "Arena_5V5_banner_01": {
+      "address": "UI_Sprite/Others/Activity/SquadBattle/Arena_5V5_banner_01.png",
+      "bundle": "7fa71f53c4b90842974ca0dfc2b14ff0",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "fc2a34ed1de6b72d8974f28fbd718b888500f73be3434accd8748bbe78a68fa2"
+    },
+    "Arena_5V5_banner_02": {
+      "address": "UI_Sprite/Others/Activity/SquadBattle/Arena_5V5_banner_02.png",
+      "bundle": "cae6518f14ffe06b704e288cc582d67f",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "19865aa6925da6d02725083af91e2f53faff7facec1229d296b69dc4e95ac0b2"
+    },
+    "Arena_5V5_banner_03": {
+      "address": "UI_Sprite/Others/Activity/SquadBattle/Arena_5V5_banner_03.png",
+      "bundle": "d795ef640b145416745066e63845f77e",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "4a915150230b80dbe3ccb25a932623504e9e5b3b9155ca002eaa6356f52adcf4"
+    },
+    "Arena_5V5_banner_04": {
+      "address": "UI_Sprite/Others/Activity/SquadBattle/Arena_5V5_banner_04.png",
+      "bundle": "bef64e50b9e5d602c29c54563c7d1f97",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "a164c2751b1f10873eac8ab714a7a3dea83140b2112f7ff815776cf40622491c"
+    },
+    "Arena_5V5_banner_05": {
+      "address": "UI_Sprite/Others/Activity/SquadBattle/Arena_5V5_banner_05.png",
+      "bundle": "378d3d25bfab50d48cbd5856592d7628",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "b233a252e93ac4607eb8a828ff67424d37d4125c9a113f00fe2592e4488b22da"
+    },
+    "Arena_5V5_banner_06": {
+      "address": "UI_Sprite/Others/Activity/SquadBattle/Arena_5V5_banner_06.png",
+      "bundle": "e1071f67b1a99a56aa348aa97272c00b",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "9f78f774be9983d046f3b6227f4938ff7513610cb5c4beedc097a99e5a5a4e96"
+    },
+    "s1_virussystembanner": {
+      "address": "UI_Sprite/VirusResist/s1_virussystembanner.png",
+      "bundle": "af10d14334de250c23664834800cdb14",
+      "size": [
+        640,
+        238
+      ],
+      "webp_sha256": "10bc2385e4126d70bcb4f1af8787f6a703d35e9918e4a87c6c8bb43ce9f9ea16"
+    }
+  }
+}

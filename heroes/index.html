@@ -317,6 +317,10 @@
     .un-skill .sk-ico { width: 34px; height: 34px; }
     .un-skill b { display: block; font-size: 13px; }
     .un-skill p { margin: 0; color: var(--muted); font-size: 12.5px; }
+    .outfit-card { display: grid; grid-template-columns: 92px 1fr; gap: 12px; align-items: start; }
+    .outfit-card img { width: 92px; height: 112px; object-fit: cover; object-position: top; border-radius: 10px; background: var(--s2); }
+    .outfit-link { border: 0; background: none; padding: 0; color: var(--accent, #5ab4ff); font-weight: 700; cursor: pointer; font-size: 13px; text-align: left; }
+    .outfit-bonuses { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
 
     /* Modal */
     .modal { position: fixed; inset: 0; z-index: 60; display: none; background: rgba(0,0,0,.72); }
@@ -453,6 +457,7 @@
       <button class="tab" role="tab" id="tab-squads" aria-controls="panel-squads" data-tab="squads">Squads</button>
       <button class="tab" role="tab" id="tab-tips" aria-controls="panel-tips" data-tab="tips">Tips</button>
       <button class="tab" role="tab" id="tab-stats" aria-controls="panel-stats" data-tab="stats">Stats</button>
+      <button class="tab" role="tab" id="tab-outfits" aria-controls="panel-outfits" data-tab="outfits">Outfits &amp; Weapons</button>
       <button class="tab" role="tab" id="tab-unreleased" aria-controls="panel-unreleased" data-tab="unreleased">Unreleased</button>
     </div>
 
@@ -531,6 +536,14 @@
           <div id="growth-notes" class="muted" style="font-size:13px"></div>
         </div>
       </div>
+    </section>
+
+    <!-- Outfits -->
+    <section class="panel" id="panel-outfits" role="tabpanel" aria-labelledby="tab-outfits" hidden>
+      <p class="callout" style="margin:0 0 12px">Configured in HeroAppearance (live catalog V202612130146). Attribute bonuses apply to all heroes. Client-artwork-only entries do not yet have a stat row in HeroAppearance.</p>
+      <div class="un-grid" id="outfits-configured"></div>
+      <h3 style="margin:20px 0 10px">Client artwork only (unreleased)</h3>
+      <div class="un-grid" id="outfits-teasers"></div>
     </section>
 
     <!-- Unreleased -->
@@ -879,7 +892,7 @@
     });
 
     // ---------- Tabs & routing ----------
-    const TABS = ['roster', 'squads', 'tips', 'stats', 'unreleased'];
+    const TABS = ['roster', 'squads', 'tips', 'stats', 'outfits', 'unreleased'];
     const rendered = new Set();
     function setTab(t, push = true) {
       if (!TABS.includes(t)) t = 'roster';
@@ -888,7 +901,7 @@
         $(`#tab-${k}`).tabIndex = k === t ? 0 : -1;
         $(`#panel-${k}`).hidden = k !== t;
       }
-      if (!rendered.has(t)) { rendered.add(t); ({ squads: renderSquads, tips: renderTips, stats: renderStats, unreleased: renderUnreleased }[t] || (() => {}))(); }
+      if (!rendered.has(t)) { rendered.add(t); ({ squads: renderSquads, tips: renderTips, stats: renderStats, outfits: renderOutfits, unreleased: renderUnreleased }[t] || (() => {}))(); }
       if (t === 'squads') renderSquadState();
       store.set('heroes-tab', t);
       if (push) history.replaceState(null, '', withHash(t === 'squads' && squad.some(Boolean) ? `#squad=${squadIds()}` : `#${t}`));
@@ -1246,6 +1259,50 @@
       $('#growth-notes').innerHTML = `<p style="margin:6px 0 0">Extra HP (and ATK/DEF) a UR hero gets from levelling, compared with SSR and SR heroes. From Lv 65 levels give everyone the same, so base stats decide. 0 → 5 stars costs ${fmt(975)} shards. Skill books per skill: UR ${fmt(b5[3])} to Lv 30 (${fmt(b5[4])} to Lv 40 with a weapon), SSR ${fmt(b4[3])}.</p>`;
     }
 
+    // ---------- Outfits & Weapon Skins ----------
+    let outfitsPromise = null;
+    function loadOutfitsData() {
+      if (!outfitsPromise) outfitsPromise = fetch('../data/hero_outfits.json').then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); });
+      return outfitsPromise;
+    }
+    async function renderOutfits() {
+      const cfgEl = $('#outfits-configured'), teaserEl = $('#outfits-teasers');
+      cfgEl.innerHTML = `<p class="muted">${esc(tr('Loading outfits…'))}</p>`;
+      teaserEl.innerHTML = '';
+      try {
+        const data = await loadOutfitsData();
+        cfgEl.innerHTML = (data.configured_appearances || []).map(item => {
+          const bonuses = (item.benefits || []).length
+            ? item.benefits.map(b => `<span class="chip sm">${esc(b.name)} ${b.param_type === 1 ? `+${Math.round(b.value * 10000) / 100}%` : `+${fmt(b.value)}`}</span>`).join('')
+            : `<span class="chip sm">${esc(tr('Weapon appearance'))}</span>`;
+          return `<article class="card outfit-card">
+            <img src="../assets/heroes/outfits/${esc(item.art)}" alt="${esc(item.name)}" loading="lazy">
+            <div>
+              <h3>${esc(item.name)}</h3>
+              <div><button type="button" class="outfit-link" data-open-hero="${item.hero_id}">${esc(item.hero_name)} (#${item.hero_id})</button></div>
+              <div class="outfit-bonuses">${bonuses}</div>
+            </div>
+          </article>`;
+        }).join('');
+        teaserEl.innerHTML = (data.client_art_only_teasers || []).map(item => `
+          <article class="card outfit-card">
+            <img src="../assets/heroes/outfits/${esc(item.art)}" alt="${esc(item.name)}" loading="lazy">
+            <div>
+              <h3>${esc(item.name)}</h3>
+              <div><button type="button" class="outfit-link" data-open-hero="${item.hero_id}">${esc(item.hero_name)} (#${item.hero_id})</button></div>
+              ${item.item_desc ? `<p class="muted" style="font-size:12.5px;margin:6px 0 0">${esc(item.item_desc)}</p>` : ''}
+              <div class="outfit-bonuses"><span class="chip sm">${esc(tr('Not in HeroAppearance table yet'))}</span></div>
+            </div>
+          </article>`).join('');
+      } catch (_) {
+        cfgEl.innerHTML = `<p class="muted">${esc(tr('Could not load outfit data.'))}</p>`;
+      }
+    }
+    $('#panel-outfits').addEventListener('click', e => {
+      const btn = e.target.closest('[data-open-hero]');
+      if (btn) openHero(+btn.dataset.openHero);
+    });
+
     // ---------- Unreleased ----------
     function renderUnreleased() {
       $('#unreleased').innerHTML = M.unreleased.map(u => `<article class="card"><h3>${esc(u.name || `Hero #${u.id}`)} <span class="faint" style="font-size:12px;font-weight:600">#${u.id}</span></h3>
@@ -1276,6 +1333,7 @@
       if (rendered.has('squads')) renderSquads();
       if (rendered.has('tips')) renderTips();
       if (rendered.has('stats')) renderStats();
+      if (rendered.has('outfits')) renderOutfits();
       if (rendered.has('unreleased')) renderUnreleased();
       if (heroId) openHero(heroId, false);
       I18N.apply(document.body);

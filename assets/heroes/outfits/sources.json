@@ -1,0 +1,78 @@
+{
+  "catalog": "V202612130146",
+  "count": 8,
+  "sprites": {
+    "monroe_skin01": {
+      "address": "UI_Sprite/Others/HeroCard/Pic_Hero_Monroe_Skin01_List.png",
+      "bundle": "0951534150ee2a71e237dba826bcc917",
+      "size": [
+        187,
+        260
+      ],
+      "webp_sha256": "5ee735f90ccf785ad9b767c9d082c9df578ca5976a9f893e9b1ac50ca30294ab"
+    },
+    "arnold_skin01": {
+      "address": "UI_Sprite/Others/HeroCard/Pic_Hero_Arnold_Skin01_list.png",
+      "bundle": "5979d03abb0949f72598d17b293aa1af",
+      "size": [
+        189,
+        260
+      ],
+      "webp_sha256": "efbfadaee3fa9a1c939ca7803ecca6634597cd9ebb969046b853edc9a84a34db"
+    },
+    "monroe_weapons": {
+      "address": "UI_Sprite/Others/HeroCard/Pic_Hero_Monroe_Weapons_List.png",
+      "bundle": "843a76e8e4753ed2bbe252b36bff6485",
+      "size": [
+        185,
+        260
+      ],
+      "webp_sha256": "98507458d7c0571504287dd7230e2664ea9da4f3cbeed7e1dd113cdb93417554"
+    },
+    "leah_weapons": {
+      "address": "UI_Sprite/Others/HeroCard/Pic_Hero_Leah_Weapons_List.png",
+      "bundle": "97a626ce03f154218f0cc00c93084f3b",
+      "size": [
+        194,
+        260
+      ],
+      "webp_sha256": "4b5fe41130d5a771d882e900ebda73085312f5b75d4e6d4c7374904d273c2076"
+    },
+    "yana_weapons": {
+      "address": "UI_Sprite/Others/HeroCard/Pic_Hero_Yana_Weapons_List.png",
+      "bundle": "bcdaa09b96ee2ce89540678fd241bddf",
+      "size": [
+        189,
+        260
+      ],
+      "webp_sha256": "fd334412675ccc689a29f4b732a21f4eb191548c39b6b8a4bca175e1fca503a3"
+    },
+    "arnold_weapons": {
+      "address": "UI_Sprite/Others/HeroCard/Pic_Hero_Arnold_Weapons_List.png",
+      "bundle": "ec839f5ff294728a1ee8970cf9fdacab",
+      "size": [
+        193,
+        260
+      ],
+      "webp_sha256": "fe9514af2da94c5d0e0cf7a51dd149a4214b8b9913c8dc401dec6c584f3ab26b"
+    },
+    "bekka_weapons": {
+      "address": "UI_Sprite/Others/HeroCard/Pic_Hero_Bekka_Weapons_List.png",
+      "bundle": "230a944f7c919f44be8e62bf90428b6d",
+      "size": [
+        195,
+        260
+      ],
+      "webp_sha256": "ed4786d22b2182241957350fcf3cf7a08802e43a17e95e76dcb532677b9ea330"
+    },
+    "victor_weapons": {
+      "address": "UI_Sprite/Others/HeroCard/Pic_Hero_Victor_Weapons_List.png",
+      "bundle": "6642cad2983913afd8b5d3a433bc286e",
+      "size": [
+        191,
+        260
+      ],
+      "webp_sha256": "91890a04e6d10e141d8dec6c1b7de1860f62e34fe0f7bc5e19b3e2276e554a57"
+    }
+  }
+}

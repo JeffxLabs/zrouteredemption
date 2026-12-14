@@ -635,6 +635,78 @@
       "ko": "캐피톨 직위와 칙령, 메카 시티, 레이더 1–15레벨 및 모집 확률. 영어 도구입니다.",
       "zh": "国会头衔与法令、机甲城市、雷达 1–15 级及招募概率。工具为英文。",
       "th": "ตำแหน่งและกฤษฎีกาแคปิตอล เมืองจักรกล เรดาร์ Lv 1–15 และอัตราการรับสมัคร เครื่องมือภาษาอังกฤษ"
+    },
+    "Events, Odds & Shops": {
+      "fr": "Événements, chances et boutiques",
+      "ru": "События, шансы и магазины",
+      "tr": "Etkinlikler, Oranlar ve Dükkanlar",
+      "pl": "Wydarzenia, szanse i sklepy",
+      "es": "Eventos, probabilidades y tiendas",
+      "pt": "Eventos, chances e lojas",
+      "de": "Events, Chancen & Shops",
+      "ko": "이벤트, 확률 및 상점",
+      "zh": "活动、概率与商店",
+      "th": "กิจกรรม อัตรา และร้านค้า"
+    },
+    "Black Market combos, turntable odds, 42 exchange shops and escort trucks. Tool in English.": {
+      "fr": "Combos du Marché noir, chances de roue, 42 boutiques d’échange et camions d’escorte. Outil en anglais.",
+      "ru": "Комбо Черного рынка, шансы рулетки, 42 магазина обмена и грузовики сопровождения. Инструмент на английском.",
+      "tr": "Kara Borsa komboları, çark oranları, 42 takas dükkanı ve eskort kamyonları. Araç İngilizcedir.",
+      "pl": "Kombinacje Czarnego Rynku, szanse koła, 42 sklepy wymiany i ciężarówki eskorty. Narzędzie po angielsku.",
+      "es": "Combos del Mercado Negro, probabilidades de ruleta, 42 tiendas de intercambio y camiones de escolta. Herramienta en inglés.",
+      "pt": "Combos do Mercado Negro, chances da roleta, 42 lojas de troca e caminhões de escolta. Ferramenta em inglês.",
+      "de": "Schwarzmarkt-Kombos, Glücksrad-Chancen, 42 Tauschläden und Begleit-Trucks. Tool auf Englisch.",
+      "ko": "암시장 콤보, 돌림판 확률, 42개 교환 상점 및 호송 트럭. 영어 도구입니다.",
+      "zh": "黑市连击、转盘概率、42个兑换商店与护送卡车。工具为英文。",
+      "th": "คอมโบตลาดมืด อัตราหมุนวงล้อ ร้านแลก 42 ร้าน และรถคุ้มกัน เครื่องมือภาษาอังกฤษ"
+    },
+    "PvE, Monsters & Rallies": {
+      "fr": "JcE, monstres et ralliements",
+      "ru": "PvE, монстры и сборные атаки",
+      "tr": "PvE, Canavarlar ve Toplanmalar",
+      "pl": "PvE, potwory i rajdy",
+      "es": "JcE, monstruos y mítines",
+      "pt": "PvE, monstros e rallies",
+      "de": "PvE, Monster & Rallys",
+      "ko": "PvE, 몬스터 및 집결",
+      "zh": "PvE、怪物与集结",
+      "th": "PvE มอนสเตอร์ และการรวมพล"
+    },
+    "World monsters, alliance rallies, Dawn Break, Abyss Boss and Zombie Siege. Tool in English.": {
+      "fr": "Monstres du monde, ralliements d’alliance, Dawn Break, boss des abysses et siège zombie. Outil en anglais.",
+      "ru": "Монстры мира, сборы альянса, Dawn Break, босс бездны и осада зомби. Инструмент на английском.",
+      "tr": "Dünya canavarları, ittifak toplanmaları, Dawn Break, Hiçlik Bossu ve Zombi Kuşatması. Araç İngilizcedir.",
+      "pl": "Potwory świata, rajdy sojuszu, Dawn Break, Boss Otchłani i Oblężenie Zombie. Narzędzie po angielsku.",
+      "es": "Monstruos del mundo, mítines de alianza, Dawn Break, Jefe del Abismo y Asedio Zombi. Herramienta en inglés.",
+      "pt": "Monstros do mundo, rallies da aliança, Dawn Break, Chefe do Abismo e Cerco Zumbi. Ferramenta em inglês.",
+      "de": "Weltmonster, Allianz-Rallys, Dawn Break, Abgrund-Boss und Zombie-Belagerung. Tool auf Englisch.",
+      "ko": "월드 몬스터, 연맹 집결, 새벽 돌파, 심연 보스 및 좀비 공성. 영어 도구입니다.",
+      "zh": "世界怪物、联盟集结、破晓突围、深渊首领与丧尸围城。工具为英文。",
+      "th": "มอนสเตอร์โลก การรวมพลพันธมิตร รุ่งอรุณ บอสขุมนรก และซอมบี้บุก เครื่องมือภาษาอังกฤษ"
+    },
+    "Codex, Guides & Formulas": {
+      "fr": "Codex, guides et formules",
+      "ru": "Кодекс, гайды и формулы",
+      "tr": "Kodeks, Rehberler ve Formüller",
+      "pl": "Kodeks, poradniki i wzory",
+      "es": "Códice, guías y fórmulas",
+      "pt": "Códice, guias e fórmulas",
+      "de": "Kodex, Guides & Formeln",
+      "ko": "도감, 가이드 및 공식",
+      "zh": "图鉴、指南与公式",
+      "th": "สารานุกรม คู่มือ และสูตรคำนวณ"
+    },
+    "16 illustrated field guides, 99 cosmetic bonuses and client game formulas. Tool in English.": {
+      "fr": "16 guides illustrés, 99 bonus cosmétiques et formules du client. Outil en anglais.",
+      "ru": "16 иллюстрированных гайдов, 99 бонусов обликов и формулы клиента. Инструмент на английском.",
+      "tr": "16 resimli saha rehberi, 99 kozmetik bonusu ve istemci formülleri. Araç İngilizcedir.",
+      "pl": "16 ilustrowanych poradników, 99 premii kosmetycznych i wzory klienta. Narzędzie po angielsku.",
+      "es": "16 guías de campo ilustradas, 99 bonos cosméticos y fórmulas del cliente. Herramienta en inglés.",
+      "pt": "16 guias de campo ilustrados, 99 bônus cosméticos e fórmulas do cliente. Ferramenta em inglês.",
+      "de": "16 illustrierte Feldhandbücher, 99 Kosmetikboni und Spielformeln. Tool auf Englisch.",
+      "ko": "일러스트 필드 가이드 16종, 코스메틱 보너스 99종 및 클라이언트 공식. 영어 도구입니다.",
+      "zh": "16 篇图文指南、99 种装扮加成与客户端游戏公式。工具为英文。",
+      "th": "คู่มือภาพ 16 หมวด โบนัสคอสตูม 99 รายการ และสูตรคำนวณเกม เครื่องมือภาษาอังกฤษ"
     }
   }
 }

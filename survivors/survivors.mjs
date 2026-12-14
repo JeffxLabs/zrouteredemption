@@ -56,8 +56,9 @@ function renderList() {
       return `${esc(def?.name || bt)}: ${esc(formatBenefitValue(def, bv))}`;
     }).join(' · ');
     const active = s.id === selectedId ? ' aria-current="true"' : '';
+    const thumb = s.portrait ? `<img class="surv-thumb" src="../assets/survivors/${esc(s.portrait)}" width="32" height="32" alt="" loading="lazy">` : '';
     return `<tr${active}>
-      <th scope="row"><button type="button" class="pick-survivor" data-id="${s.id}">${esc(s.name)}</button></th>
+      <th scope="row"><button type="button" class="pick-survivor" data-id="${s.id}">${thumb}<span>${esc(s.name)}</span></button></th>
       <td>${esc(s.post)}</td>
       <td>${esc(QUALITY_LABELS[s.quality] || s.quality)}</td>
       <td>${r0.ability.toLocaleString('en-US')} → ${rMax.ability.toLocaleString('en-US')}</td>
@@ -79,6 +80,11 @@ function renderPlanner() {
     $('to-star').value = String(toStar);
   }
   const calc = upgradeCost(DATA, s, fromStar, toStar);
+  const portrait = $('selected-portrait');
+  if (portrait && s.portrait) {
+    portrait.src = `../assets/survivors/${s.portrait}`;
+    portrait.alt = s.name;
+  }
   $('selected-name').textContent = `${s.name} · ${s.post} (${QUALITY_LABELS[s.quality] || `Q${s.quality}`})`;
   $('selected-meta').textContent = `Power: ${calc.fromRow.ability.toLocaleString('en-US')} → ${calc.toRow.ability.toLocaleString('en-US')} (+${calc.abilityGain.toLocaleString('en-US')}) · Unlock: ${s.auto_activate ? 'Auto-active' : `${s.medal_amount}× ${itemLabel(s.medal_id)}`}`;
 

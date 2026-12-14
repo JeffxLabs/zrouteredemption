@@ -2144,6 +2144,83 @@
       "de": "Exklusive Waffen & Ehrenmauer",
       "ko": "전용 무기 및 명예의 벽",
       "zh": "专属武器与荣誉墙"
+    },
+    "Outfits & Weapons": {
+      "fr": "Tenues et armes",
+      "ru": "Облики и оружие",
+      "tr": "Kostümler ve Silahlar",
+      "pl": "Stroje i broń",
+      "es": "Atuendos y armas",
+      "pt": "Trajes e armas",
+      "de": "Outfits & Waffen",
+      "ko": "의상 및 무기",
+      "zh": "时装与武器"
+    },
+    "Configured in HeroAppearance (live catalog V202612130146). Attribute bonuses apply to all heroes. Client-artwork-only entries do not yet have a stat row in HeroAppearance.": {
+      "fr": "Configuré dans HeroAppearance (catalogue actif V202612130146). Les bonus d’attributs s’appliquent à tous les héros. Les éléments uniquement visuels n’ont pas encore de ligne de statistiques.",
+      "ru": "Данные из таблицы HeroAppearance (каталог V202612130146). Бонусы характеристик действуют на всех героев. У элементов только с артом пока нет строки характеристик.",
+      "tr": "HeroAppearance tablosundan alınmıştır (canlı katalog V202612130146). Özellik bonusları tüm kahramanlara uygulanır. Yalnızca görseli bulunan öğelerin henüz istatistik satırı yoktur.",
+      "pl": "Skonfigurowano w tabeli HeroAppearance (katalog V202612130146). Premie do atrybutów dotyczą wszystkich bohaterów. Pozycje z samą grafiką nie mają jeszcze wiersza statystyk.",
+      "es": "Configurado en HeroAppearance (catálogo activo V202612130146). Los bonos de atributos se aplican a todos los héroes. Los elementos solo con arte aún no tienen fila de estadísticas.",
+      "pt": "Configurado em HeroAppearance (catálogo ativo V202612130146). Os bônus de atributos valem para todos os heróis. Itens apenas com arte ainda não têm linha de atributos.",
+      "de": "Konfiguriert in HeroAppearance (Live-Katalog V202612130146). Attributboni gelten für alle Helden. Einträge nur mit Grafik haben noch keine Wertezeile.",
+      "ko": "HeroAppearance 테이블 기준(라이브 카탈로그 V202612130146). 능력치 보너스는 모든 영웅에게 적용됩니다. 아트만 있는 항목은 아직 능력치 행이 없습니다.",
+      "zh": "配置源自 HeroAppearance（在线目录 V202612130146）。属性加成适用于所有英雄。仅含客户端立绘的条目暂未配置属性行。"
+    },
+    "Client artwork only (unreleased)": {
+      "fr": "Visuels client uniquement (non sortis)",
+      "ru": "Только арт в клиенте (не вышло)",
+      "tr": "Yalnızca istemci görseli (yayınlanmadı)",
+      "pl": "Tylko grafika klienta (niewydane)",
+      "es": "Solo arte del cliente (sin lanzar)",
+      "pt": "Apenas arte do cliente (não lançado)",
+      "de": "Nur Client-Grafik (unveröffentlicht)",
+      "ko": "클라이언트 아트워크만 존재 (미출시)",
+      "zh": "仅客户端立绘（未实装）"
+    },
+    "Loading outfits…": {
+      "fr": "Chargement des tenues…",
+      "ru": "Загрузка обликов…",
+      "tr": "Kostümler yükleniyor…",
+      "pl": "Ładowanie strojów…",
+      "es": "Cargando atuendos…",
+      "pt": "Carregando trajes…",
+      "de": "Outfits werden geladen…",
+      "ko": "의상 불러오는 중…",
+      "zh": "正在加载时装…"
+    },
+    "Weapon appearance": {
+      "fr": "Apparence d’arme",
+      "ru": "Облик оружия",
+      "tr": "Silah görünümü",
+      "pl": "Wygląd broni",
+      "es": "Apariencia de arma",
+      "pt": "Aparência de arma",
+      "de": "Waffenaussehen",
+      "ko": "무기 외형",
+      "zh": "武器外观"
+    },
+    "Not in HeroAppearance table yet": {
+      "fr": "Pas encore dans HeroAppearance",
+      "ru": "Пока нет в таблице HeroAppearance",
+      "tr": "Henüz HeroAppearance tablosunda yok",
+      "pl": "Brak jeszcze w tabeli HeroAppearance",
+      "es": "Aún no figura en HeroAppearance",
+      "pt": "Ainda não consta em HeroAppearance",
+      "de": "Noch nicht in HeroAppearance",
+      "ko": "HeroAppearance 표에 아직 없음",
+      "zh": "暂未录入 HeroAppearance 表"
+    },
+    "Could not load outfit data.": {
+      "fr": "Impossible de charger les tenues.",
+      "ru": "Не удалось загрузить данные обликов.",
+      "tr": "Kostüm verileri yüklenemedi.",
+      "pl": "Nie udało się wczytać danych strojów.",
+      "es": "No se pudieron cargar los atuendos.",
+      "pt": "Não foi possível carregar os trajes.",
+      "de": "Outfit-Daten konnten nicht geladen werden.",
+      "ko": "의상 데이터를 불러오지 못했습니다.",
+      "zh": "无法加载时装数据。"
     }
   }
 }

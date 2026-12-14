@@ -653,6 +653,443 @@
         "level": 10,
         "count": 9
       }
+    ],
+    "city_groups": [
+      {
+        "season_template": 0,
+        "season_label": "Pre-Season / Standard",
+        "level": 1,
+        "name": "Industrial Town",
+        "hp": 50000,
+        "is_stronghold": false,
+        "count": 40,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          1001,
+          1002,
+          1003,
+          1004,
+          1005,
+          1006
+        ]
+      },
+      {
+        "season_template": 0,
+        "season_label": "Pre-Season / Standard",
+        "level": 2,
+        "name": "Suburban Commercial District",
+        "hp": 75000,
+        "is_stronghold": false,
+        "count": 23,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006
+        ]
+      },
+      {
+        "season_template": 0,
+        "season_label": "Pre-Season / Standard",
+        "level": 3,
+        "name": "Urban Residential Area",
+        "hp": 100000,
+        "is_stronghold": false,
+        "count": 13,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          3001,
+          3002,
+          3003,
+          3004,
+          3005,
+          3006
+        ]
+      },
+      {
+        "season_template": 0,
+        "season_label": "Pre-Season / Standard",
+        "level": 4,
+        "name": "Municipal Center",
+        "hp": 120000,
+        "is_stronghold": false,
+        "count": 7,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          4001,
+          4002,
+          4003,
+          4004,
+          4005,
+          4006
+        ]
+      },
+      {
+        "season_template": 0,
+        "season_label": "Pre-Season / Standard",
+        "level": 5,
+        "name": "Advanced Research Institute",
+        "hp": 160000,
+        "is_stronghold": false,
+        "count": 4,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          5001,
+          5002,
+          5003,
+          5004
+        ]
+      },
+      {
+        "season_template": 0,
+        "season_label": "Pre-Season / Standard",
+        "level": 6,
+        "name": "Heavy Industrial Port",
+        "hp": 200000,
+        "is_stronghold": false,
+        "count": 1,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          6002
+        ]
+      },
+      {
+        "season_template": 0,
+        "season_label": "Pre-Season / Standard",
+        "level": 6,
+        "name": "Military Base Ruins",
+        "hp": 200000,
+        "is_stronghold": false,
+        "count": 1,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          6001
+        ]
+      },
+      {
+        "season_template": 0,
+        "season_label": "Pre-Season / Standard",
+        "level": 6,
+        "name": "Satellite Headquarters",
+        "hp": 200000,
+        "is_stronghold": false,
+        "count": 1,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          6003
+        ]
+      },
+      {
+        "season_template": 1,
+        "season_label": "Season 1",
+        "level": 1,
+        "name": "Shelter",
+        "hp": 250000,
+        "is_stronghold": false,
+        "count": 24,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          10004,
+          10007,
+          10010,
+          10013,
+          10016,
+          10019
+        ]
+      },
+      {
+        "season_template": 1,
+        "season_label": "Season 1",
+        "level": 1,
+        "name": "Stronghold",
+        "hp": 0,
+        "is_stronghold": true,
+        "count": 52,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          10001,
+          10002,
+          10003,
+          10005,
+          10006,
+          10008
+        ]
+      },
+      {
+        "season_template": 1,
+        "season_label": "Season 1",
+        "level": 2,
+        "name": "Scavenger Market",
+        "hp": 300000,
+        "is_stronghold": false,
+        "count": 20,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          10043,
+          10045,
+          10048,
+          10052,
+          10055,
+          10058
+        ]
+      },
+      {
+        "season_template": 1,
+        "season_label": "Season 1",
+        "level": 2,
+        "name": "Stronghold",
+        "hp": 0,
+        "is_stronghold": true,
+        "count": 68,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          10022,
+          10023,
+          10024,
+          10025,
+          10026,
+          10027
+        ]
+      },
+      {
+        "season_template": 1,
+        "season_label": "Season 1",
+        "level": 3,
+        "name": "Stronghold",
+        "hp": 0,
+        "is_stronghold": true,
+        "count": 40,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          10044,
+          10046,
+          10047,
+          10049,
+          10050,
+          10051
+        ]
+      },
+      {
+        "season_template": 1,
+        "season_label": "Season 1",
+        "level": 3,
+        "name": "Water Purification Plant",
+        "hp": 350000,
+        "is_stronghold": false,
+        "count": 16,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          10087,
+          10091,
+          10094,
+          10096,
+          10105,
+          10136
+        ]
+      },
+      {
+        "season_template": 1,
+        "season_label": "Season 1",
+        "level": 4,
+        "name": "Iron Fortress Town",
+        "hp": 400000,
+        "is_stronghold": false,
+        "count": 12,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          10109,
+          10127,
+          10132,
+          10134,
+          10175,
+          10185
+        ]
+      },
+      {
+        "season_template": 1,
+        "season_label": "Season 1",
+        "level": 4,
+        "name": "Stronghold",
+        "hp": 0,
+        "is_stronghold": true,
+        "count": 47,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          10064,
+          10065,
+          10066,
+          10067,
+          10068,
+          10069
+        ]
+      },
+      {
+        "season_template": 1,
+        "season_label": "Season 1",
+        "level": 5,
+        "name": "Fortress Arsenal",
+        "hp": 450000,
+        "is_stronghold": false,
+        "count": 5,
+        "nerfed_from_hp": 500000,
+        "sample_ids": [
+          10149,
+          10173,
+          10187,
+          10233,
+          10249
+        ]
+      },
+      {
+        "season_template": 1,
+        "season_label": "Season 1",
+        "level": 5,
+        "name": "Stronghold",
+        "hp": 0,
+        "is_stronghold": true,
+        "count": 30,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          10085,
+          10086,
+          10088,
+          10089,
+          10090,
+          10092
+        ]
+      },
+      {
+        "season_template": 1,
+        "season_label": "Season 1",
+        "level": 6,
+        "name": "Military Airfield",
+        "hp": 500000,
+        "is_stronghold": false,
+        "count": 1,
+        "nerfed_from_hp": 1000000,
+        "sample_ids": [
+          10171
+        ]
+      },
+      {
+        "season_template": 1,
+        "season_label": "Season 1",
+        "level": 6,
+        "name": "Missile Launch Base",
+        "hp": 500000,
+        "is_stronghold": false,
+        "count": 1,
+        "nerfed_from_hp": 1000000,
+        "sample_ids": [
+          10231
+        ]
+      },
+      {
+        "season_template": 1,
+        "season_label": "Season 1",
+        "level": 6,
+        "name": "Nuclear Power Plant",
+        "hp": 500000,
+        "is_stronghold": false,
+        "count": 1,
+        "nerfed_from_hp": 1000000,
+        "sample_ids": [
+          10209
+        ]
+      },
+      {
+        "season_template": 1,
+        "season_label": "Season 1",
+        "level": 6,
+        "name": "Stronghold",
+        "hp": 0,
+        "is_stronghold": true,
+        "count": 27,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          10106,
+          10107,
+          10108,
+          10110,
+          10111,
+          10112
+        ]
+      },
+      {
+        "season_template": 1,
+        "season_label": "Season 1",
+        "level": 7,
+        "name": "Stronghold",
+        "hp": 0,
+        "is_stronghold": true,
+        "count": 10,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          10131,
+          10133,
+          10147,
+          10195,
+          10227,
+          10235
+        ]
+      },
+      {
+        "season_template": 1,
+        "season_label": "Season 1",
+        "level": 8,
+        "name": "Stronghold",
+        "hp": 0,
+        "is_stronghold": true,
+        "count": 17,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          10128,
+          10129,
+          10130,
+          10154,
+          10166,
+          10167
+        ]
+      },
+      {
+        "season_template": 1,
+        "season_label": "Season 1",
+        "level": 9,
+        "name": "Stronghold",
+        "hp": 0,
+        "is_stronghold": true,
+        "count": 16,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          10148,
+          10150,
+          10151,
+          10152,
+          10153,
+          10168
+        ]
+      },
+      {
+        "season_template": 1,
+        "season_label": "Season 1",
+        "level": 10,
+        "name": "Stronghold",
+        "hp": 0,
+        "is_stronghold": true,
+        "count": 9,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          10169,
+          10170,
+          10172,
+          10189,
+          10192,
+          10212
+        ]
+      }
     ]
   },
   "radar": {

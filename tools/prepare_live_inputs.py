@@ -14,6 +14,7 @@ REPO = Path(__file__).resolve().parents[1]
 PIN_FILES = {
     'planner': REPO / 'data/build-362-sources.json',
     'expanded': REPO / 'data/build-362-expanded-sources.json',
+    'post_launch': REPO / 'data/post-launch-systems-sources.json',
 }
 XOR16 = bytes(i ^ 16 for i in range(256))
 

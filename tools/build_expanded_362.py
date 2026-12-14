@@ -275,6 +275,7 @@ def build_survivors(t, en):
             'medal_id': mid or None,
             'medal_amount': r['medalAmount'],
             'auto_activate': bool(r['isAutoActivate']),
+            'portrait': Path(r['workerBust']).stem + '.webp' if r.get('workerBust') else None,
         })
         p = posts_map.setdefault((cls, post), {
             'classify': cls,
@@ -822,6 +823,29 @@ def build_world_systems(t, en):
         for (tpl, lv), cnt in sorted(city_counts.items())
     ]
 
+    city_group_map = collections.defaultdict(list)
+    for r in sorted(t['MechCity'].values(), key=lambda x: x['id']):
+        cname = txt(en, r['name'])
+        city_group_map[(r['seasonTemplate'], r['level'], cname, r['hp'])].append(r['id'])
+    city_groups = []
+    for (tpl, lv, cname, hp), ids in sorted(city_group_map.items()):
+        nerfed_from = None
+        if tpl == 1 and lv == 5 and hp == 450000:
+            nerfed_from = 500000
+        elif tpl == 1 and lv == 6 and hp == 500000:
+            nerfed_from = 1000000
+        city_groups.append({
+            'season_template': tpl,
+            'season_label': 'Season 1' if tpl == 1 else 'Pre-Season / Standard',
+            'level': lv,
+            'name': cname,
+            'hp': hp,
+            'is_stronghold': hp == 0,
+            'count': len(ids),
+            'nerfed_from_hp': nerfed_from,
+            'sample_ids': ids[:6],
+        })
+
     # Radar
     radar_levels = [
         {
@@ -953,6 +977,7 @@ def build_world_systems(t, en):
         'mech_cities': {
             'levels': mech_levels,
             'map_summary': map_summary,
+            'city_groups': city_groups,
         },
         'radar': {
             'levels': radar_levels,

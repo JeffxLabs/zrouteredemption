@@ -1752,15 +1752,6 @@
       4122,
       4132
     ],
-    "season2_building_upgrade_cost_order_swaps": {
-      "building_ids": [
-        621002,
-        621003,
-        621004
-      ],
-      "changed_rows": 93,
-      "note": "Swapped resource cost order between Uranium (type 211) and Antibody (type 212) across levels 0..30 (31 rows per building); quantities unchanged."
-    },
     "world_season_added": [
       {
         "id": 10010,
@@ -2340,6 +2331,16 @@
           }
         ]
       }
+    },
+    "season1_unit_base_upgrade_cost_order_swaps": {
+      "building_ids": [
+        621002,
+        621003,
+        621004
+      ],
+      "changed_rows": 93,
+      "note": "Swapped resource cost order between Uranium (type 211) and Antibody (type 212) across levels 0..30 (31 rows per Season 1 building); quantities unchanged.",
+      "season": "Season 1 (buildings 20011 Warrior Base, 20012 Assault Base, 20013 Tactical Base)"
     }
   },
   "repo_coverage_audit": {

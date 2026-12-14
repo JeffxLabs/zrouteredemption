@@ -1,0 +1,24 @@
+{
+  "catalog": "V202612130146",
+  "count": 2,
+  "sprites": {
+    "city-warfare": {
+      "address": "UI_Sprite/Others/CityWarfare/CityWarfare_banner_01.png",
+      "bundle": "aed926eff467d13844181d838505a226",
+      "size": [
+        640,
+        287
+      ],
+      "webp_sha256": "188761213f72ba422b2bc4e86795a6ff58b853ba2044f0bf6de6298e1c4fdb34"
+    },
+    "radar-banner": {
+      "address": "UI_Sprite/Banner/Radar/Radar_Banner_Task.png",
+      "bundle": "14bb66b413fcc649f3320922d7f8fe84",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "953749f847ef5920725b7cbf2a3d6a53d5417206a91ab61d16cf6c9c94f1c35b"
+    }
+  }
+}

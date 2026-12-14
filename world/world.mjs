@@ -1,9 +1,10 @@
-import { digSpeedMultiplier, pullSuccessChance } from './model.mjs';
+import { digSpeedMultiplier, pullSuccessChance, filterCityGroups, lookupServerSeasons, lookupGoldLeague } from './model.mjs';
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 let DATA = null;
+let MATCHMAKING = null;
 
 function fmtDur(sec) {
   return window.ZR?.duration ? window.ZR.duration(sec) : `${Math.round(sec)}s`;
@@ -20,6 +21,69 @@ function renderRadarCalc() {
   $('dig-pax').value = String(pax);
   const mult = digSpeedMultiplier(pax);
   $('dig-out').textContent = `${pax} participant${pax === 1 ? '' : 's'} → ${mult.toLocaleString('en-US')}× speed (${(mult / 100).toFixed(2)}× of 10-player baseline)`;
+}
+
+function renderCityGroups() {
+  const season = $('mc-season').value;
+  const kind = $('mc-kind').value;
+  const nerfedOnly = $('mc-nerfed').checked;
+  const groups = filterCityGroups(DATA.mech_cities.city_groups, { season, kind, nerfedOnly });
+  const totalCities = groups.reduce((acc, g) => acc + g.count, 0);
+  $('mc-count').textContent = `${groups.length} group(s) · ${totalCities} map city entries`;
+  $('mc-groups').innerHTML = groups.map(g => {
+    let hpCell = g.hp.toLocaleString('en-US');
+    if (g.nerfed_from_hp) {
+      const dropPct = Math.round(((g.nerfed_from_hp - g.hp) / g.nerfed_from_hp) * 100);
+      hpCell = `<s>${g.nerfed_from_hp.toLocaleString('en-US')}</s> → <strong>${g.hp.toLocaleString('en-US')}</strong> <small>(-${dropPct}% in V202612130146)</small>`;
+    }
+    return `<tr>
+      <th scope="row">${esc(g.season_label)}</th>
+      <td>Lv.${g.level}</td>
+      <td>${esc(g.name)}</td>
+      <td>${g.is_stronghold ? 'Stronghold' : 'City'}</td>
+      <td>${g.count}</td>
+      <td>${hpCell}</td>
+      <td><code>${esc((g.sample_ids || []).join(', '))}</code></td>
+    </tr>`;
+  }).join('') || '<tr><td colspan="7">No city groups match these filters.</td></tr>';
+}
+
+function formatServerList(servers) {
+  if (!servers || !servers.length) return '—';
+  const sorted = [...servers].sort((a, b) => a - b);
+  return sorted.map(n => `S${n}`).join(', ');
+}
+
+function renderServerLookup() {
+  const sid = Math.max(1, Math.floor(Number($('server-id').value) || 1));
+  const seasonMatches = lookupServerSeasons(MATCHMAKING, sid);
+  const goldMatches = lookupGoldLeague(MATCHMAKING, sid);
+
+  let html = '';
+  if (!seasonMatches.length && !goldMatches.length) {
+    html = `<p class="subtle">Server S${sid} was not found in any configured <code>WorldSeason</code> bracket or <code>AllianceGoldLeague</code> pool.</p>`;
+  } else {
+    html += seasonMatches.map(({ seasonRow: s, group }) => `
+      <div class="stat" style="display:block;padding:12px;margin-bottom:10px">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px">
+          <strong>World Season #${s.id} · Season ${s.season} (Template ${s.season_template}, Milestone ${s.milestone})</strong>
+          ${s.is_new_in_live ? '<span style="color:var(--accent,#5ab4ff);font-weight:700">New in V202612130146</span>' : ''}
+        </div>
+        <div class="subtle" style="margin-bottom:4px">Matched bracket group (${group.length} servers): <strong>${esc(formatServerList(group))}</strong></div>
+        <div class="subtle" style="margin-bottom:4px">Match: ${esc(s.match_time)} · Prepare: ${esc(s.prepare_time)} · Start: ${esc(s.start_time)} · End: ${esc(s.end_time)} · Extra: ${esc(s.extra_time)}</div>
+        <div class="subtle">Battle days: ${esc(s.battle_days)} · Capitol attack day: ${esc(s.capitol_attack_day)} · Daily war decl cap: ${s.declare_war_daily_max} · City cap: ${s.city_occupy_total} · Stronghold daily/total: ${s.stronghold_occupy_daily}/${s.stronghold_occupy_total}</div>
+      </div>
+    `).join('');
+
+    html += goldMatches.map(g => `
+      <div class="stat" style="display:block;padding:12px;margin-bottom:10px">
+        <strong>Alliance Gold League Group #${g.id} · Season ${g.season}</strong>
+        <div class="subtle" style="margin-top:4px">Pool (${g.servers.length} servers): ${esc(formatServerList(g.servers))}</div>
+        <div class="subtle" style="margin-top:4px">Silver seeds: [${(g.silver_sorting || []).join(', ')}] · Gold seeds: [${(g.gold_sorting || []).join(', ')}] · Diamond seeds: [${(g.diamond_sorting || []).join(', ')}]</div>
+      </div>
+    `).join('');
+  }
+  $('server-lookup-out').innerHTML = html;
 }
 
 function renderPool() {
@@ -60,9 +124,14 @@ function renderPool() {
 
 async function init() {
   try {
-    const res = await fetch('../data/world_systems.json');
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    DATA = await res.json();
+    const [resWorld, resMatch] = await Promise.all([
+      fetch('../data/world_systems.json'),
+      fetch('../data/world_matchmaking.json'),
+    ]);
+    if (!resWorld.ok) throw new Error(`HTTP ${resWorld.status}`);
+    if (!resMatch.ok) throw new Error(`HTTP ${resMatch.status}`);
+    DATA = await resWorld.json();
+    MATCHMAKING = await resMatch.json();
 
     const capDefs = DATA.capitol.benefit_defs;
     $('cap-titles').innerHTML = DATA.capitol.titles.map(t => `<tr>
@@ -100,12 +169,47 @@ async function init() {
 
     $('pool-select').innerHTML = DATA.recruitment.pools.map(p => `<option value="${p.id}">${esc(p.name)} — ${esc(p.stage_note)}</option>`).join('');
 
+    $('ws-all-rows').innerHTML = MATCHMAKING.world_seasons.map(s => `<tr>
+      <th scope="row">#${s.id}${s.is_new_in_live ? ' <small>(New)</small>' : ''}</th>
+      <td>S${s.season} / T${s.season_template}</td>
+      <td>${s.milestone}</td>
+      <td>${esc(formatServerList(s.all_servers))}</td>
+      <td>${esc(s.match_time.slice(0, 10))}</td>
+      <td>${esc(s.start_time.slice(0, 10))} → ${esc(s.end_time.slice(0, 10))}</td>
+      <td>${s.declare_war_daily_max} / ${s.city_occupy_total} / ${s.stronghold_occupy_daily}-${s.stronghold_occupy_total}</td>
+    </tr>`).join('');
+
+    $('gl-all-rows').innerHTML = MATCHMAKING.alliance_gold_league.map(g => `<tr>
+      <th scope="row">#${g.id}</th>
+      <td>Season ${g.season}</td>
+      <td>${g.servers.length}</td>
+      <td>${esc(formatServerList(g.servers))}</td>
+      <td>S:[${(g.silver_sorting || []).slice(0, 4).join(',')}…] G:[${(g.gold_sorting || []).slice(0, 4).join(',')}…] D:[${(g.diamond_sorting || []).slice(0, 4).join(',')}…]</td>
+    </tr>`).join('');
+
+    $('zsr-rows').innerHTML = MATCHMAKING.zone_season_rewards.map(z => `<tr>
+      <th scope="row">${z.min_rank === z.max_rank ? `#${z.min_rank}` : `#${z.min_rank}–${z.max_rank}`}</th>
+      <td>${z.rewards.map(r => `${esc(r.name)} ×${r.count.toLocaleString('en-US')}`).join(', ')}</td>
+    </tr>`).join('');
+
+    $('mc-season').addEventListener('change', renderCityGroups);
+    $('mc-kind').addEventListener('change', renderCityGroups);
+    $('mc-nerfed').addEventListener('change', renderCityGroups);
     $('dig-pax').addEventListener('input', renderRadarCalc);
     $('pool-select').addEventListener('change', renderPool);
     $('pool-tickets').addEventListener('input', renderPool);
+    $('server-id').addEventListener('input', renderServerLookup);
+    for (const btn of document.querySelectorAll('.server-preset')) {
+      btn.addEventListener('click', () => {
+        $('server-id').value = btn.dataset.server;
+        renderServerLookup();
+      });
+    }
 
+    renderCityGroups();
     renderRadarCalc();
     renderPool();
+    renderServerLookup();
     $('status').hidden = true;
     $('app').hidden = false;
   } catch (err) {

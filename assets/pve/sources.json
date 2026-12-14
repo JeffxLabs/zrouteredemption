@@ -1,0 +1,231 @@
+{
+  "catalog": "V202612130146",
+  "count": 25,
+  "sprites": {
+    "Pic_zombie_01": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_01.png",
+      "bundle": "8d5a52f56d14e15ef7da8f15d5224cb9",
+      "size": [
+        92,
+        180
+      ],
+      "webp_sha256": "2e7cc5fe7bcd01340a26ab232b9aae63c5e2a3a5b6db21c02d62cf7797e26333"
+    },
+    "Pic_zombie_03": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_03.png",
+      "bundle": "0c9fe452348c9e3bf90fb180fab44f77",
+      "size": [
+        92,
+        180
+      ],
+      "webp_sha256": "3d98652e23faa5c78346b4ebfd07f67fa154cdac1d09577227c16e474d196dd7"
+    },
+    "Pic_zombie_05": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_05.png",
+      "bundle": "fedfc5cc8a0dafda0278723ceb5cdb67",
+      "size": [
+        179,
+        180
+      ],
+      "webp_sha256": "4243372ad67733b18f9f063b95c4ccbe5e0e2eac27e377e153c73a999f30e74b"
+    },
+    "Pic_zombie_06": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_06.png",
+      "bundle": "1e89776e8003d332ed8555409ab66a9a",
+      "size": [
+        82,
+        180
+      ],
+      "webp_sha256": "9d0f7b598e12a6dd674af1de3ca2774c1c458c1276d76a4acd0a775ec1dca464"
+    },
+    "Pic_zombie_11": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_11.png",
+      "bundle": "abb5fea455c3d407f867b68325d4c2aa",
+      "size": [
+        100,
+        180
+      ],
+      "webp_sha256": "2173b8f5aa95b4102716bb316893930b4a308e47168886b5b2028dded7c57e82"
+    },
+    "Pic_zombie_12": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_12.png",
+      "bundle": "06ae1026682ce48a360b1630532a2284",
+      "size": [
+        136,
+        180
+      ],
+      "webp_sha256": "a94178fb606b74c402b1dac5a2ac81498588f21a6c200329eebdfe2fda2d72af"
+    },
+    "Pic_zombie_22": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_22.png",
+      "bundle": "f551e0cab17ebee457ad2a1c83b4ca5a",
+      "size": [
+        136,
+        180
+      ],
+      "webp_sha256": "a15786e28eb2030e35723b0efb5df3d14b613428f42b0c6063f3dfc5f48302a9"
+    },
+    "Pic_zombie_26": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_26.png",
+      "bundle": "5c1f818f8ff78f114bc10cb33242b532",
+      "size": [
+        186,
+        180
+      ],
+      "webp_sha256": "4c0ba937a3cc285b0bf23cf9074db0423b1f7da8a94aadcabcf5261129aa4ce1"
+    },
+    "Pic_zombie_27": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_27.png",
+      "bundle": "98941342ada6da1e600840fa7e8b3b89",
+      "size": [
+        201,
+        180
+      ],
+      "webp_sha256": "a6f761d2c63af14a33400d0de0787d3073366a678eadbe44d531e64f21df289e"
+    },
+    "Pic_zombie_28": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_28.png",
+      "bundle": "681794872ef15d431f0bd6830de33616",
+      "size": [
+        131,
+        180
+      ],
+      "webp_sha256": "e46626ee3dda6fce898ae5a8639627be38cb1781af876b50a6b44cf744e5ed19"
+    },
+    "Pic_zombie_29": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_29.png",
+      "bundle": "c1fcb9cb3694856b646e114bc4e1b72e",
+      "size": [
+        109,
+        180
+      ],
+      "webp_sha256": "13608f7570b8e9a198d31af89eb7f021fe319cb5cefe36fb76cc36dcca53fe03"
+    },
+    "Pic_zombie_30": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_30.png",
+      "bundle": "dbff41bb50bbd90572aa4c129b2c71c4",
+      "size": [
+        89,
+        180
+      ],
+      "webp_sha256": "bd65de824136183230efbddfa5d0c64d28a447b7f5913a67c2efccbc25d3e464"
+    },
+    "Pic_zombie_31": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_31.png",
+      "bundle": "ad2d1fb29374006794e03b99fe3a2322",
+      "size": [
+        207,
+        180
+      ],
+      "webp_sha256": "66e6e3682fa7904f86474cf5ecfabb581e2b3614b0531a39660ae1c8f255b2c3"
+    },
+    "Pic_zombie_32": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_32.png",
+      "bundle": "0a6958a5fa0d5a003b2e91554b86bc0b",
+      "size": [
+        140,
+        180
+      ],
+      "webp_sha256": "ef57d9a8ba3499a313818e8c89af9fa49a7e507b57300953987df95a60d82dd0"
+    },
+    "Pic_zombie_35": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_35.png",
+      "bundle": "4364806b613a50725e07d7d7272e020c",
+      "size": [
+        122,
+        180
+      ],
+      "webp_sha256": "24751a522a460b9acc24d8cf0e827d057f2722cb8896d50eff31406d15658ce9"
+    },
+    "Pic_zombie_s1_004": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_s1_004.png",
+      "bundle": "9ca4c139465047ecfd5c0edfbb078bfa",
+      "size": [
+        163,
+        180
+      ],
+      "webp_sha256": "0f267aa9ace9595d4584f3fd998683f4afe03b75bea78adfd0e64abe283632fe"
+    },
+    "Pic_zombie_s1_005": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_s1_005.png",
+      "bundle": "5b6143aa8a52917ced50c93175b3cdbd",
+      "size": [
+        106,
+        180
+      ],
+      "webp_sha256": "8f512b786da5f2da945480d6b5bf78b1531aed400ef08b973a41aba2c2db210f"
+    },
+    "Pic_zombie_s1_006": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_s1_006.png",
+      "bundle": "366f6eee7e3f2651eb110b1637623767",
+      "size": [
+        181,
+        180
+      ],
+      "webp_sha256": "241a279acb409c1816aaaaefdf0ffca542d707c228dd07a1f0f525a35da033cb"
+    },
+    "Pic_zombie_s1_007": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_s1_007.png",
+      "bundle": "e809c101121e688197ac0d531abc1bba",
+      "size": [
+        182,
+        180
+      ],
+      "webp_sha256": "b011ef56b485c54f445b722c9796d6a1bf6017ec0839bf7af2a043e3c7651ef5"
+    },
+    "Pic_zombie_s1_008": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_s1_008.png",
+      "bundle": "a018ca7a2dc6d9fb0566b162fd1d4697",
+      "size": [
+        111,
+        180
+      ],
+      "webp_sha256": "7ef5d688f1dfd1717512f368913e682c19e8f81b490bc5e0e75477cfce10c997"
+    },
+    "Pic_zombie_s1_009": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_s1_009.png",
+      "bundle": "ab30b6dbb2224bd1662201a2f452308a",
+      "size": [
+        159,
+        180
+      ],
+      "webp_sha256": "a7a37bec87b26094c8764ffe2adb9518ca7a99634e224720c47fe3f87a35ba80"
+    },
+    "Pic_zombie_s1_010": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_s1_010.png",
+      "bundle": "93933be45c1e2d2ad4f07ca633038e93",
+      "size": [
+        124,
+        180
+      ],
+      "webp_sha256": "631d2f28a78a6b11f280b0aa43e83f2c7a3ebf1703189faf9c0fdb1d0073344f"
+    },
+    "Pic_zombie_s1_011": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_s1_011.png",
+      "bundle": "4b7a724ef516d5906c28e2e47291f343",
+      "size": [
+        180,
+        180
+      ],
+      "webp_sha256": "12e2b36e24fe126d7a307c93becac1d2255d5e10a52bd2557f0b58627481daa8"
+    },
+    "Pic_zombie_s1_012": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_s1_012.png",
+      "bundle": "5e330382918007f62f96c26118981de7",
+      "size": [
+        163,
+        180
+      ],
+      "webp_sha256": "1dd0edd5bac49eb0553d4b468063df2e713e1d2cdfb496008948afec127bc704"
+    },
+    "Pic_zombie_s1_013": {
+      "address": "UI_Sprite/Others/MonsterHalf/Pic_zombie_s1_013.png",
+      "bundle": "67d946f034c0491438c8a894c4651950",
+      "size": [
+        184,
+        180
+      ],
+      "webp_sha256": "2761d4668c68b5bf10fc98b87b95885fb8b22bc5b1ce0a2e9c7b3893bebd315d"
+    }
+  }
+}
