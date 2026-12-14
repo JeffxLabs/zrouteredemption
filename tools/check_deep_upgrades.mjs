@@ -119,7 +119,7 @@ const htmlRoutes = [
   'fighter/index.html', 'season-1/index.html', 'season-1/skills/index.html', 'season-2/index.html',
   'gear/index.html', 'gear/squad.html', 'gear/exclusive.html', 'survivors/index.html', 'troops/index.html',
   'alliance/index.html', 'world/index.html', 'svs/index.html', 'events/index.html', 'pve/index.html',
-  'codex/index.html', 'promo-codes/index.html',
+  'codex/index.html', 'promo-codes/index.html', 'sync/index.html',
 ];
 for (const rel of htmlRoutes) {
   const txt = read(rel);
@@ -132,8 +132,8 @@ assert.equal(new Set(files).size, files.length, 'sw.js contains duplicates');
 for (const f of files) {
   assert.ok(existsSync(new URL(f.split('?')[0], root)), `Missing sw.js precache entry: ${f}`);
 }
-for (const req of ['./data/deep_systems.json', './data/world_maps.json', './data/search_index.json', './assets/site-shell.mjs', './assets/profile-store.mjs', './assets/field-i18n.mjs', './data/i18n_field/zh.json']) {
+for (const req of ['./data/deep_systems.json', './data/world_maps.json', './data/search_index.json', './assets/site-shell.mjs', './assets/profile-store.mjs', './assets/field-i18n.mjs', './data/i18n_field/zh.json', './data/career_skills.json', './assets/account-bundle.mjs', './sync/index.html']) {
   assert.ok(files.includes(req), `sw.js missing ${req}`);
 }
 
-console.log(`OK: deep_systems (63 formulas, 360 Doomsday, 647 HangUp), world_maps (486 cities, 8 nerfed), search_index (${sidx.items.length} items), 11 field i18n locales, 21 HTML shells, and sw.js verified.`);
+console.log(`OK: deep_systems (63 formulas, 360 Doomsday, 647 HangUp), world_maps (486 cities, 8 nerfed), search_index (${sidx.items.length} items), 11 field i18n locales, ${htmlRoutes.length} HTML shells, and sw.js verified.`);

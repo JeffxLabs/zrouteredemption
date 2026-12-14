@@ -1029,6 +1029,7 @@
             </details>
           </article>`;
         }).join("") : '<div class="panel empty">Base 30 reached</div>';
+        try { if (typeof localStorage !== "undefined") localStorage.setItem("zr_base_config_v1", JSON.stringify(config())); } catch (_) {}
 
       } catch (error) {
         $("error").textContent = error.message;
@@ -1307,6 +1308,14 @@
         renderRoiValues();
         manualLevels = Object.fromEntries(BUILDING_IDS.map(id => [id, initialState[id] || 0]));
         renderBuildingInputs();
+        if (!qp.has("current")) {
+          try {
+            if (typeof localStorage !== "undefined") {
+              const savedCfg = localStorage.getItem("zr_base_config_v1");
+              if (savedCfg) applyConfig(JSON.parse(savedCfg));
+            }
+          } catch (_) {}
+        }
         $("quick-mode").addEventListener("click", () => setMode(false));
         $("advanced-mode").addEventListener("click", () => setMode(true));
         $("base-down").addEventListener("click", () => changeBase(-1));

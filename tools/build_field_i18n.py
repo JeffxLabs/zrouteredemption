@@ -149,6 +149,9 @@ CHROME_ROWS = {
     "All": ["Tout", "Все", "Tümü", "Wszystko", "Todo", "Tudo", "Alle", "전체", "すべて", "全部", "ทั้งหมด"],
     "Unlocked": ["Débloqué", "Открыто", "Açık", "Odblokowane", "Desbloqueado", "Desbloqueado", "Freigeschaltet", "해금됨", "解放済み", "已解锁", "ปลดล็อกแล้ว"],
     "Locked": ["Verrouillé", "Закрыто", "Kilitli", "Zablokowane", "Bloqueado", "Bloqueado", "Gesperrt", "잠김", "未解放", "未解锁", "ล็อกอยู่"],
+    "Account Sync & Scanner": ["Synchro & Scanner de compte", "Синхронизация и сканер аккаунта", "Hesap Eşitleme ve Tarayıcı", "Synchronizacja i Skaner konta", "Sincronización y Escáner", "Sincronização e Scanner", "Konto-Sync & Scanner", "계정 동기화 및 스캐너", "アカウント同期＆スキャナー", "账号同步与截图识别", "ซิงค์และสแกนบัญชี"],
+    "Account Sync & Scanner →": ["Synchro & Scanner →", "Синхронизация и сканер →", "Hesap Eşitleme ve Tarayıcı →", "Synchronizacja i Skaner →", "Sincronización y Escáner →", "Sincronização e Scanner →", "Konto-Sync & Scanner →", "계정 동기화 및 스캐너 →", "アカウント同期＆スキャナー →", "账号同步与识别 →", "ซิงค์และสแกนบัญชี →"],
+    "Preview Diff & Apply": ["Prévisualiser et appliquer", "Предпросмотр и применить", "Farkları Gör ve Uygula", "Podgląd zmian i zastosuj", "Previsualizar y aplicar", "Visualizar e aplicar", "Vorschau & Anwenden", "변경 비교 및 적용", "差分確認＆適用", "预览差异并应用", "ดูความเปลี่ยนแปลงและใช้งาน"],
 }
 
 

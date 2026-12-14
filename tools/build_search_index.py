@@ -58,6 +58,7 @@ def main():
         ("Tool", "PvE, Monsters & Expeditions", "Doomsday 360, FrontLine 150, AFK HangUp & Frostforge 180", "pve/index.html", "assets/pve/Pic_zombie_01.webp", 4, "boss rally idle"),
         ("Tool", "Codex, Formulas & HQ Roadmap", "63 formulas, HQ 1-30 unlock roadmap & patch hotfix diff", "codex/index.html", "assets/world/city-warfare.webp", 0, "faq cosmetics badges changelog"),
         ("Tool", "Active Promo Codes", "Official gift codes tracker & reward alerts", "promo-codes/index.html", "assets/ui/chips.webp", 0, "redeem code"),
+        ("Tool", "Account Sync & Scanner", "Screenshot, video, Live Text, ADB & JSON account importer (no mod APK)", "sync/index.html", "assets/season-1/icons/class-shared.webp", 5, "export import backup ocr adb scan sync"),
     ]
     for row in tools:
         add_item(items, seen, *row)
@@ -197,7 +198,19 @@ def main():
             add_item(items, seen, "Survivor", f"{s.get('name', 'Survivor')} ({s.get('post', '')})",
                      f"Q{s.get('quality')} · {s.get('post', 'Base')}", "survivors/index.html", "", s.get("quality", 4), "survivor")
 
-    # 10. Pet Dog & Nora Awakening & Patch Diff
+    # 10. Career Skills (all 53 S1/S2)
+    career = load_json("career_skills.json")
+    s1_ids = set([*range(1101, 1119), *range(1201, 1210), *range(2101, 2119)])
+    for sk in career.get("skills", []):
+        sid = sk["id"]
+        target_u = f"season-1/skills/index.html#skill-{sid}" if sid in s1_ids else "sync/index.html#career"
+        add_item(
+            items, seen, "Career Skill", sk["name"],
+            f"{sk['tree']} · Req Class Lv.{sk['require_level']} · {sk['max_rank']} rank(s)",
+            target_u, sk["icon"], 4, f"career class skill {sk['tree']} s1 s2"
+        )
+
+    # 11. Pet Dog & Nora Awakening & Patch Diff
     add_item(items, seen, "Preview", "Camp Pet Dog: Dinki", "10h Rest / 6h Wild Supply Search (-30m per interaction)", "gear/exclusive.html#unreleased-intel", "", 5, "petdog dinki")
     add_item(items, seen, "Preview", "Nora Awakening Event", "5 memory items & infection-rescue event", "gear/exclusive.html#unreleased-intel", "", 5, "nora nuola awaken")
     add_item(items, seen, "Patch Diff", "Live Hotfix Diff (V202611261500 -> V202612130146)", "armyCountReductionPara 0.6, 8 nerfed cities, Wingman WIP, AB tests", "codex/index.html#patch-diff", "", 5, "changelog diff bug")

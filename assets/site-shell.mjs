@@ -213,6 +213,7 @@ function buildProfileDrawer() {
         <label>Train Speed Bonus %<input type="number" id="zrp-tspd" min="0" max="1000" step="5"></label>
       </div>
       <div class="zr-drawer-actions">
+        <a class="zr-prof-sync-link" href="${esc(BASE)}sync/">Account Sync &amp; Scanner →</a>
         <button type="button" id="zrp-copy-link">Copy Share Link</button>
         <button type="button" id="zrp-export">Export JSON</button>
         <button type="button" id="zrp-import">Import JSON</button>
@@ -288,8 +289,15 @@ function buildProfileDrawer() {
     const file = fileIn.files?.[0];
     if (!file) return;
     try {
-      syncInputs(importProfileJson(await file.text()));
-      statusEl.textContent = 'Imported Commander Profile.';
+      const txt = await file.text();
+      const parsed = JSON.parse(txt);
+      if (parsed?.format === 'zr-account-bundle' && parsed.profile) {
+        syncInputs(setProfile(parsed.profile));
+        statusEl.textContent = 'Imported profile from Account Bundle. Open Account Sync to apply all tools.';
+      } else {
+        syncInputs(importProfileJson(txt));
+        statusEl.textContent = 'Imported Commander Profile.';
+      }
     } catch (_) {
       statusEl.textContent = 'Invalid JSON file.';
     }

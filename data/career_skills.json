@@ -1,0 +1,1685 @@
+{
+  "source": "V202612130146",
+  "season_caps": {
+    "S1": 40,
+    "S2": 70
+  },
+  "classes": [
+    {
+      "id": "engineer",
+      "name": "Engineer",
+      "icon": "assets/season-1/icons/class-engineer.webp"
+    },
+    {
+      "id": "war-leader",
+      "name": "War Leader",
+      "icon": "assets/season-1/icons/class-war-leader.webp"
+    },
+    {
+      "id": "shared",
+      "name": "Shared Season 1",
+      "icon": "assets/season-1/icons/class-shared.webp"
+    }
+  ],
+  "level_exp": [
+    {
+      "level": 1,
+      "exp": 50000
+    },
+    {
+      "level": 2,
+      "exp": 100000
+    },
+    {
+      "level": 3,
+      "exp": 200000
+    },
+    {
+      "level": 4,
+      "exp": 300000
+    },
+    {
+      "level": 5,
+      "exp": 400000
+    },
+    {
+      "level": 6,
+      "exp": 550000
+    },
+    {
+      "level": 7,
+      "exp": 750000
+    },
+    {
+      "level": 8,
+      "exp": 950000
+    },
+    {
+      "level": 9,
+      "exp": 1200000
+    },
+    {
+      "level": 10,
+      "exp": 1500000
+    },
+    {
+      "level": 11,
+      "exp": 1850000
+    },
+    {
+      "level": 12,
+      "exp": 2200000
+    },
+    {
+      "level": 13,
+      "exp": 2550000
+    },
+    {
+      "level": 14,
+      "exp": 2900000
+    },
+    {
+      "level": 15,
+      "exp": 3350000
+    },
+    {
+      "level": 16,
+      "exp": 3800000
+    },
+    {
+      "level": 17,
+      "exp": 4250000
+    },
+    {
+      "level": 18,
+      "exp": 4700000
+    },
+    {
+      "level": 19,
+      "exp": 5150000
+    },
+    {
+      "level": 20,
+      "exp": 5600000
+    },
+    {
+      "level": 21,
+      "exp": 6200000
+    },
+    {
+      "level": 22,
+      "exp": 6800000
+    },
+    {
+      "level": 23,
+      "exp": 7400000
+    },
+    {
+      "level": 24,
+      "exp": 8000000
+    },
+    {
+      "level": 25,
+      "exp": 8600000
+    },
+    {
+      "level": 26,
+      "exp": 9200000
+    },
+    {
+      "level": 27,
+      "exp": 9800000
+    },
+    {
+      "level": 28,
+      "exp": 10400000
+    },
+    {
+      "level": 29,
+      "exp": 11200000
+    },
+    {
+      "level": 30,
+      "exp": 12000000
+    },
+    {
+      "level": 31,
+      "exp": 12800000
+    },
+    {
+      "level": 32,
+      "exp": 13600000
+    },
+    {
+      "level": 33,
+      "exp": 14400000
+    },
+    {
+      "level": 34,
+      "exp": 15200000
+    },
+    {
+      "level": 35,
+      "exp": 16000000
+    },
+    {
+      "level": 36,
+      "exp": 16800000
+    },
+    {
+      "level": 37,
+      "exp": 18050000
+    },
+    {
+      "level": 38,
+      "exp": 19300000
+    },
+    {
+      "level": 39,
+      "exp": 20550000
+    },
+    {
+      "level": 40,
+      "exp": 21800000
+    },
+    {
+      "level": 41,
+      "exp": 23050000
+    },
+    {
+      "level": 42,
+      "exp": 24300000
+    },
+    {
+      "level": 43,
+      "exp": 25550000
+    },
+    {
+      "level": 44,
+      "exp": 26800000
+    },
+    {
+      "level": 45,
+      "exp": 28050000
+    },
+    {
+      "level": 46,
+      "exp": 29300000
+    },
+    {
+      "level": 47,
+      "exp": 30550000
+    },
+    {
+      "level": 48,
+      "exp": 31800000
+    },
+    {
+      "level": 49,
+      "exp": 33050000
+    },
+    {
+      "level": 50,
+      "exp": 34300000
+    }
+  ],
+  "skills": [
+    {
+      "id": 1101,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 1,
+      "max_rank": 5,
+      "active": true,
+      "cooldown_sec": 84600,
+      "name": "Accelerate Production",
+      "icon": "assets/season-1/icons/1101.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Instantly gain Food/Metal/oil equal to 4h of base production. Cooldown: 23.5h."
+        },
+        {
+          "rank": 2,
+          "effect": "Instantly gain Food/Metal/oil equal to 8h of base production. Cooldown: 23.5h."
+        },
+        {
+          "rank": 3,
+          "effect": "Instantly gain Food/Metal/oil equal to 12h of base production. Cooldown: 23.5h."
+        },
+        {
+          "rank": 4,
+          "effect": "Instantly gain Food/Metal/oil equal to 16h of base production. Cooldown: 23.5h."
+        },
+        {
+          "rank": 5,
+          "effect": "Instantly gain Food/Metal/oil equal to 24h of base production. Cooldown: 23.5h."
+        }
+      ]
+    },
+    {
+      "id": 1102,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 1,
+      "max_rank": 1,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Contribution Reward",
+      "icon": "assets/season-1/icons/1102.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Gain 100% more Alliance Coins when donating to Alliance Tech or helping allies."
+        }
+      ]
+    },
+    {
+      "id": 1103,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 5,
+      "max_rank": 1,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Stamina Recovery",
+      "icon": "assets/season-1/icons/1103.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Gain 50% more Stamina when claiming daily free Stamina."
+        }
+      ]
+    },
+    {
+      "id": 1104,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 5,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Demolition Specialist",
+      "icon": "assets/season-1/icons/1104.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Increase Troops' Destruction by 100 and unlock Demolish Ruins."
+        },
+        {
+          "rank": 2,
+          "effect": "Increase Troops' Destruction by 200 and unlock Demolish Ruins."
+        },
+        {
+          "rank": 3,
+          "effect": "Increase Troops' Destruction by 300 and unlock Demolish Ruins."
+        },
+        {
+          "rank": 4,
+          "effect": "Increase Troops' Destruction by 400 and unlock Demolish Ruins."
+        },
+        {
+          "rank": 5,
+          "effect": "Increase Troops' Destruction by 500 and unlock Demolish Ruins."
+        }
+      ]
+    },
+    {
+      "id": 1105,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 10,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Free Construction",
+      "icon": "assets/season-1/icons/1105.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Free construction time +48m."
+        },
+        {
+          "rank": 2,
+          "effect": "Free construction time +96m."
+        },
+        {
+          "rank": 3,
+          "effect": "Free construction time +144m."
+        },
+        {
+          "rank": 4,
+          "effect": "Free construction time +192m."
+        },
+        {
+          "rank": 5,
+          "effect": "Free construction time +240m."
+        }
+      ]
+    },
+    {
+      "id": 1106,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 10,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Free Research",
+      "icon": "assets/season-1/icons/1106.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Free research time +48m."
+        },
+        {
+          "rank": 2,
+          "effect": "Free research time +96m."
+        },
+        {
+          "rank": 3,
+          "effect": "Free research time +144m."
+        },
+        {
+          "rank": 4,
+          "effect": "Free research time +192m."
+        },
+        {
+          "rank": 5,
+          "effect": "Free research time +240m."
+        }
+      ]
+    },
+    {
+      "id": 1107,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 15,
+      "max_rank": 5,
+      "active": true,
+      "cooldown_sec": 171000,
+      "name": "Build Now",
+      "icon": "assets/season-1/icons/1107.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Instantly shorten all Building Queues by 120m. Cooldown: 47.5h."
+        },
+        {
+          "rank": 2,
+          "effect": "Instantly shorten all Building Queues by 240m. Cooldown: 47.5h."
+        },
+        {
+          "rank": 3,
+          "effect": "Instantly shorten all Building Queues by 360m. Cooldown: 47.5h."
+        },
+        {
+          "rank": 4,
+          "effect": "Instantly shorten all Building Queues by 480m. Cooldown: 47.5h."
+        },
+        {
+          "rank": 5,
+          "effect": "Instantly shorten all Building Queues by 600m. Cooldown: 47.5h."
+        }
+      ]
+    },
+    {
+      "id": 1108,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 15,
+      "max_rank": 5,
+      "active": true,
+      "cooldown_sec": 171000,
+      "name": "Instant Research",
+      "icon": "assets/season-1/icons/1108.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Instantly shorten all Research Queues by 240m. Cooldown: 47.5h."
+        },
+        {
+          "rank": 2,
+          "effect": "Instantly shorten all Research Queues by 480m. Cooldown: 47.5h."
+        },
+        {
+          "rank": 3,
+          "effect": "Instantly shorten all Research Queues by 720m. Cooldown: 47.5h."
+        },
+        {
+          "rank": 4,
+          "effect": "Instantly shorten all Research Queues by 960m. Cooldown: 47.5h."
+        },
+        {
+          "rank": 5,
+          "effect": "Instantly shorten all Research Queues by 1200m. Cooldown: 47.5h."
+        }
+      ]
+    },
+    {
+      "id": 1109,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 20,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Team Fast March",
+      "icon": "assets/season-1/icons/1109.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Troop March Speed +10% when joining or returning from a Rally."
+        },
+        {
+          "rank": 2,
+          "effect": "Troop March Speed +20% when joining or returning from a Rally."
+        },
+        {
+          "rank": 3,
+          "effect": "Troop March Speed +30% when joining or returning from a Rally."
+        },
+        {
+          "rank": 4,
+          "effect": "Troop March Speed +40% when joining or returning from a Rally."
+        },
+        {
+          "rank": 5,
+          "effect": "Troop March Speed +50% when joining or returning from a Rally."
+        }
+      ]
+    },
+    {
+      "id": 1110,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 20,
+      "max_rank": 1,
+      "active": true,
+      "cooldown_sec": 257400,
+      "name": "Siege Banner",
+      "icon": "assets/season-1/icons/1110.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Place a [Battle Flag] on open ground. Allied troops within range gain Destruction +100 (stackable up to 5 times). Lasts 30m, Cooldown: 71.5h."
+        }
+      ]
+    },
+    {
+      "id": 1111,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 25,
+      "max_rank": 3,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Class Inspiration",
+      "icon": "assets/season-1/icons/1111.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Gain 20% more Class EXP when damaging City Durability."
+        },
+        {
+          "rank": 2,
+          "effect": "Gain 40% more Class EXP when damaging City Durability."
+        },
+        {
+          "rank": 3,
+          "effect": "Gain 60% more Class EXP when damaging City Durability."
+        }
+      ]
+    },
+    {
+      "id": 1112,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 25,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Logistics Support",
+      "icon": "assets/season-1/icons/1112.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "While reinforcing an ally's Base, reduce the death rate of soldiers in the Drill Ground by 5% (does not stack)."
+        },
+        {
+          "rank": 2,
+          "effect": "While reinforcing an ally's Base, reduce the death rate of soldiers in the Drill Ground by 10% (does not stack)."
+        },
+        {
+          "rank": 3,
+          "effect": "While reinforcing an ally's Base, reduce the death rate of soldiers in the Drill Ground by 15% (does not stack)."
+        },
+        {
+          "rank": 4,
+          "effect": "While reinforcing an ally's Base, reduce the death rate of soldiers in the Drill Ground by 20% (does not stack)."
+        },
+        {
+          "rank": 5,
+          "effect": "While reinforcing an ally's Base, reduce the death rate of soldiers in the Drill Ground by 25% (does not stack)."
+        }
+      ]
+    },
+    {
+      "id": 1113,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 30,
+      "max_rank": 2,
+      "active": true,
+      "cooldown_sec": 84600,
+      "name": "Cooperative Construction",
+      "icon": "assets/season-1/icons/1113.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Use on an ally to grant both of you +10% building speed (cannot stack). Lasts 60m. Cooldown: 23.5h."
+        },
+        {
+          "rank": 2,
+          "effect": "Use on an ally to grant both of you +20% building speed (cannot stack). Lasts 60m. Cooldown: 23.5h."
+        }
+      ]
+    },
+    {
+      "id": 1114,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 30,
+      "max_rank": 2,
+      "active": true,
+      "cooldown_sec": 84600,
+      "name": "Cooperative Research",
+      "icon": "assets/season-1/icons/1114.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Use on an ally to grant both of you +10% research speed (cannot stack). Lasts 60m. Cooldown: 23.5h."
+        },
+        {
+          "rank": 2,
+          "effect": "Use on an ally to grant both of you +20% research speed (cannot stack). Lasts 60m. Cooldown: 23.5h."
+        }
+      ]
+    },
+    {
+      "id": 1115,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 35,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Cost Efficiency",
+      "icon": "assets/season-1/icons/1115.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Building upgrade resource cost reduced by 1%."
+        },
+        {
+          "rank": 2,
+          "effect": "Building upgrade resource cost reduced by 2%."
+        },
+        {
+          "rank": 3,
+          "effect": "Building upgrade resource cost reduced by 3%."
+        },
+        {
+          "rank": 4,
+          "effect": "Building upgrade resource cost reduced by 4%."
+        },
+        {
+          "rank": 5,
+          "effect": "Building upgrade resource cost reduced by 5%."
+        }
+      ]
+    },
+    {
+      "id": 1116,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 35,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Efficient Utilization",
+      "icon": "assets/season-1/icons/1116.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Tech research resource cost reduced by 1%."
+        },
+        {
+          "rank": 2,
+          "effect": "Tech research resource cost reduced by 2%."
+        },
+        {
+          "rank": 3,
+          "effect": "Tech research resource cost reduced by 3%."
+        },
+        {
+          "rank": 4,
+          "effect": "Tech research resource cost reduced by 4%."
+        },
+        {
+          "rank": 5,
+          "effect": "Tech research resource cost reduced by 5%."
+        }
+      ]
+    },
+    {
+      "id": 1117,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 40,
+      "max_rank": 5,
+      "active": true,
+      "cooldown_sec": 257400,
+      "name": "Cooperative Healing",
+      "icon": "assets/season-1/icons/1117.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Use on an ally to grant both of you +10% hospital capacity (cannot stack). Lasts 240m. Cooldown: 71.5h."
+        },
+        {
+          "rank": 2,
+          "effect": "Use on an ally to grant both of you +20% hospital capacity (cannot stack). Lasts 240m. Cooldown: 71.5h."
+        },
+        {
+          "rank": 3,
+          "effect": "Use on an ally to grant both of you +30% hospital capacity (cannot stack). Lasts 240m. Cooldown: 71.5h."
+        },
+        {
+          "rank": 4,
+          "effect": "Use on an ally to grant both of you +40% hospital capacity (cannot stack). Lasts 240m. Cooldown: 71.5h."
+        },
+        {
+          "rank": 5,
+          "effect": "Use on an ally to grant both of you +50% hospital capacity (cannot stack). Lasts 240m. Cooldown: 71.5h."
+        }
+      ]
+    },
+    {
+      "id": 1118,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 40,
+      "max_rank": 3,
+      "active": true,
+      "cooldown_sec": 257400,
+      "name": "Friendship Shield",
+      "icon": "assets/season-1/icons/1118.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Use on yourself or an ally to grant a 1h shield (cannot stack). Cooldown: 71.5h."
+        },
+        {
+          "rank": 2,
+          "effect": "Use on yourself or an ally to grant a 2h shield (cannot stack). Cooldown: 71.5h."
+        },
+        {
+          "rank": 3,
+          "effect": "Use on yourself or an ally to grant a 4h shield (cannot stack). Cooldown: 71.5h."
+        }
+      ]
+    },
+    {
+      "id": 1119,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 45,
+      "max_rank": 5,
+      "active": true,
+      "cooldown_sec": 84600,
+      "name": "Supply Drop",
+      "icon": "assets/season-1/icons/class-engineer.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Instantly receive a Lv.1 Airdrop. Higher skill level grants better rewards. Cooldown: 23.5h."
+        },
+        {
+          "rank": 2,
+          "effect": "Instantly receive a Lv.2 Airdrop. Higher skill level grants better rewards. Cooldown: 23.5h."
+        },
+        {
+          "rank": 3,
+          "effect": "Instantly receive a Lv.3 Airdrop. Higher skill level grants better rewards. Cooldown: 23.5h."
+        },
+        {
+          "rank": 4,
+          "effect": "Instantly receive a Lv.4 Airdrop. Higher skill level grants better rewards. Cooldown: 23.5h."
+        },
+        {
+          "rank": 5,
+          "effect": "Instantly receive a Lv.5 Airdrop. Higher skill level grants better rewards. Cooldown: 23.5h."
+        }
+      ]
+    },
+    {
+      "id": 1120,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 45,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Hold the Line",
+      "icon": "assets/season-1/icons/class-engineer.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "After losing a Base defense battle, up to 500 Drill Ground soldiers will survive."
+        },
+        {
+          "rank": 2,
+          "effect": "After losing a Base defense battle, up to 1000 Drill Ground soldiers will survive."
+        },
+        {
+          "rank": 3,
+          "effect": "After losing a Base defense battle, up to 1500 Drill Ground soldiers will survive."
+        },
+        {
+          "rank": 4,
+          "effect": "After losing a Base defense battle, up to 2000 Drill Ground soldiers will survive."
+        },
+        {
+          "rank": 5,
+          "effect": "After losing a Base defense battle, up to 2500 Drill Ground soldiers will survive."
+        }
+      ]
+    },
+    {
+      "id": 1121,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 50,
+      "max_rank": 5,
+      "active": true,
+      "cooldown_sec": 430200,
+      "name": "Random Visitor",
+      "icon": "assets/season-1/icons/class-engineer.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Obtain 1 random Survivor. Cooldown: 119.5h."
+        },
+        {
+          "rank": 2,
+          "effect": "Obtain 1 random Survivor. Cooldown: 107.5h."
+        },
+        {
+          "rank": 3,
+          "effect": "Obtain 1 random Survivor. Cooldown: 95.5h."
+        },
+        {
+          "rank": 4,
+          "effect": "Obtain 1 random Survivor. Cooldown: 83.5h."
+        },
+        {
+          "rank": 5,
+          "effect": "Obtain 1 random Survivor. Cooldown: 71.5h."
+        }
+      ]
+    },
+    {
+      "id": 1122,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 50,
+      "max_rank": 5,
+      "active": true,
+      "cooldown_sec": 257400,
+      "name": "Siege Mine",
+      "icon": "assets/season-1/icons/class-engineer.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Place on empty ground in this Warzone. When triggered, reduce target City Defense by 500. Mine lasts 24h. Cooldown: 72h. Store up to 2."
+        },
+        {
+          "rank": 2,
+          "effect": "Place on empty ground in this Warzone. When triggered, reduce target City Defense by 1000. Mine lasts 24h. Cooldown: 72h. Store up to 2."
+        },
+        {
+          "rank": 3,
+          "effect": "Place on empty ground in this Warzone. When triggered, reduce target City Defense by 1500. Mine lasts 24h. Cooldown: 72h. Store up to 2."
+        },
+        {
+          "rank": 4,
+          "effect": "Place on empty ground in this Warzone. When triggered, reduce target City Defense by 2000. Mine lasts 24h. Cooldown: 72h. Store up to 2."
+        },
+        {
+          "rank": 5,
+          "effect": "Place on empty ground in this Warzone. When triggered, reduce target City Defense by 2500. Mine lasts 24h. Cooldown: 72h. Store up to 2."
+        }
+      ]
+    },
+    {
+      "id": 2101,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 1,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Instant Recall",
+      "icon": "assets/season-1/icons/2101.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "During your first 1 relocation(s) each day, all troops outside the Base instantly return."
+        },
+        {
+          "rank": 2,
+          "effect": "During your first 2 relocation(s) each day, all troops outside the Base instantly return."
+        },
+        {
+          "rank": 3,
+          "effect": "During your first 3 relocation(s) each day, all troops outside the Base instantly return."
+        },
+        {
+          "rank": 4,
+          "effect": "During your first 4 relocation(s) each day, all troops outside the Base instantly return."
+        },
+        {
+          "rank": 5,
+          "effect": "During your first 5 relocation(s) each day, all troops outside the Base instantly return."
+        }
+      ]
+    },
+    {
+      "id": 2102,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 1,
+      "max_rank": 5,
+      "active": true,
+      "cooldown_sec": 84600,
+      "name": "Reserve Mobilization",
+      "icon": "assets/season-1/icons/2102.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Instantly gain 50 max-tier Soldiers (cannot exceed Drill Ground capacity). Cooldown: 23.5h."
+        },
+        {
+          "rank": 2,
+          "effect": "Instantly gain 100 max-tier Soldiers (cannot exceed Drill Ground capacity). Cooldown: 23.5h."
+        },
+        {
+          "rank": 3,
+          "effect": "Instantly gain 150 max-tier Soldiers (cannot exceed Drill Ground capacity). Cooldown: 23.5h."
+        },
+        {
+          "rank": 4,
+          "effect": "Instantly gain 200 max-tier Soldiers (cannot exceed Drill Ground capacity). Cooldown: 23.5h."
+        },
+        {
+          "rank": 5,
+          "effect": "Instantly gain 250 max-tier Soldiers (cannot exceed Drill Ground capacity). Cooldown: 23.5h."
+        }
+      ]
+    },
+    {
+      "id": 2103,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 5,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Drill Ground Maintenance",
+      "icon": "assets/season-1/icons/2103.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Drill Ground Capacity +2%. (Excess soldiers remain if capacity drops, but you cannot receive more.)"
+        },
+        {
+          "rank": 2,
+          "effect": "Drill Ground Capacity +4%. (Excess soldiers remain if capacity drops, but you cannot receive more.)"
+        },
+        {
+          "rank": 3,
+          "effect": "Drill Ground Capacity +6%. (Excess soldiers remain if capacity drops, but you cannot receive more.)"
+        },
+        {
+          "rank": 4,
+          "effect": "Drill Ground Capacity +8%. (Excess soldiers remain if capacity drops, but you cannot receive more.)"
+        },
+        {
+          "rank": 5,
+          "effect": "Drill Ground Capacity +10%. (Excess soldiers remain if capacity drops, but you cannot receive more.)"
+        }
+      ]
+    },
+    {
+      "id": 2104,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 5,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Hospital Maintenance",
+      "icon": "assets/season-1/icons/2104.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Hospital Capacity +2%. (If capacity drops, excess wounded soldiers are lost, prioritizing lower-level ones.)"
+        },
+        {
+          "rank": 2,
+          "effect": "Hospital Capacity +4%. (If capacity drops, excess wounded soldiers are lost, prioritizing lower-level ones.)"
+        },
+        {
+          "rank": 3,
+          "effect": "Hospital Capacity +6%. (If capacity drops, excess wounded soldiers are lost, prioritizing lower-level ones.)"
+        },
+        {
+          "rank": 4,
+          "effect": "Hospital Capacity +8%. (If capacity drops, excess wounded soldiers are lost, prioritizing lower-level ones.)"
+        },
+        {
+          "rank": 5,
+          "effect": "Hospital Capacity +10%. (If capacity drops, excess wounded soldiers are lost, prioritizing lower-level ones.)"
+        }
+      ]
+    },
+    {
+      "id": 2105,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 10,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "War Frenzy",
+      "icon": "assets/season-1/icons/2105.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "While in War Frenzy, DMG +1%."
+        },
+        {
+          "rank": 2,
+          "effect": "While in War Frenzy, DMG +2%."
+        },
+        {
+          "rank": 3,
+          "effect": "While in War Frenzy, DMG +3%."
+        },
+        {
+          "rank": 4,
+          "effect": "While in War Frenzy, DMG +4%."
+        },
+        {
+          "rank": 5,
+          "effect": "While in War Frenzy, DMG +5%."
+        }
+      ]
+    },
+    {
+      "id": 2106,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 10,
+      "max_rank": 5,
+      "active": true,
+      "cooldown_sec": 257400,
+      "name": "Field Emergency Care",
+      "icon": "assets/season-1/icons/2106.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Heal up to 1000 untreated Soldiers in the Hospital. Cooldown: 71.5h."
+        },
+        {
+          "rank": 2,
+          "effect": "Heal up to 2000 untreated Soldiers in the Hospital. Cooldown: 71.5h."
+        },
+        {
+          "rank": 3,
+          "effect": "Heal up to 3000 untreated Soldiers in the Hospital. Cooldown: 71.5h."
+        },
+        {
+          "rank": 4,
+          "effect": "Heal up to 4000 untreated Soldiers in the Hospital. Cooldown: 71.5h."
+        },
+        {
+          "rank": 5,
+          "effect": "Heal up to 5000 untreated Soldiers in the Hospital. Cooldown: 71.5h."
+        }
+      ]
+    },
+    {
+      "id": 2107,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 15,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Press the Advantage",
+      "icon": "assets/season-1/icons/2107.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "When attacking a burning Base, enemy soldier death rate +1%."
+        },
+        {
+          "rank": 2,
+          "effect": "When attacking a burning Base, enemy soldier death rate +2%."
+        },
+        {
+          "rank": 3,
+          "effect": "When attacking a burning Base, enemy soldier death rate +3%."
+        },
+        {
+          "rank": 4,
+          "effect": "When attacking a burning Base, enemy soldier death rate +4%."
+        },
+        {
+          "rank": 5,
+          "effect": "When attacking a burning Base, enemy soldier death rate +5%."
+        }
+      ]
+    },
+    {
+      "id": 2108,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 15,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Battle Prep Drill",
+      "icon": "assets/season-1/icons/2108.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Soldier Training Speed +5%."
+        },
+        {
+          "rank": 2,
+          "effect": "Soldier Training Speed +10%."
+        },
+        {
+          "rank": 3,
+          "effect": "Soldier Training Speed +15%."
+        },
+        {
+          "rank": 4,
+          "effect": "Soldier Training Speed +20%."
+        },
+        {
+          "rank": 5,
+          "effect": "Soldier Training Speed +25%."
+        }
+      ]
+    },
+    {
+      "id": 2109,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 20,
+      "max_rank": 2,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Scorched Land March",
+      "icon": "assets/season-1/icons/2109.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "During Capital Conquest, march speed in Scorched Land +25%."
+        },
+        {
+          "rank": 2,
+          "effect": "During Capital Conquest, march speed in Scorched Land +50%."
+        }
+      ]
+    },
+    {
+      "id": 2110,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 20,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Sustain Through War",
+      "icon": "assets/season-1/icons/2110.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Daily plunder resource limit increased by 10%."
+        },
+        {
+          "rank": 2,
+          "effect": "Daily plunder resource limit increased by 20%."
+        },
+        {
+          "rank": 3,
+          "effect": "Daily plunder resource limit increased by 30%."
+        },
+        {
+          "rank": 4,
+          "effect": "Daily plunder resource limit increased by 40%."
+        },
+        {
+          "rank": 5,
+          "effect": "Daily plunder resource limit increased by 50%."
+        }
+      ]
+    },
+    {
+      "id": 2111,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 25,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Battlefield Morale",
+      "icon": "assets/season-1/icons/2111.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Troop Morale +2%."
+        },
+        {
+          "rank": 2,
+          "effect": "Troop Morale +4%."
+        },
+        {
+          "rank": 3,
+          "effect": "Troop Morale +6%."
+        },
+        {
+          "rank": 4,
+          "effect": "Troop Morale +8%."
+        },
+        {
+          "rank": 5,
+          "effect": "Troop Morale +10%."
+        }
+      ]
+    },
+    {
+      "id": 2112,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 25,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Swift Reinforcement",
+      "icon": "assets/season-1/icons/2112.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "When reinforcing an ally's Base, March Speed +10%."
+        },
+        {
+          "rank": 2,
+          "effect": "When reinforcing an ally's Base, March Speed +20%."
+        },
+        {
+          "rank": 3,
+          "effect": "When reinforcing an ally's Base, March Speed +30%."
+        },
+        {
+          "rank": 4,
+          "effect": "When reinforcing an ally's Base, March Speed +40%."
+        },
+        {
+          "rank": 5,
+          "effect": "When reinforcing an ally's Base, March Speed +50%."
+        }
+      ]
+    },
+    {
+      "id": 2113,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 30,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Rally Charge",
+      "icon": "assets/season-1/icons/2113.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "When joining or launching a Rally, Squad DMG +1% (cannot stack)."
+        },
+        {
+          "rank": 2,
+          "effect": "When joining or launching a Rally, Squad DMG +2% (cannot stack)."
+        },
+        {
+          "rank": 3,
+          "effect": "When joining or launching a Rally, Squad DMG +3% (cannot stack)."
+        },
+        {
+          "rank": 4,
+          "effect": "When joining or launching a Rally, Squad DMG +4% (cannot stack)."
+        },
+        {
+          "rank": 5,
+          "effect": "When joining or launching a Rally, Squad DMG +5% (cannot stack)."
+        }
+      ]
+    },
+    {
+      "id": 2114,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 30,
+      "max_rank": 1,
+      "active": true,
+      "cooldown_sec": 171000,
+      "name": "Stealth",
+      "icon": "assets/season-1/icons/2114.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Enter Stealth mode: Your personal information is hidden in Intel and Battle Reports. Lasts 30m. Cooldown: 47.5h."
+        }
+      ]
+    },
+    {
+      "id": 2115,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 35,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Fire Support",
+      "icon": "assets/season-1/icons/2115.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "When reinforcing an ally's Base, attacking soldier death rate +1%."
+        },
+        {
+          "rank": 2,
+          "effect": "When reinforcing an ally's Base, attacking soldier death rate +2%."
+        },
+        {
+          "rank": 3,
+          "effect": "When reinforcing an ally's Base, attacking soldier death rate +3%."
+        },
+        {
+          "rank": 4,
+          "effect": "When reinforcing an ally's Base, attacking soldier death rate +4%."
+        },
+        {
+          "rank": 5,
+          "effect": "When reinforcing an ally's Base, attacking soldier death rate +5%."
+        }
+      ]
+    },
+    {
+      "id": 2116,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 35,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Reinforcement Boost",
+      "icon": "assets/season-1/icons/2116.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "When reinforcing an ally's Base, all defending Heroes gain +1% ATK, DEF, and HP (cannot stack)."
+        },
+        {
+          "rank": 2,
+          "effect": "When reinforcing an ally's Base, all defending Heroes gain +2% ATK, DEF, and HP (cannot stack)."
+        },
+        {
+          "rank": 3,
+          "effect": "When reinforcing an ally's Base, all defending Heroes gain +3% ATK, DEF, and HP (cannot stack)."
+        },
+        {
+          "rank": 4,
+          "effect": "When reinforcing an ally's Base, all defending Heroes gain +4% ATK, DEF, and HP (cannot stack)."
+        },
+        {
+          "rank": 5,
+          "effect": "When reinforcing an ally's Base, all defending Heroes gain +5% ATK, DEF, and HP (cannot stack)."
+        }
+      ]
+    },
+    {
+      "id": 2117,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 40,
+      "max_rank": 1,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Regressed",
+      "icon": "assets/season-1/icons/2117.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "In battle, a portion of the enemy's wounded soldiers are [Regressed], reducing their tier by 1. Up to 1000 soldiers per day."
+        }
+      ]
+    },
+    {
+      "id": 2118,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 40,
+      "max_rank": 1,
+      "active": true,
+      "cooldown_sec": 257400,
+      "name": "Charge Banner",
+      "icon": "assets/season-1/icons/2118.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Place a [War Flag] on the empty ground. Allied Bases within its range gain +2% ATK (stacks up to 5 times). Lasts 30m. Cooldown: 71.5h."
+        }
+      ]
+    },
+    {
+      "id": 2119,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 45,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Base Fortification",
+      "icon": "assets/season-1/icons/class-war-leader.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Heroes defending within the Wall gain +1% ATK, DEF, and HP."
+        },
+        {
+          "rank": 2,
+          "effect": "Heroes defending within the Wall gain +2% ATK, DEF, and HP."
+        },
+        {
+          "rank": 3,
+          "effect": "Heroes defending within the Wall gain +3% ATK, DEF, and HP."
+        },
+        {
+          "rank": 4,
+          "effect": "Heroes defending within the Wall gain +4% ATK, DEF, and HP."
+        },
+        {
+          "rank": 5,
+          "effect": "Heroes defending within the Wall gain +5% ATK, DEF, and HP."
+        }
+      ]
+    },
+    {
+      "id": 2120,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 45,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Rally Defense",
+      "icon": "assets/season-1/icons/class-war-leader.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "When launching a rally for World PvP battles, the death rate of all rallied squads -1%."
+        },
+        {
+          "rank": 2,
+          "effect": "When launching a rally for World PvP battles, the death rate of all rallied squads -2%."
+        },
+        {
+          "rank": 3,
+          "effect": "When launching a rally for World PvP battles, the death rate of all rallied squads -3%."
+        },
+        {
+          "rank": 4,
+          "effect": "When launching a rally for World PvP battles, the death rate of all rallied squads -4%."
+        },
+        {
+          "rank": 5,
+          "effect": "When launching a rally for World PvP battles, the death rate of all rallied squads -5%."
+        }
+      ]
+    },
+    {
+      "id": 2121,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 50,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Assault",
+      "icon": "assets/season-1/icons/class-war-leader.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "When attacking Base, Heroes gain +1% ATK, DEF, and HP."
+        },
+        {
+          "rank": 2,
+          "effect": "When attacking Base, Heroes gain +2% ATK, DEF, and HP."
+        },
+        {
+          "rank": 3,
+          "effect": "When attacking Base, Heroes gain +3% ATK, DEF, and HP."
+        },
+        {
+          "rank": 4,
+          "effect": "When attacking Base, Heroes gain +4% ATK, DEF, and HP."
+        },
+        {
+          "rank": 5,
+          "effect": "When attacking Base, Heroes gain +5% ATK, DEF, and HP."
+        }
+      ]
+    },
+    {
+      "id": 2122,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 50,
+      "max_rank": 5,
+      "active": true,
+      "cooldown_sec": 257400,
+      "name": "Anti-Infantry Mine",
+      "icon": "assets/season-1/icons/class-war-leader.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Deploy on open ground in this War Zone. Once triggered, 50 soldiers in the target Parade Ground will be killed. The landmine lasts 24 hours, with a 72-hour cooldown. Max 2 can be stored."
+        },
+        {
+          "rank": 2,
+          "effect": "Deploy on open ground in this War Zone. Once triggered, 100 soldiers in the target Parade Ground will be killed. The landmine lasts 24 hours, with a 72-hour cooldown. Max 2 can be stored."
+        },
+        {
+          "rank": 3,
+          "effect": "Deploy on open ground in this War Zone. Once triggered, 150 soldiers in the target Parade Ground will be killed. The landmine lasts 24 hours, with a 72-hour cooldown. Max 2 can be stored."
+        },
+        {
+          "rank": 4,
+          "effect": "Deploy on open ground in this War Zone. Once triggered, 200 soldiers in the target Parade Ground will be killed. The landmine lasts 24 hours, with a 72-hour cooldown. Max 2 can be stored."
+        },
+        {
+          "rank": 5,
+          "effect": "Deploy on open ground in this War Zone. Once triggered, 250 soldiers in the target Parade Ground will be killed. The landmine lasts 24 hours, with a 72-hour cooldown. Max 2 can be stored."
+        }
+      ]
+    },
+    {
+      "id": 1201,
+      "tree": "shared",
+      "valid_season": 1,
+      "require_level": 1,
+      "max_rank": 1,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Battlefield Knowledge I",
+      "icon": "assets/season-1/icons/1201.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Gain 7500 more Class EXP when defeating monsters. Daily limit: 75000."
+        }
+      ]
+    },
+    {
+      "id": 1202,
+      "tree": "shared",
+      "valid_season": 1,
+      "require_level": 5,
+      "max_rank": 1,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Lucky Hunt",
+      "icon": "assets/season-1/icons/1202.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Monsters drop extra Mutant Shards. Daily limit: 5."
+        }
+      ]
+    },
+    {
+      "id": 1203,
+      "tree": "shared",
+      "valid_season": 1,
+      "require_level": 10,
+      "max_rank": 1,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Battlefield Knowledge II",
+      "icon": "assets/season-1/icons/1203.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Increase the cap of daily Class EXP gained from defeating monsters. Gain 7500 Class EXP per kill, with the daily limit raised to 150000."
+        }
+      ]
+    },
+    {
+      "id": 1204,
+      "tree": "shared",
+      "valid_season": 1,
+      "require_level": 15,
+      "max_rank": 1,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Battlefield Knowledge III",
+      "icon": "assets/season-1/icons/1204.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Double the bonus Class EXP gained from defeating monsters. Bonus Class EXP per kill increased to 15000, daily limit: 150000."
+        }
+      ]
+    },
+    {
+      "id": 1205,
+      "tree": "shared",
+      "valid_season": 1,
+      "require_level": 20,
+      "max_rank": 1,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Healing Expert",
+      "icon": "assets/season-1/icons/1205.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Remove up to 5 virus stacks from an ally in one use. Gain 10 Class EXP for each stack cured. Daily limit: 1000."
+        }
+      ]
+    },
+    {
+      "id": 1206,
+      "tree": "shared",
+      "valid_season": 1,
+      "require_level": 25,
+      "max_rank": 1,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Infection Spread",
+      "icon": "assets/season-1/icons/1206.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Gain 300 more Class EXP for each γ Pathogen stack spread or inflicted. Weekly limit: 300000."
+        }
+      ]
+    },
+    {
+      "id": 1207,
+      "tree": "shared",
+      "valid_season": 1,
+      "require_level": 30,
+      "max_rank": 1,
+      "active": true,
+      "cooldown_sec": 257400,
+      "name": "γ Pathogen Assault",
+      "icon": "assets/season-1/icons/1207.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Cast on a City/Outpost/Capitol/Battery to add 2 γ Pathogen stacks to the target (up to 30). Cooldown: 71.5h."
+        }
+      ]
+    },
+    {
+      "id": 1208,
+      "tree": "shared",
+      "valid_season": 1,
+      "require_level": 35,
+      "max_rank": 1,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "γ Pathogen Boost",
+      "icon": "assets/season-1/icons/1208.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Increase the γ Pathogen carry ratio by deployed troops to 50%."
+        }
+      ]
+    },
+    {
+      "id": 1209,
+      "tree": "shared",
+      "valid_season": 1,
+      "require_level": 40,
+      "max_rank": 1,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Virus Experiment",
+      "icon": "assets/season-1/icons/1209.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Virus Stack Limit +50."
+        }
+      ]
+    }
+  ]
+}

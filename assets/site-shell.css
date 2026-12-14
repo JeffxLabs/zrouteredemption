@@ -350,7 +350,8 @@
   gap: 8px;
   margin-top: 4px;
 }
-.zr-drawer-actions button {
+.zr-drawer-actions button,
+.zr-drawer-actions .zr-prof-sync-link {
   height: 34px;
   padding: 0 12px;
   border-radius: 9px;
@@ -360,6 +361,15 @@
   font-size: 12px;
   font-weight: 650;
   cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+.zr-drawer-actions .zr-prof-sync-link {
+  width: 100%;
+  justify-content: center;
+  background: color-mix(in srgb, var(--accent, #5ab4ff) 16%, var(--s2));
+  border-color: color-mix(in srgb, var(--accent, #5ab4ff) 48%, var(--line2));
 }
 .zr-drawer-note {
   font-size: 12px;

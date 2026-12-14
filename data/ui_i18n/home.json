@@ -899,6 +899,42 @@
       "ko": "본부 1–30 로드맵, 시각 가이드 16종, 코스메틱 99종, 공식 63개 및 패치 변경 내역.",
       "zh": "总部 1–30 解锁路线图、16 篇图文指南、99 种装扮、63 个公式与热更新差异。",
       "th": "แผนผังปลดล็อกฐาน 1–30 คู่มือภาพ 16 หมวด คอสตูม 99 รายการ 63 สูตร และแพตช์ดิฟฟ์สด"
+    },
+    "Account Sync & Scanner": {
+      "fr": "Synchro & Scanner de compte",
+      "ru": "Синхронизация и сканер аккаунта",
+      "tr": "Hesap Eşitleme ve Tarayıcı",
+      "pl": "Synchronizacja i Skaner konta",
+      "es": "Sincronización y Escáner",
+      "pt": "Sincronização e Scanner",
+      "de": "Konto-Sync & Scanner",
+      "ko": "계정 동기화 및 스캐너",
+      "zh": "账号同步与截图识别",
+      "th": "ซิงค์และสแกนบัญชี"
+    },
+    "Import heroes, research, career skills, fighter and base from screenshots or JSON.": {
+      "fr": "Importez héros, recherches, compétences de classe, chasseur et base par captures ou JSON.",
+      "ru": "Импортируйте героев, исследования, навыки класса, истребитель и базу из скриншотов или JSON.",
+      "tr": "Ekran görüntüsü veya JSON ile kahramanları, araştırmayı, sınıf becerilerini, uçağı ve üssü aktarın.",
+      "pl": "Importuj bohaterów, badania, umiejętności klasy, myśliwiec i bazę ze zrzutów lub JSON.",
+      "es": "Importa héroes, investigación, habilidades de clase, caza y base desde capturas o JSON.",
+      "pt": "Importe heróis, pesquisa, habilidades de classe, caça e base por capturas ou JSON.",
+      "de": "Importiere Helden, Forschung, Klassenfähigkeiten, Jäger und Basis per Screenshot oder JSON.",
+      "ko": "스크린샷이나 JSON으로 영웅, 연구, 직업 스킬, 전투기 및 기지를 가져옵니다.",
+      "zh": "通过截图、录屏或 JSON 导入英雄、研究、职业技能、战斗机与基地数据。",
+      "th": "นำเข้าฮีโร่ วิจัย สกิลอาชีพ เครื่องบิน และฐานจากภาพหน้าจอหรือ JSON"
+    },
+    "No mod APK": {
+      "fr": "Sans APK modifié",
+      "ru": "Без мод-APK",
+      "tr": "Modlu APK yok",
+      "pl": "Bez modów APK",
+      "es": "Sin APK modificado",
+      "pt": "Sem APK modificado",
+      "de": "Ohne Mod-APK",
+      "ko": "변조 APK 불필요",
+      "zh": "无需修改客户端",
+      "th": "ไม่ต้องใช้ APK ดัดแปลง"
     }
   }
 }
