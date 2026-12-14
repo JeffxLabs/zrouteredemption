@@ -40,3 +40,30 @@ export function filterSiegeByStage(zombieSiege, stage) {
   const rewards = (zombieSiege?.rewards || []).filter(r => !st || r.stage === st);
   return { waves, rewards };
 }
+
+export function scorePveEfficiency(entry, myPower = 0) {
+  const stam = Math.max(0, Number(entry?.stamina) || 0);
+  let heroExp = 0;
+  let totalRes = 0;
+  for (const r of (entry?.rewards || [])) {
+    const cnt = Number(r.count) || 0;
+    if (r.id === 'res_5') heroExp += cnt;
+    else if (r.id === 'res_1' || r.id === 'res_2' || r.id === 'res_3') totalRes += cnt;
+  }
+  const rec = Number(entry?.rec_power) || 0;
+  const mine = Number(myPower) || 0;
+  let powerStatus = 'none';
+  if (mine > 0 && rec > 0) {
+    if (rec <= mine) powerStatus = 'ok';
+    else if (rec <= mine * 1.25) powerStatus = 'near';
+    else powerStatus = 'hard';
+  }
+  return {
+    stamina: stam,
+    heroExp,
+    totalRes,
+    expPerStam: stam > 0 ? Math.round((heroExp / stam) * 100) / 100 : 0,
+    resPerStam: stam > 0 ? Math.round((totalRes / stam) * 100) / 100 : 0,
+    powerStatus,
+  };
+}

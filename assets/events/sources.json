@@ -1,0 +1,159 @@
+{
+  "catalog": "V202612130146",
+  "count": 17,
+  "sprites": {
+    "black-market-banner": {
+      "source": "UI_Sprite/Banner/Activity/activity_banner_popup_WastelandBazaar.png",
+      "bundle": "d9ee3add3e258132a2785d30a71df9b7",
+      "size": [
+        551,
+        640
+      ],
+      "webp_sha256": "7d6d35eaa0ba3fa874b01d30ea5c0467dc9aa19eb07ad416229d3a241709d676"
+    },
+    "black-market-key": {
+      "source": "UI_Sprite/GiftIcon/Activity/Shop_icon_WastelandBazaar_key1.png",
+      "bundle": "1ed7fc9398fe59348a902056ffdfbba8",
+      "size": [
+        160,
+        110
+      ],
+      "webp_sha256": "20295354e1d0df970f64003105e01f01f90db80b7b34e9f3558c773bd73510ac"
+    },
+    "escort-train": {
+      "source": "UI_Sprite/Others/Escort/activity_window_escort_train02.png",
+      "bundle": "48dce35643273ea28216f23c67b33e19",
+      "size": [
+        240,
+        201
+      ],
+      "webp_sha256": "425fc9b10719643fd806f2ed6b944b5e5ecbedcd79915bb42653fb9e1c113d2e"
+    },
+    "symbol_1": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_WastelandBazaar_01",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        95
+      ],
+      "webp_sha256": "5a3e1a710cfe2b7727376fcf08bd04145e5cdea7a5187aec56a1b0b2c1d70485"
+    },
+    "symbol_2": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_WastelandBazaar_02",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        91
+      ],
+      "webp_sha256": "018f4bccfd2a31f30a0a5828432d858ef88e00e0b3bca4a3ee97906e1f8288fa"
+    },
+    "symbol_3": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_WastelandBazaar_03",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        77,
+        96
+      ],
+      "webp_sha256": "810af5cba884560d6c3c423bffe00cef352615aaa41385ccb64e6b64422b1cb7"
+    },
+    "symbol_4": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_WastelandBazaar_04",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        92
+      ],
+      "webp_sha256": "9b6e5c84307594dbcd24470dc13b9b43b5c5608940fdf36306540f5e6bc67271"
+    },
+    "symbol_5": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_WastelandBazaar_05",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        91
+      ],
+      "webp_sha256": "d163b41d6a2f16f552ba211f037276792d111587886405115b36c7bcd4cd24d3"
+    },
+    "symbol_6": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_WastelandBazaar_06",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        84,
+        96
+      ],
+      "webp_sha256": "fec5433e4be00d2fde7dc7f58a60994dc3d16885e1c427b6e38a316e81011e55"
+    },
+    "symbol_7": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_WastelandBazaar_07",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        95
+      ],
+      "webp_sha256": "63f62e816d8933d85f9f85e5df4a0b9af6c56b3b0f3d3583f64673a3504a9163"
+    },
+    "symbol_8": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_WastelandBazaar_08",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        92
+      ],
+      "webp_sha256": "74dc5b384496f2dfe520aafc10eafdf6dc3448f6b3832bd18217e20f0a3f3522"
+    },
+    "symbol_9": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_WastelandBazaar_09",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        93
+      ],
+      "webp_sha256": "cd2712eee2df22d0b6356ac90af73a1243da178020a105206738c3f9519fbc72"
+    },
+    "truck_2": {
+      "source": "SpriteAtlas/UI_Escort.spriteatlas#Escort_icon_truck_02",
+      "bundle": "60ccc0339f09c8720282854037518db4+c71c78fa3d1539fa2c8978b8ee5b4842",
+      "size": [
+        60,
+        128
+      ],
+      "webp_sha256": "7752018bacc853144bfa2a94ca7f15724c1520b79029a16eb5f05c14efbf640d"
+    },
+    "truck_3": {
+      "source": "SpriteAtlas/UI_Escort.spriteatlas#Escort_icon_truck_03",
+      "bundle": "60ccc0339f09c8720282854037518db4+c71c78fa3d1539fa2c8978b8ee5b4842",
+      "size": [
+        60,
+        128
+      ],
+      "webp_sha256": "4b0ceb8765720437cf3a22140b8130fff08fe50ec347aa5c0b852db5b00dc0b6"
+    },
+    "truck_4": {
+      "source": "SpriteAtlas/UI_Escort.spriteatlas#Escort_icon_truck_04",
+      "bundle": "60ccc0339f09c8720282854037518db4+c71c78fa3d1539fa2c8978b8ee5b4842",
+      "size": [
+        60,
+        128
+      ],
+      "webp_sha256": "eb4b95452698077872c39b26f0ee4aab34d527cb805af03ad0484ce792e2f8d9"
+    },
+    "truck_5": {
+      "source": "SpriteAtlas/UI_Escort.spriteatlas#Escort_icon_truck_05",
+      "bundle": "60ccc0339f09c8720282854037518db4+c71c78fa3d1539fa2c8978b8ee5b4842",
+      "size": [
+        60,
+        128
+      ],
+      "webp_sha256": "d05536df5870f43704fe20c9bbd8ce3311d3cad9e8d4eba1a7619719336d07d6"
+    },
+    "truck_6": {
+      "source": "SpriteAtlas/UI_Escort.spriteatlas#Escort_icon_truck_06",
+      "bundle": "60ccc0339f09c8720282854037518db4+c71c78fa3d1539fa2c8978b8ee5b4842",
+      "size": [
+        60,
+        128
+      ],
+      "webp_sha256": "4b1cf721c0bf67ba03404fbdf823d088d78c075bf35fa36effa1d27663b1e70e"
+    }
+  }
+}

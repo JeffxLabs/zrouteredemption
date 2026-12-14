@@ -1,3 +1,4 @@
+import { esc, fmtNum, rarityBadgeHtml } from '../assets/tool-kit.mjs';
 import {
   sumOwnedCosmeticBenefits,
   calcSpeedupDiamonds,
@@ -7,11 +8,10 @@ import {
   calcVipLoginPoints,
   calcAllianceCapacity,
   calcScoutCost,
+  calcInstanceDamageMod,
 } from './model.mjs';
 
 const $ = id => document.getElementById(id);
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const QUALITY = { 1: 'White', 2: 'Green', 3: 'Blue', 4: 'Purple', 5: 'Orange' };
 const STORAGE_KEY = 'zr_owned_cosmetics_v1';
 
 let DATA = null;
@@ -33,7 +33,7 @@ function saveOwned() {
 function fmtBenefits(list) {
   if (!list || !list.length) return '—';
   return list.map(b => {
-    const val = b.param_type === 1 ? `+${(Math.round(b.value * 10000) / 100)}%` : `+${Number(b.value).toLocaleString('en-US')}`;
+    const val = b.param_type === 1 ? `+${(Math.round(b.value * 10000) / 100)}%` : `+${fmtNum(b.value)}`;
     return `${esc(b.name)} ${val}`;
   }).join(' · ');
 }
@@ -56,18 +56,23 @@ function renderCosmeticTotals() {
     $('cosmetic-totals').innerHTML = '<p class="subtle">Check owned cosmetics below to compute your stacked permanent owned bonuses (saved locally in your browser).</p>';
     return;
   }
-  $('cosmetic-totals').innerHTML = `<div class="stat"><span>Owned cosmetics selected</span><b>${ownedIds.size}</b></div>`
-    + (sums.map(b => {
-      const val = b.param_type === 1 ? `+${(Math.round(b.value * 10000) / 100)}%` : `+${Number(b.value).toLocaleString('en-US')}`;
-      return `<div class="stat"><span>${esc(b.name)}</span><b>${esc(val)}</b></div>`;
-    }).join('') || '<p class="subtle">Selected cosmetics have no permanent owned stat bonus.</p>');
+  const cards = [
+    `<div class="kpi-card"><small>Owned Cosmetics</small><strong>${ownedIds.size}</strong><span>Active in browser storage</span></div>`,
+    ...sums.map(b => {
+      const val = b.param_type === 1 ? `+${(Math.round(b.value * 10000) / 100)}%` : `+${fmtNum(b.value)}`;
+      return `<div class="kpi-card"><small>${esc(b.name)}</small><strong>${esc(val)}</strong></div>`;
+    }),
+  ];
+  $('cosmetic-totals').innerHTML = `<div class="kpi-grid">${cards.join('')}</div>`;
 }
 
-function renderCosmetics() {
+function visibleCosmetics() {
   const cat = $('cos-cat').value;
   const q = $('cos-q').value.trim().toLowerCase();
-  const rows = DATA.cosmetics.filter(c => {
+  const ownedOnly = $('cos-owned-only').checked;
+  return DATA.cosmetics.filter(c => {
     if (cat !== 'all' && c.category !== cat) return false;
+    if (ownedOnly && !ownedIds.has(c.id)) return false;
     if (q) {
       const ob = (c.owned_benefits || []).map(b => b.name).join(' ');
       const eb = (c.equipped_benefits || []).map(b => b.name).join(' ');
@@ -75,23 +80,30 @@ function renderCosmetics() {
     }
     return true;
   });
-  $('cos-rows').innerHTML = rows.map(c => `<tr>
-    <td><input type="checkbox" class="cos-own" data-id="${c.id}" aria-label="Own ${esc(c.name)}"${ownedIds.has(c.id) ? ' checked' : ''}></td>
-    <th scope="row">${esc(c.name)}</th>
-    <td>${esc(c.category)}</td>
-    <td>${QUALITY[c.quality] || `Q${c.quality}`}</td>
-    <td>${fmtBenefits(c.owned_benefits)}</td>
-    <td>${fmtBenefits(c.equipped_benefits)}</td>
-  </tr>`).join('') || '<tr><td colspan="6">No cosmetics match these filters.</td></tr>';
+}
+
+function renderCosmetics() {
+  const rows = visibleCosmetics();
+  $('cos-rows').innerHTML = rows.map(c => {
+    const ico = c.icon ? `<img class="inline-ico" src="../assets/codex/cosmetics/${esc(c.icon)}" width="28" height="28" alt="" loading="lazy">` : '';
+    return `<tr>
+      <td><input type="checkbox" class="cos-own" data-id="${c.id}" aria-label="Own ${esc(c.name)}"${ownedIds.has(c.id) ? ' checked' : ''}></td>
+      <th scope="row">${ico}${esc(c.name)}</th>
+      <td>${esc(c.category)}</td>
+      <td>${rarityBadgeHtml(c.quality) || `Q${c.quality}`}</td>
+      <td>${fmtBenefits(c.owned_benefits)}</td>
+      <td>${fmtBenefits(c.equipped_benefits)}</td>
+    </tr>`;
+  }).join('') || '<tr><td colspan="6">No cosmetics match these filters.</td></tr>';
 }
 
 function renderFormulasCalc() {
   const mins = Math.max(0, Number($('f-speed-min').value) || 0);
-  $('f-speed-out').textContent = `${calcSpeedupDiamonds(mins * 60).toLocaleString('en-US')} Diamonds`;
+  $('f-speed-out').textContent = `${fmtNum(calcSpeedupDiamonds(mins * 60))} Diamonds`;
 
   const resKind = $('f-res-kind').value;
   const resAmt = Math.max(0, Number($('f-res-amt').value) || 0);
-  $('f-res-out').textContent = `${calcResourceDiamonds(resKind, resAmt).toLocaleString('en-US')} Diamonds`;
+  $('f-res-out').textContent = `${fmtNum(calcResourceDiamonds(resKind, resAmt))} Diamonds`;
 
   const fBase = Math.max(0, Number($('f-fort-base').value) || 0);
   const fCnt = Math.max(0, Math.floor(Number($('f-fort-cnt').value) || 0));
@@ -103,7 +115,11 @@ function renderFormulasCalc() {
   const vipStreak = Math.max(0, Number($('f-vip-streak').value) || 0);
   const allTech = Math.max(0, Number($('f-all-tech').value) || 0);
   const scoutLv = Math.max(0, Number($('f-scout-lv').value) || 0);
-  $('f-misc-out').textContent = `VIP Login Points: ${calcVipLoginPoints(vipDays, vipStreak)} (cap 600) · Alliance Cap: ${calcAllianceCapacity(allTech)} members · Scout Cost: ${calcScoutCost(scoutLv).toLocaleString('en-US')}`;
+  $('f-misc-out').textContent = `VIP Login Points: ${calcVipLoginPoints(vipDays, vipStreak)} (cap 600) · Alliance Cap: ${calcAllianceCapacity(allTech)} members · Scout Cost: ${fmtNum(calcScoutCost(scoutLv))}`;
+
+  const diff = Number($('f-inst-diff').value) || 0;
+  const mod = calcInstanceDamageMod(diff);
+  $('f-inst-out').textContent = `Damage Bonus +${(mod.bonus * 100).toFixed(0)}% · Damage Reduction +${(mod.reduction * 100).toFixed(0)}%`;
 }
 
 function renderProfPool() {
@@ -112,8 +128,8 @@ function renderProfPool() {
   $('prof-rows').innerHTML = (pool?.top_entries || []).map(e => `<tr>
     <th scope="row">${e.id}</th>
     <td>${esc(e.item?.name || '')} ×${e.item?.count || 1}</td>
-    <td>${QUALITY[e.item?.quality] || `Q${e.item?.quality || ''}`}</td>
-    <td>${Number(e.weight).toLocaleString('en-US')}</td>
+    <td>${rarityBadgeHtml(e.item?.quality)}</td>
+    <td>${fmtNum(e.weight)}</td>
     <td>${Number(e.pct).toFixed(4)}%</td>
   </tr>`).join('');
 }
@@ -138,12 +154,13 @@ async function init() {
       <td><code>${m.world_skill_id}</code></td>
     </tr>`).join('');
 
-    $('badge-rows').innerHTML = DATA.badges.map(b => `<tr>
-      <th scope="row">${b.id}</th>
-      <td>${esc(b.name)}</td>
-      <td><code>${esc(b.item_id)}</code></td>
-      <td>${QUALITY[b.quality] || `Q${b.quality}`}</td>
-    </tr>`).join('');
+    $('badge-grid').innerHTML = DATA.badges.map(b => `
+      <article class="art-card q${b.quality || 0}">
+        ${b.icon ? `<img src="../assets/codex/badges/${esc(b.icon)}" alt="${esc(b.name)}" loading="lazy">` : ''}
+        <h4>${esc(b.name)}</h4>
+        <p>${rarityBadgeHtml(b.quality)} · <code>${esc(b.item_id)}</code></p>
+      </article>
+    `).join('');
 
     $('firework-rows').innerHTML = DATA.fireworks.map(f => `<tr>
       <th scope="row">${f.id}</th>
@@ -160,14 +177,15 @@ async function init() {
       <td><code>${esc(f.expression)}</code></td>
     </tr>`).join('');
 
-    $('prof-summary').innerHTML = DATA.profession_card_pools.map(p => `
-      <div class="stat"><span>Pool #${p.pool_no}</span><b>${p.entry_count} entries (total weight ${p.total_weight.toLocaleString('en-US')})</b></div>
-    `).join('');
+    $('prof-summary').innerHTML = `<div class="kpi-grid">${DATA.profession_card_pools.map(p => `
+      <div class="kpi-card"><small>Pool #${p.pool_no}</small><strong>${p.entry_count} entries</strong><span>Total weight ${fmtNum(p.total_weight)}</span></div>
+    `).join('')}</div>`;
     $('prof-pool').innerHTML = DATA.profession_card_pools.map(p => `<option value="${p.pool_no}">Pool #${p.pool_no} (${p.entry_count} entries, top ${p.top_entries.length})</option>`).join('');
 
     $('faq-select').addEventListener('change', renderFaq);
     $('cos-cat').addEventListener('change', renderCosmetics);
     $('cos-q').addEventListener('input', renderCosmetics);
+    $('cos-owned-only').addEventListener('change', renderCosmetics);
     $('cos-rows').addEventListener('change', e => {
       const cb = e.target.closest('.cos-own');
       if (!cb) return;
@@ -177,6 +195,12 @@ async function init() {
       saveOwned();
       renderCosmeticTotals();
     });
+    $('cos-select-all').addEventListener('click', () => {
+      for (const c of visibleCosmetics()) ownedIds.add(c.id);
+      saveOwned();
+      renderCosmeticTotals();
+      renderCosmetics();
+    });
     $('cos-clear').addEventListener('click', () => {
       ownedIds.clear();
       saveOwned();
@@ -184,7 +208,20 @@ async function init() {
       renderCosmetics();
     });
 
-    for (const id of ['f-speed-min', 'f-res-kind', 'f-res-amt', 'f-fort-base', 'f-fort-cnt', 'f-vip-days', 'f-vip-streak', 'f-all-tech', 'f-scout-lv']) {
+    $('f-speed-presets').addEventListener('click', e => {
+      const btn = e.target.closest('button[data-min]');
+      if (!btn) return;
+      $('f-speed-min').value = btn.dataset.min;
+      renderFormulasCalc();
+    });
+    $('f-res-presets').addEventListener('click', e => {
+      const btn = e.target.closest('button[data-amt]');
+      if (!btn) return;
+      $('f-res-amt').value = btn.dataset.amt;
+      renderFormulasCalc();
+    });
+
+    for (const id of ['f-speed-min', 'f-res-kind', 'f-res-amt', 'f-fort-base', 'f-fort-cnt', 'f-vip-days', 'f-vip-streak', 'f-all-tech', 'f-scout-lv', 'f-inst-diff']) {
       $(id).addEventListener('input', renderFormulasCalc);
       $(id).addEventListener('change', renderFormulasCalc);
     }

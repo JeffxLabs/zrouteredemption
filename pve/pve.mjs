@@ -1,12 +1,24 @@
-import { filterMonsters, filterRallies, filterSiegeByStage } from './model.mjs';
+import { esc, fmtNum, fmtCompact, loadItemIcons, rewardChipsHtml } from '../assets/tool-kit.mjs';
+import { filterMonsters, filterRallies, filterSiegeByStage, scorePveEfficiency } from './model.mjs';
 
 const $ = id => document.getElementById(id);
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 let DATA = null;
+let ICONS = {};
 
-function fmtRewards(list) {
-  return (list || []).map(r => `${esc(r.name)} ×${Number(r.count || 0).toLocaleString('en-US')}`).join(', ');
+function sortTargets(list, mode, myPower) {
+  const arr = [...list];
+  if (mode === 'level-asc') arr.sort((a, b) => a.level - b.level || a.rec_power - b.rec_power);
+  else if (mode === 'level-desc') arr.sort((a, b) => b.level - a.level || b.rec_power - a.rec_power);
+  else if (mode === 'exp-stam') arr.sort((a, b) => scorePveEfficiency(b, myPower).expPerStam - scorePveEfficiency(a, myPower).expPerStam);
+  else if (mode === 'res-stam') arr.sort((a, b) => scorePveEfficiency(b, myPower).resPerStam - scorePveEfficiency(a, myPower).resPerStam);
+  return arr;
+}
+
+function powerCellHtml(recPower, status) {
+  const txt = fmtNum(recPower || 0);
+  if (status === 'none') return txt;
+  return `<span class="pwr-${status}">${txt}</span>`;
 }
 
 function renderMonsters() {
@@ -14,22 +26,30 @@ function renderMonsters() {
   const minLevel = Number($('mon-min').value) || 0;
   const maxLevel = Number($('mon-max').value) || 999;
   const query = $('mon-q').value;
-  const matches = filterMonsters(DATA.monsters, { category, minLevel, maxLevel, query });
-  $('mon-count').textContent = `${matches.length.toLocaleString('en-US')} of ${DATA.monsters.length.toLocaleString('en-US')} monsters`;
+  const myPower = Number($('my-power').value) || 0;
+  const sortMode = $('pve-sort').value;
+
+  const matches = sortTargets(
+    filterMonsters(DATA.monsters, { category, minLevel, maxLevel, query }),
+    sortMode,
+    myPower
+  );
+  $('mon-count').textContent = `${fmtNum(matches.length)} of ${fmtNum(DATA.monsters.length)} monsters`;
   $('mon-rows').innerHTML = matches.slice(0, 120).map(m => {
     const thumb = m.portrait ? `<img class="mob-thumb" src="../assets/pve/${esc(m.portrait)}" width="36" height="36" alt="" loading="lazy">` : '';
-    const rw = fmtRewards(m.rewards);
-    const fr = fmtRewards(m.first_rewards);
-    const rewardHtml = [rw ? `Drop: ${rw}` : '', fr ? `First kill: ${fr}` : ''].filter(Boolean).join('<br>') || '—';
+    const eff = scorePveEfficiency(m, myPower);
+    const rwHtml = m.rewards?.length ? rewardChipsHtml(m.rewards, ICONS, '../', 6) : '';
+    const frHtml = m.first_rewards?.length ? `<div><small>First kill:</small>${rewardChipsHtml(m.first_rewards, ICONS, '../', 4)}</div>` : '';
     return `<tr>
       <th scope="row"><span class="mob-cell">${thumb}<span>${esc(m.name)}</span></span></th>
       <td>${esc(m.category)}</td>
       <td>${m.level}</td>
       <td>${m.stamina}</td>
-      <td>${Number(m.rec_power || 0).toLocaleString('en-US')}</td>
-      <td>${rewardHtml}</td>
+      <td>${powerCellHtml(m.rec_power, eff.powerStatus)}</td>
+      <td>${eff.expPerStam ? fmtCompact(eff.expPerStam) : '—'}</td>
+      <td>${rwHtml || frHtml ? `${rwHtml}${frHtml}` : '—'}</td>
     </tr>`;
-  }).join('') || '<tr><td colspan="6">No monsters match these filters.</td></tr>';
+  }).join('') || '<tr><td colspan="7">No monsters match these filters.</td></tr>';
   $('mon-cap').hidden = matches.length <= 120;
 }
 
@@ -39,21 +59,28 @@ function renderRallies() {
   const minLevel = Number($('ral-min').value) || 0;
   const maxLevel = Number($('ral-max').value) || 999;
   const query = $('ral-q').value;
-  const matches = filterRallies(DATA.rallies, { category, maxHq, minLevel, maxLevel, query });
-  $('ral-count').textContent = `${matches.length.toLocaleString('en-US')} of ${DATA.rallies.length.toLocaleString('en-US')} rally targets`;
+  const myPower = Number($('my-power').value) || 0;
+  const sortMode = $('pve-sort').value;
+
+  const matches = sortTargets(
+    filterRallies(DATA.rallies, { category, maxHq, minLevel, maxLevel, query }),
+    sortMode,
+    myPower
+  );
+  $('ral-count').textContent = `${fmtNum(matches.length)} of ${fmtNum(DATA.rallies.length)} rally targets`;
   $('ral-rows').innerHTML = matches.slice(0, 120).map(r => {
     const thumb = r.portrait ? `<img class="mob-thumb" src="../assets/pve/${esc(r.portrait)}" width="36" height="36" alt="" loading="lazy">` : '';
-    const rw = fmtRewards(r.rewards);
-    const jw = fmtRewards(r.join_rewards);
-    const rewardHtml = [rw ? `Rally: ${rw}` : '', jw ? `Joiner: ${jw}` : ''].filter(Boolean).join('<br>') || '—';
+    const eff = scorePveEfficiency(r, myPower);
+    const rwHtml = r.rewards?.length ? rewardChipsHtml(r.rewards, ICONS, '../', 6) : '';
+    const jwHtml = r.join_rewards?.length ? `<div><small>Joiner:</small>${rewardChipsHtml(r.join_rewards, ICONS, '../', 4)}</div>` : '';
     return `<tr>
       <th scope="row"><span class="mob-cell">${thumb}<span>${esc(r.name)}</span></span></th>
       <td>${esc(r.category)}</td>
       <td>${r.level}</td>
       <td>${r.need_hq ? `HQ ${r.need_hq}` : '—'}</td>
       <td>${r.stamina}</td>
-      <td>${Number(r.rec_power || 0).toLocaleString('en-US')}</td>
-      <td>${rewardHtml}</td>
+      <td>${powerCellHtml(r.rec_power, eff.powerStatus)}</td>
+      <td>${rwHtml || jwHtml ? `${rwHtml}${jwHtml}` : '—'}</td>
     </tr>`;
   }).join('') || '<tr><td colspan="7">No rallies match these filters.</td></tr>';
   $('ral-cap').hidden = matches.length <= 120;
@@ -65,7 +92,7 @@ function renderAbyss() {
   $('abyss-rows').innerHTML = rows.map(a => `<tr>
     <th scope="row">${a.reward_group}</th>
     <td>Tier ${a.damage_tier}</td>
-    <td>${fmtRewards(a.rewards) || '—'}</td>
+    <td>${rewardChipsHtml(a.rewards, ICONS, '../', 8)}</td>
   </tr>`).join('');
 }
 
@@ -81,7 +108,7 @@ function renderSiege() {
   $('siege-reward-rows').innerHTML = rewards.map(r => `<tr>
     <th scope="row">S${r.stage} · Type ${r.type}</th>
     <td>Wave ${r.guard_wave}</td>
-    <td>${fmtRewards(r.rewards) || '—'}</td>
+    <td>${rewardChipsHtml(r.rewards, ICONS, '../', 6)}</td>
   </tr>`).join('');
 }
 
@@ -100,9 +127,13 @@ function renderQueen() {
 
 async function init() {
   try {
-    const res = await fetch('../data/pve_systems.json');
+    const [res, icons] = await Promise.all([
+      fetch('../data/pve_systems.json'),
+      loadItemIcons('../'),
+    ]);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     DATA = await res.json();
+    ICONS = icons;
 
     const monCats = [...new Set(DATA.monsters.map(m => m.category))].sort();
     $('mon-cat').innerHTML = `<option value="all">All categories (${DATA.monsters.length})</option>`
@@ -115,7 +146,7 @@ async function init() {
     $('dawn-rows').innerHTML = DATA.dawn_break.map(d => `<tr>
       <th scope="row">${d.id}</th>
       <td>${d.min_time}–${d.max_time} min</td>
-      <td>${d.max_soldier.toLocaleString('en-US')}</td>
+      <td>${fmtNum(d.max_soldier)}</td>
       <td><strong>${d.one_time_soldier}</strong></td>
     </tr>`).join('');
 
@@ -130,16 +161,18 @@ async function init() {
     $('queen-grp').innerHTML = `<option value="all">All groups (${DATA.queen_revenge.length})</option>`
       + queenGrps.map(g => `<option value="${g}">Group ${g}</option>`).join('');
 
-    $('mon-cat').addEventListener('change', renderMonsters);
-    $('mon-min').addEventListener('input', renderMonsters);
-    $('mon-max').addEventListener('input', renderMonsters);
-    $('mon-q').addEventListener('input', renderMonsters);
-
-    $('ral-cat').addEventListener('change', renderRallies);
-    $('ral-hq').addEventListener('input', renderRallies);
-    $('ral-min').addEventListener('input', renderRallies);
-    $('ral-max').addEventListener('input', renderRallies);
-    $('ral-q').addEventListener('input', renderRallies);
+    for (const id of ['my-power', 'pve-sort']) {
+      $(id).addEventListener('input', () => { renderMonsters(); renderRallies(); });
+      $(id).addEventListener('change', () => { renderMonsters(); renderRallies(); });
+    }
+    for (const id of ['mon-cat', 'mon-min', 'mon-max', 'mon-q']) {
+      $(id).addEventListener('input', renderMonsters);
+      $(id).addEventListener('change', renderMonsters);
+    }
+    for (const id of ['ral-cat', 'ral-hq', 'ral-min', 'ral-max', 'ral-q']) {
+      $(id).addEventListener('input', renderRallies);
+      $(id).addEventListener('change', renderRallies);
+    }
 
     $('abyss-grp').addEventListener('change', renderAbyss);
     $('siege-stage').addEventListener('change', renderSiege);

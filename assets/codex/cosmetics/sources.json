@@ -1,0 +1,888 @@
+{
+  "catalog": "V202612130146",
+  "count": 98,
+  "sprites": {
+    "skin_1001": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Skin_Castle4",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        90,
+        96
+      ],
+      "webp_sha256": "0eaece5ee4da18f0b009dba68c5a7eea4cab2207f0ffb200c54d0186579c6158"
+    },
+    "skin_1003": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Skin_Castle5",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        83
+      ],
+      "webp_sha256": "94d51308ab604f71ed548b4bc4ec440fd3e2f3f3ab449a170f2215ba3039e089"
+    },
+    "skin_1004": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Skin_Castle2",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        88,
+        96
+      ],
+      "webp_sha256": "5e49002a8a537c969d5d0597a486bc460337975984f639461e478c0ab20e837c"
+    },
+    "skin_1005": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Skin_Castle6",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        83,
+        96
+      ],
+      "webp_sha256": "eca69e4e93053425516951e785c7c29fd5e156c37f972173444004da751f1e14"
+    },
+    "skin_1006": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Skin_Castle7",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        81,
+        96
+      ],
+      "webp_sha256": "7819e1131c779e02b3ce31bce675046d260c5b7f3c314246235f64fa4092bc51"
+    },
+    "skin_1007": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Skin_Castle10",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        87,
+        96
+      ],
+      "webp_sha256": "53e08f446be36270738201fca63de5c1c542ebaa2e3ff2612e428342a4030a7a"
+    },
+    "skin_1008": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Skin_Castle11",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        86,
+        96
+      ],
+      "webp_sha256": "b79ca375269a9ea4fc7d1eaa24e7c9a16adbb00032f4967953396f2cb94a3f33"
+    },
+    "skin_1009": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Skin_Castle12",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        84,
+        96
+      ],
+      "webp_sha256": "98bb9512e7b322d01f91c217bbdc5f53bc41a5e8b6f574c6e2e7e933517136db"
+    },
+    "skin_1010": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Skin_Castle13",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        82,
+        96
+      ],
+      "webp_sha256": "8879fa5f2213a7c133b0691d5bc93e78bbe53afdbf313f0756be4488aea35d3e"
+    },
+    "skin_1011": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Skin_Castle14",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        90,
+        96
+      ],
+      "webp_sha256": "6594837712a7116cecb8fa238345b2ddb2b3bd2465acd5b09546016124025b8c"
+    },
+    "skin_11001": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Skin_Castle8",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        89,
+        96
+      ],
+      "webp_sha256": "e2e2db96c995ce1fa53bb5646cda1181b712908d275f4c66662e93b3857da691"
+    },
+    "skin_11002": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Skin_Castle9",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        75,
+        96
+      ],
+      "webp_sha256": "b554eb5d040af415d042bd5ce22e0c0690882cb955be955e94c3d65385a5c3f3"
+    },
+    "skin_2002": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_CityAura02",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "7f2122574216703d92cacef054082c407e342d26092396ee3c4a257baf903265"
+    },
+    "skin_2003": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_CityAura01",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        85,
+        96
+      ],
+      "webp_sha256": "aebe17250ec7616cbeb650dfbf47c862e24af78000522178fcbe8beef7b05451"
+    },
+    "skin_2004": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_CityAura03",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        95,
+        96
+      ],
+      "webp_sha256": "8b97983558feb89dac2c576dbad0f114bbb9cbfc5838c76470c6236ad6c8e076"
+    },
+    "skin_2005": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_CityAura04",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        91
+      ],
+      "webp_sha256": "faf2b72079e23b9aaea115a8edab9bb912e42b122c87cacab23b2492a4c750c8"
+    },
+    "skin_2006": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_CityAura05",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        91
+      ],
+      "webp_sha256": "157b8d8b567480c9b884c51af1710390d532fbaafdce2320aa9c4884ea8f613b"
+    },
+    "skin_2007": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_CityAura06",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        93
+      ],
+      "webp_sha256": "f2fe974580e51d042d9cebf959b696f97e52e4eb04b46fe9b762abaa4e774672"
+    },
+    "skin_2008": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_CityAura07",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        90
+      ],
+      "webp_sha256": "549859f7ea8b5c5484b3c3a57f08ec0cc84a83d2ba53d003a1f0c042c750c026"
+    },
+    "skin_2009": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_CityAura08",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        90
+      ],
+      "webp_sha256": "684788184567631bd3c30ac096f3588c636e593587850321ab9e5386b12ea94b"
+    },
+    "skin_3001": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Skin_Plate1",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        35
+      ],
+      "webp_sha256": "c0de806dcedb4a2af2129e2a6bde2bba26b1c7378bbd8f04c848b16e91beed26"
+    },
+    "skin_3003": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_president",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        56
+      ],
+      "webp_sha256": "eed5614fe185fc011a83093f88b96343a1b7e6b0f499ea158f20d9f6401ce7c7"
+    },
+    "skin_3004": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_vice_president",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        57
+      ],
+      "webp_sha256": "73f732695327a4f474c45c1c3d0fcefcf3f10660a30bd140c7bbd5dd334342bc"
+    },
+    "skin_3005": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_minister_of_defense",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        55
+      ],
+      "webp_sha256": "eda7c68596150d3093f81f025d4e461cda19275831d688faace765c84c253300"
+    },
+    "skin_3006": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_minister_of_strategy",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        60
+      ],
+      "webp_sha256": "38d18b034b5d4fe0944b93c986d3fccaba1751a21e78c87792dc07b5561a77a8"
+    },
+    "skin_3007": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_minister_of_construction",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        53
+      ],
+      "webp_sha256": "f3dae93366cdaa0b89deaf22177477ee3d4cc619d0210d74574ffa8c719a96ac"
+    },
+    "skin_3008": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_minister_of_science",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        59
+      ],
+      "webp_sha256": "bfedd80b18add41ec5995b5096879f058e332c29866e3aec48dbc579dba77f4e"
+    },
+    "skin_3009": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_minister_of_interior",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        50
+      ],
+      "webp_sha256": "b2a34fcc7d6a763d2aff74f5d2dc133f5a07bf7e0fdfbc13677f1ad484cdc7b4"
+    },
+    "skin_3010": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_state_dule_winner",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        62
+      ],
+      "webp_sha256": "07aa9e457b6a407ae0e7d09a0ba5d19bbdbf0dbbd859cf326073dea2b4fe68c5"
+    },
+    "skin_3011": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_minister_of_virus",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        52
+      ],
+      "webp_sha256": "dcc8f744e2729978b27cc2a200d458db1448b570019e2c6a7e49589bdbc1af24"
+    },
+    "skin_3012": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_minister_of_immaculateseal",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        60
+      ],
+      "webp_sha256": "09384306ad18e3ad66ae6fb4b015d8af26e70d0300a8bcfba601b025cc49beb3"
+    },
+    "skin_3013": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_minister_of_monsterclear",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        61
+      ],
+      "webp_sha256": "df5cce638be8c3ed55a73d4f887f9434a91edfbb68937bcf2b93f5d61ea8920d"
+    },
+    "skin_3014": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_minister_of_titanfortress",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        60
+      ],
+      "webp_sha256": "fac4b01a855d36610b3b449e054ab46db21a6aa150aec80e775f23c4d42ac7f5"
+    },
+    "skin_3015": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_minister_of_allianceduel",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        57
+      ],
+      "webp_sha256": "45c2a06db5ff81870bfddb4ac3113b73df9a251bdd8a0fa92d5b64632eec11b4"
+    },
+    "skin_3016": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_minister_of_doomsdayExpedition",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        53
+      ],
+      "webp_sha256": "f78b1d2f65fcf2e47f3c5373ac17cf2e31f821245334c40ab3bac67af2993436"
+    },
+    "skin_3017": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_minister_of_aircombat",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        57
+      ],
+      "webp_sha256": "a815d87d9ecd191ef1f156130e544412e23ea2781f8f1d845ca031a0bf817490"
+    },
+    "skin_3018": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_minister_of_halloweenCarniva",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        56
+      ],
+      "webp_sha256": "2bcb0ed7ae6ac4e03efb6a7f6aff168ab24b6fdd2771905f809b8bde50180fb7"
+    },
+    "skin_3019": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_minister_of_WarReserveVault",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        57
+      ],
+      "webp_sha256": "f7e5bbf77177dbcc3878deac9138b51c8c2c38bea33fb8255a89d1c304224b05"
+    },
+    "skin_3020": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_minister_of_goldLeague03",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        51
+      ],
+      "webp_sha256": "d2179299a259be56145debfb4dd7de5fb4c4777b19d5d253dc80617200c6d667"
+    },
+    "skin_3021": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_minister_of_goldLeague02",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        52
+      ],
+      "webp_sha256": "4d21f45eed5a45721fec83b25a77841e4219548a5cc1e813341644412f378836"
+    },
+    "skin_3022": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_minister_of_goldLeague01",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        52
+      ],
+      "webp_sha256": "76c1652ecc0ec3ae4b2c56f4871cf1a2fa768858d16b2b64e9f9cc2f784e50b8"
+    },
+    "skin_3023": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_state_dule_DailyLoginBouns",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        54
+      ],
+      "webp_sha256": "fbe76401f711451c6e1f322918357235a174e5ffff25fda0260c5b9b4f771551"
+    },
+    "skin_3024": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_minister_of_Thanksgivingday",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        52
+      ],
+      "webp_sha256": "a5f999b15488129437f4ee2711e4739aaf0a7114ff22d952b1bf95e535aef3c0"
+    },
+    "skin_3025": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_state_dule_DailyLoginBouns02",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        53
+      ],
+      "webp_sha256": "673473e1e2ac8c0ab77d0610e1600fd2b6894e8ccfe70adc573c0fe1c23ac70b"
+    },
+    "skin_4001": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_chat_common",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        63
+      ],
+      "webp_sha256": "a61a81155dbcd41f8a3550240e42095509e9019b324ca4d06c6a8c42936e4bbf"
+    },
+    "skin_4003": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_chat_titanfortress",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        62
+      ],
+      "webp_sha256": "733b35b6ff7ef781633ae5f5fb19bd8e7a3cf25850f781b0bdc9518a9fef1dcd"
+    },
+    "skin_4004": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_item_chat_showdown01",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        64
+      ],
+      "webp_sha256": "4d61086f2e045d59fcda6671d7627231fd1f4a374bd1e70242b22b6051c01fa0"
+    },
+    "skin_4005": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_item_chat_showdown02",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        64
+      ],
+      "webp_sha256": "9690bfab62168b3a3575d38471959e7141f62eb675cfc973432cf2fe364fd20b"
+    },
+    "skin_4006": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_item_chat_showdown03",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        64
+      ],
+      "webp_sha256": "1cab392b1052f729b2942e7214e3939a7e5427417022cfc21d1c0cb284bbdea8"
+    },
+    "skin_4007": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_item_chat_aircombat",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        63
+      ],
+      "webp_sha256": "eed90dfe596b15e8536c5fc2245c6fd5b234e1a0d56888889d04b1bc39b19b6b"
+    },
+    "skin_4008": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_item_chat_halloweencarniva",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        62
+      ],
+      "webp_sha256": "a0aec53c5891cefaac1e822048b790276711d3eb7930e96badb38277925a26f7"
+    },
+    "skin_4009": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_item_chat_equipment",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        65
+      ],
+      "webp_sha256": "72fb9c4e340737d870f887ae47a8f827fa1598d8080585f3c781286992f7d776"
+    },
+    "skin_4010": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_item_chat_Thanksgivingday",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        62
+      ],
+      "webp_sha256": "020f0a99daf2477c3dfb0618093226e66ebd8e6bbe07f83b1a17467f837830a1"
+    },
+    "skin_5001": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_UI_Player_HeadFrame9",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        95,
+        96
+      ],
+      "webp_sha256": "85b3294d42ddfd0016e2be5ff1cc8c02e9b7b31ff1a73b7d32efa8e595fa90fb"
+    },
+    "skin_5005": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_general",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        95
+      ],
+      "webp_sha256": "76038154cf1fcb6ca6575c9388b96a45307e3f69dff4d2297f1624a63c7ecb99"
+    },
+    "skin_5006": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_lieutenantGeneral",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        94,
+        96
+      ],
+      "webp_sha256": "d87346004aa31dbafc77bd55f372fae6a2a24cb0bcd3a2d4029ec7798e1f5e16"
+    },
+    "skin_5007": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_majorGeneral",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        93,
+        96
+      ],
+      "webp_sha256": "5a9e4ddd47ba9552932272c7b1bbac1fcf0d534281592f9478efa5f71b6dd94f"
+    },
+    "skin_5008": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_colonel",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "e9bb59f2629677d90ba0fb5e14bb952cc94069836783aabee1cd069723f13799"
+    },
+    "skin_5009": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_lieutenantColonel",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        95,
+        96
+      ],
+      "webp_sha256": "501de83be27a0e72d5fbf0fc757a803474a3b2e4783c42c204fca7b15aaff0ad"
+    },
+    "skin_5010": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_monthCard",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        95,
+        96
+      ],
+      "webp_sha256": "d9e7b52d8b074f7e0a41f53fc0fcd64fa4adaa46cdc152044a241709c7cb75d8"
+    },
+    "skin_5011": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_dawnBreak1",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        95
+      ],
+      "webp_sha256": "2304fe2af1f21f0f842b24eaeae4fc923003cecfea027617a449be303e87ac1c"
+    },
+    "skin_5021": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_dawnBreak2",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        90,
+        96
+      ],
+      "webp_sha256": "f01506919160ec3a1e8616498822c14d90d5c19d1154f2d53e85827eaaf10cca"
+    },
+    "skin_5024": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_christmas",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        95
+      ],
+      "webp_sha256": "cd69cd5ac3c58a20c0af406dffc6005bd3d774b655a2f5785cf60711358bd68c"
+    },
+    "skin_5025": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_newyear",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        95
+      ],
+      "webp_sha256": "8d616a1c5009d744a1a620e3ddfa4ee033713b4b15484036148b002fcf491728"
+    },
+    "skin_5026": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_stateduleking",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        95,
+        96
+      ],
+      "webp_sha256": "fe5d7e0b8071e4c2842e155ae770db23a93af19945ed0cd9becfb619793ea131"
+    },
+    "skin_5027": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_stateduleconqueror",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "8985fc6f64b1b53f4e5350da8ab13b260971359a7040179bd0698af99dacdb9c"
+    },
+    "skin_5028": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_contests",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        95
+      ],
+      "webp_sha256": "58a99d2a236cec9c25ff500d31d12eb8af1a705369598e012f854142f4178770"
+    },
+    "skin_5029": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_forum02",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        95
+      ],
+      "webp_sha256": "6509561a26970fb388229f67450d1f441ef6d5d3542809d4471d59ee6d047140"
+    },
+    "skin_5030": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_forum01",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        95
+      ],
+      "webp_sha256": "d5223c501b9c29631162a5153794491325a518e769b1cd6a46092f7d816cd692"
+    },
+    "skin_5031": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_virus",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        91
+      ],
+      "webp_sha256": "c0ee7881dea343ff9b24ab8f1f1c263cf0527b58612fe856aa40862aafb26aa0"
+    },
+    "skin_5032": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_S1Store",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        93,
+        96
+      ],
+      "webp_sha256": "a20e65df9b8f58d39aad03a2826949bf62f9fbfdb49d9dd45fdf0cf4d777630f"
+    },
+    "skin_5033": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_commander",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "eb1c3b2a9fa8dc9cc743ab9ed5ec6b6570aced6942a781b8c96884326fbfe55e"
+    },
+    "skin_5034": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_titanfortress",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        92
+      ],
+      "webp_sha256": "49ab9a7007c59ddd84ebbfbd4d2dc921dd1c6ea3471a57437ea85013d1e30342"
+    },
+    "skin_5035": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_alliancedue",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        92
+      ],
+      "webp_sha256": "3f6409d758fe5e5b04da3489df28a0ddc98e349d192f0ddefdee169e5b4b15f1"
+    },
+    "skin_5036": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_showdown01",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        95,
+        96
+      ],
+      "webp_sha256": "7db56b4c7f5da22254045207c55d7a23b6585a9bb93857476065dc66627f02ce"
+    },
+    "skin_5037": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_showdown02",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "44d565f6dc041603420ad797e980b9e6bf78ccb0e0a528d536a2194d8c4bffd6"
+    },
+    "skin_5038": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_showdown03",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        95,
+        96
+      ],
+      "webp_sha256": "23f3d0cd4f352d3995ffe5d5c4efc8f9f553dc6e49ce02be7956f375686d0242"
+    },
+    "skin_5039": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_doomsdayExpedition",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        91
+      ],
+      "webp_sha256": "9fd14d63d0be9f00a2deb2aca815bc8deb572436521d7b84c4a571c22df2e2e0"
+    },
+    "skin_5040": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_aircombat",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        95
+      ],
+      "webp_sha256": "4fda9867f8285a5d2d90b191d9e7a8eac6df79625d4c0243a565b0cddf3d7fd0"
+    },
+    "skin_5041": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_halloweenCarniva",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "985608779a8c632dbbe426361ef248c6bcbd4e9e3066e041db2cd5cdab9d71f5"
+    },
+    "skin_5042": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_DailyLoginBouns",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        95
+      ],
+      "webp_sha256": "7a3924b13456112e7d05a87128bf13129818154952724ca20ef913ace0f50a08"
+    },
+    "skin_5043": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_Thanksgivingday",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "5c4675f3fa2841a2fc6af9fbb4086e2d194ef1f491ca4e4ce8419ff1fd688048"
+    },
+    "skin_5044": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_royalchest",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "3dac37be1f9708221adfaea48c614badda74ac32a92054892c55d47b53141991"
+    },
+    "skin_5045": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_DailyLoginBouns02",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        95
+      ],
+      "webp_sha256": "4826d72fffc988afb522e29d7d08650df100a9d0bfc75f044f38c7e322a46fa0"
+    },
+    "skin_6001": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#UVA_icon_skin_common",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        66
+      ],
+      "webp_sha256": "8bef87e21750ff48a7c65f3a6a7f35a5a49da6739d2876dc10298381edd21e6a"
+    },
+    "skin_6002": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#UVA_icon_skin_01",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        81
+      ],
+      "webp_sha256": "636e2c37d4bb238417f6501306c2ac3dd91c6a1974e30e742636b89fb38a8476"
+    },
+    "skin_6003": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#UVA_icon_skin_02",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        81
+      ],
+      "webp_sha256": "23208995d4087774b06240534a3e1660c4ddc7042c95c783556431f0efddbe9a"
+    },
+    "skin_6004": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#UVA_icon_skin_03",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        95
+      ],
+      "webp_sha256": "787b8a48d5cb12ddd95ea9147c2902e86b2c06cb89c12ea3e1958bf864bdb091"
+    },
+    "skin_6005": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#UVA_icon_skin_04",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        46
+      ],
+      "webp_sha256": "7b3f6e0eb825cb69bd404b2e80f839fbe524d9b3e725dac215eb3458cb1fbbec"
+    },
+    "skin_6006": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#UVA_icon_skin_05",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        80
+      ],
+      "webp_sha256": "fcfab0f66e3a2434981da1cd9a2cf05f2bd3e149e0da1f1300d8064ff9d6d58d"
+    },
+    "skin_8001": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Nml_Skin",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        90,
+        96
+      ],
+      "webp_sha256": "67fd4924b457d925ca5651a2882c4203b5e0075443df30de7ab2f67f52b727c7"
+    },
+    "skin_8002": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_S1Season_Skin 1",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        92
+      ],
+      "webp_sha256": "be2efe3d6817896cfe062137b02122900b1c97d3788703a8ad86797429fa139b"
+    },
+    "skin_8003": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_March_Skin01",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        95
+      ],
+      "webp_sha256": "34a2311ed40b4f2f8d4e74a070eaeef5a46ad6fceef9776425f2cc7930e72ef6"
+    },
+    "skin_8004": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_March_Skin02",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        93
+      ],
+      "webp_sha256": "55eb38b0d254c5a3c2d89d27a8c5f2b0ca5ed804ce3d7bf70c790f5a471d384e"
+    },
+    "skin_8005": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_March_Skin03",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        84
+      ],
+      "webp_sha256": "bbd64b0d659c9c3d1d085679f0f8acf682161e5a8a687b1a00fefe3822d89275"
+    },
+    "skin_9001": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Relocate01",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        75,
+        96
+      ],
+      "webp_sha256": "dd1c3325ab04448e43f7cd4b40b948c435881a2ec62c0cc75427d013148035ef"
+    },
+    "skin_9002": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Relocate02",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        74,
+        96
+      ],
+      "webp_sha256": "c3d04734f88e1f5921a688a4cf8f844802549f26ac2263e9299b846e041be709"
+    },
+    "skin_9003": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Relocate03",
+      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        94,
+        96
+      ],
+      "webp_sha256": "17ae2730f8fb4ad3582bf207163552b5ce550819c762b580ce32fd0a9c578d94"
+    }
+  }
+}

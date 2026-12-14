@@ -395,6 +395,7 @@ def build_events_shops(t, en):
         {
             'id': r['id'],
             'icon': r['iconResource'],
+            'image': f"symbol_{r['id']}.webp" if (ROOT / f"assets/events/symbol_{r['id']}.webp").exists() else None,
             'weight': r['weight'],
             'pct': round(r['weight'] * 100.0 / bm_total_w, 4) if bm_total_w else 0.0,
         }
@@ -539,6 +540,7 @@ def build_events_shops(t, en):
             'min_hq': r['minLevel'],
             'max_hq': r['maxLevel'],
             'rarity': r['quality'],
+            'image': f"truck_{r['quality']}.webp" if (ROOT / f"assets/events/truck_{r['quality']}.webp").exists() else None,
             'rewards': fmt_entries(rlist[0]['reward'], items, en) if rlist else [],
         })
     esc_params = {k: r['value'] for k, r in t['EscortParameter'].items() if k in ('Escort_Cart_Number', 'Max_Rob_Times_Per_Day', 'Personal_Can_Be_Robbed_Count')}
@@ -737,6 +739,7 @@ def build_codex_systems(t, en):
             'category': SKIN_CATEGORIES[stype],
             'name': nm,
             'quality': r.get('quality', 0),
+            'icon': f"skin_{r['id']}.webp" if (ROOT / f"assets/codex/cosmetics/skin_{r['id']}.webp").exists() else None,
             'owned_benefits': fmt_benefits(r.get('benefit'), db, en),
             'equipped_benefits': fmt_benefits(r.get('useBenefit'), db, en),
         })
@@ -758,6 +761,7 @@ def build_codex_systems(t, en):
             'name': item_label(items, en, r['itemid']),
             'quality': r.get('quality', 0),
             'order': r.get('obtainOrder', 0),
+            'icon': f"badge_{r['id']}.webp" if (ROOT / f"assets/codex/badges/badge_{r['id']}.webp").exists() else None,
         }
         for r in sorted(t['Badge'].values(), key=lambda x: (x.get('obtainOrder', 0), x['id']))
     ]

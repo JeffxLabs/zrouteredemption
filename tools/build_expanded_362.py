@@ -475,6 +475,7 @@ def build_base_systems(t, en):
                 'morale': stats.get(10096, 0),
             },
             'vs_train_points': vs_train_pts.get(r['level'], 0),
+            'icon': f"T{r['level']}.webp" if (ROOT / f"assets/troops/T{r['level']}.webp").exists() else None,
         })
 
     restraints = [
@@ -536,6 +537,7 @@ def build_base_systems(t, en):
             'name': txt(en, b_row.get('name', bid)),
             'quality': lv_rows[0]['quality'],
             'buy_price': buy_row['price'] if buy_row else None,
+            'icon': f"deco_{bid}.webp" if (ROOT / f"assets/troops/deco_{bid}.webp").exists() else None,
             'levels': levels_out,
         })
 
@@ -773,6 +775,7 @@ def build_world_systems(t, en):
             'can_grant': bool(r['grant']),
             'buff_desc': txt(en, r['buffDesc']),
             'benefits': bens,
+            'icon': f"title_{r['id']}.webp" if (ROOT / f"assets/world/capitol/title_{r['id']}.webp").exists() else None,
         })
 
     decrees = []
@@ -791,6 +794,7 @@ def build_world_systems(t, en):
             'cost': r['cost'],
             'daily_count': r['count'],
             'occupy_count': r['occupyCount'],
+            'icon': f"decree_{r['id']}.webp" if (ROOT / f"assets/world/capitol/decree_{r['id']}.webp").exists() else None,
         })
 
     # Mech Cities

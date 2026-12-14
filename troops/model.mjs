@@ -67,3 +67,22 @@ export function decoUpgradeCost(deco, fromIdx, toIdx) {
   }
   return { fromIdx: a, toIdx: b, fromRow, toRow, totalCost, fromB, toB, gains };
 }
+
+export function soldiersForVsPoints(tier, targetPoints, buffPct = 0, trainSpeedPct = 0) {
+  const target = Math.max(0, Number(targetPoints) || 0);
+  const basePts = Number(tier?.vs_train_points) || 0;
+  const buff = Math.max(0, Number(buffPct) || 0);
+  const spd = Math.max(0, Number(trainSpeedPct) || 0);
+  const ptsPerSoldier = basePts * (1 + buff / 100);
+  const count = target > 0 && ptsPerSoldier > 0 ? Math.ceil(target / ptsPerSoldier) : 0;
+  const c = tier?.recruit || {};
+  const baseSec = count * (Number(tier?.train_time_sec) || 0);
+  return {
+    count,
+    ptsPerSoldier: Math.round(ptsPerSoldier * 100) / 100,
+    food: count * (c.food || 0),
+    metal: count * (c.metal || 0),
+    oil: count * (c.oil || 0),
+    boostedSec: baseSec / (1 + spd / 100),
+  };
+}

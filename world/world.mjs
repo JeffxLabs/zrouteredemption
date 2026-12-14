@@ -1,3 +1,4 @@
+import { loadItemIcons, rewardChipsHtml } from '../assets/tool-kit.mjs';
 import { digSpeedMultiplier, pullSuccessChance, filterCityGroups, lookupServerSeasons, lookupGoldLeague } from './model.mjs';
 
 const $ = id => document.getElementById(id);
@@ -5,6 +6,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 
 let DATA = null;
 let MATCHMAKING = null;
+let ICONS = {};
 
 function fmtDur(sec) {
   return window.ZR?.duration ? window.ZR.duration(sec) : `${Math.round(sec)}s`;
@@ -124,27 +126,35 @@ function renderPool() {
 
 async function init() {
   try {
-    const [resWorld, resMatch] = await Promise.all([
+    const [resWorld, resMatch, icons] = await Promise.all([
       fetch('../data/world_systems.json'),
       fetch('../data/world_matchmaking.json'),
+      loadItemIcons('../'),
     ]);
     if (!resWorld.ok) throw new Error(`HTTP ${resWorld.status}`);
     if (!resMatch.ok) throw new Error(`HTTP ${resMatch.status}`);
     DATA = await resWorld.json();
     MATCHMAKING = await resMatch.json();
+    ICONS = icons;
 
     const capDefs = DATA.capitol.benefit_defs;
-    $('cap-titles').innerHTML = DATA.capitol.titles.map(t => `<tr>
-      <th scope="row">${esc(t.name)}</th>
-      <td>${esc(t.scope)}</td>
-      <td>${t.benefits.map(b => esc(fmtCapBenefit(capDefs, b))).join(', ') || esc(t.buff_desc || '—')}</td>
-    </tr>`).join('');
-    $('cap-decrees').innerHTML = DATA.capitol.decrees.map(d => `<tr>
-      <th scope="row">${esc(d.name)}</th>
-      <td>${esc(d.desc)}</td>
-      <td>${d.duration_sec ? esc(fmtDur(d.duration_sec)) : 'Instant'}</td>
-      <td>${d.cooldown_sec ? esc(fmtDur(d.cooldown_sec)) : '—'}</td>
-    </tr>`).join('');
+    $('cap-titles').innerHTML = DATA.capitol.titles.map(t => {
+      const ico = t.icon ? `<img class="inline-ico" src="../assets/world/capitol/${esc(t.icon)}" width="28" height="28" alt="" loading="lazy">` : '';
+      return `<tr>
+        <th scope="row">${ico}${esc(t.name)}</th>
+        <td>${esc(t.scope)}</td>
+        <td>${t.benefits.map(b => esc(fmtCapBenefit(capDefs, b))).join(', ') || esc(t.buff_desc || '—')}</td>
+      </tr>`;
+    }).join('');
+    $('cap-decrees').innerHTML = DATA.capitol.decrees.map(d => {
+      const ico = d.icon ? `<img class="inline-ico" src="../assets/world/capitol/${esc(d.icon)}" width="28" height="28" alt="" loading="lazy">` : '';
+      return `<tr>
+        <th scope="row">${ico}${esc(d.name)}</th>
+        <td>${esc(d.desc)}</td>
+        <td>${d.duration_sec ? esc(fmtDur(d.duration_sec)) : 'Instant'}</td>
+        <td>${d.cooldown_sec ? esc(fmtDur(d.cooldown_sec)) : '—'}</td>
+      </tr>`;
+    }).join('');
 
     $('mech-levels').innerHTML = DATA.mech_cities.levels.map(m => `<tr>
       <th scope="row">${esc(m.season_label)} · Lv.${m.level}</th>
@@ -189,7 +199,7 @@ async function init() {
 
     $('zsr-rows').innerHTML = MATCHMAKING.zone_season_rewards.map(z => `<tr>
       <th scope="row">${z.min_rank === z.max_rank ? `#${z.min_rank}` : `#${z.min_rank}–${z.max_rank}`}</th>
-      <td>${z.rewards.map(r => `${esc(r.name)} ×${r.count.toLocaleString('en-US')}`).join(', ')}</td>
+      <td>${rewardChipsHtml(z.rewards, ICONS, '../', 8)}</td>
     </tr>`).join('');
 
     $('mc-season').addEventListener('change', renderCityGroups);

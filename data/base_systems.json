@@ -44,7 +44,8 @@
           "hp": 34.8,
           "morale": 200
         },
-        "vs_train_points": 30
+        "vs_train_points": 30,
+        "icon": "T1.webp"
       },
       {
         "id": 1002,
@@ -74,7 +75,8 @@
           "hp": 52.2,
           "morale": 225
         },
-        "vs_train_points": 40
+        "vs_train_points": 40,
+        "icon": "T2.webp"
       },
       {
         "id": 1003,
@@ -104,7 +106,8 @@
           "hp": 125,
           "morale": 247
         },
-        "vs_train_points": 50
+        "vs_train_points": 50,
+        "icon": "T3.webp"
       },
       {
         "id": 1004,
@@ -134,7 +137,8 @@
           "hp": 323.1,
           "morale": 270
         },
-        "vs_train_points": 60
+        "vs_train_points": 60,
+        "icon": "T4.webp"
       },
       {
         "id": 1005,
@@ -164,7 +168,8 @@
           "hp": 624.6,
           "morale": 296
         },
-        "vs_train_points": 70
+        "vs_train_points": 70,
+        "icon": "T5.webp"
       },
       {
         "id": 1006,
@@ -194,7 +199,8 @@
           "hp": 881.7,
           "morale": 327
         },
-        "vs_train_points": 80
+        "vs_train_points": 80,
+        "icon": "T6.webp"
       },
       {
         "id": 1007,
@@ -224,7 +230,8 @@
           "hp": 1187.9,
           "morale": 372
         },
-        "vs_train_points": 90
+        "vs_train_points": 90,
+        "icon": "T7.webp"
       },
       {
         "id": 1008,
@@ -254,7 +261,8 @@
           "hp": 1622.6,
           "morale": 426
         },
-        "vs_train_points": 100
+        "vs_train_points": 100,
+        "icon": "T8.webp"
       },
       {
         "id": 1009,
@@ -284,7 +292,8 @@
           "hp": 2064.3,
           "morale": 501
         },
-        "vs_train_points": 110
+        "vs_train_points": 110,
+        "icon": "T9.webp"
       },
       {
         "id": 1010,
@@ -318,7 +327,8 @@
           "hp": 2514,
           "morale": 605
         },
-        "vs_train_points": 120
+        "vs_train_points": 120,
+        "icon": "T10.webp"
       }
     ],
     "restraints": [
@@ -1434,6 +1444,7 @@
         "name": "Tesla Tower",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10001.webp",
         "levels": [
           {
             "level": 1,
@@ -1730,6 +1741,7 @@
         "name": "Mini Golf Course",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10002.webp",
         "levels": [
           {
             "level": 1,
@@ -2150,6 +2162,7 @@
         "name": "Triumphal Arch",
         "quality": 4,
         "buy_price": null,
+        "icon": "deco_10003.webp",
         "levels": [
           {
             "level": 1,
@@ -2570,6 +2583,7 @@
         "name": "Data Obelisk",
         "quality": 2,
         "buy_price": {},
+        "icon": "deco_10005.webp",
         "levels": [
           {
             "level": 1,
@@ -2662,6 +2676,7 @@
         "name": "Merry-Go-Round",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10009.webp",
         "levels": [
           {
             "level": 1,
@@ -3082,6 +3097,7 @@
         "name": "Bronze Lion Statue",
         "quality": 2,
         "buy_price": {},
+        "icon": "deco_10010.webp",
         "levels": [
           {
             "level": 1,
@@ -3174,6 +3190,7 @@
         "name": "Bronze Wolf Statue",
         "quality": 2,
         "buy_price": {},
+        "icon": "deco_10011.webp",
         "levels": [
           {
             "level": 1,
@@ -3266,6 +3283,7 @@
         "name": "Bronze Eagle Statue",
         "quality": 2,
         "buy_price": {},
+        "icon": "deco_10012.webp",
         "levels": [
           {
             "level": 1,
@@ -3358,6 +3376,7 @@
         "name": "Silver Lion Statue",
         "quality": 3,
         "buy_price": {},
+        "icon": "deco_10013.webp",
         "levels": [
           {
             "level": 1,
@@ -3654,6 +3673,7 @@
         "name": "Silver Wolf Statue",
         "quality": 3,
         "buy_price": {},
+        "icon": "deco_10014.webp",
         "levels": [
           {
             "level": 1,
@@ -3950,6 +3970,7 @@
         "name": "Silver Eagle Statue",
         "quality": 3,
         "buy_price": {},
+        "icon": "deco_10015.webp",
         "levels": [
           {
             "level": 1,
@@ -4246,6 +4267,7 @@
         "name": "Gold Lion Statue",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10016.webp",
         "levels": [
           {
             "level": 1,
@@ -4542,6 +4564,7 @@
         "name": "Gold Wolf Statue",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10017.webp",
         "levels": [
           {
             "level": 1,
@@ -4838,6 +4861,7 @@
         "name": "Gold Eagle Statue",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10018.webp",
         "levels": [
           {
             "level": 1,
@@ -5134,6 +5158,7 @@
         "name": "Arcade Memorial Wall",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10019.webp",
         "levels": [
           {
             "level": 1,
@@ -5678,6 +5703,7 @@
         "name": "Clock Tower",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10020.webp",
         "levels": [
           {
             "level": 1,
@@ -6098,6 +6124,7 @@
         "name": "Statue of Liberty",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10021.webp",
         "levels": [
           {
             "level": 1,
@@ -6594,6 +6621,7 @@
         "name": "Hank Statue",
         "quality": 3,
         "buy_price": {},
+        "icon": "deco_10022.webp",
         "levels": [
           {
             "level": 1,
@@ -6890,6 +6918,7 @@
         "name": "Merit Special Vehicle",
         "quality": 4,
         "buy_price": null,
+        "icon": "deco_10024.webp",
         "levels": [
           {
             "level": 1,
@@ -7006,6 +7035,7 @@
         "name": "Winter Reindeer",
         "quality": 3,
         "buy_price": {},
+        "icon": "deco_10025.webp",
         "levels": [
           {
             "level": 1,
@@ -7302,6 +7332,7 @@
         "name": "Statue of Glory",
         "quality": 4,
         "buy_price": null,
+        "icon": "deco_10026.webp",
         "levels": [
           {
             "level": 1,
@@ -7598,6 +7629,7 @@
         "name": "Golden Hoof",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10027.webp",
         "levels": [
           {
             "level": 1,
@@ -7894,6 +7926,7 @@
         "name": "Chilled Champagne",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10028.webp",
         "levels": [
           {
             "level": 1,
@@ -8314,6 +8347,7 @@
         "name": "Fireworks Launcher",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10029.webp",
         "levels": [
           {
             "level": 1,
@@ -8610,6 +8644,7 @@
         "name": "Happy 2026",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10030.webp",
         "levels": [
           {
             "level": 1,
@@ -9030,6 +9065,7 @@
         "name": "Mobile Fortress",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10031.webp",
         "levels": [
           {
             "level": 1,
@@ -9394,6 +9430,7 @@
         "name": "Steel Drummer",
         "quality": 3,
         "buy_price": {},
+        "icon": "deco_10032.webp",
         "levels": [
           {
             "level": 1,
@@ -9690,6 +9727,7 @@
         "name": "Wasteland Rock",
         "quality": 3,
         "buy_price": {},
+        "icon": "deco_10033.webp",
         "levels": [
           {
             "level": 1,
@@ -9986,6 +10024,7 @@
         "name": "Dinki",
         "quality": 4,
         "buy_price": null,
+        "icon": "deco_10034.webp",
         "levels": [
           {
             "level": 1,
@@ -10078,6 +10117,7 @@
         "name": "Wasteland Falcon",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10035.webp",
         "levels": [
           {
             "level": 1,
@@ -10374,6 +10414,7 @@
         "name": "Skyguard",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10036.webp",
         "levels": [
           {
             "level": 1,
@@ -10794,6 +10835,7 @@
         "name": "Air-Ground Synergy",
         "quality": 3,
         "buy_price": {},
+        "icon": "deco_10037.webp",
         "levels": [
           {
             "level": 1,
@@ -11090,6 +11132,7 @@
         "name": "Clockwork Witch",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10038.webp",
         "levels": [
           {
             "level": 1,
@@ -11386,6 +11429,7 @@
         "name": "Clockwork Warlock",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10039.webp",
         "levels": [
           {
             "level": 1,
@@ -11806,6 +11850,7 @@
         "name": "Clockwork Pumpkin King",
         "quality": 3,
         "buy_price": {},
+        "icon": "deco_10040.webp",
         "levels": [
           {
             "level": 1,
@@ -12102,6 +12147,7 @@
         "name": "Master Chef Turkey",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10041.webp",
         "levels": [
           {
             "level": 1,
@@ -12398,6 +12444,7 @@
         "name": "Turkey Express",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10042.webp",
         "levels": [
           {
             "level": 1,
@@ -12818,6 +12865,7 @@
         "name": "Thanksgiving Food Truck",
         "quality": 3,
         "buy_price": {},
+        "icon": "deco_10043.webp",
         "levels": [
           {
             "level": 1,
@@ -13114,6 +13162,7 @@
         "name": "Clockwork Witch",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10044.webp",
         "levels": [
           {
             "level": 1,
@@ -13410,6 +13459,7 @@
         "name": "Clockwork Warlock",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10045.webp",
         "levels": [
           {
             "level": 1,
@@ -13830,6 +13880,7 @@
         "name": "Clockwork Pumpkin King",
         "quality": 3,
         "buy_price": {},
+        "icon": "deco_10046.webp",
         "levels": [
           {
             "level": 1,
@@ -14126,6 +14177,7 @@
         "name": "Clockwork Witch",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10047.webp",
         "levels": [
           {
             "level": 1,
@@ -14422,6 +14474,7 @@
         "name": "Clockwork Warlock",
         "quality": 4,
         "buy_price": {},
+        "icon": "deco_10048.webp",
         "levels": [
           {
             "level": 1,
@@ -14842,6 +14895,7 @@
         "name": "Clockwork Pumpkin King",
         "quality": 3,
         "buy_price": {},
+        "icon": "deco_10049.webp",
         "levels": [
           {
             "level": 1,
@@ -15138,6 +15192,7 @@
         "name": "Radiation Shelter",
         "quality": 4,
         "buy_price": null,
+        "icon": "deco_20002.webp",
         "levels": [
           {
             "level": 1,
@@ -15444,6 +15499,7 @@
         "name": "Golden Hank Statue",
         "quality": 4,
         "buy_price": null,
+        "icon": "deco_20014.webp",
         "levels": [
           {
             "level": 1,

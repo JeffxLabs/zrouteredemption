@@ -1,40 +1,53 @@
-import { multiDrawChance, expectedDraws, filterShopEntries, filterEscortTrucks } from './model.mjs';
+import { esc, fmtNum, loadItemIcons, rewardChipsHtml, rarityBadgeHtml } from '../assets/tool-kit.mjs';
+import {
+  multiDrawChance,
+  expectedDraws,
+  filterShopEntries,
+  filterEscortTrucks,
+  drawsForConfidence,
+  estimateBlackMarketKeys,
+  calcDailyEscortYield,
+} from './model.mjs';
 
 const $ = id => document.getElementById(id);
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 let DATA = null;
-
-function fmtRewards(list) {
-  return (list || []).map(r => `${esc(r.name)} ×${Number(r.count || 0).toLocaleString('en-US')}`).join(', ') || '—';
-}
+let ICONS = {};
+let shopCurrencyFilter = 'all';
 
 function renderBlackMarket() {
   const bm = DATA.black_market;
-  $('bm-params').innerHTML = `
-    <div class="stat"><span>Entry key item</span><b>${esc(bm.key_item)}</b></div>
-    <div class="stat"><span>Auto sweep cost</span><b>${bm.sweep_cost} ${esc(bm.key_item)}</b></div>
-    <div class="stat"><span>Sweep unlock gate</span><b>${bm.sweep_unlock_cost} pulls</b></div>
-    <div class="stat"><span>Skip animation unlock gate</span><b>${bm.skip_unlock_cost} pulls</b></div>
+  const keys = Math.max(0, Math.floor(Number($('bm-keys').value) || 0));
+  const est = estimateBlackMarketKeys(bm, keys);
+
+  $('bm-kpis').innerHTML = `
+    <div class="kpi-card"><small>Sweep Unlock (${bm.sweep_unlock_cost})</small><strong>${est.sweepUnlocked ? 'Unlocked' : `${bm.sweep_unlock_cost - keys} short`}</strong><span>Cost: ${bm.sweep_cost} ${esc(bm.key_item)}</span></div>
+    <div class="kpi-card"><small>Skip Anim (${bm.skip_unlock_cost})</small><strong>${est.skipUnlocked ? 'Unlocked' : `${bm.skip_unlock_cost - keys} short`}</strong><span>Per spin weight: 100%</span></div>
   `;
-  $('bm-symbols').innerHTML = bm.symbols.map(s => `<tr>
-    <th scope="row">Symbol #${s.id}</th>
-    <td><code>${esc(s.icon)}</code></td>
-    <td>${s.weight}</td>
-    <td>${s.pct.toFixed(2)}%</td>
-  </tr>`).join('');
+
+  const evSymMap = new Map(est.expectedBySymbol.map(x => [x.id, x.expectedHits]));
+  $('bm-symbols-grid').innerHTML = bm.symbols.map(s => `
+    <article class="art-card q3">
+      ${s.image ? `<img src="../assets/events/${esc(s.image)}" alt="Symbol #${s.id}" loading="lazy">` : ''}
+      <h4>Symbol #${s.id}</h4>
+      <p>${s.pct.toFixed(2)}% (wt ${s.weight})</p>
+      <p>EV in ${fmtNum(keys)} keys: <strong>${evSymMap.get(s.id)?.toFixed(1) || '0'}</strong></p>
+    </article>
+  `).join('');
+
   $('bm-milestones').innerHTML = bm.daily_milestones.map(m => `<tr>
     <th scope="row">#${m.id}</th>
-    <td>Symbol #${m.symbol_id} (type ${m.type})</td>
+    <td>Symbol #${m.symbol_id}</td>
     <td>${m.target_count}×</td>
-    <td>${fmtRewards(m.rewards)}</td>
+    <td>${rewardChipsHtml(m.rewards, ICONS, '../', 6)}</td>
   </tr>`).join('');
+
+  const evComboMap = new Map(est.expectedCombos.map(x => [x.id, x.expectedHits]));
   $('bm-combos').innerHTML = bm.combos.map(c => `<tr>
-    <th scope="row">#${c.id}</th>
-    <td>${c.combo_size}× match</td>
-    <td>${c.symbol_id ? `Symbol #${c.symbol_id}` : 'Any / Mixed'}</td>
+    <th scope="row">${c.combo_size}× ${c.symbol_id ? `Sym #${c.symbol_id}` : 'Any'}</th>
     <td>${Number(c.display_probability || 0).toFixed(4)}%</td>
-    <td>${fmtRewards(c.rewards)}</td>
+    <td>${(evComboMap.get(c.id) || 0).toFixed(2)}</td>
+    <td>${rewardChipsHtml(c.rewards, ICONS, '../', 6)}</td>
   </tr>`).join('');
 }
 
@@ -47,36 +60,36 @@ function renderDrawPool() {
   let info = '';
   if (kind === 'draw') {
     const pool = DATA.draw_pools.find(p => String(p.group) === rawId) || DATA.draw_pools[0];
-    info = `Prize Draw group ${pool.group} · ${pool.entries.length} entries · Total weight ${pool.total_weight.toLocaleString('en-US')}`;
+    info = `Prize Draw group ${pool.group} · ${pool.entries.length} entries · Total weight ${fmtNum(pool.total_weight)}`;
     entries = pool.entries.map(e => ({
-      id: e.id,
-      rewardText: `${e.name} ×${Number(e.quantity || 1).toLocaleString('en-US')}`,
+      id: `#${e.id}`,
+      rewards: [{ id: e.item_id, name: e.name, count: e.quantity || 1, quality: e.grand_prize ? 5 : 3 }],
       tag: e.grand_prize ? 'Grand Prize' : '',
-      weight: e.weight,
       pct: e.pct,
     }));
   } else {
     const pool = DATA.turntable_pools.find(p => String(p.pool_id) === rawId) || DATA.turntable_pools[0];
-    info = `Turntable pool ${pool.pool_id} · ${pool.entries.length} slots · Total weight ${pool.total_weight.toLocaleString('en-US')}`;
+    info = `Turntable pool ${pool.pool_id} · ${pool.entries.length} slots · Total weight ${fmtNum(pool.total_weight)}`;
     entries = pool.entries.map(e => ({
-      id: `Slot ${e.position} (#${e.id})`,
-      rewardText: (e.rewards || []).map(r => `${r.name} ×${Number(r.count || 0).toLocaleString('en-US')}`).join(', '),
+      id: `Slot ${e.position}`,
+      rewards: e.rewards || [],
       tag: e.special ? 'Special' : '',
-      weight: e.weight,
       pct: e.pct,
     }));
   }
   $('pool-info').textContent = info;
   $('pool-rows').innerHTML = entries.map(e => {
     const pMulti = multiDrawChance(e.pct, draws);
+    const d50 = drawsForConfidence(e.pct, 0.5);
+    const d90 = drawsForConfidence(e.pct, 0.9);
     const avg = expectedDraws(e.pct);
     return `<tr>
-      <th scope="row">${esc(e.id)}</th>
-      <td>${esc(e.rewardText)}${e.tag ? ` <small>(${esc(e.tag)})</small>` : ''}</td>
-      <td>${Number(e.weight).toLocaleString('en-US')}</td>
+      <th scope="row">${esc(e.id)}${e.tag ? ` <small>(${esc(e.tag)})</small>` : ''}</th>
+      <td>${rewardChipsHtml(e.rewards, ICONS, '../', 4)}</td>
       <td>${e.pct.toFixed(3)}%</td>
-      <td>${pMulti.toFixed(2)}%</td>
-      <td>${Number.isFinite(avg) ? Math.round(avg).toLocaleString('en-US') : '—'}</td>
+      <td><strong>${pMulti.toFixed(2)}%</strong></td>
+      <td>${Number.isFinite(d50) ? fmtNum(d50) : '—'} / ${Number.isFinite(d90) ? fmtNum(d90) : '—'}</td>
+      <td>${Number.isFinite(avg) ? fmtNum(Math.round(avg)) : '—'}</td>
     </tr>`;
   }).join('');
 }
@@ -87,22 +100,34 @@ function renderReplacement() {
   $('rep-rows').innerHTML = rows.map(t => `<tr>
     <th scope="row">#${t.id}</th>
     <td>Group ${t.group_id}</td>
-    <td>${esc(t.source_item)} ×${Number(t.source_count).toLocaleString('en-US')}</td>
-    <td>${esc(t.target_item)} ×${Number(t.target_count).toLocaleString('en-US')}</td>
+    <td>${rewardChipsHtml([{ id: t.source_item_id, name: t.source_item, count: t.source_count, quality: 5 }], ICONS, '../', 1)}</td>
+    <td>${rewardChipsHtml([{ id: t.target_item_id, name: t.target_item, count: t.target_count, quality: 5 }], ICONS, '../', 1)}</td>
   </tr>`).join('');
 }
 
 function renderShops() {
   const shopType = $('shop-select').value;
+  const sortMode = $('shop-sort').value;
   const query = $('shop-search').value;
-  const matches = filterShopEntries(DATA.shops, { shopType, query });
-  $('shop-count').textContent = `${matches.length.toLocaleString('en-US')} matching offer(s) across ${shopType === 'all' ? DATA.shops.length : 1} shop(s)`;
+  let matches = filterShopEntries(DATA.shops, { shopType, query });
+  if (shopCurrencyFilter !== 'all') {
+    const needle = shopCurrencyFilter.toLowerCase();
+    matches = matches.filter(({ shop, entry }) => `${shop.currency} ${entry.price?.name || ''}`.toLowerCase().includes(needle));
+  }
+  if (sortMode === 'price-asc') {
+    matches.sort((a, b) => (Number(a.entry.price?.count) || 0) - (Number(b.entry.price?.count) || 0));
+  } else if (sortMode === 'price-desc') {
+    matches.sort((a, b) => (Number(b.entry.price?.count) || 0) - (Number(a.entry.price?.count) || 0));
+  } else if (sortMode === 'shop') {
+    matches.sort((a, b) => a.shop.name.localeCompare(b.shop.name));
+  }
+  $('shop-count').textContent = `${fmtNum(matches.length)} matching offer(s) across ${shopType === 'all' ? DATA.shops.length : 1} shop(s)`;
   $('shop-rows').innerHTML = matches.slice(0, 150).map(({ shop, entry }) => {
     const limit = entry.limit_count ? `${entry.limit_count} / reset (cap ${entry.buy_limit})` : `${entry.buy_limit}`;
     return `<tr>
       <th scope="row">${esc(shop.name)}</th>
-      <td>${esc(entry.item?.name || '')} ×${Number(entry.item?.count || 0).toLocaleString('en-US')}</td>
-      <td>${Number(entry.price?.count || 0).toLocaleString('en-US')} ${esc(entry.price?.name || shop.currency)}</td>
+      <td>${rewardChipsHtml(entry.item ? [entry.item] : [], ICONS, '../', 1)}</td>
+      <td>${rewardChipsHtml(entry.price ? [entry.price] : [], ICONS, '../', 1)}</td>
       <td>${esc(limit)}</td>
     </tr>`;
   }).join('') || '<tr><td colspan="4">No shop offers match these filters.</td></tr>';
@@ -113,22 +138,29 @@ function renderEscort() {
   const hq = Math.max(1, Math.min(30, Math.floor(Number($('escort-hq').value) || 25)));
   $('escort-hq').value = String(hq);
   const rarity = Number($('escort-rarity').value);
+  const carts = Number(DATA.escort.parameters?.Escort_Cart_Number) || 4;
   const trucks = filterEscortTrucks(DATA.escort.trucks, hq, rarity);
-  $('escort-rows').innerHTML = trucks.map(t => `<tr>
-    <th scope="row">#${t.id}</th>
-    <td>HQ ${t.min_hq}${t.max_hq < 0 ? '+' : `–${t.max_hq}`}</td>
-    <td>Tier ${t.rarity}</td>
-    <td>${fmtRewards(t.rewards)}</td>
-  </tr>`).join('') || '<tr><td colspan="4">No truck configurations match that HQ / quality filter.</td></tr>';
+  $('escort-rows').innerHTML = trucks.map(t => {
+    const img = t.image ? `<img class="inline-ico" src="../assets/events/${esc(t.image)}" width="28" height="28" alt="" loading="lazy">` : '';
+    const daily = calcDailyEscortYield(t, carts);
+    return `<tr>
+      <th scope="row">${img}${rarityBadgeHtml(t.rarity)} <small>#${t.id}</small></th>
+      <td>HQ ${t.min_hq}${t.max_hq < 0 ? '+' : `–${t.max_hq}`}</td>
+      <td>${rewardChipsHtml(t.rewards, ICONS, '../', 6)}</td>
+      <td>${rewardChipsHtml(daily, ICONS, '../', 6)}</td>
+    </tr>`;
+  }).join('') || '<tr><td colspan="4">No truck configurations match that HQ / quality filter.</td></tr>';
 }
 
 async function init() {
   try {
-    const res = await fetch('../data/events_shops.json');
+    const [res, icons] = await Promise.all([
+      fetch('../data/events_shops.json'),
+      loadItemIcons('../'),
+    ]);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     DATA = await res.json();
-
-    renderBlackMarket();
+    ICONS = icons;
 
     const poolOpts = [
       ...DATA.draw_pools.map(p => `<option value="draw:${p.group}">Prize Draw Group ${p.group} (${p.entries.length} rewards)</option>`),
@@ -138,7 +170,7 @@ async function init() {
 
     const rules = DATA.replacement_rewards.rules || [];
     const sec = rules[0]?.display_seconds || 604800;
-    $('rep-rules').textContent = `${rules.length} replacement rule groups configured; conversion button shows for ${Math.round(sec / 86400)} days (${sec.toLocaleString('en-US')}s).`;
+    $('rep-rules').textContent = `${rules.length} replacement rule groups configured; conversion button shows for ${Math.round(sec / 86400)} days (${fmtNum(sec)}s).`;
     const repGroups = [...new Set(DATA.replacement_rewards.tiers.map(t => t.group_id))];
     $('rep-group').innerHTML = `<option value="all">All groups (${DATA.replacement_rewards.tiers.length} tiers)</option>`
       + repGroups.map(g => `<option value="${g}">Group ${g}</option>`).join('');
@@ -147,20 +179,30 @@ async function init() {
       + DATA.shops.map(s => `<option value="${s.shop_type}">${esc(s.name)} — ${esc(s.currency)} (${s.entry_count})</option>`).join('');
 
     const ep = DATA.escort.parameters || {};
-    $('escort-params').innerHTML = `
-      <div class="stat"><span>Daily escort carts</span><b>${esc(ep.Escort_Cart_Number || '—')}</b></div>
-      <div class="stat"><span>Max robberies / day</span><b>${esc(ep.Max_Rob_Times_Per_Day || '—')}</b></div>
-      <div class="stat"><span>Times a truck can be robbed</span><b>${esc(ep.Personal_Can_Be_Robbed_Count || '—')}</b></div>
-    `;
+    $('escort-params').innerHTML = `<div class="kpi-grid">
+      <div class="kpi-card"><small>Daily Escort Carts</small><strong>${esc(ep.Escort_Cart_Number || '—')}</strong></div>
+      <div class="kpi-card"><small>Max Robberies / Day</small><strong>${esc(ep.Max_Rob_Times_Per_Day || '—')}</strong></div>
+      <div class="kpi-card"><small>Robbable Per Truck</small><strong>${esc(ep.Personal_Can_Be_Robbed_Count || '—')}</strong></div>
+    </div>`;
 
+    $('bm-keys').addEventListener('input', renderBlackMarket);
     $('pool-kind').addEventListener('change', renderDrawPool);
     $('draw-count').addEventListener('input', renderDrawPool);
     $('rep-group').addEventListener('change', renderReplacement);
     $('shop-select').addEventListener('change', renderShops);
+    $('shop-sort').addEventListener('change', renderShops);
     $('shop-search').addEventListener('input', renderShops);
+    $('shop-pills').addEventListener('click', e => {
+      const btn = e.target.closest('button[data-cur]');
+      if (!btn) return;
+      shopCurrencyFilter = btn.dataset.cur;
+      for (const b of $('shop-pills').querySelectorAll('button')) b.setAttribute('aria-pressed', b === btn);
+      renderShops();
+    });
     $('escort-hq').addEventListener('input', renderEscort);
     $('escort-rarity').addEventListener('change', renderEscort);
 
+    renderBlackMarket();
     renderDrawPool();
     renderReplacement();
     renderShops();

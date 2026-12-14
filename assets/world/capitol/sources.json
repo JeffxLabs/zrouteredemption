@@ -1,0 +1,168 @@
+{
+  "catalog": "V202612130146",
+  "count": 18,
+  "sprites": {
+    "decree_1": {
+      "source": "SpriteAtlas/UI_Temple.spriteatlas#Icon_UI_Power_Skill_Business",
+      "bundle": "bcb7fad1c84cfb3b5594a311d9a63065+4f827ccce4b577a3f860f9604c564494",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "351e1ef5de23e0a5dc661b8ed4c27d77adde566c498c968b720c5fff864f1108"
+    },
+    "decree_2": {
+      "source": "SpriteAtlas/UI_Temple.spriteatlas#Icon_UI_Power_Skill_Recovery",
+      "bundle": "bcb7fad1c84cfb3b5594a311d9a63065+4f827ccce4b577a3f860f9604c564494",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "0e1d59c3c95c88032a2479e67afb6bc932f0d02e7a43cf230c09beb5c34e3627"
+    },
+    "decree_3": {
+      "source": "SpriteAtlas/UI_Temple.spriteatlas#Icon_UI_Power_Skill_Build",
+      "bundle": "bcb7fad1c84cfb3b5594a311d9a63065+4f827ccce4b577a3f860f9604c564494",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "837b2c785ed0c84ea238c748598a0aa393fe60cf953850b62a8ab976a671af01"
+    },
+    "decree_4": {
+      "source": "SpriteAtlas/UI_Temple.spriteatlas#Icon_UI_Power_Skill_Research",
+      "bundle": "bcb7fad1c84cfb3b5594a311d9a63065+4f827ccce4b577a3f860f9604c564494",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "6b7ca5f1c9a10039077232724ccff19e711c330530ee4ce5714c31dcd24f9716"
+    },
+    "decree_5": {
+      "source": "SpriteAtlas/UI_Temple.spriteatlas#Icon_UI_Power_Skill_Train",
+      "bundle": "bcb7fad1c84cfb3b5594a311d9a63065+4f827ccce4b577a3f860f9604c564494",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "b9fff6fa40024971a642a728352988663b305304c0691d12471575e34f5e7754"
+    },
+    "decree_6": {
+      "source": "SpriteAtlas/UI_Temple.spriteatlas#Icon_UI_Power_Skill_Gather",
+      "bundle": "bcb7fad1c84cfb3b5594a311d9a63065+4f827ccce4b577a3f860f9604c564494",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "e46788b927a1c3ed73c99e290104f96f4798cb0a9250d422a3180e1fe565284c"
+    },
+    "decree_8": {
+      "source": "SpriteAtlas/UI_Temple.spriteatlas#Icon_UI_Power_Skill_Diamond",
+      "bundle": "bcb7fad1c84cfb3b5594a311d9a63065+4f827ccce4b577a3f860f9604c564494",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "ca1546f7d4f772ef82c008f760c56295ae34e7da7d54b447a0537bdef8a5c16c"
+    },
+    "decree_9": {
+      "source": "SpriteAtlas/UI_Temple.spriteatlas#Icon_UI_Power_Skill_Search",
+      "bundle": "bcb7fad1c84cfb3b5594a311d9a63065+4f827ccce4b577a3f860f9604c564494",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "bc1f2f61f165dae1f210a166862ac1811d08c6084b75ddbcbbb135f3d2b63881"
+    },
+    "title_1": {
+      "source": "SpriteAtlas/UI_Temple.spriteatlas#Icon_UI_Power_Main_Title_01",
+      "bundle": "bcb7fad1c84cfb3b5594a311d9a63065+4f827ccce4b577a3f860f9604c564494",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "a25f84b5bc6125a7fdc59be190a369796c418df4dca1e5a7d27fa464d94af251"
+    },
+    "title_10": {
+      "source": "SpriteAtlas/UI_Temple.spriteatlas#Temple_icon_strategy",
+      "bundle": "bcb7fad1c84cfb3b5594a311d9a63065+4f827ccce4b577a3f860f9604c564494",
+      "size": [
+        96,
+        71
+      ],
+      "webp_sha256": "730f74307d393ee5443518056df29dee6631df226b05761544d754037dbf1295"
+    },
+    "title_2": {
+      "source": "SpriteAtlas/UI_Temple.spriteatlas#Icon_UI_Power_Main_Title_02",
+      "bundle": "bcb7fad1c84cfb3b5594a311d9a63065+4f827ccce4b577a3f860f9604c564494",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "23657747113ab4dec85cd32f6c12832c8281775dac8c7d3646d3c89f5c615ed8"
+    },
+    "title_3": {
+      "source": "SpriteAtlas/UI_Temple.spriteatlas#Icon_UI_Power_Main_Title_03",
+      "bundle": "bcb7fad1c84cfb3b5594a311d9a63065+4f827ccce4b577a3f860f9604c564494",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "81e3fa99521cb9e166e47c8f151854b6ec6dbf2ad977ddbfd161ab3bcea5ca74"
+    },
+    "title_4": {
+      "source": "SpriteAtlas/UI_Temple.spriteatlas#Icon_UI_Power_Main_Title_04",
+      "bundle": "bcb7fad1c84cfb3b5594a311d9a63065+4f827ccce4b577a3f860f9604c564494",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "984608ef4724b644d6df7c0d5c11c80f370b1a8da6e55960f3bf31ff78a28a69"
+    },
+    "title_5": {
+      "source": "SpriteAtlas/UI_Temple.spriteatlas#Icon_UI_Power_Main_Title_05",
+      "bundle": "bcb7fad1c84cfb3b5594a311d9a63065+4f827ccce4b577a3f860f9604c564494",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "b511f247f4958f456393a703694e57334846ed7d99fa8c0bdb8751d5f8f1ffd9"
+    },
+    "title_6": {
+      "source": "SpriteAtlas/UI_Temple.spriteatlas#Icon_UI_Power_Main_Title_06",
+      "bundle": "bcb7fad1c84cfb3b5594a311d9a63065+4f827ccce4b577a3f860f9604c564494",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "1f4b03b8aad93a4c9ff7b645ee43f96da68fc210aa057cbc48d074f01499da65"
+    },
+    "title_7": {
+      "source": "SpriteAtlas/UI_Temple.spriteatlas#Icon_UI_Power_Main_Title_07",
+      "bundle": "bcb7fad1c84cfb3b5594a311d9a63065+4f827ccce4b577a3f860f9604c564494",
+      "size": [
+        96,
+        96
+      ],
+      "webp_sha256": "7322ef938932c92a3c58d103ebfb8f1f3c85ee36e18c09ba526f0ec27105044f"
+    },
+    "title_8": {
+      "source": "SpriteAtlas/UI_Temple.spriteatlas#Icon_UI_Power_Main_Conqueror",
+      "bundle": "bcb7fad1c84cfb3b5594a311d9a63065+4f827ccce4b577a3f860f9604c564494",
+      "size": [
+        96,
+        81
+      ],
+      "webp_sha256": "78cc21323340cf3dc6dc05a71103a1482bd2a3e98affedb086125abbad75b258"
+    },
+    "title_9": {
+      "source": "SpriteAtlas/UI_Temple.spriteatlas#Temple_icon_commander",
+      "bundle": "bcb7fad1c84cfb3b5594a311d9a63065+4f827ccce4b577a3f860f9604c564494",
+      "size": [
+        96,
+        64
+      ],
+      "webp_sha256": "9bf4f3945d63a08af84b79282a6d428881671f01dca0982551d9d15ccd6a0c99"
+    }
+  }
+}

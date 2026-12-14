@@ -38,3 +38,44 @@ export function filterEscortTrucks(trucks, hqLevel, quality = 0) {
     return true;
   });
 }
+
+export function drawsForConfidence(pctPerDraw, targetProb = 0.9) {
+  const p = Math.max(0, Math.min(100, Number(pctPerDraw) || 0)) / 100;
+  const target = Math.max(0, Math.min(0.999999, Number(targetProb) || 0.9));
+  if (p <= 0) return Infinity;
+  if (p >= 1) return 1;
+  return Math.ceil(Math.log(1 - target) / Math.log(1 - p));
+}
+
+export function estimateBlackMarketKeys(blackMarket, keys) {
+  const k = Math.max(0, Math.floor(Number(keys) || 0));
+  const sweepUnlock = Number(blackMarket?.sweep_unlock_cost) || 100;
+  const skipUnlock = Number(blackMarket?.skip_unlock_cost) || 50;
+  const expectedBySymbol = (blackMarket?.symbols || []).map(s => ({
+    id: s.id,
+    pct: s.pct,
+    expectedHits: Math.round(((k * (Number(s.pct) || 0)) / 100) * 100) / 100,
+  }));
+  const expectedCombos = (blackMarket?.combos || []).map(c => ({
+    id: c.id,
+    combo_size: c.combo_size,
+    symbol_id: c.symbol_id,
+    expectedHits: Math.round(((k * (Number(c.display_probability) || 0)) / 100) * 100) / 100,
+  }));
+  return {
+    keys: k,
+    spins: k,
+    sweepUnlocked: k >= sweepUnlock,
+    skipUnlocked: k >= skipUnlock,
+    expectedBySymbol,
+    expectedCombos,
+  };
+}
+
+export function calcDailyEscortYield(truck, carts = 4) {
+  const mult = Math.max(0, Math.floor(Number(carts) || 0));
+  return (truck?.rewards || []).map(r => ({
+    ...r,
+    count: (Number(r.count) || 0) * mult,
+  }));
+}

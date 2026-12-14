@@ -1,9 +1,11 @@
+import { loadItemIcons, rewardChipsHtml, progressBarHtml } from '../assets/tool-kit.mjs';
 import { calcVsDay, selectVsWeeklyRewards } from './model.mjs';
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 let DATA = null;
+let ICONS = {};
 let activeDay = 1;
 let activeTreeId = 1;
 let activeTechId = null;
@@ -54,12 +56,14 @@ function renderVsDay() {
   const res = calcVsDay(dayData, vsCounts, currentBuffs(), includeSeason);
 
   $('vs-score-line').innerHTML = `<strong>Day ${res.day} (${esc(res.title)}): ${res.totalPoints.toLocaleString('en-US')} pts</strong> · ${res.unlockedCount} / ${res.chests.length} chests unlocked${res.nextChest ? ` · Next chest at ${res.nextChest.goal.toLocaleString('en-US')}` : ' · All 9 chests unlocked!'}`;
+  const maxGoal = res.chests.length ? res.chests[res.chests.length - 1].goal : 1;
+  $('vs-progress').innerHTML = progressBarHtml(res.totalPoints, maxGoal, res.nextChest ? `Progress to Chest ${res.nextChest.stage}` : 'All 9 daily chests unlocked');
 
   $('vs-chests').innerHTML = res.chests.map(c => `<tr${c.unlocked ? ' class="unlocked"' : ''}>
     <th scope="row">Chest ${c.stage}</th>
     <td>${c.goal.toLocaleString('en-US')}</td>
     <td>${c.tech_gate_name ? esc(c.tech_gate_name) : '—'}</td>
-    <td>${c.rewards.map(r => `${esc(r.name)} ×${r.count.toLocaleString('en-US')}`).join(', ')}</td>
+    <td>${rewardChipsHtml(c.rewards, ICONS, '../', 8)}</td>
     <td>${c.unlocked ? 'Unlocked' : '—'}</td>
   </tr>`).join('');
 
@@ -75,7 +79,7 @@ function renderVsDay() {
     <th scope="row">${esc(w.title)}</th>
     <td>${w.score.toLocaleString('en-US')}</td>
     <td>${esc(w.tips)}</td>
-    <td>${w.rewards.map(r => `${esc(r.name)} ×${r.count}`).join(', ')}</td>
+    <td>${rewardChipsHtml(w.rewards, ICONS, '../', 8)}</td>
   </tr>`).join('');
 }
 
@@ -111,9 +115,13 @@ function renderTechTree() {
 
 async function init() {
   try {
-    const res = await fetch('../data/alliance_systems.json');
+    const [res, icons] = await Promise.all([
+      fetch('../data/alliance_systems.json'),
+      loadItemIcons('../'),
+    ]);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     DATA = await res.json();
+    ICONS = icons;
 
     renderVsDayTabs();
     renderVsBuffInputs();

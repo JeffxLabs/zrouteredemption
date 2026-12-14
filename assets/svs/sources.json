@@ -1,0 +1,420 @@
+{
+  "catalog": "V202612130146",
+  "count": 46,
+  "sprites": {
+    "alliance-boss": {
+      "source": "UI_Sprite/Banner/Activity/Banner_AllianceBoss.png",
+      "bundle": "1941b556abcabe36d51b7f8f7c971937",
+      "size": [
+        640,
+        278
+      ],
+      "webp_sha256": "76f86bba0ad0a6358de6a465b446ba1bfb5c87238e0eddfe2ed3e538d49d730b"
+    },
+    "armsrace-build": {
+      "source": "UI_Sprite/Banner/ArmaRace/Banner_armaRace_build.png",
+      "bundle": "2b8cbf1d210d9ee12610e9418904ce1b",
+      "size": [
+        480,
+        319
+      ],
+      "webp_sha256": "20641e0c0fc90f211fa7f5e2956bd91b1f875d519c4da996cd880bf5903cae7a"
+    },
+    "armsrace-disassemble": {
+      "source": "UI_Sprite/Banner/ArmaRace/Banner_armaRace_disassemble.png",
+      "bundle": "f1cb1775288723c229aa1396767cdfbe",
+      "size": [
+        480,
+        319
+      ],
+      "webp_sha256": "eeb5883cd517d9545b0c8500929b9edbbc3123c928d8ed1024d6ea70f2ec5f77"
+    },
+    "armsrace-hero": {
+      "source": "UI_Sprite/Banner/ArmaRace/Banner_armaRace_hero.png",
+      "bundle": "bd49ad66656d0716d64522f441dfa6bb",
+      "size": [
+        480,
+        319
+      ],
+      "webp_sha256": "7cd0bd539e9bc9df5ea54bd9d9cb3979f1f57711cb61813d0a2acf4d501137b5"
+    },
+    "armsrace-science": {
+      "source": "UI_Sprite/Banner/ArmaRace/Banner_armaRace_science.png",
+      "bundle": "3d1e2fdee364593cf1738c69220f18e3",
+      "size": [
+        480,
+        319
+      ],
+      "webp_sha256": "62b4d5b7188d639782405c5b0c398050fb8930b2a5f3fadd151b0a01a0d55fd0"
+    },
+    "armsrace-soldiers": {
+      "source": "UI_Sprite/Banner/ArmaRace/Banner_armaRace_soldiers.png",
+      "bundle": "6848a0554b3e5b369f46b4e7173a7e5f",
+      "size": [
+        480,
+        319
+      ],
+      "webp_sha256": "14b506177bfcfb010bf02c68a57519368e100b38ca67c249e7114edfe49539e7"
+    },
+    "capitol-banner": {
+      "source": "UI_Sprite/Banner/Temple/congressional_battle_window_banner01.png",
+      "bundle": "1f895c79d853b4ea12880d41b4f57021",
+      "size": [
+        640,
+        334
+      ],
+      "webp_sha256": "aebfea513b2214ea5228153eb3781421e13e6faa9d2a806440c4c22e1e40321a"
+    },
+    "champion-banner": {
+      "source": "UI_Sprite/Others/ChampionsDuel/Champion_banner_01.png",
+      "bundle": "2577acaf6873596ac5e90ea702aaa7ce",
+      "size": [
+        640,
+        227
+      ],
+      "webp_sha256": "75fd3121d7c145baf5ce0e86a82695e8bcc7c15a1055a8ea54c8f78caebcd8c1"
+    },
+    "champion-icon": {
+      "source": "SpriteAtlas/S1_UI_ChampionDuelIcon.spriteatlas#Champion_icon_contest",
+      "bundle": "de53713e4f23e79d8ab50f8794c323b0+1f765be8488467c536ed5938c3dfd02f",
+      "size": [
+        128,
+        124
+      ],
+      "webp_sha256": "e1c7b7d4e92f99e1a43ad3e3a81a981898d9fd04b6f1c6d387e072acfc954ff4"
+    },
+    "city-contest": {
+      "source": "UI_Sprite/Bg_Act/City_bg_Competition.png",
+      "bundle": "27775939ff6d5d9bd30c780edeeef53b",
+      "size": [
+        288,
+        640
+      ],
+      "webp_sha256": "9e26599064d55b92273e9e6bd843a48315583bd9230a74ba109c376a916c8e67"
+    },
+    "dawn-break": {
+      "source": "UI_Sprite/Bg/Activity/Dawn_bg_background.png",
+      "bundle": "0d9c26be94a8f821af7a4794af7b333a",
+      "size": [
+        288,
+        640
+      ],
+      "webp_sha256": "96acdc25c7ec7be1da12fe362a24d6d6a037fd7053140a2d95456de727802a69"
+    },
+    "goldleague-bg": {
+      "source": "UI_Sprite/Bg/Activity/Goldleague_bg_01.png",
+      "bundle": "97fdfdc869ef81d3958b47cc03e125cf",
+      "size": [
+        288,
+        640
+      ],
+      "webp_sha256": "e550489a49fef246950cf47678aa1f99891bb95dd317dfa7a6e92d300a5e07d7"
+    },
+    "goldleague-diamond": {
+      "source": "UI_Sprite/Others/Activity/GoldenLeague/Goldleague_icon_diamond.png",
+      "bundle": "fe8eaee9bbf59fb35bf60d8e122e24c6",
+      "size": [
+        100,
+        128
+      ],
+      "webp_sha256": "f012c595433abc98fdea549f2fadac98bc3e52161af0985caf8f34e96131bbda"
+    },
+    "goldleague-gold": {
+      "source": "UI_Sprite/Others/Activity/GoldenLeague/Goldleague_icon_gold.png",
+      "bundle": "29d8ef83e2697fbf113afab836496356",
+      "size": [
+        95,
+        128
+      ],
+      "webp_sha256": "0f10f4efcdac611921e18c8eaf10bfd724d5f6afd92c611945282367c5052249"
+    },
+    "goldleague-silver": {
+      "source": "UI_Sprite/Others/Activity/GoldenLeague/Goldleague_icon_silver.png",
+      "bundle": "6351783006fb046f48a3b420972a3b53",
+      "size": [
+        97,
+        128
+      ],
+      "webp_sha256": "1e1f2eb661dc378399f87051cc85bff613f076524761397e6e3fee30b9d07307"
+    },
+    "pandora-banner": {
+      "source": "UI_Sprite/Others/Activity/BurstBattle/BurstBattle_banner_01.png",
+      "bundle": "d22ef6f2077c4e2f259dab2fb99eeffa",
+      "size": [
+        640,
+        335
+      ],
+      "webp_sha256": "a79deb7b3ca30067927d3c6718499525350994082625ac6597b792047f2d6149"
+    },
+    "queens-revenge": {
+      "source": "UI_Sprite/Bg_Act/Revenge_bg_02.png",
+      "bundle": "81fa8b01a9dce9e069cfbd2b5a06f41e",
+      "size": [
+        288,
+        640
+      ],
+      "webp_sha256": "53e3ea05b4a299db4212f063c911c69fbf202d0a5cfd9df7796920843e331c29"
+    },
+    "radiation-legion": {
+      "source": "UI_Sprite/Bg_Act/BloodyLegion_bg.png",
+      "bundle": "75105ce797a0c90b9a18fc354b0729f4",
+      "size": [
+        288,
+        640
+      ],
+      "webp_sha256": "bfb6da37591d14aa71370c7ac3fd981c14c2075fc628f0984ae158914aec936d"
+    },
+    "rust-badge-blue1": {
+      "source": "UI_Sprite/Others/Activity/SquadBattle/Arena_5V5_Badge_Blue01.png",
+      "bundle": "6c1975d9276061a0c3d383160b4af61c",
+      "size": [
+        115,
+        128
+      ],
+      "webp_sha256": "d80e701ad25166dc88c95caf1d19b849cf451fbf376bb94116cd2e2376c5b0aa"
+    },
+    "rust-badge-blue2": {
+      "source": "UI_Sprite/Others/Activity/SquadBattle/Arena_5V5_Badge_Blue02.png",
+      "bundle": "93cb53d3830db3b57b7ff489182a49d1",
+      "size": [
+        115,
+        128
+      ],
+      "webp_sha256": "732478d57bff209ca43b1a6352e8c1fa796c364cedf725833f5f82d2dcd84eb4"
+    },
+    "rust-badge-blue3": {
+      "source": "UI_Sprite/Others/Activity/SquadBattle/Arena_5V5_Badge_Blue03.png",
+      "bundle": "89521d684356e032b8e558c155459d57",
+      "size": [
+        115,
+        128
+      ],
+      "webp_sha256": "478b116937c1cac11e4361ad7c3f92f32048142e036d4183b5782f23a41747c7"
+    },
+    "rust-badge-blue4": {
+      "source": "UI_Sprite/Others/Activity/SquadBattle/Arena_5V5_Badge_Blue04.png",
+      "bundle": "f6f8ed3ee07cbcdad9558fe9ce8dcebe",
+      "size": [
+        115,
+        128
+      ],
+      "webp_sha256": "48a499c95e62689f397bcfc102471c575259577426beaad669c58e75dc2d6132"
+    },
+    "rust-badge-mvp": {
+      "source": "UI_Sprite/Others/Activity/SquadBattle/Arena_5V5_Badge_MVP.png",
+      "bundle": "c783fb691d934882aa82cc4e0371b99a",
+      "size": [
+        128,
+        112
+      ],
+      "webp_sha256": "c7ecafb32c881daae26bb5218dcd80c76ef56b94b052e8e432fdb43305449f39"
+    },
+    "rust-badge-purple1": {
+      "source": "UI_Sprite/Others/Activity/SquadBattle/Arena_5V5_Badge_Purple01.png",
+      "bundle": "9abb9acd14a015a9af39c35a4518bf34",
+      "size": [
+        115,
+        128
+      ],
+      "webp_sha256": "ba1421f018c02685835e3926c05795f062f8d5b10df46d5dcc085c8aaf071d54"
+    },
+    "rust-badge-purple2": {
+      "source": "UI_Sprite/Others/Activity/SquadBattle/Arena_5V5_Badge_Purple02.png",
+      "bundle": "095090f1881bcc325d65675b92ba5b84",
+      "size": [
+        115,
+        128
+      ],
+      "webp_sha256": "0aa3d18143d28b62ff10cb63f91e6a47091eaba457e2ab215f6daa4b6910360e"
+    },
+    "rust-badge-purple3": {
+      "source": "UI_Sprite/Others/Activity/SquadBattle/Arena_5V5_Badge_Purple03.png",
+      "bundle": "2bcc96973d88363d23a49ba766fd72ee",
+      "size": [
+        115,
+        128
+      ],
+      "webp_sha256": "22024dc6606e40c1f57543846dc1bbb9de9d023569563a749fac2cfc65d77bb1"
+    },
+    "rust-badge-purple4": {
+      "source": "UI_Sprite/Others/Activity/SquadBattle/Arena_5V5_Badge_Purple04.png",
+      "bundle": "e174d2ddff6fd464b60f9fa76f9db732",
+      "size": [
+        115,
+        128
+      ],
+      "webp_sha256": "0455deacca6e9c310ef889e26191717decc40ad5c2f51cdcf1a474c9ec3faf23"
+    },
+    "rust-badge-red1": {
+      "source": "UI_Sprite/Others/Activity/SquadBattle/Arena_5V5_Badge_Red01.png",
+      "bundle": "4531edee133754d4c4b071eb0a8c3ade",
+      "size": [
+        128,
+        124
+      ],
+      "webp_sha256": "c89f9d003846ff4b998ed870d7900ea2a3d377c299634dc21b7b5b0982deb1d5"
+    },
+    "rust-badge-red2": {
+      "source": "UI_Sprite/Others/Activity/SquadBattle/Arena_5V5_Badge_Red02.png",
+      "bundle": "9a011fb56627ba0b62d6b52bfa8d60ab",
+      "size": [
+        128,
+        115
+      ],
+      "webp_sha256": "7b8e7671488b0a935b9563d7146f6778a304d3b8f02c4d0a3aa2f928181c8726"
+    },
+    "rust-badge-red3": {
+      "source": "UI_Sprite/Others/Activity/SquadBattle/Arena_5V5_Badge_Red03.png",
+      "bundle": "3f3a08a34a6fef87df81521d5bc9a2c3",
+      "size": [
+        128,
+        124
+      ],
+      "webp_sha256": "d8bc3f2e67174e5f1052e4c7f6452a2cad0a98725a7705683b164150186bb49a"
+    },
+    "rust-badge-svp": {
+      "source": "UI_Sprite/Others/Activity/SquadBattle/Arena_5V5_Badge_SVP.png",
+      "bundle": "042f74cbe0a98cd72e74c092c470b0b1",
+      "size": [
+        128,
+        113
+      ],
+      "webp_sha256": "cf0850d21d738a09901247280e95bfc134fb1958f83fb0c143e4e877dcef5a82"
+    },
+    "volcano-box-1": {
+      "source": "SpriteAtlas/UI_Volcano.spriteatlas#Volcano_pic_box01",
+      "bundle": "a098afbaeaa96cf2b00427dd2c8ffe35+281c47ba4a5276cb26c457fb74f982e7",
+      "size": [
+        128,
+        128
+      ],
+      "webp_sha256": "7fd6bd9fedb0a0161dc922892bdf1916c87fd84d4f0f2e304672bf27c88f6b72"
+    },
+    "volcano-box-2": {
+      "source": "SpriteAtlas/UI_Volcano.spriteatlas#Volcano_pic_box02",
+      "bundle": "a098afbaeaa96cf2b00427dd2c8ffe35+281c47ba4a5276cb26c457fb74f982e7",
+      "size": [
+        128,
+        128
+      ],
+      "webp_sha256": "7984e11f21f6c8c3b6cdde7f043ca3db3c159f36a0b72786d7dea168b68573c6"
+    },
+    "volcano-box-3": {
+      "source": "SpriteAtlas/UI_Volcano.spriteatlas#Volcano_pic_box03",
+      "bundle": "a098afbaeaa96cf2b00427dd2c8ffe35+281c47ba4a5276cb26c457fb74f982e7",
+      "size": [
+        128,
+        128
+      ],
+      "webp_sha256": "e8f7e6efd8bd0d5be9184821d49984d84607badfb721d86c46466719ff95f279"
+    },
+    "volcano-box-4": {
+      "source": "SpriteAtlas/UI_Volcano.spriteatlas#Volcano_pic_box04",
+      "bundle": "a098afbaeaa96cf2b00427dd2c8ffe35+281c47ba4a5276cb26c457fb74f982e7",
+      "size": [
+        128,
+        128
+      ],
+      "webp_sha256": "6e667a181d2da2eb90809790a32f1d131b2ac74ebd640d374b8e591164a93f1f"
+    },
+    "volcano-explosion": {
+      "source": "UI_Sprite/Bg/Activity/Volcano_bg_explosion.png",
+      "bundle": "7b1b546724c25b91f776e0a045501c77",
+      "size": [
+        438,
+        640
+      ],
+      "webp_sha256": "771748ccc5b5d1e5aef3868875e4669fbbc3828db840d84880f767436f0a8ef7"
+    },
+    "volcano-guide-1": {
+      "source": "UI_Sprite/Bg/Activity/Volcano_bg_guide01.png",
+      "bundle": "b8e82e708eb682c1983156a43fd79823",
+      "size": [
+        216,
+        480
+      ],
+      "webp_sha256": "3aa144e831a06122ff20c37494a6dc5cc0ae6236ead4210b1a73a2cccb99556e"
+    },
+    "volcano-guide-2": {
+      "source": "UI_Sprite/Bg/Activity/Volcano_bg_guide02.png",
+      "bundle": "6700fa1fac416a59b939db7660806ad7",
+      "size": [
+        216,
+        480
+      ],
+      "webp_sha256": "41c127e9722aa480c206e60c0d30fab94c59b6f36ba443015b02e421b4aedf22"
+    },
+    "volcano-guide-3": {
+      "source": "UI_Sprite/Bg/Activity/Volcano_bg_guide03.png",
+      "bundle": "c7ad1a2abb3d56c8e74f0648bb5905a4",
+      "size": [
+        216,
+        480
+      ],
+      "webp_sha256": "1ca36361d82dd1826fb780a5f63d46d6837015e3dda4957342209a126b49f9f9"
+    },
+    "volcano-guide-4": {
+      "source": "UI_Sprite/Bg/Activity/Volcano_bg_guide04.png",
+      "bundle": "d777ebaa1c00d2632eea6a0811ba1404",
+      "size": [
+        216,
+        480
+      ],
+      "webp_sha256": "f408323a6627738681693bdf62721bcada386c3f5545055dadcb55d820035379"
+    },
+    "volcano-map": {
+      "source": "SpriteAtlas/UI_Volcano.spriteatlas#worldMap_img_Volcano",
+      "bundle": "a098afbaeaa96cf2b00427dd2c8ffe35+281c47ba4a5276cb26c457fb74f982e7",
+      "size": [
+        80,
+        80
+      ],
+      "webp_sha256": "387280fdd5011e604c62de4be48d3042c09346064c6a697591a36107ab654ab6"
+    },
+    "volcano-ore-crystal": {
+      "source": "SpriteAtlas/UI_Volcano.spriteatlas#Volcano_pic_illustration05",
+      "bundle": "a098afbaeaa96cf2b00427dd2c8ffe35+281c47ba4a5276cb26c457fb74f982e7",
+      "size": [
+        136,
+        117
+      ],
+      "webp_sha256": "a9f1576fb5ee5483b31f4f007983be70661004fe526fe2162fb0b44e6dc49008"
+    },
+    "volcano-ore-fragment": {
+      "source": "SpriteAtlas/UI_Volcano.spriteatlas#Volcano_pic_illustration03",
+      "bundle": "a098afbaeaa96cf2b00427dd2c8ffe35+281c47ba4a5276cb26c457fb74f982e7",
+      "size": [
+        127,
+        80
+      ],
+      "webp_sha256": "0f2e82bdeeeef280656cdc0e8fedc1aacb43f3265966e85b89ce8238e52f73d7"
+    },
+    "volcano-ore-raw": {
+      "source": "SpriteAtlas/UI_Volcano.spriteatlas#Volcano_pic_illustration04",
+      "bundle": "a098afbaeaa96cf2b00427dd2c8ffe35+281c47ba4a5276cb26c457fb74f982e7",
+      "size": [
+        127,
+        101
+      ],
+      "webp_sha256": "caf30bddfe17bcb90579684ebd31e61c055beb82a91c988877f8a38e9e911dfc"
+    },
+    "warzone-expedition": {
+      "source": "UI_Sprite/Bg_Act/WarzoneExpedition_banner.png",
+      "bundle": "5ef14a90df7128e588808a00bf9cfe69",
+      "size": [
+        640,
+        196
+      ],
+      "webp_sha256": "81d658642aa6d8ac75f6672b76b91f9a49d226a6193588722585f36b424a7094"
+    },
+    "weekend-boss": {
+      "source": "UI_Sprite/Bg/WeekendBoss/WeekendBoss_bg_01.png",
+      "bundle": "6563f850f413ff730a9ce69a256fde96",
+      "size": [
+        288,
+        640
+      ],
+      "webp_sha256": "f10d574da167dc4cc5f6a98d5125e441446974000344cf8d376dfa8a84ba62af"
+    }
+  }
+}

@@ -123,7 +123,8 @@
             "type": 10007,
             "value": 0.05
           }
-        ]
+        ],
+        "icon": "title_1.webp"
       },
       {
         "id": 2,
@@ -146,7 +147,8 @@
             "type": 20018,
             "value": 0.1
           }
-        ]
+        ],
+        "icon": "title_2.webp"
       },
       {
         "id": 3,
@@ -165,7 +167,8 @@
             "type": 20022,
             "value": 0.2
           }
-        ]
+        ],
+        "icon": "title_3.webp"
       },
       {
         "id": 4,
@@ -184,7 +187,8 @@
             "type": 20018,
             "value": 0.2
           }
-        ]
+        ],
+        "icon": "title_4.webp"
       },
       {
         "id": 5,
@@ -203,7 +207,8 @@
             "type": 20008,
             "value": 0.25
           }
-        ]
+        ],
+        "icon": "title_5.webp"
       },
       {
         "id": 6,
@@ -222,7 +227,8 @@
             "type": 20005,
             "value": 0.25
           }
-        ]
+        ],
+        "icon": "title_6.webp"
       },
       {
         "id": 7,
@@ -245,7 +251,8 @@
             "type": 20003,
             "value": 1.0
           }
-        ]
+        ],
+        "icon": "title_7.webp"
       },
       {
         "id": 8,
@@ -272,7 +279,8 @@
             "type": 10107,
             "value": 0.05
           }
-        ]
+        ],
+        "icon": "title_8.webp"
       },
       {
         "id": 9,
@@ -291,7 +299,8 @@
             "type": 20008,
             "value": 0.6
           }
-        ]
+        ],
+        "icon": "title_9.webp"
       },
       {
         "id": 10,
@@ -310,7 +319,8 @@
             "type": 10107,
             "value": 0.05
           }
-        ]
+        ],
+        "icon": "title_10.webp"
       }
     ],
     "decrees": [
@@ -322,7 +332,8 @@
         "duration_sec": 0,
         "cost": 3000,
         "daily_count": 3,
-        "occupy_count": 0
+        "occupy_count": 0,
+        "icon": "decree_1.webp"
       },
       {
         "id": 2,
@@ -332,7 +343,8 @@
         "duration_sec": 259200,
         "cost": 10000,
         "daily_count": -1,
-        "occupy_count": 0
+        "occupy_count": 0,
+        "icon": "decree_2.webp"
       },
       {
         "id": 3,
@@ -342,7 +354,8 @@
         "duration_sec": 86400,
         "cost": 3000,
         "daily_count": -1,
-        "occupy_count": 0
+        "occupy_count": 0,
+        "icon": "decree_3.webp"
       },
       {
         "id": 4,
@@ -352,7 +365,8 @@
         "duration_sec": 86400,
         "cost": 3000,
         "daily_count": -1,
-        "occupy_count": 0
+        "occupy_count": 0,
+        "icon": "decree_4.webp"
       },
       {
         "id": 5,
@@ -362,7 +376,8 @@
         "duration_sec": 604800,
         "cost": 5000,
         "daily_count": -1,
-        "occupy_count": 0
+        "occupy_count": 0,
+        "icon": "decree_5.webp"
       },
       {
         "id": 6,
@@ -372,7 +387,8 @@
         "duration_sec": 86400,
         "cost": 3000,
         "daily_count": -1,
-        "occupy_count": 0
+        "occupy_count": 0,
+        "icon": "decree_6.webp"
       }
     ],
     "unlocalized_decree_count": 2
