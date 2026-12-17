@@ -3,13 +3,13 @@
     "package": "com.zroute.global",
     "app_version": "1.44.05",
     "version_code": 362,
-    "catalog_version": "V202612130146",
+    "catalog_version": "V202612161817",
     "split_sha256": {
       "base.apk": "bbb6bed4a4c840cd01bf6db37d3b7a81340af5d9ecd199a1126a7d79d07431a4",
       "base_assets.apk": "537bf41d095ac9fea730688b7b84c3463efff4df23490df1b137bb12d5115dd8",
       "config.arm64_v8a.apk": "326c6a7bb016873734fb99aa9716ad931f1649145c423674b2bc8b3bd303392e"
     },
-    "catalog_sha256": "e22c081fa21ff73f499d5fd109acb14acdb3055a9c433c08efb3bb86715e4ba7",
+    "catalog_sha256": "ec133de31356180d18dc6a382f1d2b5e91069071b1232c6f9e8afdbdeb1adc3e",
     "bundled_catalog_version": "V202611261500",
     "bundled_catalog_sha256": "b7446e40a5dbe601d2cc3a03f2afea2f4522348a5001cca3d64114053bf70574",
     "catalog_origin": "post_launch_download"
@@ -17,21 +17,62 @@
   "all_hero_bonus_note": "Attribute bonuses apply to all heroes.",
   "configured_appearances": [
     {
-      "id": 300061,
-      "hero_id": 30006,
-      "hero_name": "Monroe",
+      "id": 100071,
+      "hero_id": 10007,
+      "hero_name": "Arnold",
       "name": "Exclusive Weapon Appearance I",
       "unlock_type": 1,
       "quality": 5,
-      "art": "monroe_weapons.webp",
+      "art": "arnold_weapons.webp",
       "benefits": [],
       "configured_in_table": true
     },
     {
-      "id": 300062,
+      "id": 100073,
+      "hero_id": 10007,
+      "hero_name": "Arnold",
+      "name": "Exclusive Weapon Appearance II",
+      "unlock_type": 1,
+      "quality": 5,
+      "art": "arnold_weapons.webp",
+      "benefits": [],
+      "configured_in_table": true
+    },
+    {
+      "id": 100074,
+      "hero_id": 10007,
+      "hero_name": "Arnold",
+      "name": "Arnold-Freedom Sentinel",
+      "unlock_type": 3,
+      "quality": 5,
+      "art": "arnold_skin01.webp",
+      "benefits": [
+        {
+          "type": 10125,
+          "name": "Warrior Hero HP",
+          "param_type": 2,
+          "value": 10000.0
+        },
+        {
+          "type": 10126,
+          "name": "Warrior Hero ATK",
+          "param_type": 2,
+          "value": 238.0
+        },
+        {
+          "type": 10127,
+          "name": "Warrior Hero DEF",
+          "param_type": 2,
+          "value": 47.0
+        }
+      ],
+      "configured_in_table": true
+    },
+    {
+      "id": 300061,
       "hero_id": 30006,
       "hero_name": "Monroe",
-      "name": "Exclusive Weapon Appearance II",
+      "name": "Exclusive Weapon Appearance I",
       "unlock_type": 1,
       "quality": 5,
       "art": "monroe_weapons.webp",
@@ -80,21 +121,32 @@
       "configured_in_table": true
     },
     {
-      "id": 500061,
-      "hero_id": 50006,
-      "hero_name": "Leah",
+      "id": 500041,
+      "hero_id": 50004,
+      "hero_name": "Bekka",
       "name": "Exclusive Weapon Appearance I",
       "unlock_type": 1,
       "quality": 5,
-      "art": "leah_weapons.webp",
+      "art": "bekka_weapons.webp",
       "benefits": [],
       "configured_in_table": true
     },
     {
-      "id": 500062,
+      "id": 500043,
+      "hero_id": 50004,
+      "hero_name": "Bekka",
+      "name": "Exclusive Weapon Appearance II",
+      "unlock_type": 1,
+      "quality": 5,
+      "art": "bekka_weapons.webp",
+      "benefits": [],
+      "configured_in_table": true
+    },
+    {
+      "id": 500061,
       "hero_id": 50006,
       "hero_name": "Leah",
-      "name": "Exclusive Weapon Appearance II",
+      "name": "Exclusive Weapon Appearance I",
       "unlock_type": 1,
       "quality": 5,
       "art": "leah_weapons.webp",
@@ -124,7 +176,7 @@
       "configured_in_table": true
     },
     {
-      "id": 500112,
+      "id": 500113,
       "hero_id": 50011,
       "hero_name": "Yana",
       "name": "Exclusive Weapon Appearance II",
@@ -135,13 +187,24 @@
       "configured_in_table": true
     },
     {
-      "id": 500113,
-      "hero_id": 50011,
-      "hero_name": "Yana",
+      "id": 500121,
+      "hero_id": 50012,
+      "hero_name": "Victor",
+      "name": "Exclusive Weapon Appearance I",
+      "unlock_type": 1,
+      "quality": 5,
+      "art": "victor_weapons.webp",
+      "benefits": [],
+      "configured_in_table": true
+    },
+    {
+      "id": 500123,
+      "hero_id": 50012,
+      "hero_name": "Victor",
       "name": "Exclusive Weapon Appearance II",
       "unlock_type": 1,
       "quality": 5,
-      "art": "yana_weapons.webp",
+      "art": "victor_weapons.webp",
       "benefits": [],
       "configured_in_table": true
     }

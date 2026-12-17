@@ -1,5 +1,5 @@
 {
-  "source": "V202612130146",
+  "source": "V202612161817",
   "season_caps": {
     "S1": 40,
     "S2": 70
@@ -221,6 +221,86 @@
     {
       "level": 50,
       "exp": 34300000
+    },
+    {
+      "level": 51,
+      "exp": 35550000
+    },
+    {
+      "level": 52,
+      "exp": 36800000
+    },
+    {
+      "level": 53,
+      "exp": 38050000
+    },
+    {
+      "level": 54,
+      "exp": 39300000
+    },
+    {
+      "level": 55,
+      "exp": 40550000
+    },
+    {
+      "level": 56,
+      "exp": 42050000
+    },
+    {
+      "level": 57,
+      "exp": 43550000
+    },
+    {
+      "level": 58,
+      "exp": 45050000
+    },
+    {
+      "level": 59,
+      "exp": 46550000
+    },
+    {
+      "level": 60,
+      "exp": 48050000
+    },
+    {
+      "level": 61,
+      "exp": 49550000
+    },
+    {
+      "level": 62,
+      "exp": 51050000
+    },
+    {
+      "level": 63,
+      "exp": 52550000
+    },
+    {
+      "level": 64,
+      "exp": 54050000
+    },
+    {
+      "level": 65,
+      "exp": 55550000
+    },
+    {
+      "level": 66,
+      "exp": 57050000
+    },
+    {
+      "level": 67,
+      "exp": 58550000
+    },
+    {
+      "level": 68,
+      "exp": 60050000
+    },
+    {
+      "level": 69,
+      "exp": 61550000
+    },
+    {
+      "level": 70,
+      "exp": 63050000
     }
   ],
   "skills": [
@@ -739,7 +819,7 @@
       "active": true,
       "cooldown_sec": 84600,
       "name": "Supply Drop",
-      "icon": "assets/season-1/icons/class-engineer.webp",
+      "icon": "assets/season-1/icons/1119.webp",
       "ranks": [
         {
           "rank": 1,
@@ -772,7 +852,7 @@
       "active": false,
       "cooldown_sec": 0,
       "name": "Hold the Line",
-      "icon": "assets/season-1/icons/class-engineer.webp",
+      "icon": "assets/season-1/icons/1120.webp",
       "ranks": [
         {
           "rank": 1,
@@ -805,7 +885,7 @@
       "active": true,
       "cooldown_sec": 430200,
       "name": "Random Visitor",
-      "icon": "assets/season-1/icons/class-engineer.webp",
+      "icon": "assets/season-1/icons/1121.webp",
       "ranks": [
         {
           "rank": 1,
@@ -838,27 +918,291 @@
       "active": true,
       "cooldown_sec": 257400,
       "name": "Siege Mine",
-      "icon": "assets/season-1/icons/class-engineer.webp",
+      "icon": "assets/season-1/icons/1122.webp",
       "ranks": [
         {
           "rank": 1,
-          "effect": "Place on empty ground in this Warzone. When triggered, reduce target City Defense by 500. Mine lasts 24h. Cooldown: 72h. Store up to 2."
+          "effect": "Place on empty ground in this Warzone. When triggered, reduce target City Defense by 500. Mine lasts 24h. Replenishes 1 every 72h. Store up to 2."
         },
         {
           "rank": 2,
-          "effect": "Place on empty ground in this Warzone. When triggered, reduce target City Defense by 1000. Mine lasts 24h. Cooldown: 72h. Store up to 2."
+          "effect": "Place on empty ground in this Warzone. When triggered, reduce target City Defense by 1000. Mine lasts 24h. Replenishes 1 every 72h. Store up to 2."
         },
         {
           "rank": 3,
-          "effect": "Place on empty ground in this Warzone. When triggered, reduce target City Defense by 1500. Mine lasts 24h. Cooldown: 72h. Store up to 2."
+          "effect": "Place on empty ground in this Warzone. When triggered, reduce target City Defense by 1500. Mine lasts 24h. Replenishes 1 every 72h. Store up to 2."
         },
         {
           "rank": 4,
-          "effect": "Place on empty ground in this Warzone. When triggered, reduce target City Defense by 2000. Mine lasts 24h. Cooldown: 72h. Store up to 2."
+          "effect": "Place on empty ground in this Warzone. When triggered, reduce target City Defense by 2000. Mine lasts 24h. Replenishes 1 every 72h. Store up to 2."
         },
         {
           "rank": 5,
-          "effect": "Place on empty ground in this Warzone. When triggered, reduce target City Defense by 2500. Mine lasts 24h. Cooldown: 72h. Store up to 2."
+          "effect": "Place on empty ground in this Warzone. When triggered, reduce target City Defense by 2500. Mine lasts 24h. Replenishes 1 every 72h. Store up to 2."
+        }
+      ]
+    },
+    {
+      "id": 1123,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 55,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Double Luck",
+      "icon": "assets/season-1/icons/1123.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "5% chance to double rewards when claiming Daily Quest Point Chests!"
+        },
+        {
+          "rank": 2,
+          "effect": "10% chance to double rewards when claiming Daily Quest Point Chests!"
+        },
+        {
+          "rank": 3,
+          "effect": "15% chance to double rewards when claiming Daily Quest Point Chests!"
+        },
+        {
+          "rank": 4,
+          "effect": "20% chance to double rewards when claiming Daily Quest Point Chests!"
+        },
+        {
+          "rank": 5,
+          "effect": "25% chance to double rewards when claiming Daily Quest Point Chests!"
+        }
+      ]
+    },
+    {
+      "id": 1124,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 55,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Help Boost",
+      "icon": "assets/season-1/icons/1124.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Ally Help time reduction +30s."
+        },
+        {
+          "rank": 2,
+          "effect": "Ally Help time reduction +60s."
+        },
+        {
+          "rank": 3,
+          "effect": "Ally Help time reduction +90s."
+        },
+        {
+          "rank": 4,
+          "effect": "Ally Help time reduction +120s."
+        },
+        {
+          "rank": 5,
+          "effect": "Ally Help time reduction +150s."
+        }
+      ]
+    },
+    {
+      "id": 1125,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 60,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Gathering Speed",
+      "icon": "assets/season-1/icons/1125.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Resource gathering speed +5%."
+        },
+        {
+          "rank": 2,
+          "effect": "Resource gathering speed +10%."
+        },
+        {
+          "rank": 3,
+          "effect": "Resource gathering speed +15%."
+        },
+        {
+          "rank": 4,
+          "effect": "Resource gathering speed +20%."
+        },
+        {
+          "rank": 5,
+          "effect": "Resource gathering speed +25%."
+        }
+      ]
+    },
+    {
+      "id": 1126,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 60,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "First Aid Expert",
+      "icon": "assets/season-1/icons/1126.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Proportion of Soldiers sent to Emergency Center upon defeat +1%."
+        },
+        {
+          "rank": 2,
+          "effect": "Proportion of Soldiers sent to Emergency Center upon defeat +2%."
+        },
+        {
+          "rank": 3,
+          "effect": "Proportion of Soldiers sent to Emergency Center upon defeat +3%."
+        },
+        {
+          "rank": 4,
+          "effect": "Proportion of Soldiers sent to Emergency Center upon defeat +4%."
+        },
+        {
+          "rank": 5,
+          "effect": "Proportion of Soldiers sent to Emergency Center upon defeat +5%."
+        }
+      ]
+    },
+    {
+      "id": 1127,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 65,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Battlefield Cleanup",
+      "icon": "assets/season-1/icons/1127.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Food, Metal, Oil, and Iron Mine resources gained from defeating Food Zombies, Metal Zombies, Oil Zombies, and Elite Hordes +2%."
+        },
+        {
+          "rank": 2,
+          "effect": "Food, Metal, Oil, and Iron Mine resources gained from defeating Food Zombies, Metal Zombies, Oil Zombies, and Elite Hordes +4%."
+        },
+        {
+          "rank": 3,
+          "effect": "Food, Metal, Oil, and Iron Mine resources gained from defeating Food Zombies, Metal Zombies, Oil Zombies, and Elite Hordes +6%."
+        },
+        {
+          "rank": 4,
+          "effect": "Food, Metal, Oil, and Iron Mine resources gained from defeating Food Zombies, Metal Zombies, Oil Zombies, and Elite Hordes +8%."
+        },
+        {
+          "rank": 5,
+          "effect": "Food, Metal, Oil, and Iron Mine resources gained from defeating Food Zombies, Metal Zombies, Oil Zombies, and Elite Hordes +10%."
+        }
+      ]
+    },
+    {
+      "id": 1128,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 65,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Construction Speed",
+      "icon": "assets/season-1/icons/1128.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Building speed +5%."
+        },
+        {
+          "rank": 2,
+          "effect": "Building speed +10%."
+        },
+        {
+          "rank": 3,
+          "effect": "Building speed +15%."
+        },
+        {
+          "rank": 4,
+          "effect": "Building speed +20%."
+        },
+        {
+          "rank": 5,
+          "effect": "Building speed +25%."
+        }
+      ]
+    },
+    {
+      "id": 1129,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 70,
+      "max_rank": 5,
+      "active": true,
+      "cooldown_sec": 0,
+      "name": "Instant Gathering",
+      "icon": "assets/season-1/icons/1129.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Use to have Squads currently gathering at [Personal Gathering Sites] instantly collect all remaining resources and return (up to each Squad's load capacity). CD: 119.5h. Only usable in your Warzone."
+        },
+        {
+          "rank": 2,
+          "effect": "Use to have Squads currently gathering at [Personal Gathering Sites] instantly collect all remaining resources and return (up to each Squad's load capacity). CD: 119.5h. Only usable in your Warzone."
+        },
+        {
+          "rank": 3,
+          "effect": "Use to have Squads currently gathering at [Personal Gathering Sites] instantly collect all remaining resources and return (up to each Squad's load capacity). CD: 119.5h. Only usable in your Warzone."
+        },
+        {
+          "rank": 4,
+          "effect": "Use to have Squads currently gathering at [Personal Gathering Sites] instantly collect all remaining resources and return (up to each Squad's load capacity). CD: 119.5h. Only usable in your Warzone."
+        },
+        {
+          "rank": 5,
+          "effect": "Use to have Squads currently gathering at [Personal Gathering Sites] instantly collect all remaining resources and return (up to each Squad's load capacity). CD: 119.5h. Only usable in your Warzone."
+        }
+      ]
+    },
+    {
+      "id": 1130,
+      "tree": "engineer",
+      "valid_season": 0,
+      "require_level": 70,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Monster Tracking",
+      "icon": "assets/season-1/icons/1130.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "March speed toward monsters +5%."
+        },
+        {
+          "rank": 2,
+          "effect": "March speed toward monsters +10%."
+        },
+        {
+          "rank": 3,
+          "effect": "March speed toward monsters +15%."
+        },
+        {
+          "rank": 4,
+          "effect": "March speed toward monsters +20%."
+        },
+        {
+          "rank": 5,
+          "effect": "March speed toward monsters +25%."
         }
       ]
     },
@@ -1405,7 +1749,7 @@
       "active": false,
       "cooldown_sec": 0,
       "name": "Base Fortification",
-      "icon": "assets/season-1/icons/class-war-leader.webp",
+      "icon": "assets/season-1/icons/2119.webp",
       "ranks": [
         {
           "rank": 1,
@@ -1438,7 +1782,7 @@
       "active": false,
       "cooldown_sec": 0,
       "name": "Rally Defense",
-      "icon": "assets/season-1/icons/class-war-leader.webp",
+      "icon": "assets/season-1/icons/2120.webp",
       "ranks": [
         {
           "rank": 1,
@@ -1471,7 +1815,7 @@
       "active": false,
       "cooldown_sec": 0,
       "name": "Assault",
-      "icon": "assets/season-1/icons/class-war-leader.webp",
+      "icon": "assets/season-1/icons/2121.webp",
       "ranks": [
         {
           "rank": 1,
@@ -1504,27 +1848,275 @@
       "active": true,
       "cooldown_sec": 257400,
       "name": "Anti-Infantry Mine",
-      "icon": "assets/season-1/icons/class-war-leader.webp",
+      "icon": "assets/season-1/icons/2122.webp",
       "ranks": [
         {
           "rank": 1,
-          "effect": "Deploy on open ground in this War Zone. Once triggered, 50 soldiers in the target Parade Ground will be killed. The landmine lasts 24 hours, with a 72-hour cooldown. Max 2 can be stored."
+          "effect": "Place on empty ground in this Warzone. When triggered, kill 50 soldiers in the target Drill Ground. Mine lasts 24h. Replenishes 1 every 72h. Store up to 2."
         },
         {
           "rank": 2,
-          "effect": "Deploy on open ground in this War Zone. Once triggered, 100 soldiers in the target Parade Ground will be killed. The landmine lasts 24 hours, with a 72-hour cooldown. Max 2 can be stored."
+          "effect": "Place on empty ground in this Warzone. When triggered, kill 100 soldiers in the target Drill Ground. Mine lasts 24h. Replenishes 1 every 72h. Store up to 2."
         },
         {
           "rank": 3,
-          "effect": "Deploy on open ground in this War Zone. Once triggered, 150 soldiers in the target Parade Ground will be killed. The landmine lasts 24 hours, with a 72-hour cooldown. Max 2 can be stored."
+          "effect": "Place on empty ground in this Warzone. When triggered, kill 150 soldiers in the target Drill Ground. Mine lasts 24h. Replenishes 1 every 72h. Store up to 2."
         },
         {
           "rank": 4,
-          "effect": "Deploy on open ground in this War Zone. Once triggered, 200 soldiers in the target Parade Ground will be killed. The landmine lasts 24 hours, with a 72-hour cooldown. Max 2 can be stored."
+          "effect": "Place on empty ground in this Warzone. When triggered, kill 200 soldiers in the target Drill Ground. Mine lasts 24h. Replenishes 1 every 72h. Store up to 2."
         },
         {
           "rank": 5,
-          "effect": "Deploy on open ground in this War Zone. Once triggered, 250 soldiers in the target Parade Ground will be killed. The landmine lasts 24 hours, with a 72-hour cooldown. Max 2 can be stored."
+          "effect": "Place on empty ground in this Warzone. When triggered, kill 250 soldiers in the target Drill Ground. Mine lasts 24h. Replenishes 1 every 72h. Store up to 2."
+        }
+      ]
+    },
+    {
+      "id": 2123,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 55,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Super Frenzy",
+      "icon": "assets/season-1/icons/2123.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Max War Frenzy duration +5m, with an extra 1% Hero ATK during War Frenzy (Requires max-level War Frenzy to learn)."
+        },
+        {
+          "rank": 2,
+          "effect": "Max War Frenzy duration +5m, with an extra 2% Hero ATK during War Frenzy (Requires max-level War Frenzy to learn)."
+        },
+        {
+          "rank": 3,
+          "effect": "Max War Frenzy duration +5m, with an extra 3% Hero ATK during War Frenzy (Requires max-level War Frenzy to learn)."
+        },
+        {
+          "rank": 4,
+          "effect": "Max War Frenzy duration +5m, with an extra 4% Hero ATK during War Frenzy (Requires max-level War Frenzy to learn)."
+        },
+        {
+          "rank": 5,
+          "effect": "Max War Frenzy duration +5m, with an extra 5% Hero ATK during War Frenzy (Requires max-level War Frenzy to learn)."
+        }
+      ]
+    },
+    {
+      "id": 2124,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 55,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Rally Assault",
+      "icon": "assets/season-1/icons/2124.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "When starting a rally in world PvP battles, enemy soldier death rate +1%."
+        },
+        {
+          "rank": 2,
+          "effect": "When starting a rally in world PvP battles, enemy soldier death rate +2%."
+        },
+        {
+          "rank": 3,
+          "effect": "When starting a rally in world PvP battles, enemy soldier death rate +3%."
+        },
+        {
+          "rank": 4,
+          "effect": "When starting a rally in world PvP battles, enemy soldier death rate +4%."
+        },
+        {
+          "rank": 5,
+          "effect": "When starting a rally in world PvP battles, enemy soldier death rate +5%."
+        }
+      ]
+    },
+    {
+      "id": 2125,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 60,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Defense Upgrade",
+      "icon": "assets/season-1/icons/2125.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Damage Reduction +1%."
+        },
+        {
+          "rank": 2,
+          "effect": "Damage Reduction +2%."
+        },
+        {
+          "rank": 3,
+          "effect": "Damage Reduction +3%."
+        },
+        {
+          "rank": 4,
+          "effect": "Damage Reduction +4%."
+        },
+        {
+          "rank": 5,
+          "effect": "Damage Reduction +5%."
+        }
+      ]
+    },
+    {
+      "id": 2126,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 60,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Efficient Training",
+      "icon": "assets/season-1/icons/2126.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Soldier training resource cost - 1%."
+        },
+        {
+          "rank": 2,
+          "effect": "Soldier training resource cost - 2%."
+        },
+        {
+          "rank": 3,
+          "effect": "Soldier training resource cost - 3%."
+        },
+        {
+          "rank": 4,
+          "effect": "Soldier training resource cost - 4%."
+        },
+        {
+          "rank": 5,
+          "effect": "Soldier training resource cost - 5%."
+        }
+      ]
+    },
+    {
+      "id": 2127,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 65,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Battlefield Elite",
+      "icon": "assets/season-1/icons/2127.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "In Pandora and Rust City battlefields, Hero ATK +1%."
+        },
+        {
+          "rank": 2,
+          "effect": "In Pandora and Rust City battlefields, Hero ATK +2%."
+        },
+        {
+          "rank": 3,
+          "effect": "In Pandora and Rust City battlefields, Hero ATK +3%."
+        },
+        {
+          "rank": 4,
+          "effect": "In Pandora and Rust City battlefields, Hero ATK +4%."
+        },
+        {
+          "rank": 5,
+          "effect": "In Pandora and Rust City battlefields, Hero ATK +5%."
+        }
+      ]
+    },
+    {
+      "id": 2128,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 65,
+      "max_rank": 1,
+      "active": true,
+      "cooldown_sec": 0,
+      "name": "Banner Enhancement",
+      "icon": "assets/season-1/icons/2128.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Upgrades Charge Banner to grant an extra 3% Defense for 30m. CD: 71.5h (Stacks up to 5 times). Requires max-level Charge Banner to learn."
+        }
+      ]
+    },
+    {
+      "id": 2129,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 70,
+      "max_rank": 5,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Riot Control",
+      "icon": "assets/season-1/icons/2129.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Enemy Crit Rate -1%."
+        },
+        {
+          "rank": 2,
+          "effect": "Enemy Crit Rate -2%."
+        },
+        {
+          "rank": 3,
+          "effect": "Enemy Crit Rate -3%."
+        },
+        {
+          "rank": 4,
+          "effect": "Enemy Crit Rate -4%."
+        },
+        {
+          "rank": 5,
+          "effect": "Enemy Crit Rate -5%."
+        }
+      ]
+    },
+    {
+      "id": 2130,
+      "tree": "war-leader",
+      "valid_season": 0,
+      "require_level": 70,
+      "max_rank": 5,
+      "active": true,
+      "cooldown_sec": 0,
+      "name": "Interference",
+      "icon": "assets/season-1/icons/2130.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Select a target without a Shield to add 3m of War Frenzy (up to the target's maximum War Frenzy duration). CD: 71.5h."
+        },
+        {
+          "rank": 2,
+          "effect": "Select a target without a Shield to add 6m of War Frenzy (up to the target's maximum War Frenzy duration). CD: 71.5h."
+        },
+        {
+          "rank": 3,
+          "effect": "Select a target without a Shield to add 9m of War Frenzy (up to the target's maximum War Frenzy duration). CD: 71.5h."
+        },
+        {
+          "rank": 4,
+          "effect": "Select a target without a Shield to add 12m of War Frenzy (up to the target's maximum War Frenzy duration). CD: 71.5h."
+        },
+        {
+          "rank": 5,
+          "effect": "Select a target without a Shield to add 15m of War Frenzy (up to the target's maximum War Frenzy duration). CD: 71.5h."
         }
       ]
     },
@@ -1542,6 +2134,31 @@
         {
           "rank": 1,
           "effect": "Gain 7500 more Class EXP when defeating monsters. Daily limit: 75000."
+        }
+      ]
+    },
+    {
+      "id": 1210,
+      "tree": "shared",
+      "valid_season": 2,
+      "require_level": 1,
+      "max_rank": 3,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Battleground Elite",
+      "icon": "assets/season-1/icons/1210.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Increases Class EXP gained from defeating monsters by 20%."
+        },
+        {
+          "rank": 2,
+          "effect": "Increases Class EXP gained from defeating monsters by 40%."
+        },
+        {
+          "rank": 3,
+          "effect": "Increases Class EXP gained from defeating monsters by 60%."
         }
       ]
     },
@@ -1580,6 +2197,31 @@
       ]
     },
     {
+      "id": 1211,
+      "tree": "shared",
+      "valid_season": 2,
+      "require_level": 10,
+      "max_rank": 3,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Builder's Inspiration",
+      "icon": "assets/season-1/icons/1211.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Increases Class EXP gained from upgrading Season Buildings by 5%."
+        },
+        {
+          "rank": 2,
+          "effect": "Increases Class EXP gained from upgrading Season Buildings by 10%."
+        },
+        {
+          "rank": 3,
+          "effect": "Increases Class EXP gained from upgrading Season Buildings by 15%."
+        }
+      ]
+    },
+    {
       "id": 1204,
       "tree": "shared",
       "valid_season": 1,
@@ -1593,6 +2235,23 @@
         {
           "rank": 1,
           "effect": "Double the bonus Class EXP gained from defeating monsters. Bonus Class EXP per kill increased to 15000, daily limit: 150000."
+        }
+      ]
+    },
+    {
+      "id": 1212,
+      "tree": "shared",
+      "valid_season": 2,
+      "require_level": 15,
+      "max_rank": 1,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Gift of the Snowlands",
+      "icon": "assets/season-1/icons/1212.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Chance to obtain an S2 Gift Chest upon defeating an Elite Horde."
         }
       ]
     },
@@ -1631,6 +2290,31 @@
       ]
     },
     {
+      "id": 1213,
+      "tree": "shared",
+      "valid_season": 2,
+      "require_level": 25,
+      "max_rank": 3,
+      "active": true,
+      "cooldown_sec": 0,
+      "name": "Double Exchange",
+      "icon": "assets/season-1/icons/1213.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Exchange two season resources at a 1:2 ratio. Spend 5000 to obtain 10000. CD: 47.5h."
+        },
+        {
+          "rank": 2,
+          "effect": "Exchange two season resources at a 1:2 ratio. Spend 15000 to obtain 30000. CD: 47.5h."
+        },
+        {
+          "rank": 3,
+          "effect": "Exchange two season resources at a 1:2 ratio. Spend 25000 to obtain 50000. CD: 47.5h."
+        }
+      ]
+    },
+    {
       "id": 1207,
       "tree": "shared",
       "valid_season": 1,
@@ -1644,6 +2328,31 @@
         {
           "rank": 1,
           "effect": "Cast on a City/Outpost/Capitol/Battery to add 2 γ Pathogen stacks to the target (up to 30). Cooldown: 71.5h."
+        }
+      ]
+    },
+    {
+      "id": 1214,
+      "tree": "shared",
+      "valid_season": 2,
+      "require_level": 30,
+      "max_rank": 3,
+      "active": true,
+      "cooldown_sec": 0,
+      "name": "Incendiary Bomb",
+      "icon": "assets/season-1/icons/1214.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Place an Incendiary Bomb on open ground to increase the temperature in a 9*9 area by 10℃ for 5m. CD: 23.5h (cannot stack)."
+        },
+        {
+          "rank": 2,
+          "effect": "Place an Incendiary Bomb on open ground to increase the temperature in a 9*9 area by 25℃ for 5m. CD: 23.5h (cannot stack)."
+        },
+        {
+          "rank": 3,
+          "effect": "Place an Incendiary Bomb on open ground to increase the temperature in a 9*9 area by 45℃ for 5m. CD: 23.5h (cannot stack)."
         }
       ]
     },
@@ -1665,6 +2374,39 @@
       ]
     },
     {
+      "id": 1215,
+      "tree": "shared",
+      "valid_season": 2,
+      "require_level": 35,
+      "max_rank": 5,
+      "active": true,
+      "cooldown_sec": 0,
+      "name": "Class Inspiration",
+      "icon": "assets/season-1/icons/1215.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Use to instantly gain 2% of the Class EXP required to level up, up to 20,000. Gain an extra 10,000 Class EXP if your Class Level is below 40. CD: 23.5h."
+        },
+        {
+          "rank": 2,
+          "effect": "Use to instantly gain 4% of the Class EXP required to level up, up to 20,000. Gain an extra 10,000 Class EXP if your Class Level is below 40. CD: 23.5h."
+        },
+        {
+          "rank": 3,
+          "effect": "Use to instantly gain 6% of the Class EXP required to level up, up to 20,000. Gain an extra 10,000 Class EXP if your Class Level is below 40. CD: 23.5h."
+        },
+        {
+          "rank": 4,
+          "effect": "Use to instantly gain 8% of the Class EXP required to level up, up to 20,000. Gain an extra 10,000 Class EXP if your Class Level is below 40. CD: 23.5h."
+        },
+        {
+          "rank": 5,
+          "effect": "Use to instantly gain 10% of the Class EXP required to level up, up to 20,000. Gain an extra 10,000 Class EXP if your Class Level is below 40. CD: 23.5h."
+        }
+      ]
+    },
+    {
       "id": 1209,
       "tree": "shared",
       "valid_season": 1,
@@ -1678,6 +2420,115 @@
         {
           "rank": 1,
           "effect": "Virus Stack Limit +50."
+        }
+      ]
+    },
+    {
+      "id": 1216,
+      "tree": "shared",
+      "valid_season": 2,
+      "require_level": 40,
+      "max_rank": 3,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Furnace Overload",
+      "icon": "assets/season-1/icons/1216.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "High-Temp Furnace overload effect +2℃."
+        },
+        {
+          "rank": 2,
+          "effect": "High-Temp Furnace overload effect +4℃."
+        },
+        {
+          "rank": 3,
+          "effect": "High-Temp Furnace overload effect +6℃."
+        }
+      ]
+    },
+    {
+      "id": 1217,
+      "tree": "shared",
+      "valid_season": 2,
+      "require_level": 45,
+      "max_rank": 1,
+      "active": false,
+      "cooldown_sec": 0,
+      "name": "Huddle for Warmth",
+      "icon": "assets/season-1/icons/1217.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Ally heating efficiency +100%."
+        }
+      ]
+    },
+    {
+      "id": 1218,
+      "tree": "shared",
+      "valid_season": 2,
+      "require_level": 50,
+      "max_rank": 1,
+      "active": true,
+      "cooldown_sec": 0,
+      "name": "Chill of War",
+      "icon": "assets/season-1/icons/1218.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Use on an enemy player's Base to reduce its temperature by an extra 2℃ each time they dispatch a Troop. Lasts 20m. CD: 23.5h. Stacks up to 5 times."
+        }
+      ]
+    },
+    {
+      "id": 1219,
+      "tree": "shared",
+      "valid_season": 2,
+      "require_level": 55,
+      "max_rank": 3,
+      "active": true,
+      "cooldown_sec": 0,
+      "name": "Dry Ice Bomb",
+      "icon": "assets/season-1/icons/1219.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Place a Dry Ice Bomb on open ground to reduce the temperature in a 9*9 area by 5℃ for 10m. CD: 47.5h (cannot stack)."
+        },
+        {
+          "rank": 2,
+          "effect": "Place a Dry Ice Bomb on open ground to reduce the temperature in a 9*9 area by 10℃ for 10m. CD: 47.5h (cannot stack)."
+        },
+        {
+          "rank": 3,
+          "effect": "Place a Dry Ice Bomb on open ground to reduce the temperature in a 9*9 area by 15℃ for 10m. CD: 47.5h (cannot stack)."
+        }
+      ]
+    },
+    {
+      "id": 1220,
+      "tree": "shared",
+      "valid_season": 2,
+      "require_level": 60,
+      "max_rank": 3,
+      "active": true,
+      "cooldown_sec": 0,
+      "name": "Cryo Mine",
+      "icon": "assets/season-1/icons/1220.webp",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Place a [Cryo Mine] on open ground in the original Warzone. When triggered, reduce target Base temperature by 5℃ and freezes it. Mine lasts 24h. Restores 1 charge every 24h. Store up to 3."
+        },
+        {
+          "rank": 2,
+          "effect": "Place a [Cryo Mine] on open ground in the original Warzone. When triggered, reduce target Base temperature by 10℃ and freezes it. Mine lasts 24h. Restores 1 charge every 24h. Store up to 3."
+        },
+        {
+          "rank": 3,
+          "effect": "Place a [Cryo Mine] on open ground in the original Warzone. When triggered, reduce target Base temperature by 15℃ and freezes it. Mine lasts 24h. Restores 1 charge every 24h. Store up to 3."
         }
       ]
     }

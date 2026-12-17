@@ -240,16 +240,23 @@ def build_hero_outfits(t, en):
     items = t['Item']
     heroes = t['HeroInfo']
     art_map = {
+        100071: 'arnold_weapons.webp',
+        100073: 'arnold_weapons.webp',
+        100074: 'arnold_skin01.webp',
         300061: 'monroe_weapons.webp',
         300062: 'monroe_weapons.webp',
         300063: 'monroe_weapons.webp',
         300064: 'monroe_skin01.webp',
+        500041: 'bekka_weapons.webp',
+        500043: 'bekka_weapons.webp',
         500061: 'leah_weapons.webp',
         500062: 'leah_weapons.webp',
         500063: 'leah_weapons.webp',
         500111: 'yana_weapons.webp',
         500112: 'yana_weapons.webp',
         500113: 'yana_weapons.webp',
+        500121: 'victor_weapons.webp',
+        500123: 'victor_weapons.webp',
     }
     configured = []
     for r in sorted(t['HeroAppearance'].values(), key=lambda x: (x['heroId'], x['id'])):
@@ -434,9 +441,9 @@ def build_events_shops(t, en):
             'entries': [
                 {
                     'id': x['id'],
-                    'item_id': x['itemId'],
-                    'name': item_label(items, en, x['itemId']),
-                    'quantity': x['quantity'],
+                    'item_id': (iid := x.get('itemId') or (as_list(x.get('reward'))[0]['id'] if as_list(x.get('reward')) else '')),
+                    'name': item_label(items, en, iid),
+                    'quantity': x.get('quantity') or (as_list(x.get('reward'))[0].get('count', 1) if as_list(x.get('reward')) else 0),
                     'weight': x['weight'],
                     'pct': round(x['weight'] * 100.0 / tot, 4) if tot else 0.0,
                     'grand_prize': bool(x['grandPrize']),
@@ -577,7 +584,8 @@ def build_pve_systems(t, en):
     def portrait_for_model(mid):
         mb = mcb.get(mid, {}).get('model_Bust', '')
         if 'MonsterHalf' in str(mb):
-            return Path(mb).stem + '.webp'
+            fn = Path(mb).stem + '.webp'
+            return fn if (ROOT / 'assets/pve' / fn).exists() else None
         return None
 
     def clean_monster_name(raw_key, lv):

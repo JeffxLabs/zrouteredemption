@@ -1,0 +1,1379 @@
+{
+  "schema_version": 1,
+  "source": {
+    "package": "com.zroute.global",
+    "app_version": "1.44.05",
+    "version_code": 362,
+    "bundled_catalog_version": "V202611261500",
+    "bundled_stock_catalog_sha256": "b7446e40a5dbe601d2cc3a03f2afea2f4522348a5001cca3d64114053bf70574",
+    "previous_live_catalog_version": "V202612130146",
+    "live_catalog_version": "V202612161817",
+    "live_pristine_manifest_sha256": "ec133de31356180d18dc6a382f1d2b5e91069071b1232c6f9e8afdbdeb1adc3e",
+    "live_pristine_manifest_crc32_le": "e3c9cc38",
+    "live_pristine_manifest_size": 923997,
+    "total_bundles": 10356,
+    "total_assets": 21181
+  },
+  "historical_manifests_observed": [
+    {
+      "version": "V202611261500",
+      "bytes_size": 818456,
+      "origin": "apk_bundled"
+    },
+    {
+      "version": "V202612011651",
+      "bytes_size": 835811,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612021529",
+      "bytes_size": 839429,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612021743",
+      "bytes_size": 839454,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612031800",
+      "bytes_size": 838926,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612041433",
+      "bytes_size": 839456,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612051532",
+      "bytes_size": 838901,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612071849",
+      "bytes_size": 838904,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612081142",
+      "bytes_size": 838937,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612091455",
+      "bytes_size": 845040,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612091734",
+      "bytes_size": 845039,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612092137",
+      "bytes_size": 845026,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612101447",
+      "bytes_size": 845031,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612111900",
+      "bytes_size": 845032,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612121858",
+      "bytes_size": 845019,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612130146",
+      "bytes_size": 845023,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612011651.zrdg-7bae38298b47fce1",
+      "bytes_size": 835811,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612021743.zrdg-02fcfd14f676a64e",
+      "bytes_size": 839454,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612031800.zrdg-487e8a36df6637ba",
+      "bytes_size": 838928,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612031800.zrdg-4a8100abcdcbf069",
+      "bytes_size": 838927,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612031800.zrdg-51c7336c6e7dee0f",
+      "bytes_size": 838927,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612031800.zrdg-7edc16188f8ba0f9",
+      "bytes_size": 838925,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612031800.zrdg-90d45bdacdeb743e",
+      "bytes_size": 838928,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612031800.zrdg-ddbce7ae2fcd5356",
+      "bytes_size": 839465,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612031800.zrdg-ee6f1d607e488a0d",
+      "bytes_size": 838926,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612041433.zrdg-8074b87d3c23e607",
+      "bytes_size": 839456,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612051532.zrdg-15c42acee87a2f57",
+      "bytes_size": 839442,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612051532.zrdg-43fd6650e90e40fa",
+      "bytes_size": 838903,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612071849.zrdg-40ecd36d48823312",
+      "bytes_size": 838904,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612071849.zrdg-98031ad1ecd0ec45",
+      "bytes_size": 839444,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612071849.zrdg-a30b73a466fcaac9",
+      "bytes_size": 838913,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612081142.zrdg-da28fe7e7e3047a1",
+      "bytes_size": 839465,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612091455.zrdg-3c16e7f3f7d45c63",
+      "bytes_size": 845630,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612091734.zrdg-ce5851c36e570054",
+      "bytes_size": 845633,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612092137.zrdg-27345bf263c13fc0",
+      "bytes_size": 845619,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612101447.zrdg-5ea0fc53e09f8013",
+      "bytes_size": 845630,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612111900.zrdg-cfbf9768ec1316a1",
+      "bytes_size": 845626,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612121858.zrdg-446fa02bd32b4e7d",
+      "bytes_size": 845627,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612121858.zrdg-ddfa323e4257eb8e",
+      "bytes_size": 845022,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612130146.zrdg-4951504ed3a52c36",
+      "bytes_size": 845019,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612130146.zrdg-9cf748878f05b63e",
+      "bytes_size": 845021,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612130146.zrdg-e22c081fa21ff73f",
+      "bytes_size": 845625,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612152058",
+      "bytes_size": 845024,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612152058.zrdg-01829248a065fd05",
+      "bytes_size": 845639,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612161817",
+      "bytes_size": 923997,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612161817.zrdg-26a6795fd76ce658",
+      "bytes_size": 923338,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612161817.zrdg-bac752c03b168416",
+      "bytes_size": 923328,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612161817.zrdg-ec133de31356180d",
+      "bytes_size": 923997,
+      "origin": "post_launch_cdn"
+    }
+  ],
+  "diff_vs_V202612130146": {
+    "lua_configs_old": 757,
+    "lua_configs_live": 800,
+    "added_tables_count": 43,
+    "added_tables": [
+      "BFPersonalFurnace",
+      "BFTitaniumAlloyFactory",
+      "CampContestAchievement",
+      "CampContestPackage",
+      "CampContestReward",
+      "CampContestScore",
+      "CampContestStage",
+      "CampContestTask",
+      "ChestGroup",
+      "ChestReward",
+      "ChestShow",
+      "ChestUpgradeSet",
+      "ClientBatlleCuts",
+      "GoodsCollectItem",
+      "GoodsCollectTreasure",
+      "GoodsCollectTreasureParameter",
+      "HeroExclusiveGearAnimationEffect",
+      "KillMutantZombieConfig",
+      "PreviewPoolDetails",
+      "RadarEventChest",
+      "RadarEventChestShow",
+      "RadarEventNew",
+      "RadarEventSurvive",
+      "RestartNuclearFurnaceMonster",
+      "RestartNuclearFurnaceParameter",
+      "RestartNuclearFurnaceTalk",
+      "RestartNuclearFurnaceTask",
+      "S2ColdAchievement",
+      "S2ColdBaseState",
+      "S2ColdCityTemperature",
+      "S2ColdManual",
+      "S2ColdRecord",
+      "S2ColdTemperature",
+      "S2ColdTemperatureProject",
+      "S2_TemperatureHeatmapRange",
+      "SeasonAllianceSkill",
+      "SeasonBloodPoolLegionSet",
+      "SeasonModel",
+      "SeasonSnowActivity",
+      "TemperatureParameter",
+      "VsLuckySpinBase",
+      "VsLuckySpinReward",
+      "WorldSeasonMailReward"
+    ],
+    "changed_parsed_count": 206,
+    "changed_tables": [
+      {
+        "table": "AbyssBoss",
+        "old_rows": 9,
+        "live_rows": 12
+      },
+      {
+        "table": "ActivityBase",
+        "old_rows": 646,
+        "live_rows": 724
+      },
+      {
+        "table": "ActivityDisplay",
+        "old_rows": 376,
+        "live_rows": 419
+      },
+      {
+        "table": "ActivityGetItem",
+        "old_rows": 81,
+        "live_rows": 91
+      },
+      {
+        "table": "ActivityGetItemLimit",
+        "old_rows": 13,
+        "live_rows": 14
+      },
+      {
+        "table": "ActivityMagicBox",
+        "old_rows": 10,
+        "live_rows": 10
+      },
+      {
+        "table": "ActivityMagicBoxPointReward",
+        "old_rows": 52,
+        "live_rows": 52
+      },
+      {
+        "table": "ActivityMiniEnterCfg",
+        "old_rows": 9,
+        "live_rows": 12
+      },
+      {
+        "table": "ActivityMonopoly",
+        "old_rows": 1,
+        "live_rows": 2
+      },
+      {
+        "table": "ActivityMonopolyEvent",
+        "old_rows": 5,
+        "live_rows": 10
+      },
+      {
+        "table": "ActivityMonopolyExtratReward",
+        "old_rows": 4,
+        "live_rows": 8
+      },
+      {
+        "table": "ActivityMonopolyInfo",
+        "old_rows": 5,
+        "live_rows": 10
+      },
+      {
+        "table": "ActivityMonopolyShowList",
+        "old_rows": 18,
+        "live_rows": 36
+      },
+      {
+        "table": "ActivityMonopolyStageReward",
+        "old_rows": 7,
+        "live_rows": 14
+      },
+      {
+        "table": "ActivityMonopolyTileReward",
+        "old_rows": 41,
+        "live_rows": 82
+      },
+      {
+        "table": "ActivityMonopolyTiles",
+        "old_rows": 26,
+        "live_rows": 52
+      },
+      {
+        "table": "ActivityRally",
+        "old_rows": 3,
+        "live_rows": 4
+      },
+      {
+        "table": "ActivityRallyMonsterRefresh",
+        "old_rows": 92,
+        "live_rows": 123
+      },
+      {
+        "table": "ActivityRedemptionInfo",
+        "old_rows": 24,
+        "live_rows": 27
+      },
+      {
+        "table": "ActivitySecretShop",
+        "old_rows": 60,
+        "live_rows": 120
+      },
+      {
+        "table": "ActivityTarget",
+        "old_rows": 237,
+        "live_rows": 252
+      },
+      {
+        "table": "ActivityTempleBattleBase",
+        "old_rows": 3,
+        "live_rows": 6
+      },
+      {
+        "table": "ActivityTempleBattleBuild",
+        "old_rows": 10,
+        "live_rows": 15
+      },
+      {
+        "table": "ActivityTempleBattleParameter",
+        "old_rows": 71,
+        "live_rows": 78
+      },
+      {
+        "table": "Activity_TotalRecharge",
+        "old_rows": 10,
+        "live_rows": 11
+      },
+      {
+        "table": "AllianceCompetitionParameters",
+        "old_rows": 3,
+        "live_rows": 7
+      },
+      {
+        "table": "AllianceGoldLeague",
+        "old_rows": 9,
+        "live_rows": 3
+      },
+      {
+        "table": "AllianceSeasonReward",
+        "old_rows": 8,
+        "live_rows": 72
+      },
+      {
+        "table": "ArenaActivityShop",
+        "old_rows": 42,
+        "live_rows": 47
+      },
+      {
+        "table": "Badge",
+        "old_rows": 24,
+        "live_rows": 26
+      },
+      {
+        "table": "BattlePass",
+        "old_rows": 64,
+        "live_rows": 69
+      },
+      {
+        "table": "BattlePassReward",
+        "old_rows": 1616,
+        "live_rows": 1687
+      },
+      {
+        "table": "BattlePassTask",
+        "old_rows": 839,
+        "live_rows": 922
+      },
+      {
+        "table": "BenefitSource",
+        "old_rows": 31,
+        "live_rows": 36
+      },
+      {
+        "table": "Building",
+        "old_rows": 116,
+        "live_rows": 126
+      },
+      {
+        "table": "BuildingCountLimit",
+        "old_rows": 130,
+        "live_rows": 137
+      },
+      {
+        "table": "BuildingLevel",
+        "old_rows": 1597,
+        "live_rows": 1899
+      },
+      {
+        "table": "BuildingUpgrade",
+        "old_rows": 1314,
+        "live_rows": 1595
+      },
+      {
+        "table": "CanChooseBoxItem",
+        "old_rows": 221,
+        "live_rows": 272
+      },
+      {
+        "table": "ChatBubbleColor",
+        "old_rows": 10,
+        "live_rows": 12
+      },
+      {
+        "table": "ChatTemplate",
+        "old_rows": 124,
+        "live_rows": 125
+      },
+      {
+        "table": "ColorDefine3D",
+        "old_rows": 16,
+        "live_rows": 20
+      },
+      {
+        "table": "ColorDefineNormal",
+        "old_rows": 44,
+        "live_rows": 47
+      },
+      {
+        "table": "CommonParty",
+        "old_rows": 1,
+        "live_rows": 2
+      },
+      {
+        "table": "ComprehensiveIconCfg",
+        "old_rows": 55,
+        "live_rows": 63
+      },
+      {
+        "table": "ConstructionBase",
+        "old_rows": 5,
+        "live_rows": 6
+      },
+      {
+        "table": "ConstructionDonationDisplay",
+        "old_rows": 23,
+        "live_rows": 30
+      },
+      {
+        "table": "ConstructionLevelReward",
+        "old_rows": 24,
+        "live_rows": 30
+      },
+      {
+        "table": "DailyLoginBonusReward",
+        "old_rows": 84,
+        "live_rows": 84
+      },
+      {
+        "table": "DailyToDo",
+        "old_rows": 47,
+        "live_rows": 51
+      },
+      {
+        "table": "DecorateUpgrade",
+        "old_rows": 786,
+        "live_rows": 786
+      },
+      {
+        "table": "DefineBenefit",
+        "old_rows": 360,
+        "live_rows": 392
+      },
+      {
+        "table": "Dialog",
+        "old_rows": 623,
+        "live_rows": 692
+      },
+      {
+        "table": "DrawItem",
+        "old_rows": 16,
+        "live_rows": 16
+      },
+      {
+        "table": "DropInfo",
+        "old_rows": 1991,
+        "live_rows": 2078
+      },
+      {
+        "table": "DropOpen",
+        "old_rows": 89,
+        "live_rows": 99
+      },
+      {
+        "table": "EffectConfig",
+        "old_rows": 237,
+        "live_rows": 246
+      },
+      {
+        "table": "EliminatingBase",
+        "old_rows": 4,
+        "live_rows": 5
+      },
+      {
+        "table": "EliminatingLevelData",
+        "old_rows": 62,
+        "live_rows": 82
+      },
+      {
+        "table": "EliminatingObject",
+        "old_rows": 66,
+        "live_rows": 82
+      },
+      {
+        "table": "EliminatingRefreshRule",
+        "old_rows": 158,
+        "live_rows": 154
+      },
+      {
+        "table": "Emoji",
+        "old_rows": 15,
+        "live_rows": 30
+      },
+      {
+        "table": "EventIconDisplayControl",
+        "old_rows": 1,
+        "live_rows": 1
+      },
+      {
+        "table": "ExchangeShop",
+        "old_rows": 810,
+        "live_rows": 932
+      },
+      {
+        "table": "FAQInformation",
+        "old_rows": 16,
+        "live_rows": 20
+      },
+      {
+        "table": "FAQInformationSpecial",
+        "old_rows": 108,
+        "live_rows": 114
+      },
+      {
+        "table": "FAQInformationStep",
+        "old_rows": 62,
+        "live_rows": 75
+      },
+      {
+        "table": "FunctionButtonCfg",
+        "old_rows": 50,
+        "live_rows": 56
+      },
+      {
+        "table": "FunctionUnlock",
+        "old_rows": 241,
+        "live_rows": 243
+      },
+      {
+        "table": "GetSource",
+        "old_rows": 276,
+        "live_rows": 297
+      },
+      {
+        "table": "GiftBase",
+        "old_rows": 1526,
+        "live_rows": 1657
+      },
+      {
+        "table": "GoToTarget",
+        "old_rows": 1332,
+        "live_rows": 1410
+      },
+      {
+        "table": "GoldenEgg",
+        "old_rows": 14,
+        "live_rows": 15
+      },
+      {
+        "table": "GuideStep",
+        "old_rows": 1256,
+        "live_rows": 1355
+      },
+      {
+        "table": "HeroAppearance",
+        "old_rows": 10,
+        "live_rows": 14
+      },
+      {
+        "table": "HeroBenefitDisplay",
+        "old_rows": 201,
+        "live_rows": 202
+      },
+      {
+        "table": "HeroExclusive",
+        "old_rows": 3,
+        "live_rows": 6
+      },
+      {
+        "table": "HeroInfo",
+        "old_rows": 351,
+        "live_rows": 360
+      },
+      {
+        "table": "HeroModel",
+        "old_rows": 33,
+        "live_rows": 34
+      },
+      {
+        "table": "HeroSkillDes",
+        "old_rows": 165,
+        "live_rows": 187
+      },
+      {
+        "table": "HqBenefitInfo",
+        "old_rows": 39,
+        "live_rows": 48
+      },
+      {
+        "table": "Item",
+        "old_rows": 1746,
+        "live_rows": 1819
+      },
+      {
+        "table": "ItemGetSource",
+        "old_rows": 666,
+        "live_rows": 686
+      },
+      {
+        "table": "ItemIcon",
+        "old_rows": 56,
+        "live_rows": 57
+      },
+      {
+        "table": "ItemLimit",
+        "old_rows": 12,
+        "live_rows": 13
+      },
+      {
+        "table": "ItemPackType",
+        "old_rows": 97,
+        "live_rows": 100
+      },
+      {
+        "table": "KillMutantZombieReward",
+        "old_rows": 8,
+        "live_rows": 16
+      },
+      {
+        "table": "KillMutantZombieTask",
+        "old_rows": 10,
+        "live_rows": 15
+      },
+      {
+        "table": "LeaderBoard",
+        "old_rows": 445,
+        "live_rows": 501
+      },
+      {
+        "table": "Like",
+        "old_rows": 18,
+        "live_rows": 18
+      },
+      {
+        "table": "MailTab",
+        "old_rows": 48,
+        "live_rows": 49
+      },
+      {
+        "table": "MailTemplate",
+        "old_rows": 734,
+        "live_rows": 754
+      },
+      {
+        "table": "MapBaseColor",
+        "old_rows": 10,
+        "live_rows": 14
+      },
+      {
+        "table": "MapEmoji",
+        "old_rows": 14,
+        "live_rows": 24
+      },
+      {
+        "table": "MapLimitLevel",
+        "old_rows": 22,
+        "live_rows": 24
+      },
+      {
+        "table": "MapRefreshDay",
+        "old_rows": 21,
+        "live_rows": 26
+      },
+      {
+        "table": "MapSkinInfo",
+        "old_rows": 106,
+        "live_rows": 133
+      },
+      {
+        "table": "MarchCoefficient",
+        "old_rows": 57,
+        "live_rows": 61
+      },
+      {
+        "table": "MarchZoomAsset",
+        "old_rows": 19,
+        "live_rows": 26
+      },
+      {
+        "table": "MechCity",
+        "old_rows": 486,
+        "live_rows": 654
+      },
+      {
+        "table": "MechCityCannon",
+        "old_rows": 1,
+        "live_rows": 3
+      },
+      {
+        "table": "MechCityDecorationTerrain",
+        "old_rows": 4,
+        "live_rows": 7
+      },
+      {
+        "table": "MechCityGuard",
+        "old_rows": 1365,
+        "live_rows": 1905
+      },
+      {
+        "table": "MechCityLevel",
+        "old_rows": 12,
+        "live_rows": 18
+      },
+      {
+        "table": "MechCityReward",
+        "old_rows": 151,
+        "live_rows": 198
+      },
+      {
+        "table": "MechCityWarParameter",
+        "old_rows": 43,
+        "live_rows": 62
+      },
+      {
+        "table": "MileStone",
+        "old_rows": 49,
+        "live_rows": 54
+      },
+      {
+        "table": "ModelConfigBase",
+        "old_rows": 321,
+        "live_rows": 427
+      },
+      {
+        "table": "ModelConfigLv1",
+        "old_rows": 307,
+        "live_rows": 413
+      },
+      {
+        "table": "ModelConfigLv2",
+        "old_rows": 710,
+        "live_rows": 1045
+      },
+      {
+        "table": "ModelConfigLv3",
+        "old_rows": 654,
+        "live_rows": 981
+      },
+      {
+        "table": "ModelConfigLv4",
+        "old_rows": 582,
+        "live_rows": 884
+      },
+      {
+        "table": "ModelConfigLv5",
+        "old_rows": 396,
+        "live_rows": 475
+      },
+      {
+        "table": "ModelConfigLv6",
+        "old_rows": 115,
+        "live_rows": 174
+      },
+      {
+        "table": "MonopolySceneEffect",
+        "old_rows": 117,
+        "live_rows": 123
+      },
+      {
+        "table": "MonsterRefresh",
+        "old_rows": 230,
+        "live_rows": 280
+      },
+      {
+        "table": "NewCardsDraw",
+        "old_rows": 25,
+        "live_rows": 36
+      },
+      {
+        "table": "NewCardsPool",
+        "old_rows": 5,
+        "live_rows": 8
+      },
+      {
+        "table": "NewCardsPoolInfo",
+        "old_rows": 1001,
+        "live_rows": 1137
+      },
+      {
+        "table": "NewHeroSkill",
+        "old_rows": 1446,
+        "live_rows": 1491
+      },
+      {
+        "table": "NewHeroSkillEffect",
+        "old_rows": 726,
+        "live_rows": 735
+      },
+      {
+        "table": "OnlineReward",
+        "old_rows": 8,
+        "live_rows": 8
+      },
+      {
+        "table": "OriginalBuilding",
+        "old_rows": 39,
+        "live_rows": 46
+      },
+      {
+        "table": "Parameter",
+        "old_rows": 887,
+        "live_rows": 900
+      },
+      {
+        "table": "PlayerProfile",
+        "old_rows": 39,
+        "live_rows": 46
+      },
+      {
+        "table": "PointCoin",
+        "old_rows": 11,
+        "live_rows": 12
+      },
+      {
+        "table": "PointSource",
+        "old_rows": 1318,
+        "live_rows": 1451
+      },
+      {
+        "table": "PopUpCondition",
+        "old_rows": 27,
+        "live_rows": 30
+      },
+      {
+        "table": "PopUpDisplay",
+        "old_rows": 74,
+        "live_rows": 86
+      },
+      {
+        "table": "PopUpList",
+        "old_rows": 59,
+        "live_rows": 63
+      },
+      {
+        "table": "Present",
+        "old_rows": 4,
+        "live_rows": 5
+      },
+      {
+        "table": "Presenteffect",
+        "old_rows": 7,
+        "live_rows": 8
+      },
+      {
+        "table": "ProfessionLevel",
+        "old_rows": 50,
+        "live_rows": 70
+      },
+      {
+        "table": "ProfessionLink",
+        "old_rows": 7,
+        "live_rows": 8
+      },
+      {
+        "table": "ProfessionParameter",
+        "old_rows": 18,
+        "live_rows": 20
+      },
+      {
+        "table": "ProfessionSkill",
+        "old_rows": 53,
+        "live_rows": 80
+      },
+      {
+        "table": "ProfessionSkillLevel",
+        "old_rows": 192,
+        "live_rows": 297
+      },
+      {
+        "table": "RadarEvent",
+        "old_rows": 2178,
+        "live_rows": 2178
+      },
+      {
+        "table": "RadarTask",
+        "old_rows": 1723,
+        "live_rows": 1733
+      },
+      {
+        "table": "RadarTypeInfo",
+        "old_rows": 16,
+        "live_rows": 18
+      },
+      {
+        "table": "RallyRefresh",
+        "old_rows": 210,
+        "live_rows": 260
+      },
+      {
+        "table": "ReportCompare",
+        "old_rows": 15,
+        "live_rows": 16
+      },
+      {
+        "table": "ResourceInfo",
+        "old_rows": 190,
+        "live_rows": 226
+      },
+      {
+        "table": "ResourceSearch",
+        "old_rows": 22,
+        "live_rows": 31
+      },
+      {
+        "table": "ReturnGift",
+        "old_rows": 436,
+        "live_rows": 796
+      },
+      {
+        "table": "RewardsGeneral",
+        "old_rows": 3,
+        "live_rows": 4
+      },
+      {
+        "table": "SeasonAchievements",
+        "old_rows": 100,
+        "live_rows": 150
+      },
+      {
+        "table": "SeasonAllianceBuildingLevel",
+        "old_rows": 21,
+        "live_rows": 21
+      },
+      {
+        "table": "SeasonBloodPoolLegionReward",
+        "old_rows": 180,
+        "live_rows": 360
+      },
+      {
+        "table": "SeasonBloodPoolLegionWave",
+        "old_rows": 180,
+        "live_rows": 360
+      },
+      {
+        "table": "SeasonBoostBase",
+        "old_rows": 10,
+        "live_rows": 11
+      },
+      {
+        "table": "SeasonCampBase",
+        "old_rows": 4,
+        "live_rows": 4
+      },
+      {
+        "table": "SeasonCampParameter",
+        "old_rows": 27,
+        "live_rows": 30
+      },
+      {
+        "table": "SeasonCampRankGroup",
+        "old_rows": 8,
+        "live_rows": 8
+      },
+      {
+        "table": "SeasonCampStage",
+        "old_rows": 18,
+        "live_rows": 16
+      },
+      {
+        "table": "SeasonDeclareWarTask",
+        "old_rows": 1,
+        "live_rows": 1
+      },
+      {
+        "table": "SeasonMechCityWarOutpost",
+        "old_rows": 4,
+        "live_rows": 6
+      },
+      {
+        "table": "SeasonPredownload",
+        "old_rows": 1,
+        "live_rows": 2
+      },
+      {
+        "table": "SeasonPreview",
+        "old_rows": 7,
+        "live_rows": 14
+      },
+      {
+        "table": "SeasonRule",
+        "old_rows": 12,
+        "live_rows": 33
+      },
+      {
+        "table": "SeasonTask",
+        "old_rows": 869,
+        "live_rows": 1574
+      },
+      {
+        "table": "SeasonTaskChapterInfo",
+        "old_rows": 4,
+        "live_rows": 8
+      },
+      {
+        "table": "SeasonVirusActivity",
+        "old_rows": 42,
+        "live_rows": 42
+      },
+      {
+        "table": "SeasonVirusParameter",
+        "old_rows": 28,
+        "live_rows": 28
+      },
+      {
+        "table": "SeasonWeekCard",
+        "old_rows": 1,
+        "live_rows": 2
+      },
+      {
+        "table": "SelfWeekCard",
+        "old_rows": 28,
+        "live_rows": 42
+      },
+      {
+        "table": "SettingUI",
+        "old_rows": 11,
+        "live_rows": 11
+      },
+      {
+        "table": "SlgMonsterInfo",
+        "old_rows": 1291,
+        "live_rows": 1301
+      },
+      {
+        "table": "SlgRallyInfo",
+        "old_rows": 1002,
+        "live_rows": 1034
+      },
+      {
+        "table": "SlotChestCard",
+        "old_rows": 6,
+        "live_rows": 6
+      },
+      {
+        "table": "SlotCombineReward",
+        "old_rows": 19,
+        "live_rows": 19
+      },
+      {
+        "table": "SlotDailyTask",
+        "old_rows": 15,
+        "live_rows": 15
+      },
+      {
+        "table": "SlotFestivalPackaging",
+        "old_rows": 4,
+        "live_rows": 4
+      },
+      {
+        "table": "SlotSymbol",
+        "old_rows": 6,
+        "live_rows": 6
+      },
+      {
+        "table": "SoldierAttr",
+        "old_rows": 40,
+        "live_rows": 50
+      },
+      {
+        "table": "SoundConfig",
+        "old_rows": 1087,
+        "live_rows": 1105
+      },
+      {
+        "table": "SoundSeasonBgm",
+        "old_rows": 1,
+        "live_rows": 2
+      },
+      {
+        "table": "StringParameter",
+        "old_rows": 244,
+        "live_rows": 247
+      },
+      {
+        "table": "StrongerAbilityItem",
+        "old_rows": 5,
+        "live_rows": 5
+      },
+      {
+        "table": "StrongerAbilitySource",
+        "old_rows": 15,
+        "live_rows": 16
+      },
+      {
+        "table": "TargetReward",
+        "old_rows": 1111,
+        "live_rows": 1129
+      },
+      {
+        "table": "Task",
+        "old_rows": 2268,
+        "live_rows": 3033
+      },
+      {
+        "table": "TechBenefitDisplay",
+        "old_rows": 19,
+        "live_rows": 34
+      },
+      {
+        "table": "TrendWorld",
+        "old_rows": 48,
+        "live_rows": 74
+      },
+      {
+        "table": "TrendWorldRank",
+        "old_rows": 16,
+        "live_rows": 28
+      },
+      {
+        "table": "TriggerGift",
+        "old_rows": 900,
+        "live_rows": 930
+      },
+      {
+        "table": "TriggerGiftLimitGroup",
+        "old_rows": 21,
+        "live_rows": 22
+      },
+      {
+        "table": "UnionAuth",
+        "old_rows": 48,
+        "live_rows": 50
+      },
+      {
+        "table": "UnionMilestoneTaskCfg",
+        "old_rows": 33,
+        "live_rows": 64
+      },
+      {
+        "table": "Video",
+        "old_rows": 3,
+        "live_rows": 6
+      },
+      {
+        "table": "VideoCaptions",
+        "old_rows": 7,
+        "live_rows": 16
+      },
+      {
+        "table": "ViewPermissions",
+        "old_rows": 25,
+        "live_rows": 29
+      },
+      {
+        "table": "WanderMarchModel",
+        "old_rows": 24,
+        "live_rows": 37
+      },
+      {
+        "table": "WeekCard",
+        "old_rows": 7,
+        "live_rows": 8
+      },
+      {
+        "table": "WeekendBoss",
+        "old_rows": 60,
+        "live_rows": 60
+      },
+      {
+        "table": "WorldGeographicalAssociation",
+        "old_rows": 3,
+        "live_rows": 4
+      },
+      {
+        "table": "WorldObjects",
+        "old_rows": 126,
+        "live_rows": 135
+      },
+      {
+        "table": "WorldPlayerBirthS1",
+        "old_rows": 56,
+        "live_rows": 56
+      },
+      {
+        "table": "WorldPlayerBirthS2",
+        "old_rows": 56,
+        "live_rows": 58
+      },
+      {
+        "table": "WorldRandomResource",
+        "old_rows": 40,
+        "live_rows": 80
+      },
+      {
+        "table": "WorldSeason",
+        "old_rows": 14,
+        "live_rows": 20
+      },
+      {
+        "table": "WorldWanderBossRefresh",
+        "old_rows": 4,
+        "live_rows": 6
+      },
+      {
+        "table": "ZoneContestReward",
+        "old_rows": 48,
+        "live_rows": 64
+      },
+      {
+        "table": "ZoneContestRewardGroup",
+        "old_rows": 3,
+        "live_rows": 4
+      },
+      {
+        "table": "ZoneContestTask",
+        "old_rows": 18,
+        "live_rows": 24
+      },
+      {
+        "table": "ZoneSeasonReward",
+        "old_rows": 5,
+        "live_rows": 7
+      }
+    ],
+    "changed_unparsed": [
+      "DialogNpc",
+      "SlgArmyAttr",
+      "SlgMonsterAttr"
+    ]
+  },
+  "notable_live_changes": {
+    "ur_toxina": {
+      "hero_id": 31001,
+      "from_hero_id": 30001,
+      "seasonUpId": 2
+    },
+    "exclusive_weapons_live": [
+      10007,
+      30006,
+      50004,
+      50006,
+      50011,
+      50012
+    ],
+    "career_skills_count": 80,
+    "capitol_fort_badges": [
+      301,
+      302
+    ],
+    "season2_polar_buildings": [
+      20016,
+      20017,
+      20018,
+      20019,
+      20020,
+      20021,
+      20022,
+      20023,
+      20024,
+      20025
+    ]
+  }
+}

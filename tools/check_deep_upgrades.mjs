@@ -36,11 +36,13 @@ const deep = json('data/deep_systems.json');
 const wmap = json('data/world_maps.json');
 const sidx = json('data/search_index.json');
 const svs = json('data/svs_events.json');
+const polar = json('data/season2_polar.json');
 
 // 1. Clean-string audits on all new English datasets
 auditStrings(deep, 'deep_systems.json');
 auditStrings(wmap, 'world_maps.json');
 auditStrings(sidx, 'search_index.json');
+auditStrings(polar, 'season2_polar.json');
 
 // 2. Dataset completeness checks
 assert.equal(deep.alliance_gifts.chests.length, 14);
@@ -50,8 +52,13 @@ assert.equal(deep.formulas_full.length, 63);
 assert.equal(deep.hq_roadmap.levels.length, 30);
 assert.equal(deep.pve_deep.doomsday_stages.length, 360);
 assert.equal(deep.pve_deep.hangup_stages.length, 647);
-assert.equal(wmap.cities.length, 486);
-assert.equal(wmap.guard_profiles.length, 60);
+assert.equal(wmap.cities.length, 654);
+assert.equal(wmap.guard_profiles.length, 78);
+assert.equal(polar.personal_furnace.levels.length, 30);
+assert.equal(polar.titanium_factory.levels.length, 30);
+assert.equal(polar.blizzards.waves.length, 26);
+assert.equal(polar.nuclear_furnace.tasks.length, 31);
+assert.equal(polar.radar_survival.total_events, 467);
 assert.equal(wmap.cities.filter(c => c.nerfed_from > 0).length, 8);
 assert.ok(sidx.items.length >= 1000, `Expected >= 1000 search items, got ${sidx.items.length}`);
 
@@ -132,8 +139,8 @@ assert.equal(new Set(files).size, files.length, 'sw.js contains duplicates');
 for (const f of files) {
   assert.ok(existsSync(new URL(f.split('?')[0], root)), `Missing sw.js precache entry: ${f}`);
 }
-for (const req of ['./data/deep_systems.json', './data/world_maps.json', './data/search_index.json', './assets/site-shell.mjs', './assets/profile-store.mjs', './assets/field-i18n.mjs', './data/i18n_field/zh.json', './data/career_skills.json', './assets/account-bundle.mjs', './sync/index.html']) {
+for (const req of ['./data/deep_systems.json', './data/world_maps.json', './data/season2_polar.json', './season-2/polar.mjs', './data/search_index.json', './assets/site-shell.mjs', './assets/profile-store.mjs', './assets/field-i18n.mjs', './data/i18n_field/zh.json', './data/career_skills.json', './assets/account-bundle.mjs', './sync/index.html']) {
   assert.ok(files.includes(req), `sw.js missing ${req}`);
 }
 
-console.log(`OK: deep_systems (63 formulas, 360 Doomsday, 647 HangUp), world_maps (486 cities, 8 nerfed), search_index (${sidx.items.length} items), 11 field i18n locales, ${htmlRoutes.length} HTML shells, and sw.js verified.`);
+console.log(`OK: deep_systems (63 formulas, 360 Doomsday, 647 HangUp), world_maps (654 cities, 8 nerfed), season2_polar (${polar.blizzards.waves.length} blizzards), search_index (${sidx.items.length} items), 11 field i18n locales, ${htmlRoutes.length} HTML shells, and sw.js verified.`);

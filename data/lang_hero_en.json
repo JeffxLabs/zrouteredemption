@@ -766,7 +766,7 @@
     },
     {
       "id": "heroSkillDes_Ace_1",
-      "en": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>."
+      "en": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>."
     },
     {
       "id": "heroSkillName_Ace_2",
@@ -778,7 +778,7 @@
     },
     {
       "id": "heroSkillDes_Ace_3",
-      "en": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>{1}%</color>."
+      "en": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>{1}%</color>."
     },
     {
       "id": "heroSkillDes_upgrade_moreDmg",
@@ -1350,7 +1350,7 @@
     },
     {
       "id": "heroSkillDes_30006_2_pro",
-      "en": "Call in a tank to launch rockets at random enemies {2}x, dealing {0} damage; for each stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, fire an additional <color=#80af4c>1</color> rocket"
+      "en": "Call in a tank to launch rockets at random enemies {2}x, dealing {0} damage; for each stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, fire an additional <color=#587E2E>1</color> rocket"
     },
     {
       "id": "exclusiveSkillName_30006_1",
@@ -1366,7 +1366,7 @@
     },
     {
       "id": "exclusiveSkillDes_30006_2",
-      "en": "For every stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, Monroe fires an additional <color=#80af4c>1</color> rocket at random enemies"
+      "en": "For every stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, Monroe fires an additional <color=#587E2E>1</color> rocket at random enemies"
     },
     {
       "id": "exclusiveSkillName_30006_4",
@@ -1374,11 +1374,11 @@
     },
     {
       "id": "exclusiveSkillDes_30006_4",
-      "en": "When Monroe has 4 stacks of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, she launches a Devastating Rocket that deals additional <color=#80af4c>5%</color> Radiation damage to 3 enemies around the impact point"
+      "en": "When Monroe has 4 stacks of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, she launches a Devastating Rocket that deals additional <color=#587E2E>5%</color> Radiation damage to 3 enemies around the impact point"
     },
     {
       "id": "exclusiveSkillDes_30006_link01",
-      "en": "<color=#E3812F>[Barrage Amplification]</color>: Radiation damage increased by <color=#80af4c>3%</color>. Stacks up to <color=#80af4c>15%</color>"
+      "en": "<color=#E3812F>[Barrage Amplification]</color>: Radiation damage increased by <color=#587E2E>3%</color>. Stacks up to <color=#587E2E>15%</color>"
     },
     {
       "id": "heroSkillDes_50006_1_pro",
@@ -1410,15 +1410,15 @@
     },
     {
       "id": "exclusiveSkillDes_50006_4",
-      "en": "At the start of battle, Leah immediately unleashes her battle skill on 2 front-row enemies, dealing <color=#80af4c>{0}%</color> Attack Radiation damage. for each Tactical Hero on your team, Leah gains 1 stack of <color=#E3812F><link=exclusiveSkillDes_50006_link02><u>[Tactical Surge]</u></link></color>"
+      "en": "At the start of battle, Leah immediately unleashes her battle skill on 2 front-row enemies, dealing <color=#587E2E>{0}%</color> Attack Radiation damage. for each Tactical Hero on your team, Leah gains 1 stack of <color=#E3812F><link=exclusiveSkillDes_50006_link02><u>[Tactical Surge]</u></link></color>"
     },
     {
       "id": "exclusiveSkillDes_50006_link01",
-      "en": "<color=#E3812F>[Radiation Charge]</color>: Radiation damage increased by <color=#80af4c>3%</color>, reduced by 1 stack with each basic attack"
+      "en": "<color=#E3812F>[Radiation Charge]</color>: Radiation damage increased by <color=#587E2E>3%</color>, reduced by 1 stack with each basic attack"
     },
     {
       "id": "exclusiveSkillDes_50006_link02",
-      "en": "<color=#E3812F>[Tactical Surge]</color>: Leah's Attack Speed increased by <color=#80af4c>20%</color>, up to <color=#80af4c>100%</color>, lasts 4s"
+      "en": "<color=#E3812F>[Tactical Surge]</color>: Leah's Attack Speed increased by <color=#587E2E>20%</color>, up to <color=#587E2E>100%</color>, lasts 4s"
     },
     {
       "id": "heroSkillDes_50011_1_pro",
@@ -1442,7 +1442,7 @@
     },
     {
       "id": "exclusiveSkillDes_50011_2",
-      "en": "Yana's skill applies <color=#80af4c>2</color> stacks of <color=#E3812F><link=exclusiveSkillDes_50011_link01><u>[Overload Charge]</u></link></color> to the target, max stacks equal to Assault Heroes in your team*3"
+      "en": "Yana's skill applies <color=#587E2E>2</color> stacks of <color=#E3812F><link=exclusiveSkillDes_50011_link01><u>[Overload Charge]</u></link></color> to the target, max stacks equal to Assault Heroes in your team*3"
     },
     {
       "id": "exclusiveSkillName_50011_4",
@@ -1450,11 +1450,11 @@
     },
     {
       "id": "exclusiveSkillDes_50011_4",
-      "en": "Yana's auto attack applies 1 stack of <color=#E3812F><link=exclusiveSkillDes_50011_link01><u>[Overload Charge]</u></link></color> to a random enemy in the back row, and Yana's skill deals an additional <color=#E3812F>1%<link=exclusiveSkillDes_50011_link01> damage per stack against enemies with <u></u></link>[Overload Charge]</color><color=#80af4c></color>, up to <color=#80af4c>15%</color>"
+      "en": "Yana's auto attack applies 1 stack of <color=#E3812F><link=exclusiveSkillDes_50011_link01><u>[Overload Charge]</u></link></color> to a random enemy in the back row, and Yana's skill deals an additional <color=#E3812F>1%<link=exclusiveSkillDes_50011_link01> damage per stack against enemies with <u></u></link>[Overload Charge]</color><color=#587E2E></color>, up to <color=#587E2E>15%</color>"
     },
     {
       "id": "exclusiveSkillDes_50011_link01",
-      "en": "<color=#E3812F>[Overload Charge]</color>: Deals radiation damage equal to <color=#80af4c>3%</color> of Yana's Attack per second, lasting 30s. Stacks up to 15 times"
+      "en": "<color=#E3812F>[Overload Charge]</color>: Deals radiation damage equal to <color=#587E2E>3%</color> of Yana's Attack per second, lasting 30s. Stacks up to 15 times"
     },
     {
       "id": "exclusiveSkillName_Talent_1",
@@ -1462,7 +1462,7 @@
     },
     {
       "id": "exclusiveSkillDes_Talent_1",
-      "en": "In battle, increases Life, Attack, and Defense of all allied Warrior Heroes by <color=#80af4c>{0}%</color>"
+      "en": "In battle, increases Life, Attack, and Defense of all allied Warrior Heroes by <color=#587E2E>{0}%</color>"
     },
     {
       "id": "exclusiveSkillName_Talent_2",
@@ -1470,7 +1470,7 @@
     },
     {
       "id": "exclusiveSkillDes_Talent_2",
-      "en": "In battle, increases Life, Attack, and Defense of all allied Tactical Heroes by <color=#80af4c>{0}%</color>"
+      "en": "In battle, increases Life, Attack, and Defense of all allied Tactical Heroes by <color=#587E2E>{0}%</color>"
     },
     {
       "id": "exclusiveSkillName_Talent_3",
@@ -1478,7 +1478,7 @@
     },
     {
       "id": "exclusiveSkillDes_Talent_3",
-      "en": "In battle, increase all Assault Heroes' HP, Attack, and Defense by <color=#80af4c>{0}%</color>"
+      "en": "In battle, increase all Assault Heroes' HP, Attack, and Defense by <color=#587E2E>{0}%</color>"
     },
     {
       "id": "heroSkillName_50002_1",
@@ -2167,6 +2167,146 @@
     {
       "id": "nora_awaken_skill_des",
       "en": "[Zombie Slayer]: Grants all Squads <color=#E3812F>+5% damage against monsters and rally monsters</color>, whether Nora is deployed or not."
+    },
+    {
+      "id": "hero_skin_100074_name",
+      "en": "Arnold-Freedom Sentinel"
+    },
+    {
+      "id": "heroSkillName_30001_1_UR",
+      "en": "Venom Spray"
+    },
+    {
+      "id": "heroSkillDes_30001_1_UR",
+      "en": "Spray corrosive liquid to attack enemies, dealing damage equal to {0} ATK"
+    },
+    {
+      "id": "heroSkillName_30001_2_UR",
+      "en": "Corrosive Venom Torrent"
+    },
+    {
+      "id": "heroSkillDes_30001_2_UR",
+      "en": "Prioritizes the 2 front-row enemies, dealing physical damage equal to {0} ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_31001_2_link><u>【Attack Down】</u></link></color> to the targets for 4s"
+    },
+    {
+      "id": "heroSkillName_30001_3_UR",
+      "en": "Agile Evasion"
+    },
+    {
+      "id": "heroSkillDes_30001_3_UR",
+      "en": "During battle, reduces damage taken from monsters by {0}, and additionally reduces all damage taken by {1}"
+    },
+    {
+      "id": "heroSkillDes_50012_1_pro",
+      "en": "Uses a submachine gun to attack the enemy with the lowest remaining HP percentage, dealing physical damage equal to <color=#587E2E>{0}</color> ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color>"
+    },
+    {
+      "id": "heroSkillDes_50012_2_pro",
+      "en": "Throws a blade wheel to randomly attack enemies 3 times, dealing physical damage equal to <color=#587E2E>{0}</color> ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color> to the target; also reduces all damage taken by <color=#587E2E>5%</color>. Lasts until the end of battle and cannot stack."
+    },
+    {
+      "id": "exclusiveSkillName_50012_1",
+      "en": "Cartridge Submachine Gun II"
+    },
+    {
+      "id": "exclusiveSkillName_50012_2",
+      "en": "Ingenious Blade Wheel II"
+    },
+    {
+      "id": "exclusiveSkillName_50012_4",
+      "en": "Relentless Pursuit"
+    },
+    {
+      "id": "exclusiveSkillDes_50012_1",
+      "en": "Viktor's auto attacks apply 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color> to the target"
+    },
+    {
+      "id": "exclusiveSkillDes_50012_2",
+      "en": "Viktor's combat skill applies 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color> to the target, while reducing all damage he receives by <color=#587E2E>5%</color>"
+    },
+    {
+      "id": "exclusiveSkillDes_50012_4",
+      "en": "When Viktor casts his combat skill, he additionally deals physical damage equal to <color=#587E2E>800%</color> ATK once to the enemy unit with the most <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color> stacks."
+    },
+    {
+      "id": "heroSkillDes_31001_2_link",
+      "en": "<color=#E3812F>【Attack Down】</color>: Debuff effect. ATK decreases by 10%. Cannot stack. Lasts 4s"
+    },
+    {
+      "id": "heroSkillDes_50012_1_link",
+      "en": "<color=#E3812F>【Bleed】</color>: Deals continuous damage equal to 10% of Viktor's ATK every second for 10s. Each enemy unit can receive stacks equal to 1x the number of allied Assault Heroes, up to 5 stacks"
+    },
+    {
+      "id": "exclusiveSkillName_10007_1",
+      "en": "Tactical Shotgun II"
+    },
+    {
+      "id": "exclusiveSkillName_10007_2",
+      "en": "Field Support II"
+    },
+    {
+      "id": "exclusiveSkillName_10007_4",
+      "en": "<color=#E3812F>[Battle Skill Enhancement]</color> Alloy Armor"
+    },
+    {
+      "id": "exclusiveSkillDes_10007_1",
+      "en": "After every 2 auto attacks, Arnold grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to 1 allied front-row unit, reducing the next auto attack damage it takes by <color=#587E2E>50%</color>."
+    },
+    {
+      "id": "exclusiveSkillDes_10007_2",
+      "en": "Whenever Arnold casts his battle skill, he grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to each of 3 random allied units, reducing the next auto attack damage they take by <color=#587E2E>50%</color>."
+    },
+    {
+      "id": "exclusiveSkillDes_10007_4",
+      "en": "Arnold's <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> prioritizes allied heroes with the lowest current HP in battle, and its auto attack damage reduction increases to <color=#587E2E>75%</color>."
+    },
+    {
+      "id": "exclusiveSkillDes_10007_link01",
+      "en": "<color=#E3812F>[Alloy Armor]</color>: Reduces the next auto attack damage taken. Stacks up to 3 times. Taking auto attack damage removes 1 stack."
+    },
+    {
+      "id": "heroSkillDes_10007_1_pro",
+      "en": "Attacks enemies with a shotgun, dealing damage equal to {0} ATK.\nAfter every 2 auto attacks, Arnold grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to 1 allied front-row unit, reducing the next auto attack damage it takes by <color=#587E2E>50%</color>."
+    },
+    {
+      "id": "heroSkillDes_10007_2_pro",
+      "en": "Provides cover with a shield, reducing front-row allies' incoming Physical DMG by {0} for {2}s.\nWhenever Arnold casts his battle skill, he grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to each of 3 random allied units, reducing the next auto attack damage they take by <color=#587E2E>50%</color>."
+    },
+    {
+      "id": "exclusiveSkillName_50004_1",
+      "en": "Tactical Submachine Gun II"
+    },
+    {
+      "id": "exclusiveSkillName_50004_2",
+      "en": "Sonic Boom II"
+    },
+    {
+      "id": "exclusiveSkillName_50004_4",
+      "en": "Noise Wave Robot"
+    },
+    {
+      "id": "exclusiveSkillDes_50004_1",
+      "en": "While Becca is alive on the battlefield, additionally reduces all enemies' auto attack damage by <color=#587E2E>12%</color>."
+    },
+    {
+      "id": "exclusiveSkillDes_50004_2",
+      "en": "When Becca casts her battle skill, she additionally attacks <color=#587E2E>1</color> back-row enemy, dealing Physical DMG equal to <color=#587E2E>360%</color> ATK and reducing that target's ATK by <color=#587E2E>15%</color> for <color=#587E2E>5</color>s."
+    },
+    {
+      "id": "exclusiveSkillDes_50004_4",
+      "en": "On Bekka's 2nd battle skill or defeat, releases a Noise Wave Robot (max <color=#587E2E>1</color>), reducing all enemies' auto attack damage by <color=#587E2E>8%</color> for the battle. It dives at the enemy with the highest current ATK, self-destructs, deals <color=#587E2E>360%</color> ATK Physical DMG, and reduces their ATK by <color=#587E2E>15%</color> for <color=#587E2E>5</color>s."
+    },
+    {
+      "id": "heroSkillDes_50004_1_pro",
+      "en": "Attacks enemies with a submachine gun, dealing damage equal to {0} ATK.\nWhile Becca is alive on the battlefield, additionally reduces all enemies' auto attack damage by <color=#587E2E>12%</color>."
+    },
+    {
+      "id": "heroSkillDes_50004_2_pro",
+      "en": "Throws sonic grenades at all enemies, dealing Physical DMG equal to {0} ATK and reducing their Radiation DMG by {2} for 5s.\nWhen Becca casts her battle skill, she additionally attacks <color=#587E2E>1</color> back-row enemy, dealing Physical DMG equal to <color=#587E2E>360%</color> ATK and reducing that target's ATK by <color=#587E2E>15%</color> for <color=#587E2E>5</color>s."
+    },
+    {
+      "id": "heroSkillDes_upgrade_lessDmgFromMonsterAndDmg",
+      "en": "Damage taken from monsters is additionally reduced by {0}%, and own damage taken is additionally reduced by {1}%."
     }
   ]
 }

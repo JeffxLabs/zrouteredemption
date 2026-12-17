@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import lua54_tables as lt  # noqa: E402
 
-BACKUP = Path("/home/jeff/backups/zroute-post-launch-V202612130146")
+BACKUP = Path("/home/jeff/backups/zroute-post-launch-V202612161817")
 LIVE = BACKUP / "extracted-live"
 CFG = LIVE / "Lua" / "Ability" / "Config"
 JSON_DIR = LIVE / "Json"
@@ -426,8 +426,11 @@ def main():
     ew_10_20 = sum(x["consumeCount"] for x in heg if 10 <= x["id"] < 20)
     ew_20_30 = sum(x["consumeCount"] for x in heg if 20 <= x["id"] < 30)
 
+    live_ew_hids = {r.get("heroID") for r in load_rows("HeroExclusive")}
     upcoming_weapons = []
     for hid in [10007, 50004, 50012]:
+        if hid in live_ew_hids:
+            continue
         h = hero_rows.get(hid, {})
         it_id = f"item_exclusiveWeapon_{hid}"
         it = items_by_id.get(it_id, {})
@@ -458,6 +461,25 @@ def main():
         "note": "Promotes SSR Aria directly to UR and refunds Mythic Hall shards spent prior to promotion.",
         "ssr_head": "assets/heroes/heads/30003.webp",
         "ur_head": "assets/heroes/heads/31003.webp",
+    }
+
+    toxina_ur = hero_rows.get(31001, {})
+    ur_toxina_promotion = {
+        "ur_id": 31001,
+        "replaces_ssr_id": 30001,
+        "name": "Toxina (UR Promoted)",
+        "army_type": army_map.get(toxina_ur.get("armyType"), "Warrior"),
+        "max_level": toxina_ur.get("maxLevel", 150),
+        "max_honor_level": toxina_ur.get("maxHonorLevel", 600),
+        "base_stats": {
+            "hp": toxina_ur.get("base_php", 13242),
+            "atk": toxina_ur.get("base_patk", 8240),
+            "def": toxina_ur.get("base_pdef", 10496),
+        },
+        "promotion_item": "Promotion Medal (item_heroPromote)",
+        "note": "Season 2 promotion: upgrades SSR Toxina (#30001) directly to UR (#31001) with Venom Spray and Agile Evasion (20% all-damage reduction).",
+        "ssr_head": "assets/heroes/heads/30001.webp",
+        "ur_head": "assets/heroes/heads/31001.webp",
     }
 
     unreleased_heroes = []
@@ -514,6 +536,7 @@ def main():
         },
         "upcoming_exclusive_weapons": upcoming_weapons,
         "ur_aria_promotion": ur_aria_promotion,
+        "ur_toxina_promotion": ur_toxina_promotion,
         "unreleased_heroes": unreleased_heroes,
         "pet_dog_dinki": pet_dog_dinki,
         "nora_awakening": {
@@ -806,33 +829,33 @@ def main():
             })
 
     patch_diff = {
-        "old_catalog": "V202611261500",
-        "live_catalog": "V202612130146",
+        "old_catalog": "V202612130146",
+        "live_catalog": "V202612161817",
         "highlights": [
             {
-                "tag": "BALANCE",
-                "title": "Silent armyCountReductionPara Nerf (1 -> 0.6)",
-                "detail": "Parameter.lua changed armyCountReductionPara from 1 to 0.6 in live catalog V202612130146, modifying army count reduction scaling.",
+                "tag": "UR HERO",
+                "title": "UR Toxina (#31001) Live for Season 2",
+                "detail": "HeroInfo[30001] now promotes via seasonUpId=2 to UR Toxina (#31001) with Venom Spray (491.5% ATK), Corrosive Venom Torrent (1,183.7% ATK), and Agile Evasion (+20% all-DMG reduction).",
             },
             {
-                "tag": "NERFED",
-                "title": "8 Season 1 Lv.5-6 Mech Cities HP Nerfed",
-                "detail": "5 Fortress Arsenals (500K -> 450K HP) and 3 Lv.6 hubs (Military Airfield, Missile Launch Base, Nuclear Power Plant: 1.0M -> 500K HP) had HP reduced.",
+                "tag": "EXCLUSIVE",
+                "title": "Arnold, Bekka & Victor Exclusive Weapons Live (3 -> 6)",
+                "detail": "HeroExclusive[4..6] activated Season 2 Exclusive Weapons for Arnold (#10007), Bekka (#50004), and Victor (#50012), plus 7 new HeroAppearance weapon/freedom skins.",
             },
             {
-                "tag": "RETHEME",
-                "title": "Season 2 Coal -> Combustible Ice + Furnace Batteries",
-                "detail": "All Alliance Furnace strings rethemed from Coal to Combustible Ice alongside full Furnace Battery capture rules and 4h relocation CD.",
+                "tag": "SEASON 2",
+                "title": "Polar Storm Systems & 43 New Config Tables",
+                "detail": "Added BFPersonalFurnace (#20016 Lv.1-30), BFTitaniumAlloyFactory (#20017-20021 Lv.1-30), S2 Unit Bases (#20022-20025), Blizzard schedule, Restart Nuclear Furnace, Camp Contest, and S2 Radar Survival.",
             },
             {
-                "tag": "WIP LEAK",
-                "title": "Upcoming Wingman Battle-Report Breakdown UI",
-                "detail": "3 unlocalized placeholder strings (liaoji_zhanbao_tips1..3) surfaced in live EN strings for a per-Wingman battle report details panel.",
+                "tag": "SKILLS",
+                "title": "Career Skills Expanded from 53 to 80 (+27)",
+                "detail": "ProfessionSkill added 27 War Leader/Engineer and Season 2 skills (#1119-1130, #1210-1220, #2119-2130) across Engineer, War Leader, and Polar Storm trees.",
             },
             {
-                "tag": "TEXT BUG",
-                "title": "30-Day Relocation Skins Claim 60 Days",
-                "detail": "Both Chrono Gear 30-Day and Stormfall 30-Day relocation skin items mistakenly state 60 days in their live English descriptions.",
+                "tag": "WORLDS",
+                "title": "Season 2 Matchmaking, Gold League & Capitol Fort Badges",
+                "detail": "WorldSeason added 6 Season 2 matchmaking brackets, AllianceGoldLeague expanded to 3 server groups, and Badge added Capitol Fort badges #301 and #302.",
             },
             {
                 "tag": "A/B TEST",

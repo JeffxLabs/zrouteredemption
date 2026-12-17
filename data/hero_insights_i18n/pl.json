@@ -188,6 +188,21 @@
         "Ekspert przetrwania odblokowuje się na poziomie bohatera 31 i przy 4★, zwiększając ATK, DEF i HP o 5%."
       ]
     },
+    "31001": {
+      "focus": "pvp",
+      "position": "front",
+      "tags": [
+        "Awans UR",
+        "Osłabia ATK wroga",
+        "Redukcja obrażeń"
+      ],
+      "summary": "UR Toxina: awans SSR Toxiny z Sezonu 2 ze znacznie wyższymi obrażeniami i 20% redukcją wszystkich obrażeń w PvP.",
+      "tips": [
+        "W Sezonie 2 SSR Toxina (#30001) awansuje do tej wersji UR i ją zastępuje.",
+        "Żrący Strumień Jadu zadaje 1 183,7% ATK przy 5★ poz. 30 (wobec 609,1% w SSR) i obniża ATK celów o 10% na 4 s.",
+        "Zwinny Unik zapewnia 37% redukcji obrażeń od potworów oraz dodatkowe 20% redukcji wszystkich obrażeń."
+      ]
+    },
     "31003": {
       "focus": "pve",
       "position": "back",

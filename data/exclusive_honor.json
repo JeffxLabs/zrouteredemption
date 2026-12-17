@@ -3,13 +3,13 @@
     "package": "com.zroute.global",
     "app_version": "1.44.05",
     "version_code": 362,
-    "catalog_version": "V202612130146",
+    "catalog_version": "V202612161817",
     "split_sha256": {
       "base.apk": "bbb6bed4a4c840cd01bf6db37d3b7a81340af5d9ecd199a1126a7d79d07431a4",
       "base_assets.apk": "537bf41d095ac9fea730688b7b84c3463efff4df23490df1b137bb12d5115dd8",
       "config.arm64_v8a.apk": "326c6a7bb016873734fb99aa9716ad931f1649145c423674b2bc8b3bd303392e"
     },
-    "catalog_sha256": "e22c081fa21ff73f499d5fd109acb14acdb3055a9c433c08efb3bb86715e4ba7",
+    "catalog_sha256": "ec133de31356180d18dc6a382f1d2b5e91069071b1232c6f9e8afdbdeb1adc3e",
     "bundled_catalog_version": "V202611261500",
     "bundled_catalog_sha256": "b7446e40a5dbe601d2cc3a03f2afea2f4522348a5001cca3d64114053bf70574",
     "catalog_origin": "post_launch_download"
@@ -63,10 +63,6 @@
         {
           "level": 1,
           "appearance_id": 300061
-        },
-        {
-          "level": 10,
-          "appearance_id": 300062
         },
         {
           "level": 30,
@@ -171,10 +167,6 @@
         {
           "level": 1,
           "appearance_id": 500061
-        },
-        {
-          "level": 10,
-          "appearance_id": 500062
         },
         {
           "level": 30,
@@ -283,10 +275,6 @@
           "appearance_id": 500111
         },
         {
-          "level": 10,
-          "appearance_id": 500112
-        },
-        {
           "level": 30,
           "appearance_id": 500113
         }
@@ -362,6 +350,306 @@
             "name": "Condensed Plasma II",
             "at_max": "Rapidly fire a massive ball lightning, prioritizing 3 back-row enemies for 1240.72% damage, apply 2 stacks of [Overload Charge] to targets, max stacks equal to your team's Assault Hero count*3",
             "icon": "../assets/heroes/skills/50011_gear_2.webp"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "hero_id": 10007,
+      "hero_name": "Arnold",
+      "faction": "",
+      "role": "",
+      "head": "../assets/heroes/heads/10007.webp",
+      "weapon_art": "../assets/heroes/ui/weapon_10007.webp",
+      "unlock_shards": 50,
+      "shard_id": "item_exclusiveWeapon_10007",
+      "shard_name": "Arnold's Exclusive Weapon Shard",
+      "universal_shard_id": "item_exclusiveWeapon_universalFragment",
+      "universal_shard_name": "Universal Exclusive Weapon Shard",
+      "skill_unlock_levels": [
+        1,
+        10,
+        20
+      ],
+      "appearance_levels": [
+        {
+          "level": 1,
+          "appearance_id": 100071
+        },
+        {
+          "level": 30,
+          "appearance_id": 100073
+        }
+      ],
+      "exclusive_gear": {
+        "gear_id": 10007,
+        "weapon_icon": "../assets/heroes/ui/weapon_10007.webp",
+        "hero_art": "../assets/heroes/super_10007.webp",
+        "season_day": 3,
+        "level_cap": 30,
+        "shards_per_level_curve": 2830,
+        "strengthen_levels": 300,
+        "strengthen_shards": 13500,
+        "max_level_bonus": {
+          "Hero HP": 702792.09,
+          "Hero ATK": 8365.5,
+          "Hero DEF": 4182.75,
+          "DMG Resistance": 0.05
+        },
+        "skill_caps_at_max": [
+          40,
+          40,
+          40,
+          1
+        ],
+        "max_strengthen_personal": {
+          "Hero HP": 252000,
+          "Hero ATK": 10500,
+          "Hero DEF": 900
+        },
+        "max_strengthen_all_heroes": {
+          "Hero HP": 90000,
+          "Hero ATK": 1800,
+          "Hero DEF": 450
+        },
+        "keywords": [
+          {
+            "name": "Alloy Armor",
+            "text": "Reduces the next auto attack damage taken. Stacks up to 3 times. Taking auto attack damage removes 1 stack."
+          }
+        ],
+        "skills": [
+          {
+            "name": "Tactical Shotgun II",
+            "description": "After every 2 auto attacks, Arnold grants 1 stack of [Alloy Armor] to 1 allied front-row unit, reducing the next auto attack damage it takes by 50%.",
+            "icon": "../assets/heroes/skills/10007_gear_5.webp"
+          },
+          {
+            "name": "Field Support II",
+            "description": "Whenever Arnold casts his battle skill, he grants 1 stack of [Alloy Armor] to each of 3 random allied units, reducing the next auto attack damage they take by 50%.",
+            "icon": "../assets/heroes/skills/10007_gear_6.webp"
+          },
+          {
+            "name": "[Faction Boost] Warrior Vanguard",
+            "description": "In battle, increases Life, Attack, and Defense of all allied Warrior Heroes by 7.5%",
+            "icon": "../assets/heroes/skills/10007_gear_7.webp"
+          },
+          {
+            "name": "[Battle Skill Enhancement] Alloy Armor",
+            "description": "Arnold's [Alloy Armor] prioritizes allied heroes with the lowest current HP in battle, and its auto attack damage reduction increases to 75%.",
+            "icon": "../assets/heroes/skills/10007_gear_8.webp"
+          }
+        ],
+        "upgraded_skills": [
+          {
+            "slot": 1,
+            "name": "Tactical Shotgun II",
+            "at_max": "Attacks enemies with a shotgun, dealing damage equal to 503.2% ATK. After every 2 auto attacks, Arnold grants 1 stack of [Alloy Armor] to 1 allied front-row unit, reducing the next auto attack damage it takes by 50%.",
+            "icon": "../assets/heroes/skills/10007_gear_1.webp"
+          },
+          {
+            "slot": 2,
+            "name": "Field Support II",
+            "at_max": "Provides cover with a shield, reducing front-row allies' incoming Physical DMG by 30% for 8s. Whenever Arnold casts his battle skill, he grants 1 stack of [Alloy Armor] to each of 3 random allied units, reducing the next auto attack damage they take by 50%.",
+            "icon": "../assets/heroes/skills/10007_gear_2.webp"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "hero_id": 50004,
+      "hero_name": "Bekka",
+      "faction": "",
+      "role": "",
+      "head": "../assets/heroes/heads/50004.webp",
+      "weapon_art": "../assets/heroes/ui/weapon_50004.webp",
+      "unlock_shards": 50,
+      "shard_id": "item_exclusiveWeapon_50004",
+      "shard_name": "Becca's Exclusive Weapon Shard",
+      "universal_shard_id": "item_exclusiveWeapon_universalFragment",
+      "universal_shard_name": "Universal Exclusive Weapon Shard",
+      "skill_unlock_levels": [
+        1,
+        10,
+        20,
+        30,
+        30
+      ],
+      "appearance_levels": [
+        {
+          "level": 1,
+          "appearance_id": 500041
+        },
+        {
+          "level": 30,
+          "appearance_id": 500043
+        }
+      ],
+      "exclusive_gear": {
+        "gear_id": 50004,
+        "weapon_icon": "../assets/heroes/ui/weapon_50004.webp",
+        "hero_art": "../assets/heroes/super_50004.webp",
+        "season_day": 17,
+        "level_cap": 30,
+        "shards_per_level_curve": 2830,
+        "strengthen_levels": 300,
+        "strengthen_shards": 13500,
+        "max_level_bonus": {
+          "Hero HP": 702792.09,
+          "Hero ATK": 8365.5,
+          "Hero DEF": 4182.75,
+          "DMG Resistance": 0.05
+        },
+        "skill_caps_at_max": [
+          40,
+          40,
+          40,
+          1
+        ],
+        "max_strengthen_personal": {
+          "Hero HP": 252000,
+          "Hero ATK": 10500,
+          "Hero DEF": 900
+        },
+        "max_strengthen_all_heroes": {
+          "Hero HP": 90000,
+          "Hero ATK": 1800,
+          "Hero DEF": 450
+        },
+        "keywords": [],
+        "skills": [
+          {
+            "name": "Tactical Submachine Gun II",
+            "description": "While Becca is alive on the battlefield, additionally reduces all enemies' auto attack damage by 12%.",
+            "icon": "../assets/heroes/skills/50004_gear_5.webp"
+          },
+          {
+            "name": "Sonic Boom II",
+            "description": "When Becca casts her battle skill, she additionally attacks 1 back-row enemy, dealing Physical DMG equal to 360% ATK and reducing that target's ATK by 15% for 5s.",
+            "icon": "../assets/heroes/skills/50004_gear_6.webp"
+          },
+          {
+            "name": "[Faction Boost] Tactical Mastery",
+            "description": "In battle, increases Life, Attack, and Defense of all allied Tactical Heroes by 7.5%",
+            "icon": "../assets/heroes/skills/50004_gear_7.webp"
+          },
+          {
+            "name": "Noise Wave Robot",
+            "description": "On Bekka's 2nd battle skill or defeat, releases a Noise Wave Robot (max 1), reducing all enemies' auto attack damage by 8% for the battle. It dives at the enemy with the highest current ATK, self-destructs, deals 360% ATK Physical DMG, and reduces their ATK by 15% for 5s.",
+            "icon": "../assets/heroes/skills/50004_gear_8.webp"
+          }
+        ],
+        "upgraded_skills": [
+          {
+            "slot": 1,
+            "name": "Tactical Submachine Gun II",
+            "at_max": "Attacks enemies with a submachine gun, dealing damage equal to 317.76% ATK. While Becca is alive on the battlefield, additionally reduces all enemies' auto attack damage by 12%.",
+            "icon": "../assets/heroes/skills/50004_gear_1.webp"
+          },
+          {
+            "slot": 2,
+            "name": "Sonic Boom II",
+            "at_max": "Throws sonic grenades at all enemies, dealing Physical DMG equal to 188.1% ATK and reducing their Radiation DMG by 15.3% for 5s. When Becca casts her battle skill, she additionally attacks 1 back-row enemy, dealing Physical DMG equal to 360% ATK and reducing that target's ATK by 15% for 5s.",
+            "icon": "../assets/heroes/skills/50004_gear_2.webp"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "hero_id": 50012,
+      "hero_name": "Victor",
+      "faction": "",
+      "role": "",
+      "head": "../assets/heroes/heads/50012.webp",
+      "weapon_art": "../assets/heroes/ui/weapon_50012.webp",
+      "unlock_shards": 50,
+      "shard_id": "item_exclusiveWeapon_50012",
+      "shard_name": "Vittore's Exclusive Weapon Shard",
+      "universal_shard_id": "item_exclusiveWeapon_universalFragment",
+      "universal_shard_name": "Universal Exclusive Weapon Shard",
+      "skill_unlock_levels": [
+        20,
+        30
+      ],
+      "appearance_levels": [
+        {
+          "level": 1,
+          "appearance_id": 500121
+        },
+        {
+          "level": 30,
+          "appearance_id": 500123
+        }
+      ],
+      "exclusive_gear": {
+        "gear_id": 50012,
+        "weapon_icon": "../assets/heroes/ui/weapon_50012.webp",
+        "hero_art": "../assets/heroes/super_50012.webp",
+        "season_day": 38,
+        "level_cap": 30,
+        "shards_per_level_curve": 2830,
+        "strengthen_levels": 300,
+        "strengthen_shards": 13500,
+        "max_level_bonus": {
+          "Hero HP": 702792.09,
+          "Hero ATK": 8365.5,
+          "Hero DEF": 4182.75,
+          "DMG Resistance": 0.05
+        },
+        "skill_caps_at_max": [
+          40,
+          40,
+          40,
+          1
+        ],
+        "max_strengthen_personal": {
+          "Hero HP": 252000,
+          "Hero ATK": 10500,
+          "Hero DEF": 900
+        },
+        "max_strengthen_all_heroes": {
+          "Hero HP": 90000,
+          "Hero ATK": 1800,
+          "Hero DEF": 450
+        },
+        "keywords": [],
+        "skills": [
+          {
+            "name": "Cartridge Submachine Gun II",
+            "description": "Viktor's auto attacks apply 1 stack of [Bleed] to the target",
+            "icon": "../assets/heroes/skills/50012_gear_5.webp"
+          },
+          {
+            "name": "Ingenious Blade Wheel II",
+            "description": "Viktor's combat skill applies 1 stack of [Bleed] to the target, while reducing all damage he receives by 5%",
+            "icon": "../assets/heroes/skills/50012_gear_6.webp"
+          },
+          {
+            "name": "[Faction Boost] Assault Vanguard",
+            "description": "In battle, increase all Assault Heroes' HP, Attack, and Defense by 7.5%",
+            "icon": "../assets/heroes/skills/50012_gear_7.webp"
+          },
+          {
+            "name": "Relentless Pursuit",
+            "description": "When Viktor casts his combat skill, he additionally deals physical damage equal to 800% ATK once to the enemy unit with the most [Bleed] stacks.",
+            "icon": "../assets/heroes/skills/50012_gear_8.webp"
+          }
+        ],
+        "upgraded_skills": [
+          {
+            "slot": 1,
+            "name": "Cartridge Submachine Gun II",
+            "at_max": "Uses a submachine gun to attack the enemy with the lowest remaining HP percentage, dealing physical damage equal to 422.64% ATK and applying 1 stack of [Bleed]",
+            "icon": "../assets/heroes/skills/50012_gear_1.webp"
+          },
+          {
+            "slot": 2,
+            "name": "Ingenious Blade Wheel II",
+            "at_max": "Throws a blade wheel to randomly attack enemies 3 times, dealing physical damage equal to 799.13% ATK and applying 1 stack of [Bleed] to the target; also reduces all damage taken by 5%. Lasts until the end of battle and cannot stack.",
+            "icon": "../assets/heroes/skills/50012_gear_2.webp"
           }
         ]
       }

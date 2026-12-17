@@ -8,7 +8,7 @@ ROOT=Path(__file__).resolve().parents[1]
 # extracted multipliers; the scoring model documents its separate editorial weights.
 FEATURED = {
     'attack': ['Caliber Modification','High Pressure Air Pump','Disciple','Scout','Frankenstein','Box Breathing','Overload','War Machine','Torture Specialist','Mechanic','Actuary'],
-    'anchor': ['Field Support','Battle Anthem','Venom Burst','Heavy Armor','Sheriff','Magnetic Coil','Portable Sentry','Glaring Taunt'],
+    'anchor': ['Field Support','Battle Anthem','Venom Burst','Corrosive Venom Torrent','Heavy Armor','Sheriff','Magnetic Coil','Portable Sentry','Glaring Taunt'],
     'hunt': ['Treasure Hunter','Martial Arts Family','Professional Hunter'],
     'hunt-anchor': ['Roar','Cheer Captain','Zombie Hunter','Zombie Nemesis','Zombie Terminator'],
     'neutral': ['Survival Expert','Ion Shield'],

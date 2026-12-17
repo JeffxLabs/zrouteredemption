@@ -1,7 +1,7 @@
 {
   "sources": {
-    "tables": "client 1.44.05 (catalog V202612130146): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; skill values, icons and squad rules from HeroSkillDes, HeroInfo, HeroCamp and HeroCampAttr of catalog V202612130146",
-    "text": "lang_hero_en.json from client catalog V202612130146",
+    "tables": "client 1.44.05 (catalog V202612161817): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; skill values, icons and squad rules from HeroSkillDes, HeroInfo, HeroCamp and HeroCampAttr of catalog V202612161817",
+    "text": "lang_hero_en.json from client catalog V202612161817",
     "sprites": "UI_HeroSkill, UI_HeroIcon and UI_Hero sprite atlases from client catalog V202610032200"
   },
   "level_curves": {
@@ -556,6 +556,11 @@
     "row_evidence": "Skill texts target 'the 2 front enemies' and 'the 3 back enemies' (Bekka, Celeste, Yana), so a squad is 2 front + 3 back."
   },
   "glossary": {
+    "Alloy Armor": {
+      "text": "Reduces the next auto attack damage taken. Stacks up to 3 times. Taking auto attack damage removes 1 stack.",
+      "source": "exclusiveSkillDes_10007_link01",
+      "kind": "keyword"
+    },
     "Barrage Amplification": {
       "text": "Radiation damage increased by 3%. Stacks up to 15%",
       "source": "exclusiveSkillDes_30006_link01",

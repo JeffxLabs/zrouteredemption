@@ -31,12 +31,14 @@ SKILL_TYPE_KEY = {1: "hero_skillType_1", 2: "hero_skillType_2", 3: "hero_skillTy
 # Heroes whose client name collides with another hero.
 VARIANT = {
     10006: ("Nora", None, "Awakened Nora, unlocked through the Nora Awakening Project (the antidote questline). In the client she replaces the early-story crossbow Nora (#10011), who is not listed."),
+    30001: ("Toxina", "SSR", "SSR Toxina. In Season 2 she is upgraded to UR Toxina (#31001), who replaces her."),
+    31001: ("Toxina", "UR", "UR Toxina, the Season 2 upgrade of SSR Toxina (#30001), with stronger versions of her skills."),
     30003: ("Aria", "SSR", "SSR Aria. In Season 1 she is upgraded to UR Aria (#31003), who replaces her."),
     31003: ("Aria", "UR", "UR Aria, the Season 1 upgrade of SSR Aria (#30003), with stronger versions of her skills."),
 }
-TEXT_ALIAS = {31003: 30003}  # story text is borrowed from SSR Aria
+TEXT_ALIAS = {31001: 30001, 31003: 30003}  # story text is borrowed from SSR base hero
 EXCLUDE = {10011}  # pre-antidote Nora, superseded by Awakened Nora (#10006)
-WEAPON_ART = {30006, 50006, 50011}
+WEAPON_ART = {10007, 30006, 50004, 50006, 50011, 50012}
 
 # Heroes whose text and skill sprites are in the client but who are not in the playable table.
 UNRELEASED = [10009, 10010, 20008, 40004, 40011, 40012]
@@ -355,7 +357,7 @@ def main():
                                        "label": lang[ROLE_KEY[r]], "description": lang.get(ROLE_KEY[r] + "_Des")} for r in ROLE_SHORT},
         "about": insights["_about"],
     }
-    assert len(out) == 31 and by(50004)["stat_ranks"]["all"]["hp"]["rank"] == 1
+    assert len(out) == 32 and by(50004)["stat_ranks"]["all"]["hp"]["rank"] == 1
     english_lang = lang
     talent_factors = {}
     for hero_skills in client.values():

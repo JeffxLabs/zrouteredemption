@@ -198,7 +198,7 @@ def main():
             add_item(items, seen, "Survivor", f"{s.get('name', 'Survivor')} ({s.get('post', '')})",
                      f"Q{s.get('quality')} · {s.get('post', 'Base')}", "survivors/index.html", "", s.get("quality", 4), "survivor")
 
-    # 10. Career Skills (all 53 S1/S2)
+    # 10. Career Skills (80 S1/S2)
     career = load_json("career_skills.json")
     s1_ids = set([*range(1101, 1119), *range(1201, 1210), *range(2101, 2119)])
     for sk in career.get("skills", []):
@@ -210,10 +210,28 @@ def main():
             target_u, sk["icon"], 4, f"career class skill {sk['tree']} s1 s2"
         )
 
+    # 10b. Season 2 Polar Storm Systems (V202612161817)
+    polar = load_json("season2_polar.json")
+    add_item(items, seen, "Season 2", "High-Temperature Furnace (Lv.1-30)",
+             "Titanium Alloy build costs, +°C warmth, Combustible Ice burn & resistance",
+             "season-2/index.html#polar-systems", "assets/season-2/titanium.webp", 5, "personal furnace s2 polar storm")
+    add_item(items, seen, "Season 2", "Titanium Alloy Factories #1-#4 & Weekly",
+             "Lv.1-30 output/hr, storage caps & unlock requirements",
+             "season-2/index.html#polar-systems", "assets/season-2/titanium.webp", 5, "titanium alloy factory s2")
+    add_item(items, seen, "Season 2", "Polar Blizzard Waves & Cold States",
+             f"{len(polar.get('blizzards', {}).get('waves', []))} blizzard waves, 7 city cold zones & freeze/burn thresholds",
+             "season-2/index.html#polar-systems", "assets/season-2/geographic-s2.webp", 5, "blizzard snow freeze cold state s2")
+    add_item(items, seen, "Season 2", "Restart Nuclear Furnace (31 Tasks)",
+             "Personal, Alliance & Server-group clearance milestones & Mutant Lizard targets",
+             "season-2/index.html#polar-systems", "assets/season-2/geographic-s2.webp", 5, "nuclear furnace radiation clearance s2")
+    add_item(items, seen, "Season 2", "Camp Contest & S2 Radar Survival",
+             f"Camp Contest scoring/achievements & {polar.get('radar_survival', {}).get('total_events', 467)} S2 Radar survival events",
+             "season-2/index.html#polar-systems", "assets/season-2/geographic-s2.webp", 5, "camp contest radar survival s2")
+
     # 11. Pet Dog & Nora Awakening & Patch Diff
     add_item(items, seen, "Preview", "Camp Pet Dog: Dinki", "10h Rest / 6h Wild Supply Search (-30m per interaction)", "gear/exclusive.html#unreleased-intel", "", 5, "petdog dinki")
     add_item(items, seen, "Preview", "Nora Awakening Event", "5 memory items & infection-rescue event", "gear/exclusive.html#unreleased-intel", "", 5, "nora nuola awaken")
-    add_item(items, seen, "Patch Diff", "Live Hotfix Diff (V202611261500 -> V202612130146)", "armyCountReductionPara 0.6, 8 nerfed cities, Wingman WIP, AB tests", "codex/index.html#patch-diff", "", 5, "changelog diff bug")
+    add_item(items, seen, "Patch Diff", "Live Hotfix Diff (V202612130146 -> V202612161817)", "UR Toxina #31001, Arnold/Bekka/Victor Exclusive Weapons, S2 Polar Storm, 80 Career Skills", "codex/index.html#patch-diff", "", 5, "changelog diff bug")
 
     # Also resolve hero/item icons from item_icons where helpful
     cats = sorted(set(x["c"] for x in items))

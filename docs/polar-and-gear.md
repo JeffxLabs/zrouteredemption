@@ -1,6 +1,6 @@
 # Polar Storm and Hero Gear Planner
 
-Both pages use the global 1.44.05 / 362 data refreshed from live catalog `P1_V202612130146` (with base sprite assets exported from bundled `P1_V202611261500`). The new guides are in English. The landing-page links also appear in the existing localized directories.
+Both pages use the global 1.44.05 / 362 data refreshed from live catalog `P1_V202612161817` (with base sprite assets exported from bundled `P1_V202611261500`). The new guides are in English. The landing-page links also appear in the existing localized directories.
 
 ## Polar Storm
 

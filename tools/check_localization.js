@@ -13,7 +13,7 @@ let checked = 0;
 const ALLOWED_IDENTICAL = new Set([
   "Z Route", "ZR:Reference", "Base 1–30", "GitHub ↗", "ROI", "PvP + PvE", "PvP", "PvE", "HP", "ATK", "DEF", "SSR", "SR", "UR", "HQ", "EXP", "VIP",
   "Lv.", "K", "M", "B", "Base", "Metal", "Oil", "Codes", "Name", "Stats", "Faction", "Total", "Radiation", "Level", "Tech", "Chips", "Max", "Sections",
-  "Grenadier", "Disciple", "Hawkeye", "Sheriff", "Frankenstein", "Viper", "Anti-Pillage", "5 grenades"
+  "Grenadier", "Disciple", "Hawkeye", "Sheriff", "Frankenstein", "Viper", "Anti-Pillage", "5 grenades", "Sonic Boom II"
 ]);
 
 function read(relative) {

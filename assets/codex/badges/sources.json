@@ -1,6 +1,6 @@
 {
-  "catalog": "V202612130146",
-  "count": 24,
+  "catalog": "V202612161817",
+  "count": 26,
   "sprites": {
     "badge_1": {
       "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_whitehouse_big",
@@ -217,6 +217,24 @@
         96
       ],
       "webp_sha256": "f9f24d9e4105e1127e8f4fde66bbf134a3ecdfd139d54822a774cf15d5bc15ec"
+    },
+    "badge_301": {
+      "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_fort_big",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
+      "size": [
+        90,
+        96
+      ],
+      "webp_sha256": "5c1233e1f7b5746b09c7a7a80fc4522fc0e9cf2a9099aa371da744f1a3c79baf"
+    },
+    "badge_302": {
+      "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_fort_gold_big",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
+      "size": [
+        90,
+        96
+      ],
+      "webp_sha256": "607da77ae368723e04570ad126fd9f979020727cf436698ed3ac02923918997b"
     }
   }
 }

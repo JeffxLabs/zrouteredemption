@@ -5,7 +5,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LIVE_JSON = Path("/home/jeff/backups/zroute-post-launch-V202612130146/extracted-live/Json")
+LIVE_JSON = Path("/home/jeff/backups/zroute-post-launch-V202612161817/extracted-live/Json")
 OUT_DIR = ROOT / "data" / "i18n_field"
 
 LOCALE_MAP = {
@@ -132,6 +132,7 @@ CHROME_ROWS = {
     "HQ 1–30 Feature & Building Unlock Roadmap": ["Feuille de route QG 1–30", "Дорожная карта штаба 1–30", "Karargah 1–30 Kilit Açma Yol Haritası", "Plan odblokowań Bazy 1–30", "Hoja de ruta de Cuartel 1–30", "Roteiro de desbloqueios QG 1–30", "HQ 1–30 Freischalt-Roadmap", "본부 1–30 해금 로드맵", "本部 1–30 解放ロードマップ", "总部 1–30 建筑与功能解锁路线图", "แผนผังปลดล็อกฟีเจอร์และสิ่งก่อสร้าง ฐาน 1–30"],
     "Complete 63 Client Formulas & Live Calculators": ["63 formules client et calculateurs", "Все 63 формулы клиента и калькуляторы", "63 İstemci Formülü ve Canlı Hesaplayıcılar", "63 formuły klienta i kalkulatory", "63 fórmulas del cliente y calculadoras", "63 fórmulas do cliente e calculadoras", "Alle 63 Client-Formeln & Live-Rechner", "63개 클라이언트 공식 및 실시간 계산기", "全63クライアント数式＆ライブ計算機", "全部 63 个客户端公式与在线计算器", "สูตรไคลเอนต์ทั้งหมด 63 สูตรและเครื่องคำนวณสด"],
     "Live Hotfix Diff (V202611261500 to V202612130146)": ["Diff correctif en direct", "Патч-дифф в реальном времени", "Canlı Düzeltme Farkları", "Zmiany łatki na żywo", "Diferencias del parche en vivo", "Alterações do hotfix ao vivo", "Live-Hotfix-Diff", "실시간 핫픽스 변경 내역", "ライブホットフィックス差分", "线上热更新差异追踪", "ความเปลี่ยนแปลงแพตช์สด"],
+    "Live Hotfix Diff (V202612130146 -> V202612161817)": ["Diff correctif en direct", "Патч-дифф в реальном времени", "Canlı Düzeltme Farkları", "Zmiany łatki na żywo", "Diferencias del parche en vivo", "Alterações do hotfix ao vivo", "Live-Hotfix-Diff", "실시간 핫픽스 변경 내역", "ライブホットフィックス差分", "线上热更新差异追踪", "ความเปลี่ยนแปลงแพตช์สด"],
     "Battle Pass Explorer (64 Passes)": ["Explorateur de Passe de combat (64)", "Боевые пропуски (64)", "Savaş Bileti Gezgini (64)", "Przeglądarka Przepustek (64)", "Explorador de Pases de Batalla (64)", "Explorador de Passes de Batalha (64)", "Kampfpass-Explorer (64)", "배틀패스 탐색기 (64개)", "バトルパス探索 (64種)", "战令通行证浏览器 (64期)", "สำรวจแบทเทิลพาส (64 พาส)"],
     "Casino, FlipCard & Lucky Board Odds": ["Cotes Casino, Cartes et Plateau", "Шансы Казино, Карт и Монополии", "Kumarhane, Kart Çevirme ve Şans Tahtası", "Szanse Kasyna, Kart i Planszy", "Probabilidades de Casino, Cartas y Tablero", "Probabilidades de Casino, Cartas e Tabuleiro", "Casino-, Karten- & Brettspiel-Chancen", "카지노, 카드 뒤집기 및 행운 보드 확률", "スロット・カード・ボード確率", "老虎机、翻牌与大富翁概率", "โอกาสคาสิโน พลิกการ์ด และกระดานนำโชค"],
     "Trigger Packs & Return Gifts": ["Packs déclenchés et cadeaux de retour", "Триггер-наборы и подарки возврата", "Tetiklenen Paketler ve Dönüş Hediyeleri", "Pakiety wyzwalane i prezenty powrotne", "Paquetes activados y regalos de regreso", "Pacotes acionados e presentes de retorno", "Trigger-Pakete & Rückkehrer-Geschenke", "트리거 패키지 및 복귀 선물", "トリガーパック＆復帰ギフト", "触发礼包与回归好礼", "แพ็กเกจกระตุ้นและของขวัญผู้เล่นกลับมา"],

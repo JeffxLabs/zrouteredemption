@@ -130,13 +130,15 @@ function renderUnreleasedIntel() {
   if (!box || !DEEP?.unreleased_and_previews) return;
   const u = DEEP.unreleased_and_previews;
   const aria = u.ur_aria_promotion;
+  const toxina = u.ur_toxina_promotion;
   const dinki = u.pet_dog_dinki;
   const nora = u.nora_awakening;
+  const upcomingEw = u.upcoming_exclusive_weapons || [];
 
   box.innerHTML = `
-    <h3>Upcoming Exclusive Weapons (Stubbed in Live Client)</h3>
+    ${upcomingEw.length ? `<h3>Upcoming Exclusive Weapons (Stubbed in Live Client)</h3>
     <div class="intel-grid">
-      ${(u.upcoming_exclusive_weapons || []).map(w => `
+      ${upcomingEw.map(w => `
         <div class="intel-card">
           <img src="../${esc(w.head_icon)}" alt="${esc(w.hero_name)}" loading="lazy">
           <div>
@@ -146,18 +148,27 @@ function renderUnreleasedIntel() {
           </div>
         </div>
       `).join('')}
-    </div>
+    </div>` : ''}
     <div class="workgrid" style="margin-top:14px">
       <div class="formula-card">
-        <h3>SSR → UR Promotion: ${esc(aria.name)}</h3>
+        <h3>SSR → UR Promotions</h3>
         <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
           <img src="../${esc(aria.ssr_head)}" width="44" height="44" alt="SSR Aria" style="border-radius:8px">
           <span>→</span>
           <img src="../${esc(aria.ur_head)}" width="48" height="48" alt="UR Aria" style="border-radius:8px;border:2px solid #f5b301">
-          <div class="subtle">ID <code>#${aria.ur_id}</code> · Max Honor Lv.${aria.max_honor_level}</div>
+          <div class="subtle"><strong>${esc(aria.name)}</strong> · <code>#${aria.ur_id}</code> · Honor Lv.${aria.max_honor_level}</div>
         </div>
         <p class="subtle">${esc(aria.note)}</p>
-        <div class="stat"><span>Base Stats</span><b>HP ${fmtNum(aria.base_stats.hp)} · ATK ${fmtNum(aria.base_stats.atk)} · DEF ${fmtNum(aria.base_stats.def)}</b></div>
+        <div class="stat"><span>UR Aria Stats</span><b>HP ${fmtNum(aria.base_stats.hp)} · ATK ${fmtNum(aria.base_stats.atk)} · DEF ${fmtNum(aria.base_stats.def)}</b></div>
+        ${toxina ? `<hr style="border-color:var(--line);margin:12px 0">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
+          <img src="../${esc(toxina.ssr_head)}" width="44" height="44" alt="SSR Toxina" style="border-radius:8px">
+          <span>→</span>
+          <img src="../${esc(toxina.ur_head)}" width="48" height="48" alt="UR Toxina" style="border-radius:8px;border:2px solid #f5b301">
+          <div class="subtle"><strong>${esc(toxina.name)}</strong> · <code>#${toxina.ur_id}</code> · Honor Lv.${toxina.max_honor_level}</div>
+        </div>
+        <p class="subtle">${esc(toxina.note)}</p>
+        <div class="stat"><span>UR Toxina Stats</span><b>HP ${fmtNum(toxina.base_stats.hp)} · ATK ${fmtNum(toxina.base_stats.atk)} · DEF ${fmtNum(toxina.base_stats.def)}</b></div>` : ''}
       </div>
       <div class="formula-card">
         <h3>Camp Pet Dog: ${esc(dinki.name)} &amp; Nora Awakening</h3>

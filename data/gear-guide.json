@@ -138,7 +138,7 @@
     },
     {
       "id": 30001,
-      "name": "Toxina",
+      "name": "Toxina (SSR)",
       "role": "Frontline",
       "quality": "SSR",
       "stats": {
@@ -247,6 +247,22 @@
       "counteredBy": "Assault",
       "skill": "Survival Expert",
       "tag": "neutral"
+    },
+    {
+      "id": 31001,
+      "name": "Toxina (UR)",
+      "role": "Frontline",
+      "quality": "UR",
+      "stats": {
+        "hp": 13242,
+        "attack": 8240,
+        "defense": 10496
+      },
+      "head": "../assets/heroes/heads/31001.webp",
+      "family": 30001,
+      "counteredBy": "Tactical",
+      "skill": "Corrosive Venom Torrent",
+      "tag": "anchor"
     },
     {
       "id": 31003,

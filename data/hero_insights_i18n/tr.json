@@ -188,6 +188,21 @@
         "Hayatta Kalma Uzmanı, kahraman seviyesi 31 ve 4★ ile açılır; ATK, DEF ve HP değerlerini %5 artırır."
       ]
     },
+    "31001": {
+      "focus": "pvp",
+      "position": "front",
+      "tags": [
+        "UR yükseltmesi",
+        "Düşman saldırısını azaltır",
+        "Hasar azaltma"
+      ],
+      "summary": "UR Toxina: SSR Toxina'nın Sezon 2 UR yükseltmesi; zehir hasarını artırır ve PvP için %20 tüm hasar azaltma ekler.",
+      "tips": [
+        "Sezon 2'de SSR Toxina (#30001) bu UR sürümüne yükseltilir ve onun yerini alır.",
+        "Aşındırıcı Zehir Akını 5★ Lv. 30'da %1.183,7 ATK hasarı verir (SSR'da %609,1) ve 4 sn boyunca %10 ATK düşüşü uygular.",
+        "Çevik Kaçınma canavar hasarını %37 azaltır ve tüm düşman hasarına karşı ek %20 azaltma sağlar."
+      ]
+    },
     "31003": {
       "focus": "pve",
       "position": "back",

@@ -75,7 +75,7 @@ assert.equal(roster.freeMinutes, 95.25);
 assert.ok(producerRoiHref(roster).includes('sFood=152.5&sMetal=0&sOil=0&sFree=95.25#producer-roi'));
 
 // 3. Exclusive weapons & Honor Wall
-assert.equal(exclusiveHonor.exclusive_weapons.length, 3);
+assert.equal(exclusiveHonor.exclusive_weapons.length, 6);
 assert.equal(exclusiveHonor.exclusive_weapons[0].universal_shard_name, 'Universal Exclusive Weapon Shard');
 assert.equal(exclusiveHonor.exclusive_levels.length, 30);
 const exMax = exclusiveLevelCost(exclusiveHonor, exclusiveHonor.exclusive_weapons[0], 0, 30);
@@ -142,11 +142,11 @@ assert.equal(allianceSystems.alliance_gifts.levels.length, 40);
 // 6. Capitol, Mech Cities, Radar, Recruitment
 assert.equal(worldSystems.capitol.titles.length, 10);
 assert.equal(worldSystems.capitol.decrees.length, 6);
-assert.equal(worldSystems.mech_cities.levels.length, 12);
-assert.equal(worldSystems.mech_cities.map_summary.reduce((s, r) => s + r.count, 0), 486);
+assert.equal(worldSystems.mech_cities.levels.length, 18);
+assert.equal(worldSystems.mech_cities.map_summary.reduce((s, r) => s + r.count, 0), 654);
 assert.equal(worldSystems.radar.levels.length, 15);
 assert.equal(digSpeedMultiplier(10), 100);
-assert.equal(worldSystems.recruitment.pools.length, 5);
+assert.equal(worldSystems.recruitment.pools.length, 8);
 assert.ok(Math.abs(pullSuccessChance(10, 1) - 10) < 1e-9);
 assert.ok(pullSuccessChance(10, 50) > 99);
 

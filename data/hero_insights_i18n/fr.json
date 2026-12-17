@@ -188,6 +188,21 @@
         "Expert en survie se débloque au niveau de héros 31 et à 4★, et augmente l’ATQ, la DÉF et les PV de 5 %."
       ]
     },
+    "31001": {
+      "focus": "pvp",
+      "position": "front",
+      "tags": [
+        "Amélioration UR",
+        "Réduit ATQ ennemie",
+        "Réduction des dégâts"
+      ],
+      "summary": "Toxina UR : l'évolution Saison 2 de Toxina SSR, avec des tirs plus puissants et 20 % de réduction de tous les dégâts pour le JcJ.",
+      "tips": [
+        "En Saison 2, Toxina SSR (#30001) est promue vers cette version UR qui la remplace.",
+        "Torrent de venin corrosif inflige 1 183,7 % ATQ à 5★ Nv. 30 (contre 609,1 % en SSR) et réduit l'ATQ de 10 % pendant 4 s.",
+        "Évasion agile conserve 37 % de réduction contre les monstres et ajoute 20 % de réduction sur tous les dégâts reçus."
+      ]
+    },
     "31003": {
       "focus": "pve",
       "position": "back",

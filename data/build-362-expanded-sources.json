@@ -3,13 +3,13 @@
     "package": "com.zroute.global",
     "app_version": "1.44.05",
     "version_code": 362,
-    "catalog_version": "V202612130146",
+    "catalog_version": "V202612161817",
     "split_sha256": {
       "base.apk": "bbb6bed4a4c840cd01bf6db37d3b7a81340af5d9ecd199a1126a7d79d07431a4",
       "base_assets.apk": "537bf41d095ac9fea730688b7b84c3463efff4df23490df1b137bb12d5115dd8",
       "config.arm64_v8a.apk": "326c6a7bb016873734fb99aa9716ad931f1649145c423674b2bc8b3bd303392e"
     },
-    "catalog_sha256": "e22c081fa21ff73f499d5fd109acb14acdb3055a9c433c08efb3bb86715e4ba7",
+    "catalog_sha256": "ec133de31356180d18dc6a382f1d2b5e91069071b1232c6f9e8afdbdeb1adc3e",
     "bundled_catalog_version": "V202611261500",
     "bundled_catalog_sha256": "b7446e40a5dbe601d2cc3a03f2afea2f4522348a5001cca3d64114053bf70574",
     "catalog_origin": "post_launch_download"
@@ -17,8 +17,8 @@
   "inputs": {
     "ActivityTarget.lua": {
       "address": "Lua/Ability/Config/ActivityTarget.lua.txt",
-      "bundle_guid": "2ae900d85c6eb1c583891b41e2c90778",
-      "sha256": "a970da23f5784f5a6eacaf34f12b42ac5b800d6a449ecfc799ededd572e434af",
+      "bundle_guid": "33f5a97b051caea8b850a95914fdeae4",
+      "sha256": "9ea453b6a696f02f6022bd4fcd67e3b3e8dcd49af4eac76e5e0b79960f5c5516",
       "origin": "post_launch_update"
     },
     "ActivityTempleBattleBuff.lua": {
@@ -41,8 +41,8 @@
     },
     "AllianceCompetitionParameters.lua": {
       "address": "Lua/Ability/Config/AllianceCompetitionParameters.lua.txt",
-      "bundle_guid": "e50544502693fe310547995595043e93",
-      "sha256": "f3fe24bd7acfd9936313af1b57f1ca19a0a9b946dbb2c60d1bcc6174d37dc765",
+      "bundle_guid": "397749979e43391b56447ef03ed77efc",
+      "sha256": "d60468f39c7d2bee989ac91236283aee500542726202807df02c006f9b9900ab",
       "origin": "apk_builtin"
     },
     "AllianceCompetitionReward.lua": {
@@ -65,8 +65,8 @@
     },
     "Building.lua": {
       "address": "Lua/Ability/Config/Building.lua.txt",
-      "bundle_guid": "b7c6c0746048b50874009214bd078f96",
-      "sha256": "0dcf190666a38ad4fd18c5641758d920be76624a4e2c030abe302b65a83ba124",
+      "bundle_guid": "96710a6a37a55ca0bd4bb7e29e3589f7",
+      "sha256": "59148b3c7a795bae2d611054eb5403153ca4310123701f4ee10fd7998f373637",
       "origin": "apk_builtin"
     },
     "CollegeTech.lua": {
@@ -89,20 +89,20 @@
     },
     "DecorateUpgrade.lua": {
       "address": "Lua/Ability/Config/DecorateUpgrade.lua.txt",
-      "bundle_guid": "8bce258a150c807203a3483e9207eb8b",
-      "sha256": "08c06b04ec24d726974efc84143ce53892b5b4aec9ae2101da9e0025cb87a535",
+      "bundle_guid": "1f9a76495a6cc5b078a76d671f217429",
+      "sha256": "88b01c75c53adc6b4aa95af9549e9ee8553a64e5e363b2c960dde7d0b9f58cf6",
       "origin": "apk_builtin"
     },
     "DefineBenefit.lua": {
       "address": "Lua/Ability/Config/DefineBenefit.lua.txt",
-      "bundle_guid": "9edff26184a66ab1b89f3dd7c87f23d6",
-      "sha256": "81d7a9e7caf8d459a59910d4767ed9781fbbe767dc73fa4d7fab183b81890cbd",
+      "bundle_guid": "800a6aa27afa0b7aa2dc0a69a4c304f0",
+      "sha256": "a35377626d0f5d067c6c453e0139b26fe7cc2e5f5ee752bd323eee25c4e50cab",
       "origin": "apk_builtin"
     },
     "HeroExclusive.lua": {
       "address": "Lua/Ability/Config/HeroExclusive.lua.txt",
-      "bundle_guid": "17d70c0ab58dea4042b4e454940e22d4",
-      "sha256": "704f1bc513db5b235f4c9831897ff48b6c1c0c2c094971ee403c350644b0ed31",
+      "bundle_guid": "c4f1d6461e3bf0a67de2cab70e7219ef",
+      "sha256": "09de00f9e0f22b9a8feb4372f4decf7d361a1a3111f332639b1a8e5131cc6798",
       "origin": "apk_builtin"
     },
     "HeroExclusiveGearLevel.lua": {
@@ -119,14 +119,14 @@
     },
     "HeroInfo.lua": {
       "address": "Lua/Ability/Config/HeroInfo.lua.txt",
-      "bundle_guid": "edff6180392a8a7ceb26d9bc03406e50",
-      "sha256": "217fceeced83bd6a8f76965acf7570681d753d9e8b7fb347538e7eb0b93eff22",
+      "bundle_guid": "59880a06e8b41071e9b1a07d444ba82d",
+      "sha256": "cda985ee41f723089adf2a7cb69c01c74541eef5f03ea05f7f23bf9e38eadfac",
       "origin": "post_launch_update"
     },
     "HeroSkillDes.lua": {
       "address": "Lua/Ability/Config/HeroSkillDes.lua.txt",
-      "bundle_guid": "8e13bc2263c9c5db35ec7700cafb19bd",
-      "sha256": "8a92674785de1a802aec3e44cd1e3a34363b56715272488a26c8c77abe26b949",
+      "bundle_guid": "0392a1829633228b10a1e66772446712",
+      "sha256": "51ecaf52483f60040e3524ea55a39b2ad5d46cc27b1056914615cef52914ed8a",
       "origin": "apk_builtin"
     },
     "HonorWall.lua": {
@@ -137,50 +137,50 @@
     },
     "HqBenefitInfo.lua": {
       "address": "Lua/Ability/Config/HqBenefitInfo.lua.txt",
-      "bundle_guid": "2f585cac64838d421b0bce6016ae7b45",
-      "sha256": "df56d83096663332647ca351d7f03e694c92c31795f01ea58162474a947ce049",
+      "bundle_guid": "35498c36c5d8ec8cc8e70fb30e22d40a",
+      "sha256": "7688947a1b4a509a749eb1718123b8d5bbbc5b1ce8c401734372005bfdc067ea",
       "origin": "apk_builtin"
     },
     "Item.lua": {
       "address": "Lua/Ability/Config/Item.lua.txt",
-      "bundle_guid": "8a62820d4bfe47484e1bf0bf0add2887",
-      "sha256": "993fef16a0d7d7dae3b9994e9a0bf82f8957b2e15ae224795710826d52a6ef77",
+      "bundle_guid": "f5ab4f72cc04c473063dde9571dfa28f",
+      "sha256": "448904a0928b5f324fc48a457ab0e228dc85582464b8c03e461b73823d967370",
       "origin": "post_launch_update"
     },
     "MechCity.lua": {
       "address": "Lua/Ability/Config/MechCity.lua.txt",
-      "bundle_guid": "f6e7e49d9860d42c304600196a3f4823",
-      "sha256": "94ed203965baf8870d8d96c005e5f7530b810c645a62c78e9cd06efafc3c66f1",
+      "bundle_guid": "2c35ae72133e0e0f2b00860300417767",
+      "sha256": "e979d79e995298677711ec68da4f8939081ca96c4d61b9d359c0c4f2e50c18f7",
       "origin": "post_launch_update"
     },
     "MechCityLevel.lua": {
       "address": "Lua/Ability/Config/MechCityLevel.lua.txt",
-      "bundle_guid": "93bf4190d416e12cb92c305fef1ad455",
-      "sha256": "48e020162e123b81eaefc3a64c2f98d34697c96c5e435d5161b2320242201123",
+      "bundle_guid": "67c8388cea0eebe502a7fdd4e31ad8f2",
+      "sha256": "6e199b4bb1969bf413100bcaca74706d26979c7ddbfcde678fbde2f9f1f3b588",
       "origin": "apk_builtin"
     },
     "MechCityReward.lua": {
       "address": "Lua/Ability/Config/MechCityReward.lua.txt",
-      "bundle_guid": "b64fa61ea7bea5730f223d9fa3458b0e",
-      "sha256": "1cc97f24171293bb960c8d90a4d5a7ffe7acf4487210e410704cf1abae718791",
+      "bundle_guid": "2aa80497c81be482f048f7d2f4b7a417",
+      "sha256": "9e6e37049dbbefc53d850b01fab9b25714628d075d0143d2a75a6a346e911bd2",
       "origin": "apk_builtin"
     },
     "NewCardsPool.lua": {
       "address": "Lua/Ability/Config/NewCardsPool.lua.txt",
-      "bundle_guid": "417ea70ea1d97d782e9951457724ec17",
-      "sha256": "a05ffcebdffa1e9997018577dce665787d7e0d45e5f26d44f898e367ff1ae879",
+      "bundle_guid": "9ffa2a198578e06faa1da127f1f227ad",
+      "sha256": "470a95084b19f9d586446e269e49ddffefd7a87634f861f260fa8823ace0e346",
       "origin": "apk_builtin"
     },
     "NewCardsPoolInfo.lua": {
       "address": "Lua/Ability/Config/NewCardsPoolInfo.lua.txt",
-      "bundle_guid": "53ad529884784214714039de5d22fe52",
-      "sha256": "e9a9706d02355277c89aa5a7f77f250181e60a59853a9db274195ae6dfc10d92",
+      "bundle_guid": "b53cad0205573487c75eb164ec939e51",
+      "sha256": "de8a4b2e22b252932efb1ce94eb88bcc5ffdf8b116e7d9b57b94829d282fce8a",
       "origin": "apk_builtin"
     },
     "NewHeroSkill.lua": {
       "address": "Lua/Ability/Config/NewHeroSkill.lua.txt",
-      "bundle_guid": "3866b66eddcdea2c30c90fd9f6db80dc",
-      "sha256": "06f2e5bf4a5513bdcccb5a99b4c3c35b9efb1e5174d02c8690ee16c79e4ec49d",
+      "bundle_guid": "5625e1b1e8853c084233b485039b1374",
+      "sha256": "737916696b65b4efaf58c8024b12e329519093f28f855353e7f2d15b69bfd56a",
       "origin": "post_launch_update"
     },
     "NewHeroSkillLevel.lua": {
@@ -191,8 +191,8 @@
     },
     "PointSource.lua": {
       "address": "Lua/Ability/Config/PointSource.lua.txt",
-      "bundle_guid": "64faedf5ca0379c588e2830b9ad7087f",
-      "sha256": "fb71fbb2264fa136372ad867f5760f3ecaebac2c5b0d7c5e42a8013e21b83045",
+      "bundle_guid": "ed679df312fd1a40b5210c3930bdf22d",
+      "sha256": "18646ed5a3db8dea83386502b9ebfbd80c25374e95e8e84a14a6ef0b18481a63",
       "origin": "post_launch_update"
     },
     "PointSourceGroup.lua": {
@@ -221,14 +221,14 @@
     },
     "RadarTask.lua": {
       "address": "Lua/Ability/Config/RadarTask.lua.txt",
-      "bundle_guid": "83f9fa9e3adf05fbe679899da730c41f",
-      "sha256": "729dc048838640f9a9167c3ff5d0fa61494461e1bfcd722d7275649546590375",
+      "bundle_guid": "dd94296a95a4b128aa2bb38ebf45486e",
+      "sha256": "53cb27a8e38dc32d8bd8cc6ea4636cc2a09c062dd1e190de145ecd0027d656fb",
       "origin": "post_launch_update"
     },
     "SeasonAllianceBuildingLevel.lua": {
       "address": "Lua/Ability/Config/SeasonAllianceBuildingLevel.lua.txt",
-      "bundle_guid": "bd9c7afcfb68816a9deb0c019c100b6c",
-      "sha256": "fe65c82f699b156f8d0d21f5952214e3d6aca0e40adf7ca839ff0249ac9c33ae",
+      "bundle_guid": "5f226ecb698cf7f6bdc44f7da3ef6e32",
+      "sha256": "338ea5332276baa2bffdf1381138f2c8dc094457f2d208e73a9ade7c036a5478",
       "origin": "apk_builtin"
     },
     "SeasonVirusLayer.lua": {
@@ -239,8 +239,8 @@
     },
     "SoldierAttr.lua": {
       "address": "Lua/Ability/Config/SoldierAttr.lua.txt",
-      "bundle_guid": "5b32f81e282816b245402bb2c7a913f5",
-      "sha256": "476312ffccd8737476e993fe7f29a4573c2ece2307b475f1c53a3ca4f8948051",
+      "bundle_guid": "4b987d8a1937a1d6fa6a1c656824c653",
+      "sha256": "bcde2d173fd9bf6ab235af88b5162e3f8142853e97c41e25acc83f43527575c6",
       "origin": "apk_builtin"
     },
     "SoldierRestraint.lua": {
@@ -257,8 +257,8 @@
     },
     "TargetReward.lua": {
       "address": "Lua/Ability/Config/TargetReward.lua.txt",
-      "bundle_guid": "05575624b393b8f61fbf4a3d70495f02",
-      "sha256": "13af38fd4161da80c2b2e4062f76ccbd1fe18d82d952ad451c56a73a41089d43",
+      "bundle_guid": "7961ca986cb24d929ba33ee74e1028b9",
+      "sha256": "c1641fa7fadf609805f1b2362e67d27c51d23c1d44c51560ccc9d9087d4e9e01",
       "origin": "post_launch_update"
     },
     "UnionGiftCfg.lua": {
@@ -335,14 +335,14 @@
     },
     "lang_alliance_en.json": {
       "address": "Json/lang_alliance_en.json",
-      "bundle_guid": "9b637e10c932d736775530721a5703e1",
-      "sha256": "f29d9188c0388b3f10475a5c910702e69321a3a3577b979dd885c8827303ddca",
+      "bundle_guid": "0e855c56d8dc8cea5b3244613aac3410",
+      "sha256": "76895035c490e59669522ecebb4c671e0bc5bed33ae286ca1daafb61459999bd",
       "origin": "post_launch_update"
     },
     "lang_annou_en.json": {
       "address": "Json/lang_annou_en.json",
-      "bundle_guid": "d0c8e4e67804a6ba52a89cbd9c5641da",
-      "sha256": "28189dbbafe685fea481b668c61232df7a866e96a5bd5e838f64a2e05ab51de2",
+      "bundle_guid": "819b08c97999189c54d3665065cde76f",
+      "sha256": "80ea267de7762d4e505eccee4da6888fb04f962d777941946d20479b8346cf40",
       "origin": "post_launch_update"
     },
     "lang_base_en.json": {
@@ -353,8 +353,8 @@
     },
     "lang_battle_en.json": {
       "address": "Json/lang_battle_en.json",
-      "bundle_guid": "33e44ddc046f98149727f098db521aec",
-      "sha256": "7300e9ccaf6742962ffc39f330573bf9d7518f789a3845cef648c01bce3bc300",
+      "bundle_guid": "a7808563ee89b6a35e46a95c0729a2cd",
+      "sha256": "880b45625bd1c1a6e4b8e6cfde6798401eeec01c0bc1ffe0df7683075ffd28cb",
       "origin": "post_launch_update"
     },
     "lang_benefit_en.json": {
@@ -365,8 +365,8 @@
     },
     "lang_building_en.json": {
       "address": "Json/lang_building_en.json",
-      "bundle_guid": "9a39b31b95e45d211355b1c9bb6bea8a",
-      "sha256": "a47e67034c545e6335ba475b52d44a53001ba38961c60016dc93a89059ba2be7",
+      "bundle_guid": "98c3fce4df5faaf4f99546df04a79ff4",
+      "sha256": "5b7546c6c3b1d1e0eb2758f38dc2a173f849d158e030b59575e23b4cdabb9f81",
       "origin": "post_launch_update"
     },
     "lang_button_en.json": {
@@ -377,56 +377,56 @@
     },
     "lang_client_en.json": {
       "address": "Json/lang_client_en.json",
-      "bundle_guid": "a49e94e4237ba27a555662447704ef42",
-      "sha256": "77237193c305354706b6748c5f908a160a83c2e963f438c2f55230ae0df1c378",
+      "bundle_guid": "09054b6e665547b1ded608c9bcc1c98c",
+      "sha256": "4a787a2aec1b051a680be3efdae7497cd42a50af16ccb58ac52577e591792f38",
       "origin": "post_launch_update"
     },
     "lang_hero_en.json": {
       "address": "Json/lang_hero_en.json",
-      "bundle_guid": "83455266e729073da427f15c44d74540",
-      "sha256": "a4bdf86874075ce29370859f0904b60e59af74815ecbe12d30020977232d0432",
+      "bundle_guid": "1e047db2060eef82d064e6c9d3daaa0f",
+      "sha256": "ab53306d905b15816d0f15cf277f5d9b357d4c9e022cfd803deb1a80ed25f8f7",
       "origin": "post_launch_update"
     },
     "lang_hmi_en.json": {
       "address": "Json/lang_hmi_en.json",
-      "bundle_guid": "20e32b73fac4fb28e0cd2f961f0f318c",
-      "sha256": "fad1c4ccd7a17ea22ebd9da92a713144bf1dee1c1370128e49c9d1966161ec4d",
+      "bundle_guid": "d4327bb96aebdc8dff02ee9602716a7f",
+      "sha256": "e36462e701c33ff003d4b4ffd24449ece4c4da528a45bf0143257d0d6501f982",
       "origin": "post_launch_update"
     },
     "lang_hotUpdate_en.json": {
       "address": "Json/lang_hotUpdate_en.json",
-      "bundle_guid": "0d98e777e4a8345bf4d0c1a62003b030",
-      "sha256": "1887f948f1c1cc461a0118e0b7feeccf270c2eef87654b37069b11a409b9b936",
+      "bundle_guid": "6070dcd03137a523beb502cca65de221",
+      "sha256": "66b46b8b72b66f0da8e43c4f512738b18e8f72509b075166da2501ef2e2b22c4",
       "origin": "post_launch_update"
     },
     "lang_item_en.json": {
       "address": "Json/lang_item_en.json",
-      "bundle_guid": "fc2d82fdcdd6381f2f5dfb5b7396e3d9",
-      "sha256": "3502491449d870cf5f71b5736d3c02265d01803eb43ec91bb1285be8a3f1a97b",
+      "bundle_guid": "6d98d35c99f040a6fca67863d7523516",
+      "sha256": "a4bb410113137aedda7eef33daf747b478a44073742e96edadb6677d168e60aa",
       "origin": "post_launch_update"
     },
     "lang_mail_en.json": {
       "address": "Json/lang_mail_en.json",
-      "bundle_guid": "e193d51a69ccdbec8cab5abacbd0644b",
-      "sha256": "4c09c9cab72e3e666de4c2d01854dd617d5291513399773cb9499c2f6d1ba7d8",
+      "bundle_guid": "8574dfd9022bc3395c63dd83d7796ac2",
+      "sha256": "68f55d4e156aa633bc10413abf9fb57685f700ee3c80d271207c8b56bf66d3f6",
       "origin": "post_launch_update"
     },
     "lang_map_en.json": {
       "address": "Json/lang_map_en.json",
-      "bundle_guid": "b16182e1903a84e930bd09032e4f3fe8",
-      "sha256": "56748a013d0b41194e6ac45e744a8526fce34cac78f8913514306728297fdcfb",
+      "bundle_guid": "23854a561fe87d26d4b612efe8581229",
+      "sha256": "0e18c24e6adadd5d31536b286725f9209eee8b862af6cb1aa621e13ef989bb66",
       "origin": "post_launch_update"
     },
     "lang_operation_en.json": {
       "address": "Json/lang_operation_en.json",
-      "bundle_guid": "8fa994eec35920c0581498200477021f",
-      "sha256": "a90365b5cff8e4575647a2b5b77d153d416600c467b102a2e1697d261117f5f7",
+      "bundle_guid": "9bfbf8cb09301bf85d44987342a85d3b",
+      "sha256": "3ba29f1f8c380634c4eba78b877fc136cb4c392d21a0f47c5a10d11dbf5498b6",
       "origin": "post_launch_update"
     },
     "lang_pack_en.json": {
       "address": "Json/lang_pack_en.json",
-      "bundle_guid": "7779c9a858887e7695de2d640c1f4b59",
-      "sha256": "b35b3e6f7577651f1dca4579dbca47216d5495f1c2fae57b94686df8299d09a8",
+      "bundle_guid": "bb0846f575aae6b4fe1a5edf768d9c0e",
+      "sha256": "628e45634960f4b74cd757bfffb2ef8aabf10ee26adc76df7e60f7f6a3724e0c",
       "origin": "post_launch_update"
     },
     "lang_pay_en.json": {
@@ -437,26 +437,26 @@
     },
     "lang_public_en.json": {
       "address": "Json/lang_public_en.json",
-      "bundle_guid": "37560873ee5d96d9207ee16e1c3f67fa",
-      "sha256": "337def8a92e4896958c01cf7c194cd48d1dd0350a6edda83fb03f3d8b81772ee",
+      "bundle_guid": "4be5a4b3b8b508576bae8757b5183c9a",
+      "sha256": "699163f169a11137f40d92e910a2181a71677a681e682fefc2a1c346891e320c",
       "origin": "apk_builtin"
     },
     "lang_system_en.json": {
       "address": "Json/lang_system_en.json",
-      "bundle_guid": "d70537c69632939edef78f0e23ad864f",
-      "sha256": "54d6b7c5bfe6c6a68fd7816df908415669f7a886603eed4940e6bfc9af4da07e",
+      "bundle_guid": "132020175a176bfc1f11c156e25ee577",
+      "sha256": "a820f7a11549205636a04cc6eabdc2542bc1062a8c39f49c4229e6d596779e70",
       "origin": "apk_builtin"
     },
     "lang_task_en.json": {
       "address": "Json/lang_task_en.json",
-      "bundle_guid": "81d2abe875dfc95c2d23bb02d1d94bc0",
-      "sha256": "fc8c7a17942df058ca07bd1e38ddd50f94ec84a301ee232fd1980b5e6a292219",
+      "bundle_guid": "dd4b63e015dacc29aa6df1a7a272b22b",
+      "sha256": "92226717df97a4603b344f8501771c6ad2e2016e28febb03c36356dd0615b0fb",
       "origin": "post_launch_update"
     },
     "lang_tips_en.json": {
       "address": "Json/lang_tips_en.json",
-      "bundle_guid": "c0b53452af36933e77b0be07f972da00",
-      "sha256": "8fcf393f536f4a08aea064daff4c230be432dd8a562303d0a7348e3a392e12c7",
+      "bundle_guid": "39e1a32830c940280ae63951b954ebd8",
+      "sha256": "c0dbeb6e286d59b0cebbcc1cc63b60d22902070eb0bc8a7df4dfeb8e0824d651",
       "origin": "post_launch_update"
     }
   }

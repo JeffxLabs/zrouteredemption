@@ -188,6 +188,21 @@
         "Especialista em sobrevivência é desbloqueado no nível de herói 31 e com 4★, aumentando ATQ, DEF e PV em 5%."
       ]
     },
+    "31001": {
+      "focus": "pvp",
+      "position": "front",
+      "tags": [
+        "Melhoria UR",
+        "Reduz ATQ inimigo",
+        "Redução de dano"
+      ],
+      "summary": "Toxina UR: a evolução da Temporada 2 de Toxina SSR, com maior dano de veneno e 20% de redução de todo dano para PvP.",
+      "tips": [
+        "Na Temporada 2, Toxina SSR (#30001) é promovida para esta versão UR, que a substitui.",
+        "Torrente de Veneno Corrosivo causa 1.183,7% de ATQ no 5★ Nv. 30 (contra 609,1% na SSR) e reduz o ATQ em 10% por 4 s.",
+        "Evasão Ágil reduz o dano de monstros em 37% e adiciona 20% de redução contra todo tipo de dano."
+      ]
+    },
     "31003": {
       "focus": "pve",
       "position": "back",

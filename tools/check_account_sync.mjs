@@ -54,7 +54,7 @@ function createMemStorage() {
 }
 
 // 1. Career skills dataset integrity
-assert.equal(catalogs.career.skills.length, 53, 'Expected 53 total S1/S2 career skills');
+assert.equal(catalogs.career.skills.length, 80, 'Expected 80 total S1/S2 career skills');
 assert.equal(catalogs.career.season_caps.S1, 40);
 assert.equal(catalogs.career.season_caps.S2, 70);
 for (const sk of catalogs.career.skills) {

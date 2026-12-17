@@ -3,13 +3,13 @@
     "package": "com.zroute.global",
     "app_version": "1.44.05",
     "version_code": 362,
-    "catalog_version": "V202612130146",
+    "catalog_version": "V202612161817",
     "split_sha256": {
       "base.apk": "bbb6bed4a4c840cd01bf6db37d3b7a81340af5d9ecd199a1126a7d79d07431a4",
       "base_assets.apk": "537bf41d095ac9fea730688b7b84c3463efff4df23490df1b137bb12d5115dd8",
       "config.arm64_v8a.apk": "326c6a7bb016873734fb99aa9716ad931f1649145c423674b2bc8b3bd303392e"
     },
-    "catalog_sha256": "e22c081fa21ff73f499d5fd109acb14acdb3055a9c433c08efb3bb86715e4ba7",
+    "catalog_sha256": "ec133de31356180d18dc6a382f1d2b5e91069071b1232c6f9e8afdbdeb1adc3e",
     "bundled_catalog_version": "V202611261500",
     "bundled_catalog_sha256": "b7446e40a5dbe601d2cc3a03f2afea2f4522348a5001cca3d64114053bf70574",
     "catalog_origin": "post_launch_download"
@@ -17,38 +17,38 @@
   "tables": {
     "Building": {
       "address": "Lua/Ability/Config/Building.lua.txt",
-      "bundle_guid": "b7c6c0746048b50874009214bd078f96",
-      "sha256": "0dcf190666a38ad4fd18c5641758d920be76624a4e2c030abe302b65a83ba124",
+      "bundle_guid": "96710a6a37a55ca0bd4bb7e29e3589f7",
+      "sha256": "59148b3c7a795bae2d611054eb5403153ca4310123701f4ee10fd7998f373637",
       "origin": "apk_builtin",
-      "rows": 116
+      "rows": 126
     },
     "BuildingLevel": {
       "address": "Lua/Ability/Config/BuildingLevel.lua.txt",
-      "bundle_guid": "930f97bd0c0d153d2455e6c3eb154ed9",
-      "sha256": "0646515d4cdc3e003a7b923dff7cdbbf7a30a6bbb51ff60815b3aa93df1957d7",
+      "bundle_guid": "5d688c029aadf95795bc2481beb8d330",
+      "sha256": "8726051dcf2ed7fc01ba94c621a4d1ac3af5150147af48a11275380c258c1f5d",
       "origin": "apk_builtin",
-      "rows": 1597
+      "rows": 1899
     },
     "BuildingUpgrade": {
       "address": "Lua/Ability/Config/BuildingUpgrade.lua.txt",
-      "bundle_guid": "86357ab14b25f66c20392609e39d0870",
-      "sha256": "f8bd575e0852220e677c88a6d2e8b9826f3028064f8d906e4c33108c02607b36",
+      "bundle_guid": "b8d830619dfebcfdfad81901951da067",
+      "sha256": "631a92e19572030cfa2b84058d1e76992066dfdbb722a1604f360d71e196f3e1",
       "origin": "post_launch_update",
-      "rows": 1314
+      "rows": 1595
     },
     "BuildingCountLimit": {
       "address": "Lua/Ability/Config/BuildingCountLimit.lua.txt",
-      "bundle_guid": "4b809f497ba5217bc7897e7e05b7f76f",
-      "sha256": "c68d3f60adac4dd57ba31b9185be118bef7adca99bb71d3cc43bfe637ae6847c",
+      "bundle_guid": "121190c3551c80ad6cc679638ae2996b",
+      "sha256": "c76d9bf864b26bda0c37ee57356cb373da1d797e3376cced0f4518ba4c7afa20",
       "origin": "apk_builtin",
-      "rows": 130
+      "rows": 137
     },
     "DefineBenefit": {
       "address": "Lua/Ability/Config/DefineBenefit.lua.txt",
-      "bundle_guid": "9edff26184a66ab1b89f3dd7c87f23d6",
-      "sha256": "81d7a9e7caf8d459a59910d4767ed9781fbbe767dc73fa4d7fab183b81890cbd",
+      "bundle_guid": "800a6aa27afa0b7aa2dc0a69a4c304f0",
+      "sha256": "a35377626d0f5d067c6c453e0139b26fe7cc2e5f5ee752bd323eee25c4e50cab",
       "origin": "apk_builtin",
-      "rows": 360
+      "rows": 392
     },
     "CollegeTech": {
       "address": "Lua/Ability/Config/CollegeTech.lua.txt",
@@ -80,31 +80,31 @@
     },
     "ResourceInfo": {
       "address": "Lua/Ability/Config/ResourceInfo.lua.txt",
-      "bundle_guid": "79d24486657a411451cd3e82507842ce",
-      "sha256": "f0f3738aabbe4f53bf821d1c5645e1af4e7ebad78d1c602fb460857fa4ce9c23",
+      "bundle_guid": "11e5ac6fbc0d8ddfb0c105120e74a0ee",
+      "sha256": "132f6ae756dedf6445c6706fa320d53350db0384d3a4554c981acae5191687e5",
       "origin": "apk_builtin",
-      "rows": 190
+      "rows": 226
     },
     "ResourceSearch": {
       "address": "Lua/Ability/Config/ResourceSearch.lua.txt",
-      "bundle_guid": "86fd8f6416c8f46c884b4c02cefb71c5",
-      "sha256": "a441d197bfa415856877ebd0f809d0cfa766c7461ac48188c95bd204370ac4cb",
+      "bundle_guid": "b82a67d5153a37ba6c1710cd0e28641a",
+      "sha256": "f4901b7c7984358088dde8d5936c35303cce1c336d6b45ee2eb3d8bedae4cc3b",
       "origin": "apk_builtin",
-      "rows": 22
+      "rows": 31
     },
     "Item": {
       "address": "Lua/Ability/Config/Item.lua.txt",
-      "bundle_guid": "8a62820d4bfe47484e1bf0bf0add2887",
-      "sha256": "993fef16a0d7d7dae3b9994e9a0bf82f8957b2e15ae224795710826d52a6ef77",
+      "bundle_guid": "f5ab4f72cc04c473063dde9571dfa28f",
+      "sha256": "448904a0928b5f324fc48a457ab0e228dc85582464b8c03e461b73823d967370",
       "origin": "post_launch_update",
-      "rows": 1746
+      "rows": 1819
     },
     "HeroInfo": {
       "address": "Lua/Ability/Config/HeroInfo.lua.txt",
-      "bundle_guid": "edff6180392a8a7ceb26d9bc03406e50",
-      "sha256": "217fceeced83bd6a8f76965acf7570681d753d9e8b7fb347538e7eb0b93eff22",
+      "bundle_guid": "59880a06e8b41071e9b1a07d444ba82d",
+      "sha256": "cda985ee41f723089adf2a7cb69c01c74541eef5f03ea05f7f23bf9e38eadfac",
       "origin": "post_launch_update",
-      "rows": 351
+      "rows": 360
     },
     "HeroLevel": {
       "address": "Lua/Ability/Config/HeroLevel.lua.txt",
@@ -122,10 +122,10 @@
     },
     "NewHeroSkill": {
       "address": "Lua/Ability/Config/NewHeroSkill.lua.txt",
-      "bundle_guid": "3866b66eddcdea2c30c90fd9f6db80dc",
-      "sha256": "06f2e5bf4a5513bdcccb5a99b4c3c35b9efb1e5174d02c8690ee16c79e4ec49d",
+      "bundle_guid": "5625e1b1e8853c084233b485039b1374",
+      "sha256": "737916696b65b4efaf58c8024b12e329519093f28f855353e7f2d15b69bfd56a",
       "origin": "post_launch_update",
-      "rows": 1446
+      "rows": 1491
     },
     "NewHeroSkillLevel": {
       "address": "Lua/Ability/Config/NewHeroSkillLevel.lua.txt",
@@ -136,10 +136,10 @@
     },
     "HeroExclusive": {
       "address": "Lua/Ability/Config/HeroExclusive.lua.txt",
-      "bundle_guid": "17d70c0ab58dea4042b4e454940e22d4",
-      "sha256": "704f1bc513db5b235f4c9831897ff48b6c1c0c2c094971ee403c350644b0ed31",
+      "bundle_guid": "c4f1d6461e3bf0a67de2cab70e7219ef",
+      "sha256": "09de00f9e0f22b9a8feb4372f4decf7d361a1a3111f332639b1a8e5131cc6798",
       "origin": "apk_builtin",
-      "rows": 3
+      "rows": 6
     },
     "HeroExclusiveGearLevel": {
       "address": "Lua/Ability/Config/HeroExclusiveGearLevel.lua.txt",
@@ -179,14 +179,14 @@
   },
   "localization_plaintext_sha256": {
     "lang_base_en.json": "ac31436cd0e38f640d2bfca34fd08558ea2825784b52cbfb3b5c1f4a2b9568f0",
-    "lang_building_en.json": "a47e67034c545e6335ba475b52d44a53001ba38961c60016dc93a89059ba2be7",
+    "lang_building_en.json": "5b7546c6c3b1d1e0eb2758f38dc2a173f849d158e030b59575e23b4cdabb9f81",
     "lang_benefit_en.json": "6599d2121a3439fbf5d6836a1033546f3e135c03998394823a0f0b36e84ef8fe",
-    "lang_item_en.json": "3502491449d870cf5f71b5736d3c02265d01803eb43ec91bb1285be8a3f1a97b",
-    "lang_hero_en.json": "a4bdf86874075ce29370859f0904b60e59af74815ecbe12d30020977232d0432"
+    "lang_item_en.json": "a4bb410113137aedda7eef33daf747b478a44073742e96edadb6677d168e60aa",
+    "lang_hero_en.json": "ab53306d905b15816d0f15cf277f5d9b357d4c9e022cfd803deb1a80ed25f8f7"
   },
   "scope": "Static client facts for progression analysis; no player, alliance, event, or server state.",
   "coverage": {
-    "unmapped_building_condition_instances": 248,
+    "unmapped_building_condition_instances": 278,
     "unmapped_building_condition_ids": [
       0,
       10001,
@@ -220,12 +220,10 @@
       20002,
       20014,
       200901,
-      300002
+      300002,
+      302010
     ],
     "buildings_with_incomplete_level_rows": [
-      10044,
-      10045,
-      10046,
       10047,
       10048,
       10049,

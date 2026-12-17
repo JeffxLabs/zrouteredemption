@@ -60,14 +60,14 @@ for (const k of mvCfgKeys) {
   assert.equal(svs.mad_vein.activity_chests[k].length, 9);
   assert.equal(svs.mad_vein.ranking_rewards[k].alliance.length + svs.mad_vein.ranking_rewards[k].personal.length, 15);
 }
-assert.equal(svs.capitol_and_warzone.buildings.length, 10);
+assert.equal(svs.capitol_and_warzone.buildings.length, 15);
 assert.equal(svs.capitol_and_warzone.occupation_tiers.length, 7);
 assert.equal(svs.capitol_and_warzone.target_rewards.length, 5);
 assert.equal(svs.capitol_and_warzone.state_rewards.length, 8);
 assert.equal(svs.capitol_and_warzone.leaderboard_rewards.length, 9);
 assert.equal(svs.capitol_and_warzone.clash_of_eight_nations.scores.length, 10);
-assert.equal(svs.capitol_and_warzone.clash_of_eight_nations.tasks.length, 18);
-assert.equal(svs.capitol_and_warzone.clash_of_eight_nations.rewards.length, 48);
+assert.equal(svs.capitol_and_warzone.clash_of_eight_nations.tasks.length, 24);
+assert.equal(svs.capitol_and_warzone.clash_of_eight_nations.rewards.length, 64);
 assert.equal(svs.capitol_and_warzone.retake_warzone.bosses.length, 18);
 assert.equal(svs.capitol_and_warzone.retake_warzone.buffs.length, 6);
 assert.equal(svs.pandora.forts.length, 11);
@@ -80,7 +80,7 @@ assert.equal(svs.rust_city.personal_rewards.length, 6);
 assert.equal(svs.rust_city.achievements.length, 18);
 assert.equal(svs.gold_league.rank_settings.length, 3);
 assert.equal(svs.gold_league.tier_rewards.length, 9);
-assert.equal(svs.gold_league.server_groups.length, 9);
+assert.equal(svs.gold_league.server_groups.length, 3);
 assert.equal(svs.champion_duel.phases.length, 8);
 assert.equal(svs.champion_duel.odds.length, 21);
 assert.equal(svs.champion_duel.tasks.length, 53);
@@ -158,7 +158,7 @@ for (const folder of ['svs', 'troops', 'world/capitol', 'events', 'codex/cosmeti
     totalNewSprites++;
   }
 }
-assert.equal(totalNewSprites, 469);
+assert.equal(totalNewSprites, 471);
 
 // 4. Verify all icon references in data/item_icons.json & datasets resolve on disk
 for (const [iid, rel] of Object.entries(itemIcons)) {

@@ -66,19 +66,19 @@ for (const s of survivors.survivors) {
   assert.ok(s.portrait, `Missing portrait on survivor ${s.id}`);
   assert.ok(existsSync(new URL(`assets/survivors/${s.portrait}`, root)), `Missing survivor portrait file: ${s.portrait}`);
 }
-assert.equal(worldSystems.mech_cities.city_groups.reduce((acc, g) => acc + g.count, 0), 486);
+assert.equal(worldSystems.mech_cities.city_groups.reduce((acc, g) => acc + g.count, 0), 654);
 const nerfedGroups = filterCityGroups(worldSystems.mech_cities.city_groups, { nerfedOnly: true });
 assert.equal(nerfedGroups.reduce((acc, g) => acc + g.count, 0), 8);
 
 // 2. Hero outfits & matchmaking models
-assert.equal(heroOutfits.configured_appearances.length, 10);
+assert.equal(heroOutfits.configured_appearances.length, 14);
 assert.equal(heroOutfits.client_art_only_teasers.length, 4);
 for (const a of [...heroOutfits.configured_appearances, ...heroOutfits.client_art_only_teasers]) {
   assert.ok(existsSync(new URL(`assets/heroes/outfits/${a.art}`, root)), `Missing outfit art: ${a.art}`);
 }
-assert.equal(worldMatchmaking.world_seasons.length, 14);
-assert.equal(worldMatchmaking.alliance_gold_league.length, 9);
-assert.equal(worldMatchmaking.zone_season_rewards.length, 5);
+assert.equal(worldMatchmaking.world_seasons.length, 20);
+assert.equal(worldMatchmaking.alliance_gold_league.length, 3);
+assert.equal(worldMatchmaking.zone_season_rewards.length, 7);
 const s150Seasons = lookupServerSeasons(worldMatchmaking, 150);
 assert.ok(s150Seasons.some(x => x.seasonRow.id === 10010 && x.seasonRow.is_new_in_live && x.group.includes(150)));
 assert.ok(lookupServerSeasons(worldMatchmaking, 117).length >= 1);
@@ -89,7 +89,7 @@ assert.equal(eventsShops.black_market.symbols.length, 9);
 assert.equal(eventsShops.black_market.combos.length, 19);
 assert.equal(eventsShops.black_market.daily_milestones.length, 15);
 assert.equal(eventsShops.replacement_rewards.tiers.length, 30);
-assert.equal(eventsShops.shops.length, 42);
+assert.equal(eventsShops.shops.length, 47);
 assert.equal(eventsShops.escort.trucks.length, 180);
 assert.equal(multiDrawChance(10, 0), 0);
 assert.ok(Math.abs(multiDrawChance(10, 1) - 10) < 1e-9);
@@ -101,8 +101,8 @@ const hq30Trucks = filterEscortTrucks(eventsShops.escort.trucks, 30, 6);
 assert.ok(hq30Trucks.length >= 1 && hq30Trucks.every(t => t.rarity === 6));
 
 // 4. PvE models & data
-assert.equal(pveSystems.monsters.length, 1081);
-assert.equal(pveSystems.rallies.length, 1002);
+assert.equal(pveSystems.monsters.length, 1091);
+assert.equal(pveSystems.rallies.length, 1034);
 assert.equal(pveSystems.dawn_break.length, 15);
 assert.ok(pveSystems.dawn_break.every(d => d.one_time_soldier === 99));
 assert.equal(pveSystems.abyss_boss.length, 18);
@@ -121,7 +121,7 @@ assert.equal(siegeStage1.waves.length, 20);
 assert.equal(siegeStage1.rewards.length, 11);
 
 // 5. Codex models & data
-assert.equal(codexSystems.faq_guides.length, 16);
+assert.equal(codexSystems.faq_guides.length, 20);
 for (const g of codexSystems.faq_guides) {
   for (const st of g.steps) {
     if (st.image) {
@@ -129,9 +129,9 @@ for (const g of codexSystems.faq_guides) {
     }
   }
 }
-assert.equal(codexSystems.cosmetics.length, 99);
+assert.equal(codexSystems.cosmetics.length, 116);
 assert.equal(codexSystems.march_skins.length, 6);
-assert.equal(codexSystems.badges.length, 24);
+assert.equal(codexSystems.badges.length, 26);
 assert.equal(codexSystems.fireworks.length, 3);
 assert.equal(codexSystems.formulas.length, 19);
 assert.equal(codexSystems.profession_card_pools.length, 2);

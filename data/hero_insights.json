@@ -188,6 +188,21 @@
         "Survival Expert unlocks at Hero Lv.31 and 4★, increasing ATK, DEF and HP by 5%."
       ]
     },
+    "31001": {
+      "focus": "pvp",
+      "position": "front",
+      "tags": [
+        "UR upgrade",
+        "Weakens enemy ATK",
+        "Damage reduction"
+      ],
+      "summary": "UR Toxina: the Season 2 upgrade of SSR Toxina, raising her venom shot damage and adding 20% all-damage reduction for PvP.",
+      "tips": [
+        "In Season 2, SSR Toxina (#30001) is upgraded to this UR version and UR Toxina replaces her.",
+        "Corrosive Venom Torrent deals 1,183.7% ATK at 5★ Lv. 30 (vs. 609.1% for SSR) and applies Attack Down (-10% ATK for 4s).",
+        "Agile Evasion keeps 37% monster damage reduction and adds 20% all-damage reduction against all enemies."
+      ]
+    },
     "31003": {
       "focus": "pve",
       "position": "back",

@@ -3,13 +3,13 @@
     "package": "com.zroute.global",
     "app_version": "1.44.05",
     "version_code": 362,
-    "catalog_version": "V202612130146",
+    "catalog_version": "V202612161817",
     "split_sha256": {
       "base.apk": "bbb6bed4a4c840cd01bf6db37d3b7a81340af5d9ecd199a1126a7d79d07431a4",
       "base_assets.apk": "537bf41d095ac9fea730688b7b84c3463efff4df23490df1b137bb12d5115dd8",
       "config.arm64_v8a.apk": "326c6a7bb016873734fb99aa9716ad931f1649145c423674b2bc8b3bd303392e"
     },
-    "catalog_sha256": "e22c081fa21ff73f499d5fd109acb14acdb3055a9c433c08efb3bb86715e4ba7",
+    "catalog_sha256": "ec133de31356180d18dc6a382f1d2b5e91069071b1232c6f9e8afdbdeb1adc3e",
     "bundled_catalog_version": "V202611261500",
     "bundled_catalog_sha256": "b7446e40a5dbe601d2cc3a03f2afea2f4522348a5001cca3d64114053bf70574",
     "catalog_origin": "post_launch_download"
@@ -17,8 +17,8 @@
   "inputs": {
     "ActivityTarget.lua": {
       "address": "Lua/Ability/Config/ActivityTarget.lua.txt",
-      "bundle_guid": "2ae900d85c6eb1c583891b41e2c90778",
-      "sha256": "a970da23f5784f5a6eacaf34f12b42ac5b800d6a449ecfc799ededd572e434af",
+      "bundle_guid": "33f5a97b051caea8b850a95914fdeae4",
+      "sha256": "9ea453b6a696f02f6022bd4fcd67e3b3e8dcd49af4eac76e5e0b79960f5c5516",
       "origin": "post_launch_update"
     },
     "BFCastleBase.lua": {
@@ -29,26 +29,26 @@
     },
     "Building.lua": {
       "address": "Lua/Ability/Config/Building.lua.txt",
-      "bundle_guid": "b7c6c0746048b50874009214bd078f96",
-      "sha256": "0dcf190666a38ad4fd18c5641758d920be76624a4e2c030abe302b65a83ba124",
+      "bundle_guid": "96710a6a37a55ca0bd4bb7e29e3589f7",
+      "sha256": "59148b3c7a795bae2d611054eb5403153ca4310123701f4ee10fd7998f373637",
       "origin": "apk_builtin"
     },
     "BuildingCountLimit.lua": {
       "address": "Lua/Ability/Config/BuildingCountLimit.lua.txt",
-      "bundle_guid": "4b809f497ba5217bc7897e7e05b7f76f",
-      "sha256": "c68d3f60adac4dd57ba31b9185be118bef7adca99bb71d3cc43bfe637ae6847c",
+      "bundle_guid": "121190c3551c80ad6cc679638ae2996b",
+      "sha256": "c76d9bf864b26bda0c37ee57356cb373da1d797e3376cced0f4518ba4c7afa20",
       "origin": "apk_builtin"
     },
     "BuildingLevel.lua": {
       "address": "Lua/Ability/Config/BuildingLevel.lua.txt",
-      "bundle_guid": "930f97bd0c0d153d2455e6c3eb154ed9",
-      "sha256": "0646515d4cdc3e003a7b923dff7cdbbf7a30a6bbb51ff60815b3aa93df1957d7",
+      "bundle_guid": "5d688c029aadf95795bc2481beb8d330",
+      "sha256": "8726051dcf2ed7fc01ba94c621a4d1ac3af5150147af48a11275380c258c1f5d",
       "origin": "apk_builtin"
     },
     "BuildingUpgrade.lua": {
       "address": "Lua/Ability/Config/BuildingUpgrade.lua.txt",
-      "bundle_guid": "86357ab14b25f66c20392609e39d0870",
-      "sha256": "f8bd575e0852220e677c88a6d2e8b9826f3028064f8d906e4c33108c02607b36",
+      "bundle_guid": "b8d830619dfebcfdfad81901951da067",
+      "sha256": "631a92e19572030cfa2b84058d1e76992066dfdbb722a1604f360d71e196f3e1",
       "origin": "post_launch_update"
     },
     "CastleBox.lua": {
@@ -77,8 +77,8 @@
     },
     "DefineBenefit.lua": {
       "address": "Lua/Ability/Config/DefineBenefit.lua.txt",
-      "bundle_guid": "9edff26184a66ab1b89f3dd7c87f23d6",
-      "sha256": "81d7a9e7caf8d459a59910d4767ed9781fbbe767dc73fa4d7fab183b81890cbd",
+      "bundle_guid": "800a6aa27afa0b7aa2dc0a69a4c304f0",
+      "sha256": "a35377626d0f5d067c6c453e0139b26fe7cc2e5f5ee752bd323eee25c4e50cab",
       "origin": "apk_builtin"
     },
     "EquipmentBase.lua": {
@@ -113,8 +113,8 @@
     },
     "HeroExclusive.lua": {
       "address": "Lua/Ability/Config/HeroExclusive.lua.txt",
-      "bundle_guid": "17d70c0ab58dea4042b4e454940e22d4",
-      "sha256": "704f1bc513db5b235f4c9831897ff48b6c1c0c2c094971ee403c350644b0ed31",
+      "bundle_guid": "c4f1d6461e3bf0a67de2cab70e7219ef",
+      "sha256": "09de00f9e0f22b9a8feb4372f4decf7d361a1a3111f332639b1a8e5131cc6798",
       "origin": "apk_builtin"
     },
     "HeroExclusiveGearLevel.lua": {
@@ -131,8 +131,8 @@
     },
     "HeroInfo.lua": {
       "address": "Lua/Ability/Config/HeroInfo.lua.txt",
-      "bundle_guid": "edff6180392a8a7ceb26d9bc03406e50",
-      "sha256": "217fceeced83bd6a8f76965acf7570681d753d9e8b7fb347538e7eb0b93eff22",
+      "bundle_guid": "59880a06e8b41071e9b1a07d444ba82d",
+      "sha256": "cda985ee41f723089adf2a7cb69c01c74541eef5f03ea05f7f23bf9e38eadfac",
       "origin": "post_launch_update"
     },
     "HeroLevel.lua": {
@@ -143,8 +143,8 @@
     },
     "HeroSkillDes.lua": {
       "address": "Lua/Ability/Config/HeroSkillDes.lua.txt",
-      "bundle_guid": "8e13bc2263c9c5db35ec7700cafb19bd",
-      "sha256": "8a92674785de1a802aec3e44cd1e3a34363b56715272488a26c8c77abe26b949",
+      "bundle_guid": "0392a1829633228b10a1e66772446712",
+      "sha256": "51ecaf52483f60040e3524ea55a39b2ad5d46cc27b1056914615cef52914ed8a",
       "origin": "apk_builtin"
     },
     "HeroStar.lua": {
@@ -155,14 +155,14 @@
     },
     "Item.lua": {
       "address": "Lua/Ability/Config/Item.lua.txt",
-      "bundle_guid": "8a62820d4bfe47484e1bf0bf0add2887",
-      "sha256": "993fef16a0d7d7dae3b9994e9a0bf82f8957b2e15ae224795710826d52a6ef77",
+      "bundle_guid": "f5ab4f72cc04c473063dde9571dfa28f",
+      "sha256": "448904a0928b5f324fc48a457ab0e228dc85582464b8c03e461b73823d967370",
       "origin": "post_launch_update"
     },
     "NewHeroSkill.lua": {
       "address": "Lua/Ability/Config/NewHeroSkill.lua.txt",
-      "bundle_guid": "3866b66eddcdea2c30c90fd9f6db80dc",
-      "sha256": "06f2e5bf4a5513bdcccb5a99b4c3c35b9efb1e5174d02c8690ee16c79e4ec49d",
+      "bundle_guid": "5625e1b1e8853c084233b485039b1374",
+      "sha256": "737916696b65b4efaf58c8024b12e329519093f28f855353e7f2d15b69bfd56a",
       "origin": "post_launch_update"
     },
     "NewHeroSkillLevel.lua": {
@@ -173,32 +173,32 @@
     },
     "PointSource.lua": {
       "address": "Lua/Ability/Config/PointSource.lua.txt",
-      "bundle_guid": "64faedf5ca0379c588e2830b9ad7087f",
-      "sha256": "fb71fbb2264fa136372ad867f5760f3ecaebac2c5b0d7c5e42a8013e21b83045",
+      "bundle_guid": "ed679df312fd1a40b5210c3930bdf22d",
+      "sha256": "18646ed5a3db8dea83386502b9ebfbd80c25374e95e8e84a14a6ef0b18481a63",
       "origin": "post_launch_update"
     },
     "ProfessionSkill.lua": {
       "address": "Lua/Ability/Config/ProfessionSkill.lua.txt",
-      "bundle_guid": "c9d7871b9fbe815d1e872f11956fb1c9",
-      "sha256": "5cc877e54c28c0421208c5c0ce180ec2de0d0f1a6abc8cb595a7f5446af00241",
+      "bundle_guid": "ca88602a5efdc679e7633be744ec81bf",
+      "sha256": "65e4b56b0c930e889af58e12ba516de5147e25a5421cfc9227d0804c336d6a0f",
       "origin": "apk_builtin"
     },
     "ProfessionSkillLevel.lua": {
       "address": "Lua/Ability/Config/ProfessionSkillLevel.lua.txt",
-      "bundle_guid": "81e1daddcce05961bb2f9d12625b41a6",
-      "sha256": "c7b5b8572868eaa6d8fd3aebed3058732fe914cdb5fff7b4f1e45bbb57db9e0f",
+      "bundle_guid": "4d34be315b189e1ad9bc1c0f4dbf09b0",
+      "sha256": "6f4e3b137c04806ab0a66e958a2a158258b356a001a20b93c38599953f384f86",
       "origin": "apk_builtin"
     },
     "ResourceInfo.lua": {
       "address": "Lua/Ability/Config/ResourceInfo.lua.txt",
-      "bundle_guid": "79d24486657a411451cd3e82507842ce",
-      "sha256": "f0f3738aabbe4f53bf821d1c5645e1af4e7ebad78d1c602fb460857fa4ce9c23",
+      "bundle_guid": "11e5ac6fbc0d8ddfb0c105120e74a0ee",
+      "sha256": "132f6ae756dedf6445c6706fa320d53350db0384d3a4554c981acae5191687e5",
       "origin": "apk_builtin"
     },
     "ResourceSearch.lua": {
       "address": "Lua/Ability/Config/ResourceSearch.lua.txt",
-      "bundle_guid": "86fd8f6416c8f46c884b4c02cefb71c5",
-      "sha256": "a441d197bfa415856877ebd0f809d0cfa766c7461ac48188c95bd204370ac4cb",
+      "bundle_guid": "b82a67d5153a37ba6c1710cd0e28641a",
+      "sha256": "f4901b7c7984358088dde8d5936c35303cce1c336d6b45ee2eb3d8bedae4cc3b",
       "origin": "apk_builtin"
     },
     "SeasonProfessionInfo.lua": {
@@ -209,8 +209,8 @@
     },
     "TrendWorld.lua": {
       "address": "Lua/Ability/Config/TrendWorld.lua.txt",
-      "bundle_guid": "df745614e7b8fd0861e254180ac6daef",
-      "sha256": "6e91acd7bf0cdf5e0056097cf87d3513c23b2e9a2ffffbf257db52257f394468",
+      "bundle_guid": "fd9a62791e9fb4c2a0d04def1e5995e0",
+      "sha256": "93afed5bb86593321f69003ee45f3fbd615bc282d14747cbccf0286d3c8a4541",
       "origin": "apk_builtin"
     },
     "UavAdvance.lua": {
@@ -317,8 +317,8 @@
     },
     "lang_battle_en.json": {
       "address": "Json/lang_battle_en.json",
-      "bundle_guid": "33e44ddc046f98149727f098db521aec",
-      "sha256": "7300e9ccaf6742962ffc39f330573bf9d7518f789a3845cef648c01bce3bc300",
+      "bundle_guid": "a7808563ee89b6a35e46a95c0729a2cd",
+      "sha256": "880b45625bd1c1a6e4b8e6cfde6798401eeec01c0bc1ffe0df7683075ffd28cb",
       "origin": "post_launch_update"
     },
     "lang_benefit_de.json": {
@@ -383,374 +383,374 @@
     },
     "lang_building_de.json": {
       "address": "Json/lang_building_de.json",
-      "bundle_guid": "b505d36809c86f6d9838a726544c896b",
-      "sha256": "a8c28edd804c40c37748110150d28991086d846a3ad35d51465806727cc27ac8",
+      "bundle_guid": "06c4a59a4059c0426f3ddbe9ad994885",
+      "sha256": "cfb28a4072b9ca5799bdb61180b476bfb216d12ae451c2ded0b1d407fe264a97",
       "origin": "post_launch_update"
     },
     "lang_building_en.json": {
       "address": "Json/lang_building_en.json",
-      "bundle_guid": "9a39b31b95e45d211355b1c9bb6bea8a",
-      "sha256": "a47e67034c545e6335ba475b52d44a53001ba38961c60016dc93a89059ba2be7",
+      "bundle_guid": "98c3fce4df5faaf4f99546df04a79ff4",
+      "sha256": "5b7546c6c3b1d1e0eb2758f38dc2a173f849d158e030b59575e23b4cdabb9f81",
       "origin": "post_launch_update"
     },
     "lang_building_es.json": {
       "address": "Json/lang_building_es.json",
-      "bundle_guid": "fd5c9760fdcd8185854b4791bd673a6c",
-      "sha256": "a75a08cfddd91892adb1c248c3b1d028589f74868d286da6bd3a2394930dc372",
+      "bundle_guid": "3776d2d84b366e678ecf17f305442712",
+      "sha256": "6c7e3d7bf3eb93572ecea19d7df61e5a46f981f100a62caded07a3f2cde55af2",
       "origin": "post_launch_update"
     },
     "lang_building_fr.json": {
       "address": "Json/lang_building_fr.json",
-      "bundle_guid": "36ada983d7c4f9cdd8d6eab21d665659",
-      "sha256": "d89c58042e630795f89a1e499517fd51af82c3a6ab609cbf7cae56c0386f748d",
+      "bundle_guid": "9021db9f195dc2045628e62092eafa33",
+      "sha256": "d8faca67b10c581f5a32e99fe92200349a20b4bd4751776f4159f4272f67fabb",
       "origin": "post_launch_update"
     },
     "lang_building_ko.json": {
       "address": "Json/lang_building_ko.json",
-      "bundle_guid": "fcf636741a09fc62952a8402bc70a709",
-      "sha256": "f209f38ba74e98d05c9cfb6faf1df217c565a2249e7ad8d9097cc59f69b84730",
+      "bundle_guid": "bfec819fe87f393258547f4cfb35ce09",
+      "sha256": "c06bfe4c65773b6ad4d6e09dcca9d7537d148fff43cf5fdb8a68120fd1443f84",
       "origin": "post_launch_update"
     },
     "lang_building_pl.json": {
       "address": "Json/lang_building_pl.json",
-      "bundle_guid": "6461fd5490b6b81e4744d74cb20647a1",
-      "sha256": "560f8d8b65c0ad32b9fc2b35ad4a0518c19fabe53e1f3d0e1f841fab235ef616",
+      "bundle_guid": "e687d9adb90e287293be5d1878d67ecf",
+      "sha256": "24d260b29eefff93b84c85f03a057a24aacfadbbc4cf4eaf9b546bdb9ab65af5",
       "origin": "post_launch_update"
     },
     "lang_building_pt.json": {
       "address": "Json/lang_building_pt.json",
-      "bundle_guid": "2f5a7e465509d12a51132546b58574b6",
-      "sha256": "2554b36265bd4571a2484d1bef14ed3b43589c84ae7a9bad33f873eecd378d69",
+      "bundle_guid": "3f9aafef07817f9634a7e1fc103eeb7d",
+      "sha256": "e26611c24f46e940f938b31efccffa59f11f38ddecf8d71ae859a7df4e73e2ec",
       "origin": "post_launch_update"
     },
     "lang_building_ru.json": {
       "address": "Json/lang_building_ru.json",
-      "bundle_guid": "373c6e1de6aa8fc0a7ecc64d6ac92030",
-      "sha256": "1c1800e6c86f5ef2840a80da146c48f07f2cb10d5851de0f4e19060d719b4422",
+      "bundle_guid": "d7c619fd489bae78f5b77ea9fcce57f7",
+      "sha256": "a002ea8ed86d4bf146a9899856d7ff84b872641fedad30b40aecc8bc0eef6609",
       "origin": "post_launch_update"
     },
     "lang_building_tr.json": {
       "address": "Json/lang_building_tr.json",
-      "bundle_guid": "5d273878f5f40ab614399d6f16552cb3",
-      "sha256": "c9ab9b0d5468c50c34331ca6e9e4d1f77078e4f65f12497ab17e2e548c4878e1",
+      "bundle_guid": "49ff626180a7e254fc9afc9fcbc6371b",
+      "sha256": "8b79545fb3561122513612ab1e4de1ae38d10bf019e3ccb74b7b76b6128505f3",
       "origin": "post_launch_update"
     },
     "lang_building_zh_tw.json": {
       "address": "Json/lang_building_zh_tw.json",
-      "bundle_guid": "f7b8594239c4a99f31342efbb6079505",
-      "sha256": "d37dd122f08703a8580aa90d75e8c6272e08a97301fcdb40b4adbac1e53c8915",
+      "bundle_guid": "59f2e16b5585323ad380182353b6e164",
+      "sha256": "e7bc3ab051787d55ed9b3c318f5e9069a37670f7b8abc0c74c673ab9a05c8c98",
       "origin": "post_launch_update"
     },
     "lang_hero_de.json": {
       "address": "Json/lang_hero_de.json",
-      "bundle_guid": "8bd3d13d0776fba295c473bda29c54c4",
-      "sha256": "c2dd101c6e440b0ec9d6eb777f37a48e292b887d2d48385b147cd4f2048880ec",
+      "bundle_guid": "949adbc6673b1a29a671e3371531a8f3",
+      "sha256": "ba4ead7993603b3cb0f00d0d85d47fa5a423d804a5fb4a8457d52785f7449ac9",
       "origin": "post_launch_update"
     },
     "lang_hero_en.json": {
       "address": "Json/lang_hero_en.json",
-      "bundle_guid": "83455266e729073da427f15c44d74540",
-      "sha256": "a4bdf86874075ce29370859f0904b60e59af74815ecbe12d30020977232d0432",
+      "bundle_guid": "1e047db2060eef82d064e6c9d3daaa0f",
+      "sha256": "ab53306d905b15816d0f15cf277f5d9b357d4c9e022cfd803deb1a80ed25f8f7",
       "origin": "post_launch_update"
     },
     "lang_hero_es.json": {
       "address": "Json/lang_hero_es.json",
-      "bundle_guid": "134e11c9455019d6c866c280fa70d20f",
-      "sha256": "9641a0d62ad019b0355780a81a9c6b0fa23dd50ee6899522ecf6bf5793f95c2c",
+      "bundle_guid": "ea955f80d26e9f31ebc313f435212f6f",
+      "sha256": "95500efde460686bf1af15d9f032e9452e79bf1212d3d88222fc814dc4683d28",
       "origin": "post_launch_update"
     },
     "lang_hero_fr.json": {
       "address": "Json/lang_hero_fr.json",
-      "bundle_guid": "a4f44a575b3d14b152615c8f3f62cd40",
-      "sha256": "0cdf033a60c9349a29e02ee1520927a202b111dc74e24992ed8d7eb00b467289",
+      "bundle_guid": "ec5ec3c038a2faa6dd49b6d4426c77c1",
+      "sha256": "07d4976275ba25ce5331ce676eeec437a7725e29b43d44eeb1590582460f0dda",
       "origin": "post_launch_update"
     },
     "lang_hero_ko.json": {
       "address": "Json/lang_hero_ko.json",
-      "bundle_guid": "61ec625bef097c20d973912ca5b9a91a",
-      "sha256": "d5ca31edb0b65be4685d43b135c84b8a981227900787d561d537d79b1b67fb6c",
+      "bundle_guid": "8b25f6552c6b089dc450e8db5b22321e",
+      "sha256": "d7cf17fd648660b38261c41345632d02f81e2deaee6b37c51cb3468f2cbf6907",
       "origin": "post_launch_update"
     },
     "lang_hero_pl.json": {
       "address": "Json/lang_hero_pl.json",
-      "bundle_guid": "ab814e14ac8b8c9d0f844776f40f6fa8",
-      "sha256": "982b7834b64075fab4fbc76e60d451bd8fa2d7db8b719eab1e19255995be1db1",
+      "bundle_guid": "322215db2c6395298eb4fc80bfcb1bbb",
+      "sha256": "b5cfb223e81927fa40295d2896d201fb162cfd9ef4dea250fd66b5ed61a68880",
       "origin": "post_launch_update"
     },
     "lang_hero_pt.json": {
       "address": "Json/lang_hero_pt.json",
-      "bundle_guid": "0a7231a4ba2c8f3a78ef1308365a42c0",
-      "sha256": "a2ebdd8e61fde86a3d681ebf29b7fcbdff39dd0ad2ccbe2fa4c1cc71d8ed9acd",
+      "bundle_guid": "b704c6749e3e0de7fe6b010332a4dc77",
+      "sha256": "367d4010a6601c9cfe603480aab222914d64ade923fe0e5884f1461c4718d2fa",
       "origin": "post_launch_update"
     },
     "lang_hero_ru.json": {
       "address": "Json/lang_hero_ru.json",
-      "bundle_guid": "485edce7c26479c4882371892e1f32b5",
-      "sha256": "21449322ae6cbee963aef83f528beba4d23e30796742a5c5b3c5bfc88a001d09",
+      "bundle_guid": "c7cfe8fed703793a40f8e91b0c9d9715",
+      "sha256": "8d684d1349c3cef03aaf8be759c099f59590e6e9b0336afb001edb38ff7ba8bd",
       "origin": "post_launch_update"
     },
     "lang_hero_tr.json": {
       "address": "Json/lang_hero_tr.json",
-      "bundle_guid": "d97c43bd4e696edbe6c186fd4eee1efe",
-      "sha256": "23adc0b533a664d74e94792c94f937f506e99140c3ed19773319fd2c1628be03",
+      "bundle_guid": "b982bfd52d07599930440299e3ebc2f6",
+      "sha256": "d70d95c5912cd099516452cd4f53116f8e43e852cd535dca0939a62512e40057",
       "origin": "post_launch_update"
     },
     "lang_hero_zh_tw.json": {
       "address": "Json/lang_hero_zh_tw.json",
-      "bundle_guid": "4e90d52d8a4de7bfd6adfde92d5b54bc",
-      "sha256": "886c16dbb69d0ea495b3bee361f3d00fae8c7ec68aba75009e59a440547098dc",
+      "bundle_guid": "56a1bbce113bc2357a65133295ec1ce5",
+      "sha256": "f71f9a9cc54474d5e956f3ab0e4239998cfde44969b3368a86b7728fb23580f8",
       "origin": "post_launch_update"
     },
     "lang_hmi_de.json": {
       "address": "Json/lang_hmi_de.json",
-      "bundle_guid": "316a74e3837fcafbce292008fd5a20dd",
-      "sha256": "f22aa46488e4743640e7922016a76c9642aaf11bdf3b8332e52c8a8a2ea2f570",
+      "bundle_guid": "8bc13c03c0a4eba72b231c7cefd54201",
+      "sha256": "e494e6b1f57431148704c57141ecb11142dfd6da9c6bbc823d38e8628c287bf9",
       "origin": "post_launch_update"
     },
     "lang_hmi_en.json": {
       "address": "Json/lang_hmi_en.json",
-      "bundle_guid": "20e32b73fac4fb28e0cd2f961f0f318c",
-      "sha256": "fad1c4ccd7a17ea22ebd9da92a713144bf1dee1c1370128e49c9d1966161ec4d",
+      "bundle_guid": "d4327bb96aebdc8dff02ee9602716a7f",
+      "sha256": "e36462e701c33ff003d4b4ffd24449ece4c4da528a45bf0143257d0d6501f982",
       "origin": "post_launch_update"
     },
     "lang_hmi_es.json": {
       "address": "Json/lang_hmi_es.json",
-      "bundle_guid": "aec537f1751dadc9e277e44f654ef646",
-      "sha256": "6edba7cd3ef49c96cf3521abc25e2fcfbd05c6c13f4100a27b387313458d99c3",
+      "bundle_guid": "f4e5bef90d4215ee76b80592ab993fed",
+      "sha256": "fa7d830b9f94d3bf3e8736dac23b04e3eed9d516c06c96171819077a280286a0",
       "origin": "post_launch_update"
     },
     "lang_hmi_fr.json": {
       "address": "Json/lang_hmi_fr.json",
-      "bundle_guid": "a14b5297d9dbb63266152494a11b0b07",
-      "sha256": "e410e22b94ca6a607cb6d9281607e4c5bc17f0b4c3b48580a239b177d2ce8d77",
+      "bundle_guid": "397b3f06b4217d6db5f0be1f2e428647",
+      "sha256": "96d7e984f3b299f641d6b93e016459adf84112dec6006e66b9d6d7b3affcfb5e",
       "origin": "post_launch_update"
     },
     "lang_hmi_ko.json": {
       "address": "Json/lang_hmi_ko.json",
-      "bundle_guid": "76362d17ff34b300866352faddc65a67",
-      "sha256": "8cd303d1c6278cc92ee91aca9b5835f800f278aa339a3a1de6713bc32db3d039",
+      "bundle_guid": "4dd43f3d3a27b4685c7c2afad1d2af05",
+      "sha256": "ad0757fee86fa76ca66b04a5a6ca7ab93da7783d52c83574cc310d796f7ea6b0",
       "origin": "post_launch_update"
     },
     "lang_hmi_pl.json": {
       "address": "Json/lang_hmi_pl.json",
-      "bundle_guid": "8e69377bd009c46dd473fdb578b7de26",
-      "sha256": "e3d28bbfa572c5bbed9efa7afce7bff261f3d0759ed8b1250df09520e047ae0a",
+      "bundle_guid": "ea0435e823589b3b4485ab8bbbc9da79",
+      "sha256": "60ac0240199b8a980980dbbb2b9d8c02ff81dcc53ba1aaf6213f351a3ef09ef6",
       "origin": "post_launch_update"
     },
     "lang_hmi_pt.json": {
       "address": "Json/lang_hmi_pt.json",
-      "bundle_guid": "4baded611bd2167f1bb619ae085dbc84",
-      "sha256": "69b63620d5a3c9c570b8d96b074a6d1552f8142a7010b15273d1b8ed25d4cfa7",
+      "bundle_guid": "9d682f50bb697cde5dd013c5d8a1f617",
+      "sha256": "cd8bb7b2f4ddddc9ace6db0db6bcefcf4f82f134e7763908f68d2381d71c344d",
       "origin": "post_launch_update"
     },
     "lang_hmi_ru.json": {
       "address": "Json/lang_hmi_ru.json",
-      "bundle_guid": "b4cfe2092ec715b4c28f07d15a01f257",
-      "sha256": "c34f6462431b78f052a2de95ce91c337332367ea6283f81ed018996e8cd1ef24",
+      "bundle_guid": "83d360415888b7b74a21eebbe3cc9827",
+      "sha256": "dcf250d5b925a528d0389f6585c500395b62208da62d29d13dab2f63b3c03bdc",
       "origin": "post_launch_update"
     },
     "lang_hmi_th.json": {
       "address": "Json/lang_hmi_th.json",
-      "bundle_guid": "5ee62219194d3cb0e71dab0c6367c2ca",
-      "sha256": "f7a5389447fa39bf49d06371e3366d16adadca9d41281f84a68b32b607d94810",
+      "bundle_guid": "177cd6d1b48449f617abebf6a1cd7b36",
+      "sha256": "2ec1a2f4022edc68c56125d928e54ed7cd5d21f0d537df5b5d9e94f054ad9836",
       "origin": "post_launch_update"
     },
     "lang_hmi_tr.json": {
       "address": "Json/lang_hmi_tr.json",
-      "bundle_guid": "3ee604bf3edfffcb8a35ab3f86f4580a",
-      "sha256": "ed33a8b540292c23501ace3ba8304991d848c7a6c98970eedb431635dfd1ef48",
+      "bundle_guid": "1de8b56155e15ba7482e1be2508db527",
+      "sha256": "394e4ac5b05e12fdcbc2cbd1632195257d55d09a782695e94fdc9b199ab0043b",
       "origin": "post_launch_update"
     },
     "lang_hmi_zh_tw.json": {
       "address": "Json/lang_hmi_zh_tw.json",
-      "bundle_guid": "af72ec8247f547b6876a5cbd9559d75e",
-      "sha256": "a1b1b5e99322626e07372bd6431c8417913d82d3a1b35439dd5fbf41b52f6274",
+      "bundle_guid": "92fbcb94e87b20b3cd3e0ca49ece1077",
+      "sha256": "5b11e4839c42f56e8726792462c3b349339ac98117eedfba76a7e1e3407fe498",
       "origin": "post_launch_update"
     },
     "lang_hotUpdate_de.json": {
       "address": "Json/lang_hotUpdate_de.json",
-      "bundle_guid": "6d7840e538d3ffccfaccff6397735de3",
-      "sha256": "4f5d9b5db238257eb0b2fcc23a5ee927965ef450188f3608bbf9dd9484270677",
+      "bundle_guid": "af09da9f4ef0f8d460c333d8dbde7e77",
+      "sha256": "cc4fe0d4369842caaa0d5c2c0fecfca1a74513adcd1b0c87566ffc445959a173",
       "origin": "post_launch_update"
     },
     "lang_hotUpdate_en.json": {
       "address": "Json/lang_hotUpdate_en.json",
-      "bundle_guid": "0d98e777e4a8345bf4d0c1a62003b030",
-      "sha256": "1887f948f1c1cc461a0118e0b7feeccf270c2eef87654b37069b11a409b9b936",
+      "bundle_guid": "6070dcd03137a523beb502cca65de221",
+      "sha256": "66b46b8b72b66f0da8e43c4f512738b18e8f72509b075166da2501ef2e2b22c4",
       "origin": "post_launch_update"
     },
     "lang_hotUpdate_es.json": {
       "address": "Json/lang_hotUpdate_es.json",
-      "bundle_guid": "024a49162a3b7920d65ea13ebc983789",
-      "sha256": "06e3a185b1561b62f866a3de7d0151fdbb34153214882334a3652577c867def9",
+      "bundle_guid": "a93fc79f0462ed997ef1bb87d6aa42f2",
+      "sha256": "6e400ca30cae214909184ef6e2f7dc126c60a33fdc94b6555ffb6df8643342c8",
       "origin": "post_launch_update"
     },
     "lang_hotUpdate_fr.json": {
       "address": "Json/lang_hotUpdate_fr.json",
-      "bundle_guid": "5d591e9a239e22caa2aaa5c60bb6afa4",
-      "sha256": "850f8c9147c5a7e801036ab21bfeea151adc30770cda3d09874ce805c956bfbe",
+      "bundle_guid": "3a2a6babbf020c13f8f279f9638cdba1",
+      "sha256": "75962ef1af4b40bb88c90b738789d77bf7ad3ff312c65840eb45fc36099bc1c7",
       "origin": "post_launch_update"
     },
     "lang_hotUpdate_ko.json": {
       "address": "Json/lang_hotUpdate_ko.json",
-      "bundle_guid": "5dd6972a9b6dd92dd35631cfc8ed1d58",
-      "sha256": "b26a4be7c89a86035580de05e5eb7b015c636ebf7bae95804ff7341cd67d32b7",
+      "bundle_guid": "864e4773bf8c0a67960c8672fee1bbb6",
+      "sha256": "bbecb96e970cc51ee1e114a909672808e1b0a4168c3dda94536be0f3c1cea78f",
       "origin": "post_launch_update"
     },
     "lang_hotUpdate_pl.json": {
       "address": "Json/lang_hotUpdate_pl.json",
-      "bundle_guid": "94f66704e62d67618a51e13e27079385",
-      "sha256": "68d30386e27ce2dd77fe6ec7871d2a3d3b63776f0341f30d3e488fae8dd8e8b2",
+      "bundle_guid": "6a21e524a05cc50b2aae823b97f91689",
+      "sha256": "eebec86a05b1e488b990cf828295605db8b0e114d65aa141f5648a03a3150a40",
       "origin": "post_launch_update"
     },
     "lang_hotUpdate_pt.json": {
       "address": "Json/lang_hotUpdate_pt.json",
-      "bundle_guid": "31e943f4fc875a1af5c652d5491a348e",
-      "sha256": "340970597f5832585bf28f4dffeee7f6e733d9787065a9d7cad4b90ccc72479a",
+      "bundle_guid": "c53c368ec4850fccb64d9413e109aff3",
+      "sha256": "4b0078702a22a35a307e229d51bb6ca125e252764cfba8f8839f32cbabcee39d",
       "origin": "post_launch_update"
     },
     "lang_hotUpdate_ru.json": {
       "address": "Json/lang_hotUpdate_ru.json",
-      "bundle_guid": "41fa4d6bfe1ac036d69b2f78b5683a33",
-      "sha256": "ca0a34730ceaf76ab2948dccb1b7fca1561420648c0f339cd4e556c7be6e7b64",
+      "bundle_guid": "5a3ef1fa3907392ab8ea9c521389ef24",
+      "sha256": "9560acbd80085877a8b8e50969f98f4ef1c942575841095b6e7c425684db2bfc",
       "origin": "post_launch_update"
     },
     "lang_hotUpdate_tr.json": {
       "address": "Json/lang_hotUpdate_tr.json",
-      "bundle_guid": "31f8ac041281b155305c1122bf6c313f",
-      "sha256": "cca3d66b6f543326ba8465a6601973e38066613363c1e79f4a1dc0e3f414c078",
+      "bundle_guid": "8aabea1b626fb88eb4dac0232acbb8cf",
+      "sha256": "4d426010dc00b8a6ea84ec4f1abc71ec63e24c17f8f82c0d3b0e82685ab362c2",
       "origin": "post_launch_update"
     },
     "lang_hotUpdate_zh_tw.json": {
       "address": "Json/lang_hotUpdate_zh_tw.json",
-      "bundle_guid": "4c4d1709cb7b77242813cb983cf29d1e",
-      "sha256": "6a70ca304b456efed2541719bf4619da7be0f4a6d503159db6b393f03b720b39",
+      "bundle_guid": "4bae5bfd17b9cbef154ceb59e4e1e3a4",
+      "sha256": "72bfe629d1bdb6c43171aea39d25e54ab2b5ecc77e31804782bd887e176ac40f",
       "origin": "post_launch_update"
     },
     "lang_item_de.json": {
       "address": "Json/lang_item_de.json",
-      "bundle_guid": "1dd239c5ad554b80d13aead948416fab",
-      "sha256": "6b766cfaff2e92378debf5e06004bbf6a9aff7d19a1f2800915d43d0d2efcbd8",
+      "bundle_guid": "067bf6ef8386138d026fc96bbf31627c",
+      "sha256": "ab9c76496782cb1544b4c6470e8da99492de41efc341294e5dc2c332ac047a72",
       "origin": "post_launch_update"
     },
     "lang_item_en.json": {
       "address": "Json/lang_item_en.json",
-      "bundle_guid": "fc2d82fdcdd6381f2f5dfb5b7396e3d9",
-      "sha256": "3502491449d870cf5f71b5736d3c02265d01803eb43ec91bb1285be8a3f1a97b",
+      "bundle_guid": "6d98d35c99f040a6fca67863d7523516",
+      "sha256": "a4bb410113137aedda7eef33daf747b478a44073742e96edadb6677d168e60aa",
       "origin": "post_launch_update"
     },
     "lang_item_es.json": {
       "address": "Json/lang_item_es.json",
-      "bundle_guid": "5f4e7a1ddd059d5acbba03f03bd94489",
-      "sha256": "0c5689f5e929ab3a605bc71c995c2c8afaccaae920494bdf0ece7e1fa91931ee",
+      "bundle_guid": "fe09984c5609b1479ad3015eb223862d",
+      "sha256": "b9c634c491bc7d57ec6bf12ec9939e9e8779048226f599413185502ce2429be7",
       "origin": "post_launch_update"
     },
     "lang_item_fr.json": {
       "address": "Json/lang_item_fr.json",
-      "bundle_guid": "4ef3fe2688e089a87b23357b706992da",
-      "sha256": "cb84c28dcc582170d6776e1cfd3594229e3a93e855bd2ada0e8f47aa77a032ae",
+      "bundle_guid": "c28feffc97629cf4ff1228bc6fdbce5b",
+      "sha256": "ecbaad2a860dcb6d53141aab96bcb4b101ce6242882a2e9645ad8ea8e310ee8f",
       "origin": "post_launch_update"
     },
     "lang_item_ko.json": {
       "address": "Json/lang_item_ko.json",
-      "bundle_guid": "30ac6f8608fd0b09b0bf5ea95a54d210",
-      "sha256": "06b8589592c0e1368489f3eb8310fd561fa1b37b96a2eaefc7e9e041a770ecd1",
+      "bundle_guid": "b63210b8792d7daca437dd098fe6b311",
+      "sha256": "7bf0f0f3721ba79bd973ead8a9a964e978c8b6d682682f5129c1b22cad2e4a3f",
       "origin": "post_launch_update"
     },
     "lang_item_pl.json": {
       "address": "Json/lang_item_pl.json",
-      "bundle_guid": "58f3f9a93c0f48f65560f1ea1557e370",
-      "sha256": "ba14a0d08064b3fd50be6605c861da65d9162e00d559579881a58b94a1d92528",
+      "bundle_guid": "97cdb81e9e169cb0bdee0226bfdb0dad",
+      "sha256": "9900e1d61cdfbec4730924aecf2d408136901a249fab81f524b60efdd09feb5d",
       "origin": "post_launch_update"
     },
     "lang_item_pt.json": {
       "address": "Json/lang_item_pt.json",
-      "bundle_guid": "591aaae43d8dc92409f9b23e13550c7a",
-      "sha256": "8e743842db76ef29616d1240e1e506c75c8b5edd3003c760e3ddfb933444aae7",
+      "bundle_guid": "4f60a6f7fbdd5c6bf2704060304cf093",
+      "sha256": "d3c91430b3ec782eb5007938f46b6b74e50ad12776707c1837010a6552fb57db",
       "origin": "post_launch_update"
     },
     "lang_item_ru.json": {
       "address": "Json/lang_item_ru.json",
-      "bundle_guid": "1dba8536f9f35cb125333cc068fd4923",
-      "sha256": "6759dcb5b5ce3f3e8f2b92e1ff2085c51bb5f1ef812d91a1b4c2a1dbf932ee42",
+      "bundle_guid": "610d30d0cd0254cc1d9e3927c3bdb28e",
+      "sha256": "aa6edb96c8b1e706d1c959a4f420a915d81019fd37caa26ad6ac74e53e323c1b",
       "origin": "post_launch_update"
     },
     "lang_item_tr.json": {
       "address": "Json/lang_item_tr.json",
-      "bundle_guid": "914840ccdf0d3980883cb2660a3f3582",
-      "sha256": "506017f19da01154edc2a30ed3720cc9a6b6e75a476e958fb83c93c4db8ca78b",
+      "bundle_guid": "b74f9a1dd9fb3ac2134e0140f2931a22",
+      "sha256": "5ee998025e3fa65bf21c64292fa31e5872fa878b1d6266079a90da7fd9ceeb77",
       "origin": "post_launch_update"
     },
     "lang_item_zh_tw.json": {
       "address": "Json/lang_item_zh_tw.json",
-      "bundle_guid": "4001a160455885d55e641e19c0e63480",
-      "sha256": "0122791d439d0d6ffaab8191917b5360f0054bc57a71a8eb1b2067f191897a17",
+      "bundle_guid": "29ccc6502929c51b192771c6e66be459",
+      "sha256": "f55ee836084f6c21ec67a833f85f63ab8da069d0962887fc12010ea9dd5a80d9",
       "origin": "post_launch_update"
     },
     "lang_pack_en.json": {
       "address": "Json/lang_pack_en.json",
-      "bundle_guid": "7779c9a858887e7695de2d640c1f4b59",
-      "sha256": "b35b3e6f7577651f1dca4579dbca47216d5495f1c2fae57b94686df8299d09a8",
+      "bundle_guid": "bb0846f575aae6b4fe1a5edf768d9c0e",
+      "sha256": "628e45634960f4b74cd757bfffb2ef8aabf10ee26adc76df7e60f7f6a3724e0c",
       "origin": "post_launch_update"
     },
     "lang_tips_de.json": {
       "address": "Json/lang_tips_de.json",
-      "bundle_guid": "64c757f06db33fce0c90d8fb9f0ca44d",
-      "sha256": "fb0e804c3b5885914acb75fa208b7d68576e9ddf90f418ccd6c004cf27dd67a2",
+      "bundle_guid": "c8625bdbd090a95bed90aff3bd5d101c",
+      "sha256": "580252ba105669da2bc44dd17622074d61b9b1424076fbf8021ce5ebf8d396cb",
       "origin": "post_launch_update"
     },
     "lang_tips_en.json": {
       "address": "Json/lang_tips_en.json",
-      "bundle_guid": "c0b53452af36933e77b0be07f972da00",
-      "sha256": "8fcf393f536f4a08aea064daff4c230be432dd8a562303d0a7348e3a392e12c7",
+      "bundle_guid": "39e1a32830c940280ae63951b954ebd8",
+      "sha256": "c0dbeb6e286d59b0cebbcc1cc63b60d22902070eb0bc8a7df4dfeb8e0824d651",
       "origin": "post_launch_update"
     },
     "lang_tips_es.json": {
       "address": "Json/lang_tips_es.json",
-      "bundle_guid": "7a42b9fbc941d7cf2c291530a3eea477",
-      "sha256": "ad44e03f9b9a676efcfa87f1f175799a7add3790265e2ab94a89302bb45f19d1",
+      "bundle_guid": "8a50f2229c2bb545ac09a4d49df7ba8c",
+      "sha256": "b9ad2cff54dada12bbe396197eb82088762ca5b03a8d7fd49be4a35f734c5b68",
       "origin": "post_launch_update"
     },
     "lang_tips_fr.json": {
       "address": "Json/lang_tips_fr.json",
-      "bundle_guid": "45528ab7822ebca1ce27add6f39cfd82",
-      "sha256": "acc2339b59202c54c35e13d4aec5f7c6d5fa5150df504f0ef7f37ab5078b8725",
+      "bundle_guid": "13ecb4747bbfd6ae8856598a072694f5",
+      "sha256": "3865e8bfeeaa07973d5e9ee2c4dd204cc170740f7283fc962b49cf1989235b23",
       "origin": "post_launch_update"
     },
     "lang_tips_ko.json": {
       "address": "Json/lang_tips_ko.json",
-      "bundle_guid": "48edbf4c96a9c47e56015dcd1dc07427",
-      "sha256": "fb125adfa13aa746494f51165df86314559247a3c9706232548449b6f6d97117",
+      "bundle_guid": "e2404c38696fc7dae8d2eaf29f5ad682",
+      "sha256": "4acc5a26a84fa74dc1b35840ad73e9e083ff0180accec78a668288b6849cd2dc",
       "origin": "post_launch_update"
     },
     "lang_tips_pl.json": {
       "address": "Json/lang_tips_pl.json",
-      "bundle_guid": "4b39e973ff4f60318f9d86c21d16be00",
-      "sha256": "5a58e0dac155c29569af55a94d47211917db4f42042b6b924f04ff496bd4cbce",
+      "bundle_guid": "f636bda1876e2c15c7cc25aec666c7f4",
+      "sha256": "323006ef6c2ed4732dcfd0b6e745d4b5163c44e87ee3e0a666cbc1c52b43613e",
       "origin": "post_launch_update"
     },
     "lang_tips_pt.json": {
       "address": "Json/lang_tips_pt.json",
-      "bundle_guid": "59ba93f2ce1659a862bb3633700f7fbb",
-      "sha256": "6fe00a0be77a31ebd88fc552165ddaf104ff32871b97c4780e2dc9bb51786747",
+      "bundle_guid": "d8ec3006d0e011a425e04f95a3da2252",
+      "sha256": "b38e0effd429b6c960b152b8ef2417c5c2f8d52887b97ac741b7a3b861ff4d94",
       "origin": "post_launch_update"
     },
     "lang_tips_ru.json": {
       "address": "Json/lang_tips_ru.json",
-      "bundle_guid": "4f63bed2d7814ce632942808df4f8098",
-      "sha256": "ffb575bacbfbafb7722a2619b4c9c5de9499eaf43560451f1147a37043af0893",
+      "bundle_guid": "30ce5bb96ca08625508a73da6ed6bff1",
+      "sha256": "0511278dd63d8f4e700a8351e5b9fc49a5f86422b9cb149de10326084681a1e7",
       "origin": "post_launch_update"
     },
     "lang_tips_tr.json": {
       "address": "Json/lang_tips_tr.json",
-      "bundle_guid": "f9701821ab1e383afd9e4d8b7599b3e4",
-      "sha256": "59129f0f9a622274b43e1186d8c64c18aa7d97969a37220d3abe0a2fa5ff1889",
+      "bundle_guid": "d0e2bd2f138a3752f0cdc94719e4b047",
+      "sha256": "7b88906b700acb5f817d8ae227a476c95afbd3a5fc4200a691f433bc8935a642",
       "origin": "post_launch_update"
     },
     "lang_tips_zh_tw.json": {
       "address": "Json/lang_tips_zh_tw.json",
-      "bundle_guid": "ffff3607c4f020e05ca3e8af9b813993",
-      "sha256": "5122154fbffb27a7a3320f5f9432e1ca7ee2d97c1ebde17b88f46491af036ca5",
+      "bundle_guid": "2f4ba85310d65ff1af1bfdff9dc9c0e9",
+      "sha256": "fd774153ae36a92d446a9651c833f75e2ebb2cbee79edf7404904510717992e3",
       "origin": "post_launch_update"
     }
   }

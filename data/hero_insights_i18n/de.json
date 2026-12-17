@@ -188,6 +188,21 @@
         "Überlebensexperte wird auf Heldenlevel 31 und mit 4★ freigeschaltet und erhöht ATK, DEF und HP um 5%."
       ]
     },
+    "31001": {
+      "focus": "pvp",
+      "position": "front",
+      "tags": [
+        "UR-Upgrade",
+        "Schwächt gegnerischen ATK",
+        "Schadensreduktion"
+      ],
+      "summary": "UR Toxina: das Saison-2-Upgrade von SSR Toxina mit höherem Giftschaden und 20% allgemeiner Schadensreduktion für PvP.",
+      "tips": [
+        "In Saison 2 wird SSR Toxina (#30001) zu dieser UR-Version aufgewertet, die sie ersetzt.",
+        "Corrosive Venom Torrent verursacht auf 5★ Lv. 30 1.183,7% ATK Schaden (gegenüber 609,1% bei SSR) und senkt gegnerischen ATK 4 Sek. lang um 10%.",
+        "Agile Evasion bietet 37% Monsterschadensreduktion sowie zusätzlich 20% allgemeine Schadensreduktion gegen alle Gegner."
+      ]
+    },
     "31003": {
       "focus": "pve",
       "position": "back",

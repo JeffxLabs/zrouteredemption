@@ -3,13 +3,13 @@
     "package": "com.zroute.global",
     "app_version": "1.44.05",
     "version_code": 362,
-    "catalog_version": "V202612130146",
+    "catalog_version": "V202612161817",
     "split_sha256": {
       "base.apk": "bbb6bed4a4c840cd01bf6db37d3b7a81340af5d9ecd199a1126a7d79d07431a4",
       "base_assets.apk": "537bf41d095ac9fea730688b7b84c3463efff4df23490df1b137bb12d5115dd8",
       "config.arm64_v8a.apk": "326c6a7bb016873734fb99aa9716ad931f1649145c423674b2bc8b3bd303392e"
     },
-    "catalog_sha256": "e22c081fa21ff73f499d5fd109acb14acdb3055a9c433c08efb3bb86715e4ba7",
+    "catalog_sha256": "ec133de31356180d18dc6a382f1d2b5e91069071b1232c6f9e8afdbdeb1adc3e",
     "bundled_catalog_version": "V202611261500",
     "bundled_catalog_sha256": "b7446e40a5dbe601d2cc3a03f2afea2f4522348a5001cca3d64114053bf70574",
     "catalog_origin": "post_launch_download"
@@ -586,6 +586,102 @@
         "alliance_reward_item": "Alliance Loot",
         "alliance_reward_count": 80,
         "cross_reward_count": 160
+      },
+      {
+        "season_template": 2,
+        "season_label": "Pre-Season / Standard",
+        "level": 1,
+        "open_day": 0,
+        "map_city_count": 48,
+        "total_alliance_cap": 6,
+        "recommend_power": 341000,
+        "declare_need_power": 341000,
+        "soldier_death_rate": 0.2,
+        "rally_limit": 5,
+        "first_power": 0,
+        "alliance_reward_item": "Alliance Loot",
+        "alliance_reward_count": 10,
+        "cross_reward_count": 0
+      },
+      {
+        "season_template": 2,
+        "season_label": "Pre-Season / Standard",
+        "level": 2,
+        "open_day": 0,
+        "map_city_count": 40,
+        "total_alliance_cap": 6,
+        "recommend_power": 597500,
+        "declare_need_power": 597500,
+        "soldier_death_rate": 0.2,
+        "rally_limit": 5,
+        "first_power": 0,
+        "alliance_reward_item": "Alliance Loot",
+        "alliance_reward_count": 20,
+        "cross_reward_count": 0
+      },
+      {
+        "season_template": 2,
+        "season_label": "Pre-Season / Standard",
+        "level": 3,
+        "open_day": 0,
+        "map_city_count": 32,
+        "total_alliance_cap": 6,
+        "recommend_power": 907500,
+        "declare_need_power": 907500,
+        "soldier_death_rate": 0.2,
+        "rally_limit": 5,
+        "first_power": 0,
+        "alliance_reward_item": "Alliance Loot",
+        "alliance_reward_count": 30,
+        "cross_reward_count": 0
+      },
+      {
+        "season_template": 2,
+        "season_label": "Pre-Season / Standard",
+        "level": 4,
+        "open_day": 0,
+        "map_city_count": 24,
+        "total_alliance_cap": 6,
+        "recommend_power": 1358500,
+        "declare_need_power": 1358500,
+        "soldier_death_rate": 0.2,
+        "rally_limit": 5,
+        "first_power": 0,
+        "alliance_reward_item": "Alliance Loot",
+        "alliance_reward_count": 40,
+        "cross_reward_count": 0
+      },
+      {
+        "season_template": 2,
+        "season_label": "Pre-Season / Standard",
+        "level": 5,
+        "open_day": 0,
+        "map_city_count": 16,
+        "total_alliance_cap": 6,
+        "recommend_power": 3031000,
+        "declare_need_power": 3031000,
+        "soldier_death_rate": 0.2,
+        "rally_limit": 5,
+        "first_power": 0,
+        "alliance_reward_item": "Alliance Loot",
+        "alliance_reward_count": 60,
+        "cross_reward_count": 0
+      },
+      {
+        "season_template": 2,
+        "season_label": "Pre-Season / Standard",
+        "level": 6,
+        "open_day": 0,
+        "map_city_count": 8,
+        "total_alliance_cap": 6,
+        "recommend_power": 4672500,
+        "declare_need_power": 4672500,
+        "soldier_death_rate": 0.2,
+        "rally_limit": 5,
+        "first_power": 0,
+        "alliance_reward_item": "Alliance Loot",
+        "alliance_reward_count": 80,
+        "cross_reward_count": 0
       }
     ],
     "map_summary": [
@@ -668,6 +764,36 @@
         "season_template": 1,
         "level": 10,
         "count": 9
+      },
+      {
+        "season_template": 2,
+        "level": 1,
+        "count": 48
+      },
+      {
+        "season_template": 2,
+        "level": 2,
+        "count": 40
+      },
+      {
+        "season_template": 2,
+        "level": 3,
+        "count": 32
+      },
+      {
+        "season_template": 2,
+        "level": 4,
+        "count": 24
+      },
+      {
+        "season_template": 2,
+        "level": 5,
+        "count": 16
+      },
+      {
+        "season_template": 2,
+        "level": 6,
+        "count": 8
       }
     ],
     "city_groups": [
@@ -1104,6 +1230,218 @@
           10189,
           10192,
           10212
+        ]
+      },
+      {
+        "season_template": 2,
+        "season_label": "Pre-Season / Standard",
+        "level": 1,
+        "name": "Icebreaker Hub",
+        "hp": 250000,
+        "is_stronghold": false,
+        "count": 24,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          20002,
+          20004,
+          20006,
+          20008,
+          20010,
+          20012
+        ]
+      },
+      {
+        "season_template": 2,
+        "season_label": "Pre-Season / Standard",
+        "level": 1,
+        "name": "Stronghold",
+        "hp": 0,
+        "is_stronghold": true,
+        "count": 24,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          20001,
+          20003,
+          20005,
+          20007,
+          20009,
+          20011
+        ]
+      },
+      {
+        "season_template": 2,
+        "season_label": "Pre-Season / Standard",
+        "level": 2,
+        "name": "Ore Crusher Station",
+        "hp": 300000,
+        "is_stronghold": false,
+        "count": 20,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          20016,
+          20018,
+          20020,
+          20022,
+          20024,
+          20028
+        ]
+      },
+      {
+        "season_template": 2,
+        "season_label": "Pre-Season / Standard",
+        "level": 2,
+        "name": "Stronghold",
+        "hp": 0,
+        "is_stronghold": true,
+        "count": 20,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          20015,
+          20017,
+          20019,
+          20021,
+          20023,
+          20025
+        ]
+      },
+      {
+        "season_template": 2,
+        "season_label": "Pre-Season / Standard",
+        "level": 3,
+        "name": "Polar Armored Train Station",
+        "hp": 350000,
+        "is_stronghold": false,
+        "count": 16,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          20030,
+          20032,
+          20034,
+          20036,
+          20042,
+          20050
+        ]
+      },
+      {
+        "season_template": 2,
+        "season_label": "Pre-Season / Standard",
+        "level": 3,
+        "name": "Stronghold",
+        "hp": 0,
+        "is_stronghold": true,
+        "count": 16,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          20029,
+          20031,
+          20033,
+          20035,
+          20037,
+          20055
+        ]
+      },
+      {
+        "season_template": 2,
+        "season_label": "Pre-Season / Standard",
+        "level": 4,
+        "name": "Frostforge Legion Citadel",
+        "hp": 400000,
+        "is_stronghold": false,
+        "count": 12,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          20044,
+          20046,
+          20048,
+          20056,
+          20062,
+          20082
+        ]
+      },
+      {
+        "season_template": 2,
+        "season_label": "Pre-Season / Standard",
+        "level": 4,
+        "name": "Stronghold",
+        "hp": 0,
+        "is_stronghold": true,
+        "count": 12,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          20043,
+          20045,
+          20047,
+          20049,
+          20069,
+          20075
+        ]
+      },
+      {
+        "season_template": 2,
+        "season_label": "Pre-Season / Standard",
+        "level": 5,
+        "name": "Polar Compressor Station",
+        "hp": 500000,
+        "is_stronghold": false,
+        "count": 8,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          20058,
+          20060,
+          20070,
+          20074,
+          20096,
+          20100
+        ]
+      },
+      {
+        "season_template": 2,
+        "season_label": "Pre-Season / Standard",
+        "level": 5,
+        "name": "Stronghold",
+        "hp": 0,
+        "is_stronghold": true,
+        "count": 8,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          20057,
+          20059,
+          20061,
+          20083,
+          20087,
+          20109
+        ]
+      },
+      {
+        "season_template": 2,
+        "season_label": "Pre-Season / Standard",
+        "level": 6,
+        "name": "Secondary Cryo-Conductor Tower",
+        "hp": 750000,
+        "is_stronghold": false,
+        "count": 4,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          20072,
+          20084,
+          20086,
+          20098
+        ]
+      },
+      {
+        "season_template": 2,
+        "season_label": "Pre-Season / Standard",
+        "level": 6,
+        "name": "Stronghold",
+        "hp": 0,
+        "is_stronghold": true,
+        "count": 4,
+        "nerfed_from_hp": null,
+        "sample_ids": [
+          20071,
+          20073,
+          20097,
+          20099
         ]
       }
     ]
@@ -1826,13 +2164,13 @@
       }
     ],
     "task_summary": {
-      "total_tasks": 1723,
+      "total_tasks": 1733,
       "by_quality": {
         "1": 128,
         "2": 129,
         "3": 431,
-        "4": 452,
-        "5": 583
+        "4": 461,
+        "5": 584
       },
       "assistable_tasks": 541
     }
@@ -2494,6 +2832,792 @@
             "count": 10,
             "weight": 714,
             "pct": 7.1414,
+            "is_new": false,
+            "is_up": false
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "S2: Legend Returns",
+        "stage_note": "",
+        "pity_first": 50,
+        "pity_repeat": 50,
+        "free_count": 1,
+        "free_cooldown_sec": 259200,
+        "cost_item": "Hero Return Recruitment Ticket",
+        "featured_heroes": [
+          {
+            "hero_id": 50007,
+            "name": "Silas"
+          },
+          {
+            "hero_id": 50001,
+            "name": "Dirk"
+          }
+        ],
+        "normal_pool_no": 2001,
+        "normal_total_weight": 100000,
+        "normal_entry_count": 56,
+        "normal_quality_summary": null,
+        "normal_drops": [
+          {
+            "id": "item_HeroSkill_Book",
+            "name": "Skill EXP Book",
+            "quality": 3,
+            "count": 50,
+            "weight": 20000,
+            "pct": 20.0,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_equipment_enhanceStone",
+            "name": "Refined Stone",
+            "quality": 2,
+            "count": 30,
+            "weight": 20000,
+            "pct": 20.0,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_season_coal_1q",
+            "name": "Combustible Ice 1,000",
+            "quality": 3,
+            "count": 1,
+            "weight": 10000,
+            "pct": 10.0,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_season_titanium_alloy_1q",
+            "name": "Cryo-Tungsten Steel 1,000",
+            "quality": 3,
+            "count": 1,
+            "weight": 10000,
+            "pct": 10.0,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_equipment_equipmentBox_premium",
+            "name": "SR Gear Chest",
+            "quality": 3,
+            "count": 1,
+            "weight": 8000,
+            "pct": 8.0,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_HeroSkill_Book",
+            "name": "Skill EXP Book",
+            "quality": 3,
+            "count": 250,
+            "weight": 5000,
+            "pct": 5.0,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_equipment_enhanceStone",
+            "name": "Refined Stone",
+            "quality": 2,
+            "count": 150,
+            "weight": 5000,
+            "pct": 5.0,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30001",
+            "name": "Toxina Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 4000,
+            "pct": 4.0,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30001",
+            "name": "Toxina Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 2000,
+            "pct": 2.0,
+            "is_new": false,
+            "is_up": true
+          },
+          {
+            "id": "item_Material_fragment_40001",
+            "name": "Jamal Shard",
+            "quality": 3,
+            "count": 1,
+            "weight": 1334,
+            "pct": 1.334,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_40002",
+            "name": "Hank Shard",
+            "quality": 3,
+            "count": 1,
+            "weight": 1334,
+            "pct": 1.334,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30011",
+            "name": "Jackson Shard",
+            "quality": 3,
+            "count": 1,
+            "weight": 1334,
+            "pct": 1.334,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50010",
+            "name": "Vince Shard",
+            "quality": 5,
+            "count": 1,
+            "weight": 1000,
+            "pct": 1.0,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_equipment_equipmentBox_rare",
+            "name": "SSR Gear Chest",
+            "quality": 4,
+            "count": 1,
+            "weight": 1000,
+            "pct": 1.0,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_40001",
+            "name": "Jamal Shard",
+            "quality": 3,
+            "count": 10,
+            "weight": 666,
+            "pct": 0.666,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_40002",
+            "name": "Hank Shard",
+            "quality": 3,
+            "count": 10,
+            "weight": 666,
+            "pct": 0.666,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30011",
+            "name": "Jackson Shard",
+            "quality": 3,
+            "count": 10,
+            "weight": 666,
+            "pct": 0.666,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50010",
+            "name": "Vince Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 500,
+            "pct": 0.5,
+            "is_new": true,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_10008",
+            "name": "Zara Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 400,
+            "pct": 0.4,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30005",
+            "name": "Lee Yu Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 400,
+            "pct": 0.4,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_10005",
+            "name": "Rachel Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 400,
+            "pct": 0.4,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_20009",
+            "name": "Logan Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 400,
+            "pct": 0.4,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30003",
+            "name": "Aria Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 400,
+            "pct": 0.4,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30007",
+            "name": "Jack Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 400,
+            "pct": 0.4,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_20006",
+            "name": "Conan Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 400,
+            "pct": 0.4,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_40010",
+            "name": "Taylor Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 400,
+            "pct": 0.4,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30004",
+            "name": "Celeste Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 400,
+            "pct": 0.4,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_20005",
+            "name": "Kim Mina Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 400,
+            "pct": 0.4,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30003",
+            "name": "Aria Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 200,
+            "pct": 0.2,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_10008",
+            "name": "Zara Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 200,
+            "pct": 0.2,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30005",
+            "name": "Lee Yu Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 200,
+            "pct": 0.2,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_10005",
+            "name": "Rachel Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 200,
+            "pct": 0.2,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_20009",
+            "name": "Logan Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 200,
+            "pct": 0.2,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30007",
+            "name": "Jack Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 200,
+            "pct": 0.2,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_20006",
+            "name": "Conan Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 200,
+            "pct": 0.2,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_40010",
+            "name": "Taylor Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 200,
+            "pct": 0.2,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30004",
+            "name": "Celeste Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 200,
+            "pct": 0.2,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_20005",
+            "name": "Kim Mina Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 200,
+            "pct": 0.2,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_10007",
+            "name": "Arnold Shard",
+            "quality": 5,
+            "count": 1,
+            "weight": 112,
+            "pct": 0.112,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50002",
+            "name": "Carter Shard",
+            "quality": 5,
+            "count": 1,
+            "weight": 111,
+            "pct": 0.111,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30006",
+            "name": "Monroe Shard",
+            "quality": 5,
+            "count": 1,
+            "weight": 111,
+            "pct": 0.111,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50011",
+            "name": "Yana Shard",
+            "quality": 5,
+            "count": 1,
+            "weight": 111,
+            "pct": 0.111,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50012",
+            "name": "Victor Shard",
+            "quality": 5,
+            "count": 1,
+            "weight": 111,
+            "pct": 0.111,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50006",
+            "name": "Leah Shard",
+            "quality": 5,
+            "count": 1,
+            "weight": 111,
+            "pct": 0.111,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50004",
+            "name": "Bekka Shard",
+            "quality": 5,
+            "count": 1,
+            "weight": 111,
+            "pct": 0.111,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50001",
+            "name": "Dirk Shard",
+            "quality": 5,
+            "count": 1,
+            "weight": 111,
+            "pct": 0.111,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50007",
+            "name": "Silas Shard",
+            "quality": 5,
+            "count": 1,
+            "weight": 111,
+            "pct": 0.111,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50007",
+            "name": "Silas Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 56,
+            "pct": 0.056,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50001",
+            "name": "Dirk Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 56,
+            "pct": 0.056,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_10007",
+            "name": "Arnold Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 56,
+            "pct": 0.056,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50002",
+            "name": "Carter Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 56,
+            "pct": 0.056,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30006",
+            "name": "Monroe Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 56,
+            "pct": 0.056,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50011",
+            "name": "Yana Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 55,
+            "pct": 0.055,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50012",
+            "name": "Victor Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 55,
+            "pct": 0.055,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50006",
+            "name": "Leah Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 55,
+            "pct": 0.055,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50004",
+            "name": "Bekka Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 55,
+            "pct": 0.055,
+            "is_new": false,
+            "is_up": false
+          }
+        ],
+        "pity_pool_no": 2002,
+        "pity_total_weight": 10000,
+        "pity_drops": [
+          {
+            "id": "item_Material_fragment_50010",
+            "name": "Vince Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 5000,
+            "pct": 50.0,
+            "is_new": true,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50007",
+            "name": "Silas Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 560,
+            "pct": 5.6,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50001",
+            "name": "Dirk Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 560,
+            "pct": 5.6,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_10007",
+            "name": "Arnold Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 560,
+            "pct": 5.6,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50002",
+            "name": "Carter Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 560,
+            "pct": 5.6,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30006",
+            "name": "Monroe Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 560,
+            "pct": 5.6,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50011",
+            "name": "Yana Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 550,
+            "pct": 5.5,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50012",
+            "name": "Victor Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 550,
+            "pct": 5.5,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50006",
+            "name": "Leah Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 550,
+            "pct": 5.5,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50004",
+            "name": "Bekka Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 550,
+            "pct": 5.5,
+            "is_new": false,
+            "is_up": false
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "name": "Divine Descent Wish",
+        "stage_note": "",
+        "pity_first": 20,
+        "pity_repeat": 20,
+        "free_count": 1,
+        "free_cooldown_sec": 259200,
+        "cost_item": "Divine Descent Recruitment Ticket",
+        "featured_heroes": [
+          {
+            "hero_id": 30006,
+            "name": "Monroe"
+          }
+        ],
+        "normal_pool_no": 10001,
+        "normal_total_weight": 10000,
+        "normal_entry_count": 6,
+        "normal_quality_summary": null,
+        "normal_drops": [
+          {
+            "id": "item_HeroSkill_Book",
+            "name": "Skill EXP Book",
+            "quality": 3,
+            "count": 1200,
+            "weight": 3775,
+            "pct": 37.75,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_equipment_enhanceStone",
+            "name": "Refined Stone",
+            "quality": 2,
+            "count": 1000,
+            "weight": 3775,
+            "pct": 37.75,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_exclusiveWeapon_hero_optional_S2",
+            "name": "Hero Exclusive Weapon Selection Chest Ver.1",
+            "quality": 5,
+            "count": 1,
+            "weight": 1750,
+            "pct": 17.5,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_exclusiveWeapon_hero_optional_S2",
+            "name": "Hero Exclusive Weapon Selection Chest Ver.1",
+            "quality": 5,
+            "count": 2,
+            "weight": 500,
+            "pct": 5.0,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_exclusiveWeapon_hero_optional_S2",
+            "name": "Hero Exclusive Weapon Selection Chest Ver.1",
+            "quality": 5,
+            "count": 5,
+            "weight": 150,
+            "pct": 1.5,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_exclusiveWeapon_hero_optional_S2",
+            "name": "Hero Exclusive Weapon Selection Chest Ver.1",
+            "quality": 5,
+            "count": 10,
+            "weight": 50,
+            "pct": 0.5,
+            "is_new": false,
+            "is_up": false
+          }
+        ],
+        "pity_pool_no": 10002,
+        "pity_total_weight": 150,
+        "pity_drops": [
+          {
+            "id": "item_exclusiveWeapon_hero_optional_S2",
+            "name": "Hero Exclusive Weapon Selection Chest Ver.1",
+            "quality": 5,
+            "count": 2,
+            "weight": 150,
+            "pct": 100.0,
             "is_new": false,
             "is_up": false
           }
@@ -3963,6 +5087,666 @@
             "count": 10,
             "weight": 14285,
             "pct": 14.285,
+            "is_new": false,
+            "is_up": false
+          }
+        ]
+      },
+      {
+        "id": 100,
+        "name": "Recruit Hero",
+        "stage_note": "",
+        "pity_first": 90,
+        "pity_repeat": 50,
+        "free_count": 1,
+        "free_cooldown_sec": 259200,
+        "cost_item": "Recruit Card",
+        "featured_heroes": [
+          {
+            "hero_id": 50007,
+            "name": "Silas"
+          },
+          {
+            "hero_id": 50001,
+            "name": "Dirk"
+          }
+        ],
+        "normal_pool_no": 401,
+        "normal_total_weight": 100000,
+        "normal_entry_count": 54,
+        "normal_quality_summary": null,
+        "normal_drops": [
+          {
+            "id": "item_HeroSkill_Book",
+            "name": "Skill EXP Book",
+            "quality": 3,
+            "count": 50,
+            "weight": 20000,
+            "pct": 20.0,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_equipment_enhanceStone",
+            "name": "Refined Stone",
+            "quality": 2,
+            "count": 30,
+            "weight": 20000,
+            "pct": 20.0,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "res_5",
+            "name": "res_5",
+            "quality": 0,
+            "count": 10000,
+            "weight": 17500,
+            "pct": 17.5,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_equipment_equipmentBox_premium",
+            "name": "SR Gear Chest",
+            "quality": 3,
+            "count": 1,
+            "weight": 8000,
+            "pct": 8.0,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_HeroSkill_Book",
+            "name": "Skill EXP Book",
+            "quality": 3,
+            "count": 250,
+            "weight": 5000,
+            "pct": 5.0,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_equipment_enhanceStone",
+            "name": "Refined Stone",
+            "quality": 2,
+            "count": 150,
+            "weight": 5000,
+            "pct": 5.0,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "res_5",
+            "name": "res_5",
+            "quality": 0,
+            "count": 50000,
+            "weight": 2500,
+            "pct": 2.5,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_40001",
+            "name": "Jamal Shard",
+            "quality": 3,
+            "count": 1,
+            "weight": 1334,
+            "pct": 1.334,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30011",
+            "name": "Jackson Shard",
+            "quality": 3,
+            "count": 1,
+            "weight": 1334,
+            "pct": 1.334,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_40002",
+            "name": "Hank Shard",
+            "quality": 3,
+            "count": 1,
+            "weight": 1334,
+            "pct": 1.334,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_equipment_equipmentBox_rare",
+            "name": "SSR Gear Chest",
+            "quality": 4,
+            "count": 1,
+            "weight": 1000,
+            "pct": 1.0,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_10008",
+            "name": "Zara Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 728,
+            "pct": 0.728,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30005",
+            "name": "Lee Yu Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 728,
+            "pct": 0.728,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_10005",
+            "name": "Rachel Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 728,
+            "pct": 0.728,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_20009",
+            "name": "Logan Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 727,
+            "pct": 0.727,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30003",
+            "name": "Aria Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 727,
+            "pct": 0.727,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30001",
+            "name": "Toxina Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 727,
+            "pct": 0.727,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30007",
+            "name": "Jack Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 727,
+            "pct": 0.727,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_20006",
+            "name": "Conan Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 727,
+            "pct": 0.727,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_40010",
+            "name": "Taylor Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 727,
+            "pct": 0.727,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30004",
+            "name": "Celeste Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 727,
+            "pct": 0.727,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_20005",
+            "name": "Kim Mina Shard",
+            "quality": 4,
+            "count": 1,
+            "weight": 727,
+            "pct": 0.727,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_40001",
+            "name": "Jamal Shard",
+            "quality": 3,
+            "count": 10,
+            "weight": 666,
+            "pct": 0.666,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30011",
+            "name": "Jackson Shard",
+            "quality": 3,
+            "count": 10,
+            "weight": 666,
+            "pct": 0.666,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_40002",
+            "name": "Hank Shard",
+            "quality": 3,
+            "count": 10,
+            "weight": 666,
+            "pct": 0.666,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_10008",
+            "name": "Zara Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 364,
+            "pct": 0.364,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30005",
+            "name": "Lee Yu Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 364,
+            "pct": 0.364,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_10005",
+            "name": "Rachel Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 364,
+            "pct": 0.364,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_20009",
+            "name": "Logan Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 364,
+            "pct": 0.364,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30003",
+            "name": "Aria Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 364,
+            "pct": 0.364,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30001",
+            "name": "Toxina Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 364,
+            "pct": 0.364,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30007",
+            "name": "Jack Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 364,
+            "pct": 0.364,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_20006",
+            "name": "Conan Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 363,
+            "pct": 0.363,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_40010",
+            "name": "Taylor Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 363,
+            "pct": 0.363,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30004",
+            "name": "Celeste Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 363,
+            "pct": 0.363,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_20005",
+            "name": "Kim Mina Shard",
+            "quality": 4,
+            "count": 10,
+            "weight": 363,
+            "pct": 0.363,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_10007",
+            "name": "Arnold Shard",
+            "quality": 5,
+            "count": 1,
+            "weight": 223,
+            "pct": 0.223,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50002",
+            "name": "Carter Shard",
+            "quality": 5,
+            "count": 1,
+            "weight": 223,
+            "pct": 0.223,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50007",
+            "name": "Silas Shard",
+            "quality": 5,
+            "count": 1,
+            "weight": 222,
+            "pct": 0.222,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50001",
+            "name": "Dirk Shard",
+            "quality": 5,
+            "count": 1,
+            "weight": 222,
+            "pct": 0.222,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50004",
+            "name": "Bekka Shard",
+            "quality": 5,
+            "count": 1,
+            "weight": 222,
+            "pct": 0.222,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50006",
+            "name": "Leah Shard",
+            "quality": 5,
+            "count": 1,
+            "weight": 222,
+            "pct": 0.222,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50012",
+            "name": "Victor Shard",
+            "quality": 5,
+            "count": 1,
+            "weight": 222,
+            "pct": 0.222,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50011",
+            "name": "Yana Shard",
+            "quality": 5,
+            "count": 1,
+            "weight": 222,
+            "pct": 0.222,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30006",
+            "name": "Monroe Shard",
+            "quality": 5,
+            "count": 1,
+            "weight": 222,
+            "pct": 0.222,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_10007",
+            "name": "Arnold Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 112,
+            "pct": 0.112,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50007",
+            "name": "Silas Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 111,
+            "pct": 0.111,
+            "is_new": true,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50001",
+            "name": "Dirk Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 111,
+            "pct": 0.111,
+            "is_new": true,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50004",
+            "name": "Bekka Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 111,
+            "pct": 0.111,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50006",
+            "name": "Leah Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 111,
+            "pct": 0.111,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50012",
+            "name": "Victor Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 111,
+            "pct": 0.111,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50011",
+            "name": "Yana Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 111,
+            "pct": 0.111,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30006",
+            "name": "Monroe Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 111,
+            "pct": 0.111,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50002",
+            "name": "Carter Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 111,
+            "pct": 0.111,
+            "is_new": false,
+            "is_up": false
+          }
+        ],
+        "pity_pool_no": 402,
+        "pity_total_weight": 10000,
+        "pity_drops": [
+          {
+            "id": "item_Material_fragment_50001",
+            "name": "Dirk Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 1112,
+            "pct": 11.12,
+            "is_new": true,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50007",
+            "name": "Silas Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 1111,
+            "pct": 11.11,
+            "is_new": true,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50004",
+            "name": "Bekka Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 1111,
+            "pct": 11.11,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50006",
+            "name": "Leah Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 1111,
+            "pct": 11.11,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50012",
+            "name": "Victor Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 1111,
+            "pct": 11.11,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50011",
+            "name": "Yana Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 1111,
+            "pct": 11.11,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_30006",
+            "name": "Monroe Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 1111,
+            "pct": 11.11,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_10007",
+            "name": "Arnold Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 1111,
+            "pct": 11.11,
+            "is_new": false,
+            "is_up": false
+          },
+          {
+            "id": "item_Material_fragment_50002",
+            "name": "Carter Shard",
+            "quality": 5,
+            "count": 10,
+            "weight": 1111,
+            "pct": 11.11,
             "is_new": false,
             "is_up": false
           }

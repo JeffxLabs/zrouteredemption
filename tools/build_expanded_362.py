@@ -162,8 +162,9 @@ def build_season_tables(t, en):
             'rare_soil': r['rareSoil'],
             'coal_max': r['coalMax'],
             'burn_speed': r['burnSpeed'],
-            'burn_temp': r['burnTemoerature'],
-            'overload_temp': r['overloadTemoerature'],
+            'overload_speed': r.get('overloadSpeed', 0),
+            'burn_temp': r.get('burnTemperature', r.get('burnTemoerature')),
+            'overload_temp': r.get('overloadTemperature', r.get('overloadTemoerature')),
             'health': r['health'],
             'range': r['range'],
             'alliance_reward_id': r['allianceReward'] or None,
@@ -521,8 +522,8 @@ def build_base_systems(t, en):
         buy_row = buy_by_id.get(bid)
         levels_out = []
         for r in lv_rows:
-            bens = norm_benefit_map(r['benefit'])
-            ebens = norm_benefit_map(r['extrabenefit'])
+            bens = norm_benefit_map(r.get('funcBenefit', r.get('benefit')))
+            ebens = norm_benefit_map(r.get('extraFuncBenefit', r.get('extrabenefit')))
             for b in bens + ebens:
                 deco_benefits.add(b['type'])
             levels_out.append({

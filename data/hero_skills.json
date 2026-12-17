@@ -353,11 +353,11 @@
      "name_key": "heroSkillName_Ace_2",
      "name": "Wasteland Wanderer",
      "desc_key": "heroSkillDes_Ace_1",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.",
      "factors": [
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -666,11 +666,11 @@
      "name_key": "heroSkillName_Ace_2",
      "name": "Wasteland Wanderer",
      "desc_key": "heroSkillDes_Ace_1",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.",
      "factors": [
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -757,7 +757,7 @@
        "text": "Attacks enemies with a shotgun, dealing damage equal to 503.2% ATK."
       }
      ],
-     "at_level_40": null,
+     "at_level_40": "Attacks enemies with a shotgun, dealing damage equal to 584.6% ATK.",
      "star_upgrades": [
       {
        "star": 1,
@@ -854,7 +854,7 @@
        "text": "Provides cover with a shield, reducing front-row allies' incoming Physical DMG by 30% for 8s."
       }
      ],
-     "at_level_40": null,
+     "at_level_40": "Provides cover with a shield, reducing front-row allies' incoming Physical DMG by 33% for 8s.",
      "star_upgrades": [
       {
        "star": 1,
@@ -945,7 +945,7 @@
        "text": "In combat, reduces front-row allies' incoming damage by 17.7%."
       }
      ],
-     "at_level_40": null,
+     "at_level_40": "In combat, reduces front-row allies' incoming damage by 18.7%.",
      "star_upgrades": [
       {
        "star": 1,
@@ -979,15 +979,266 @@
      "name_key": "heroSkillName_Ace_3",
      "name": "Doomsday Judgment",
      "desc_key": "heroSkillDes_Ace_3",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>{1}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>{1}%</color>.",
      "factors": [
       20,
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>20%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>20%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>10%</color>."
     }
    ],
-   "exclusive_gear_skills": []
+   "exclusive_gear_skills": [
+    {
+     "slot": 1,
+     "skill_des_id": 1100071,
+     "icon_sprite": "Hero_Arnold_ExclusiveGear_Skill01",
+     "skill_type": 1,
+     "effect_type": "Physical DMG",
+     "cooldown_s": 1.7,
+     "name_key": "exclusiveSkillName_10007_1",
+     "name": "Tactical Shotgun II",
+     "desc_key": "heroSkillDes_10007_1_pro",
+     "template": "Attacks enemies with a shotgun, dealing damage equal to {0} ATK.\nAfter every 2 auto attacks, Arnold grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to 1 allied front-row unit, reducing the next auto attack damage it takes by <color=#587E2E>50%</color>.",
+     "by_star": [
+      {
+       "star": 0,
+       "skill_level": 1,
+       "args": [
+        "72.2%",
+        "1.7",
+        "0%"
+       ],
+       "text": "Attacks enemies with a shotgun, dealing damage equal to 72.2% ATK.\nAfter every 2 auto attacks, Arnold grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to 1 allied front-row unit, reducing the next auto attack damage it takes by <color=#587E2E>50%</color>."
+      },
+      {
+       "star": 1,
+       "skill_level": 1,
+       "args": [
+        "93.86%",
+        "1.7",
+        "0%"
+       ],
+       "text": "Attacks enemies with a shotgun, dealing damage equal to 93.86% ATK.\nAfter every 2 auto attacks, Arnold grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to 1 allied front-row unit, reducing the next auto attack damage it takes by <color=#587E2E>50%</color>."
+      },
+      {
+       "star": 2,
+       "skill_level": 5,
+       "args": [
+        "137.7%",
+        "1.7",
+        "0%"
+       ],
+       "text": "Attacks enemies with a shotgun, dealing damage equal to 137.7% ATK.\nAfter every 2 auto attacks, Arnold grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to 1 allied front-row unit, reducing the next auto attack damage it takes by <color=#587E2E>50%</color>."
+      },
+      {
+       "star": 3,
+       "skill_level": 10,
+       "args": [
+        "202.4%",
+        "1.7",
+        "0%"
+       ],
+       "text": "Attacks enemies with a shotgun, dealing damage equal to 202.4% ATK.\nAfter every 2 auto attacks, Arnold grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to 1 allied front-row unit, reducing the next auto attack damage it takes by <color=#587E2E>50%</color>."
+      },
+      {
+       "star": 4,
+       "skill_level": 20,
+       "args": [
+        "324.9%",
+        "1.7",
+        "0%"
+       ],
+       "text": "Attacks enemies with a shotgun, dealing damage equal to 324.9% ATK.\nAfter every 2 auto attacks, Arnold grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to 1 allied front-row unit, reducing the next auto attack damage it takes by <color=#587E2E>50%</color>."
+      },
+      {
+       "star": 5,
+       "skill_level": 30,
+       "args": [
+        "503.2%",
+        "1.7",
+        "0%"
+       ],
+       "text": "Attacks enemies with a shotgun, dealing damage equal to 503.2% ATK.\nAfter every 2 auto attacks, Arnold grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to 1 allied front-row unit, reducing the next auto attack damage it takes by <color=#587E2E>50%</color>."
+      }
+     ],
+     "value_note": "The client's own table gives a reduction above 100% here, which looks like a game data error. Shown as the game displays it.",
+     "at_level_40": "Attacks enemies with a shotgun, dealing damage equal to 584.6% ATK.\nAfter every 2 auto attacks, Arnold grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to 1 allied front-row unit, reducing the next auto attack damage it takes by <color=#587E2E>50%</color>.",
+     "star_upgrades": [
+      {
+       "star": 1,
+       "text": "Deals 35% more damage."
+      },
+      {
+       "star": 2,
+       "text": "Bonus damage is increased to 75%."
+      },
+      {
+       "star": 3,
+       "text": "Bonus damage is increased to 130%."
+      },
+      {
+       "star": 4,
+       "text": "Bonus damage is increased to 190%."
+      },
+      {
+       "star": 5,
+       "text": "Bonus damage is increased to 265%."
+      }
+     ]
+    },
+    {
+     "slot": 2,
+     "skill_des_id": 1100072,
+     "icon_sprite": "Hero_Arnold_ExclusiveGear_Skill02",
+     "skill_type": 2,
+     "effect_type": "Physical DEF",
+     "cooldown_s": 10.2,
+     "name_key": "exclusiveSkillName_10007_2",
+     "name": "Field Support II",
+     "desc_key": "heroSkillDes_10007_2_pro",
+     "template": "Provides cover with a shield, reducing front-row allies' incoming Physical DMG by {0} for {2}s.\nWhenever Arnold casts his battle skill, he grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to each of 3 random allied units, reducing the next auto attack damage they take by <color=#587E2E>50%</color>.",
+     "by_star": [
+      {
+       "star": 0,
+       "skill_level": 1,
+       "args": [
+        "16.05%",
+        "10.2",
+        "5"
+       ],
+       "text": "Provides cover with a shield, reducing front-row allies' incoming Physical DMG by 16.05% for 5s.\nWhenever Arnold casts his battle skill, he grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to each of 3 random allied units, reducing the next auto attack damage they take by <color=#587E2E>50%</color>."
+      },
+      {
+       "star": 1,
+       "skill_level": 1,
+       "args": [
+        "16.05%",
+        "10.2",
+        "6"
+       ],
+       "text": "Provides cover with a shield, reducing front-row allies' incoming Physical DMG by 16.05% for 6s.\nWhenever Arnold casts his battle skill, he grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to each of 3 random allied units, reducing the next auto attack damage they take by <color=#587E2E>50%</color>."
+      },
+      {
+       "star": 2,
+       "skill_level": 5,
+       "args": [
+        "22.5%",
+        "10.2",
+        "6"
+       ],
+       "text": "Provides cover with a shield, reducing front-row allies' incoming Physical DMG by 22.5% for 6s.\nWhenever Arnold casts his battle skill, he grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to each of 3 random allied units, reducing the next auto attack damage they take by <color=#587E2E>50%</color>."
+      },
+      {
+       "star": 3,
+       "skill_level": 10,
+       "args": [
+        "24%",
+        "10.2",
+        "7"
+       ],
+       "text": "Provides cover with a shield, reducing front-row allies' incoming Physical DMG by 24% for 7s.\nWhenever Arnold casts his battle skill, he grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to each of 3 random allied units, reducing the next auto attack damage they take by <color=#587E2E>50%</color>."
+      },
+      {
+       "star": 4,
+       "skill_level": 20,
+       "args": [
+        "27%",
+        "10.2",
+        "7"
+       ],
+       "text": "Provides cover with a shield, reducing front-row allies' incoming Physical DMG by 27% for 7s.\nWhenever Arnold casts his battle skill, he grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to each of 3 random allied units, reducing the next auto attack damage they take by <color=#587E2E>50%</color>."
+      },
+      {
+       "star": 5,
+       "skill_level": 30,
+       "args": [
+        "30%",
+        "10.2",
+        "8"
+       ],
+       "text": "Provides cover with a shield, reducing front-row allies' incoming Physical DMG by 30% for 8s.\nWhenever Arnold casts his battle skill, he grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to each of 3 random allied units, reducing the next auto attack damage they take by <color=#587E2E>50%</color>."
+      }
+     ],
+     "at_level_40": "Provides cover with a shield, reducing front-row allies' incoming Physical DMG by 33% for 8s.\nWhenever Arnold casts his battle skill, he grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to each of 3 random allied units, reducing the next auto attack damage they take by <color=#587E2E>50%</color>.",
+     "star_upgrades": [
+      {
+       "star": 1,
+       "text": "Increases duration to 6 second(s)."
+      },
+      {
+       "star": 2,
+       "text": "Reduces Physical DMG taken by 5%."
+      },
+      {
+       "star": 3,
+       "text": "Increases duration to 7 second(s)."
+      },
+      {
+       "star": 4,
+       "text": "Affects all allies."
+      },
+      {
+       "star": 5,
+       "text": "Increases duration to 8 second(s)."
+      }
+     ]
+    },
+    {
+     "slot": 5,
+     "skill_des_id": 1100075,
+     "icon_sprite": "Hero_Arnold_ExclusiveGear_Skill01",
+     "skill_type": 1,
+     "effect_type": "Buff",
+     "cooldown_s": 0,
+     "name_key": "exclusiveSkillName_10007_1",
+     "name": "Tactical Shotgun II",
+     "desc_key": "exclusiveSkillDes_10007_1",
+     "template": "After every 2 auto attacks, Arnold grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to 1 allied front-row unit, reducing the next auto attack damage it takes by <color=#587E2E>50%</color>.",
+     "text": "After every 2 auto attacks, Arnold grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to 1 allied front-row unit, reducing the next auto attack damage it takes by <color=#587E2E>50%</color>."
+    },
+    {
+     "slot": 6,
+     "skill_des_id": 1100076,
+     "icon_sprite": "Hero_Arnold_ExclusiveGear_Skill02",
+     "skill_type": 2,
+     "effect_type": "Buff",
+     "cooldown_s": 0,
+     "name_key": "exclusiveSkillName_10007_2",
+     "name": "Field Support II",
+     "desc_key": "exclusiveSkillDes_10007_2",
+     "template": "Whenever Arnold casts his battle skill, he grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to each of 3 random allied units, reducing the next auto attack damage they take by <color=#587E2E>50%</color>.",
+     "text": "Whenever Arnold casts his battle skill, he grants 1 stack of <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> to each of 3 random allied units, reducing the next auto attack damage they take by <color=#587E2E>50%</color>."
+    },
+    {
+     "slot": 7,
+     "skill_des_id": 1100077,
+     "icon_sprite": "Hero_Arnold_ExclusiveGear_Skill03",
+     "skill_type": 4,
+     "effect_type": null,
+     "cooldown_s": 0,
+     "name_key": "exclusiveSkillName_Talent_1",
+     "name": "<color=#E3812F>[Faction Boost]</color> Warrior Vanguard",
+     "desc_key": "exclusiveSkillDes_Talent_1",
+     "template": "In battle, increases Life, Attack, and Defense of all allied Warrior Heroes by <color=#587E2E>{0}%</color>",
+     "factors": [
+      7.5
+     ],
+     "text": "In battle, increases Life, Attack, and Defense of all allied Warrior Heroes by <color=#587E2E>7.5%</color>"
+    },
+    {
+     "slot": 8,
+     "skill_des_id": 1100078,
+     "icon_sprite": "Hero_Arnold_ExclusiveGear_Skill04",
+     "skill_type": 3,
+     "effect_type": "Buff",
+     "cooldown_s": 0,
+     "name_key": "exclusiveSkillName_10007_4",
+     "name": "<color=#E3812F>[Battle Skill Enhancement]</color> Alloy Armor",
+     "desc_key": "exclusiveSkillDes_10007_4",
+     "template": "Arnold's <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> prioritizes allied heroes with the lowest current HP in battle, and its auto attack damage reduction increases to <color=#587E2E>75%</color>.",
+     "text": "Arnold's <color=#E3812F><link=exclusiveSkillDes_10007_link01><u>[Alloy Armor]</u></link></color> prioritizes allied heroes with the lowest current HP in battle, and its auto attack damage reduction increases to <color=#587E2E>75%</color>."
+    }
+   ]
   },
   "10008": {
    "name": "Zara",
@@ -1293,11 +1544,11 @@
      "name_key": "heroSkillName_Ace_2",
      "name": "Wasteland Wanderer",
      "desc_key": "heroSkillDes_Ace_1",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.",
      "factors": [
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -1606,11 +1857,11 @@
      "name_key": "heroSkillName_Ace_2",
      "name": "Wasteland Wanderer",
      "desc_key": "heroSkillDes_Ace_1",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.",
      "factors": [
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -1919,11 +2170,11 @@
      "name_key": "heroSkillName_Ace_2",
      "name": "Wasteland Wanderer",
      "desc_key": "heroSkillDes_Ace_1",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.",
      "factors": [
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -2232,11 +2483,11 @@
      "name_key": "heroSkillName_Ace_2",
      "name": "Wasteland Wanderer",
      "desc_key": "heroSkillDes_Ace_1",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.",
      "factors": [
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -2545,11 +2796,11 @@
      "name_key": "heroSkillName_Ace_2",
      "name": "Wasteland Wanderer",
      "desc_key": "heroSkillDes_Ace_1",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.",
      "factors": [
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -2558,10 +2809,10 @@
    "name": "Toxina",
    "head_sprite": "Icon_Hero_Brooks",
    "card_sprite": "UI_Sprite/Others/HeroCard/Pic_Hero_Brooks_List.png",
-   "replaced_by": null,
+   "replaced_by": 31001,
    "replaces": null,
-   "season_upgrade_to": null,
-   "season_upgrade_season": null,
+   "season_upgrade_to": 31001,
+   "season_upgrade_season": 2,
    "skills": [
     {
      "slot": 1,
@@ -2859,11 +3110,11 @@
      "name_key": "heroSkillName_Ace_2",
      "name": "Wasteland Wanderer",
      "desc_key": "heroSkillDes_Ace_1",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.",
      "factors": [
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -3172,11 +3423,11 @@
      "name_key": "heroSkillName_Ace_2",
      "name": "Wasteland Wanderer",
      "desc_key": "heroSkillDes_Ace_1",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.",
      "factors": [
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -3485,11 +3736,11 @@
      "name_key": "heroSkillName_Ace_2",
      "name": "Wasteland Wanderer",
      "desc_key": "heroSkillDes_Ace_1",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.",
      "factors": [
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -3798,11 +4049,11 @@
      "name_key": "heroSkillName_Ace_2",
      "name": "Wasteland Wanderer",
      "desc_key": "heroSkillDes_Ace_1",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.",
      "factors": [
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -4111,12 +4362,12 @@
      "name_key": "heroSkillName_Ace_3",
      "name": "Doomsday Judgment",
      "desc_key": "heroSkillDes_Ace_3",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>{1}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>{1}%</color>.",
      "factors": [
       20,
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>20%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>20%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": [
@@ -4227,7 +4478,7 @@
      "name_key": "exclusiveSkillName_30006_2",
      "name": "Strong Reinforcement II",
      "desc_key": "heroSkillDes_30006_2_pro",
-     "template": "Call in a tank to launch rockets at random enemies {2}x, dealing {0} damage; for each stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, fire an additional <color=#80af4c>1</color> rocket",
+     "template": "Call in a tank to launch rockets at random enemies {2}x, dealing {0} damage; for each stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, fire an additional <color=#587E2E>1</color> rocket",
      "by_star": [
       {
        "star": 0,
@@ -4237,7 +4488,7 @@
         "10.3",
         "8"
        ],
-       "text": "Call in a tank to launch rockets at random enemies 8x, dealing 76.31% damage; for each stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, fire an additional <color=#80af4c>1</color> rocket"
+       "text": "Call in a tank to launch rockets at random enemies 8x, dealing 76.31% damage; for each stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, fire an additional <color=#587E2E>1</color> rocket"
       },
       {
        "star": 1,
@@ -4247,7 +4498,7 @@
         "10.3",
         "8"
        ],
-       "text": "Call in a tank to launch rockets at random enemies 8x, dealing 99.2% damage; for each stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, fire an additional <color=#80af4c>1</color> rocket"
+       "text": "Call in a tank to launch rockets at random enemies 8x, dealing 99.2% damage; for each stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, fire an additional <color=#587E2E>1</color> rocket"
       },
       {
        "star": 2,
@@ -4257,7 +4508,7 @@
         "10.3",
         "12"
        ],
-       "text": "Call in a tank to launch rockets at random enemies 12x, dealing 116.03% damage; for each stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, fire an additional <color=#80af4c>1</color> rocket"
+       "text": "Call in a tank to launch rockets at random enemies 12x, dealing 116.03% damage; for each stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, fire an additional <color=#587E2E>1</color> rocket"
       },
       {
        "star": 3,
@@ -4267,7 +4518,7 @@
         "10.3",
         "12"
        ],
-       "text": "Call in a tank to launch rockets at random enemies 12x, dealing 179.22% damage; for each stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, fire an additional <color=#80af4c>1</color> rocket"
+       "text": "Call in a tank to launch rockets at random enemies 12x, dealing 179.22% damage; for each stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, fire an additional <color=#587E2E>1</color> rocket"
       },
       {
        "star": 4,
@@ -4277,7 +4528,7 @@
         "10.3",
         "16"
        ],
-       "text": "Call in a tank to launch rockets at random enemies 16x, dealing 234.22% damage; for each stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, fire an additional <color=#80af4c>1</color> rocket"
+       "text": "Call in a tank to launch rockets at random enemies 16x, dealing 234.22% damage; for each stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, fire an additional <color=#587E2E>1</color> rocket"
       },
       {
        "star": 5,
@@ -4287,10 +4538,10 @@
         "10.3",
         "16"
        ],
-       "text": "Call in a tank to launch rockets at random enemies 16x, dealing 374.27% damage; for each stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, fire an additional <color=#80af4c>1</color> rocket"
+       "text": "Call in a tank to launch rockets at random enemies 16x, dealing 374.27% damage; for each stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, fire an additional <color=#587E2E>1</color> rocket"
       }
      ],
-     "at_level_40": "Call in a tank to launch rockets at random enemies 16x, dealing 445.45% damage; for each stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, fire an additional <color=#80af4c>1</color> rocket",
+     "at_level_40": "Call in a tank to launch rockets at random enemies 16x, dealing 445.45% damage; for each stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, fire an additional <color=#587E2E>1</color> rocket",
      "star_upgrades": [
       {
        "star": 1,
@@ -4337,8 +4588,8 @@
      "name_key": "exclusiveSkillName_30006_2",
      "name": "Strong Reinforcement II",
      "desc_key": "exclusiveSkillDes_30006_2",
-     "template": "For every stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, Monroe fires an additional <color=#80af4c>1</color> rocket at random enemies",
-     "text": "For every stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, Monroe fires an additional <color=#80af4c>1</color> rocket at random enemies"
+     "template": "For every stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, Monroe fires an additional <color=#587E2E>1</color> rocket at random enemies",
+     "text": "For every stack of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, Monroe fires an additional <color=#587E2E>1</color> rocket at random enemies"
     },
     {
      "slot": 7,
@@ -4350,11 +4601,11 @@
      "name_key": "exclusiveSkillName_Talent_1",
      "name": "<color=#E3812F>[Faction Boost]</color> Warrior Vanguard",
      "desc_key": "exclusiveSkillDes_Talent_1",
-     "template": "In battle, increases Life, Attack, and Defense of all allied Warrior Heroes by <color=#80af4c>{0}%</color>",
+     "template": "In battle, increases Life, Attack, and Defense of all allied Warrior Heroes by <color=#587E2E>{0}%</color>",
      "factors": [
       7.5
      ],
-     "text": "In battle, increases Life, Attack, and Defense of all allied Warrior Heroes by <color=#80af4c>7.5%</color>"
+     "text": "In battle, increases Life, Attack, and Defense of all allied Warrior Heroes by <color=#587E2E>7.5%</color>"
     },
     {
      "slot": 8,
@@ -4366,8 +4617,8 @@
      "name_key": "exclusiveSkillName_30006_4",
      "name": "<color=#E3812F>[Battle Skill Enhancement]</color> Annihilation Barrage",
      "desc_key": "exclusiveSkillDes_30006_4",
-     "template": "When Monroe has 4 stacks of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, she launches a Devastating Rocket that deals additional <color=#80af4c>5%</color> Radiation damage to 3 enemies around the impact point",
-     "text": "When Monroe has 4 stacks of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, she launches a Devastating Rocket that deals additional <color=#80af4c>5%</color> Radiation damage to 3 enemies around the impact point"
+     "template": "When Monroe has 4 stacks of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, she launches a Devastating Rocket that deals additional <color=#587E2E>5%</color> Radiation damage to 3 enemies around the impact point",
+     "text": "When Monroe has 4 stacks of <color=#E3812F><link=exclusiveSkillDes_30006_link01><u>[Barrage Amplification]</u></link></color>, she launches a Devastating Rocket that deals additional <color=#587E2E>5%</color> Radiation damage to 3 enemies around the impact point"
     }
    ]
   },
@@ -4677,11 +4928,11 @@
      "name_key": "heroSkillName_Ace_2",
      "name": "Wasteland Wanderer",
      "desc_key": "heroSkillDes_Ace_1",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.",
      "factors": [
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -4899,11 +5150,325 @@
      "name_key": "heroSkillName_Ace_1",
      "name": "Survival Expert",
      "desc_key": "heroSkillDes_Ace_1",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.",
      "factors": [
       5
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>5%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>5%</color>."
+    }
+   ],
+   "exclusive_gear_skills": []
+  },
+  "31001": {
+   "name": "Toxina",
+   "head_sprite": "Icon_Hero_BrooksClassics",
+   "card_sprite": "UI_Sprite/Others/HeroCard/Pic_Hero_BrooksClassics_List.png",
+   "replaced_by": null,
+   "replaces": 30001,
+   "season_upgrade_to": null,
+   "season_upgrade_season": null,
+   "skills": [
+    {
+     "slot": 1,
+     "skill_des_id": 310011,
+     "icon_sprite": "Hero_Brooks_skill_01",
+     "skill_type": 1,
+     "effect_type": "Physical DMG",
+     "cooldown_s": 1.7,
+     "name_key": "heroSkillName_30001_1_UR",
+     "name": "Venom Spray",
+     "desc_key": "heroSkillDes_30001_1_UR",
+     "template": "Spray corrosive liquid to attack enemies, dealing damage equal to {0} ATK",
+     "by_star": [
+      {
+       "star": 0,
+       "skill_level": 1,
+       "args": [
+        "69.15%",
+        "1.7",
+        "0%"
+       ],
+       "text": "Spray corrosive liquid to attack enemies, dealing damage equal to 69.15% ATK"
+      },
+      {
+       "star": 1,
+       "skill_level": 1,
+       "args": [
+        "89.89%",
+        "1.7",
+        "0%"
+       ],
+       "text": "Spray corrosive liquid to attack enemies, dealing damage equal to 89.89% ATK"
+      },
+      {
+       "star": 2,
+       "skill_level": 5,
+       "args": [
+        "132.48%",
+        "1.7",
+        "0%"
+       ],
+       "text": "Spray corrosive liquid to attack enemies, dealing damage equal to 132.48% ATK"
+      },
+      {
+       "star": 3,
+       "skill_level": 10,
+       "args": [
+        "195.6%",
+        "1.7",
+        "0%"
+       ],
+       "text": "Spray corrosive liquid to attack enemies, dealing damage equal to 195.6% ATK"
+      },
+      {
+       "star": 4,
+       "skill_level": 20,
+       "args": [
+        "315.98%",
+        "1.7",
+        "0%"
+       ],
+       "text": "Spray corrosive liquid to attack enemies, dealing damage equal to 315.98% ATK"
+      },
+      {
+       "star": 5,
+       "skill_level": 30,
+       "args": [
+        "491.47%",
+        "1.7",
+        "0%"
+       ],
+       "text": "Spray corrosive liquid to attack enemies, dealing damage equal to 491.47% ATK"
+      }
+     ],
+     "at_level_40": null,
+     "star_upgrades": [
+      {
+       "star": 1,
+       "text": "Deals 35% more damage."
+      },
+      {
+       "star": 2,
+       "text": "Bonus damage is increased to 75%."
+      },
+      {
+       "star": 3,
+       "text": "Bonus damage is increased to 125%."
+      },
+      {
+       "star": 4,
+       "text": "Bonus damage is increased to 190%."
+      },
+      {
+       "star": 5,
+       "text": "Bonus damage is increased to 275%."
+      }
+     ]
+    },
+    {
+     "slot": 2,
+     "skill_des_id": 310012,
+     "icon_sprite": "Hero_Brooks_skill_02",
+     "skill_type": 2,
+     "effect_type": "Debuff",
+     "cooldown_s": 9.8,
+     "name_key": "heroSkillName_30001_2_UR",
+     "name": "Corrosive Venom Torrent",
+     "desc_key": "heroSkillDes_30001_2_UR",
+     "template": "Prioritizes the 2 front-row enemies, dealing physical damage equal to {0} ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_31001_2_link><u>【Attack Down】</u></link></color> to the targets for 4s",
+     "by_star": [
+      {
+       "star": 0,
+       "skill_level": 1,
+       "args": [
+        "114.05%",
+        "9.8",
+        "0%"
+       ],
+       "text": "Prioritizes the 2 front-row enemies, dealing physical damage equal to 114.05% ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_31001_2_link><u>【Attack Down】</u></link></color> to the targets for 4s"
+      },
+      {
+       "star": 1,
+       "skill_level": 1,
+       "args": [
+        "148.26%",
+        "9.8",
+        "0%"
+       ],
+       "text": "Prioritizes the 2 front-row enemies, dealing physical damage equal to 148.26% ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_31001_2_link><u>【Attack Down】</u></link></color> to the targets for 4s"
+      },
+      {
+       "star": 2,
+       "skill_level": 5,
+       "args": [
+        "242.16%",
+        "9.8",
+        "0%"
+       ],
+       "text": "Prioritizes the 2 front-row enemies, dealing physical damage equal to 242.16% ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_31001_2_link><u>【Attack Down】</u></link></color> to the targets for 4s"
+      },
+      {
+       "star": 3,
+       "skill_level": 10,
+       "args": [
+        "391.47%",
+        "9.8",
+        "0%"
+       ],
+       "text": "Prioritizes the 2 front-row enemies, dealing physical damage equal to 391.47% ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_31001_2_link><u>【Attack Down】</u></link></color> to the targets for 4s"
+      },
+      {
+       "star": 4,
+       "skill_level": 20,
+       "args": [
+        "709.45%",
+        "9.8",
+        "0%"
+       ],
+       "text": "Prioritizes the 2 front-row enemies, dealing physical damage equal to 709.45% ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_31001_2_link><u>【Attack Down】</u></link></color> to the targets for 4s"
+      },
+      {
+       "star": 5,
+       "skill_level": 30,
+       "args": [
+        "1183.7%",
+        "9.8",
+        "0%"
+       ],
+       "text": "Prioritizes the 2 front-row enemies, dealing physical damage equal to 1183.7% ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_31001_2_link><u>【Attack Down】</u></link></color> to the targets for 4s"
+      }
+     ],
+     "at_level_40": null,
+     "star_upgrades": [
+      {
+       "star": 1,
+       "text": "Deals 35% more damage."
+      },
+      {
+       "star": 2,
+       "text": "Bonus damage is increased to 75%."
+      },
+      {
+       "star": 3,
+       "text": "Bonus damage is increased to 125%."
+      },
+      {
+       "star": 4,
+       "text": "Bonus damage is increased to 190%."
+      },
+      {
+       "star": 5,
+       "text": "Bonus damage is increased to 275%."
+      }
+     ]
+    },
+    {
+     "slot": 3,
+     "skill_des_id": 310013,
+     "icon_sprite": "skill_icon_common1",
+     "skill_type": 3,
+     "effect_type": null,
+     "cooldown_s": 0,
+     "name_key": "heroSkillName_30001_3_UR",
+     "name": "Agile Evasion",
+     "desc_key": "heroSkillDes_30001_3_UR",
+     "template": "During battle, reduces damage taken from monsters by {0}, and additionally reduces all damage taken by {1}",
+     "by_star": [
+      {
+       "star": 0,
+       "skill_level": 1,
+       "args": [
+        "8.3%",
+        "4.2%"
+       ],
+       "text": "During battle, reduces damage taken from monsters by 8.3%, and additionally reduces all damage taken by 4.2%"
+      },
+      {
+       "star": 1,
+       "skill_level": 1,
+       "args": [
+        "12.3%",
+        "6.2%"
+       ],
+       "text": "During battle, reduces damage taken from monsters by 12.3%, and additionally reduces all damage taken by 6.2%"
+      },
+      {
+       "star": 2,
+       "skill_level": 5,
+       "args": [
+        "17.5%",
+        "9%"
+       ],
+       "text": "During battle, reduces damage taken from monsters by 17.5%, and additionally reduces all damage taken by 9%"
+      },
+      {
+       "star": 3,
+       "skill_level": 10,
+       "args": [
+        "23%",
+        "12%"
+       ],
+       "text": "During battle, reduces damage taken from monsters by 23%, and additionally reduces all damage taken by 12%"
+      },
+      {
+       "star": 4,
+       "skill_level": 20,
+       "args": [
+        "30%",
+        "16%"
+       ],
+       "text": "During battle, reduces damage taken from monsters by 30%, and additionally reduces all damage taken by 16%"
+      },
+      {
+       "star": 5,
+       "skill_level": 30,
+       "args": [
+        "37%",
+        "20%"
+       ],
+       "text": "During battle, reduces damage taken from monsters by 37%, and additionally reduces all damage taken by 20%"
+      }
+     ],
+     "at_level_40": null,
+     "star_upgrades": [
+      {
+       "star": 1,
+       "text": "Damage taken from monsters is additionally reduced by 4%, and own damage taken is additionally reduced by 2%."
+      },
+      {
+       "star": 2,
+       "text": "Increases bonus effect to 8% and 4%."
+      },
+      {
+       "star": 3,
+       "text": "Increases bonus effect to 12% and 6%."
+      },
+      {
+       "star": 4,
+       "text": "Increases bonus effect to 16% and 8%."
+      },
+      {
+       "star": 5,
+       "text": "Increases bonus effect to 20% and 10%."
+      }
+     ]
+    },
+    {
+     "slot": 4,
+     "skill_des_id": 310014,
+     "icon_sprite": "skill_icon_common0",
+     "skill_type": 4,
+     "effect_type": null,
+     "cooldown_s": 0,
+     "name_key": "heroSkillName_Ace_2",
+     "name": "Wasteland Wanderer",
+     "desc_key": "heroSkillDes_Ace_3",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>{1}%</color>.",
+     "factors": [
+      20,
+      10
+     ],
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>20%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -5212,12 +5777,12 @@
      "name_key": "heroSkillName_Ace_3",
      "name": "Doomsday Judgment",
      "desc_key": "heroSkillDes_Ace_3",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>{1}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>{1}%</color>.",
      "factors": [
       20,
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>20%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>20%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -5435,11 +6000,11 @@
      "name_key": "heroSkillName_Ace_1",
      "name": "Survival Expert",
      "desc_key": "heroSkillDes_Ace_1",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.",
      "factors": [
       5
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>5%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>5%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -5657,11 +6222,11 @@
      "name_key": "heroSkillName_Ace_1",
      "name": "Survival Expert",
      "desc_key": "heroSkillDes_Ace_1",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.",
      "factors": [
       5
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>5%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>5%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -5970,11 +6535,11 @@
      "name_key": "heroSkillName_Ace_2",
      "name": "Wasteland Wanderer",
      "desc_key": "heroSkillDes_Ace_1",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.",
      "factors": [
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -6283,12 +6848,12 @@
      "name_key": "heroSkillName_Ace_3",
      "name": "Doomsday Judgment",
      "desc_key": "heroSkillDes_Ace_3",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>{1}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>{1}%</color>.",
      "factors": [
       20,
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>20%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>20%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -6605,12 +7170,12 @@
      "name_key": "heroSkillName_Ace_3",
      "name": "Doomsday Judgment",
      "desc_key": "heroSkillDes_Ace_3",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>{1}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>{1}%</color>.",
      "factors": [
       20,
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>20%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>20%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -6919,12 +7484,12 @@
      "name_key": "heroSkillName_Ace_3",
      "name": "Doomsday Judgment",
      "desc_key": "heroSkillDes_Ace_3",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>{1}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>{1}%</color>.",
      "factors": [
       20,
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>20%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>20%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -7011,7 +7576,7 @@
        "text": "Attacks enemies with a submachine gun, dealing damage equal to 317.76% ATK."
       }
      ],
-     "at_level_40": null,
+     "at_level_40": "Attacks enemies with a submachine gun, dealing damage equal to 369.56% ATK.",
      "star_upgrades": [
       {
        "star": 1,
@@ -7109,7 +7674,7 @@
       }
      ],
      "value_note": "The client's own table gives a reduction above 100% here, which looks like a game data error. Shown as the game displays it.",
-     "at_level_40": null,
+     "at_level_40": "Throws sonic grenades at all enemies, dealingPhysical DMGequal to 212.3% ATK and reducing their Radiation DMG by 16.8% for 5s.",
      "star_upgrades": [
       {
        "star": 1,
@@ -7200,7 +7765,7 @@
        "text": "In combat, reduces Radiation DMG taken by 40.6%."
       }
      ],
-     "at_level_40": null,
+     "at_level_40": "In combat, reduces Radiation DMG taken by 44.6%.",
      "star_upgrades": [
       {
        "star": 1,
@@ -7234,15 +7799,267 @@
      "name_key": "heroSkillName_Ace_3",
      "name": "Doomsday Judgment",
      "desc_key": "heroSkillDes_Ace_3",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>{1}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>{1}%</color>.",
      "factors": [
       20,
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>20%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>20%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>10%</color>."
     }
    ],
-   "exclusive_gear_skills": []
+   "exclusive_gear_skills": [
+    {
+     "slot": 1,
+     "skill_des_id": 1500041,
+     "icon_sprite": "Hero_Bekka_ExclusiveGear_Skill01",
+     "skill_type": 1,
+     "effect_type": "Physical DMG",
+     "cooldown_s": 1.08,
+     "name_key": "exclusiveSkillName_50004_1",
+     "name": "Tactical Submachine Gun II",
+     "desc_key": "heroSkillDes_50004_1_pro",
+     "template": "Attacks enemies with a submachine gun, dealing damage equal to {0} ATK.\nWhile Becca is alive on the battlefield, additionally reduces all enemies' auto attack damage by <color=#587E2E>12%</color>.",
+     "by_star": [
+      {
+       "star": 0,
+       "skill_level": 1,
+       "args": [
+        "45.28%",
+        "1.08",
+        "0%"
+       ],
+       "text": "Attacks enemies with a submachine gun, dealing damage equal to 45.28% ATK.\nWhile Becca is alive on the battlefield, additionally reduces all enemies' auto attack damage by <color=#587E2E>12%</color>."
+      },
+      {
+       "star": 1,
+       "skill_level": 1,
+       "args": [
+        "58.86%",
+        "1.08",
+        "0%"
+       ],
+       "text": "Attacks enemies with a submachine gun, dealing damage equal to 58.86% ATK.\nWhile Becca is alive on the battlefield, additionally reduces all enemies' auto attack damage by <color=#587E2E>12%</color>."
+      },
+      {
+       "star": 2,
+       "skill_level": 5,
+       "args": [
+        "86.5%",
+        "1.08",
+        "0%"
+       ],
+       "text": "Attacks enemies with a submachine gun, dealing damage equal to 86.5% ATK.\nWhile Becca is alive on the battlefield, additionally reduces all enemies' auto attack damage by <color=#587E2E>12%</color>."
+      },
+      {
+       "star": 3,
+       "skill_level": 10,
+       "args": [
+        "127.34%",
+        "1.08",
+        "0%"
+       ],
+       "text": "Attacks enemies with a submachine gun, dealing damage equal to 127.34% ATK.\nWhile Becca is alive on the battlefield, additionally reduces all enemies' auto attack damage by <color=#587E2E>12%</color>."
+      },
+      {
+       "star": 4,
+       "skill_level": 20,
+       "args": [
+        "204.86%",
+        "1.08",
+        "0%"
+       ],
+       "text": "Attacks enemies with a submachine gun, dealing damage equal to 204.86% ATK.\nWhile Becca is alive on the battlefield, additionally reduces all enemies' auto attack damage by <color=#587E2E>12%</color>."
+      },
+      {
+       "star": 5,
+       "skill_level": 30,
+       "args": [
+        "317.76%",
+        "1.08",
+        "0%"
+       ],
+       "text": "Attacks enemies with a submachine gun, dealing damage equal to 317.76% ATK.\nWhile Becca is alive on the battlefield, additionally reduces all enemies' auto attack damage by <color=#587E2E>12%</color>."
+      }
+     ],
+     "value_note": "The client's own table gives a reduction above 100% here, which looks like a game data error. Shown as the game displays it.",
+     "at_level_40": "Attacks enemies with a submachine gun, dealing damage equal to 369.56% ATK.\nWhile Becca is alive on the battlefield, additionally reduces all enemies' auto attack damage by <color=#587E2E>12%</color>.",
+     "star_upgrades": [
+      {
+       "star": 1,
+       "text": "Deals 35% more damage."
+      },
+      {
+       "star": 2,
+       "text": "Bonus damage is increased to 75%."
+      },
+      {
+       "star": 3,
+       "text": "Bonus damage is increased to 130%."
+      },
+      {
+       "star": 4,
+       "text": "Bonus damage is increased to 190%."
+      },
+      {
+       "star": 5,
+       "text": "Bonus damage is increased to 265%."
+      }
+     ]
+    },
+    {
+     "slot": 2,
+     "skill_des_id": 1500042,
+     "icon_sprite": "Hero_Bekka_ExclusiveGear_Skill02",
+     "skill_type": 2,
+     "effect_type": "Debuff",
+     "cooldown_s": 10.3,
+     "name_key": "exclusiveSkillName_50004_2",
+     "name": "Sonic Boom II",
+     "desc_key": "heroSkillDes_50004_2_pro",
+     "template": "Throws sonic grenades at all enemies, dealing Physical DMG equal to {0} ATK and reducing their Radiation DMG by {2} for 5s.\nWhen Becca casts her battle skill, she additionally attacks <color=#587E2E>1</color> back-row enemy, dealing Physical DMG equal to <color=#587E2E>360%</color> ATK and reducing that target's ATK by <color=#587E2E>15%</color> for <color=#587E2E>5</color>s.",
+     "by_star": [
+      {
+       "star": 0,
+       "skill_level": 1,
+       "args": [
+        "53.6%",
+        "10.3",
+        "4.95%"
+       ],
+       "text": "Throws sonic grenades at all enemies, dealing Physical DMG equal to 53.6% ATK and reducing their Radiation DMG by 4.95% for 5s.\nWhen Becca casts her battle skill, she additionally attacks <color=#587E2E>1</color> back-row enemy, dealing Physical DMG equal to <color=#587E2E>360%</color> ATK and reducing that target's ATK by <color=#587E2E>15%</color> for <color=#587E2E>5</color>s."
+      },
+      {
+       "star": 1,
+       "skill_level": 1,
+       "args": [
+        "69.68%",
+        "10.3",
+        "4.95%"
+       ],
+       "text": "Throws sonic grenades at all enemies, dealing Physical DMG equal to 69.68% ATK and reducing their Radiation DMG by 4.95% for 5s.\nWhen Becca casts her battle skill, she additionally attacks <color=#587E2E>1</color> back-row enemy, dealing Physical DMG equal to <color=#587E2E>360%</color> ATK and reducing that target's ATK by <color=#587E2E>15%</color> for <color=#587E2E>5</color>s."
+      },
+      {
+       "star": 2,
+       "skill_level": 5,
+       "args": [
+        "75.4%",
+        "10.3",
+        "8.55%"
+       ],
+       "text": "Throws sonic grenades at all enemies, dealing Physical DMG equal to 75.4% ATK and reducing their Radiation DMG by 8.55% for 5s.\nWhen Becca casts her battle skill, she additionally attacks <color=#587E2E>1</color> back-row enemy, dealing Physical DMG equal to <color=#587E2E>360%</color> ATK and reducing that target's ATK by <color=#587E2E>15%</color> for <color=#587E2E>5</color>s."
+      },
+      {
+       "star": 3,
+       "skill_level": 10,
+       "args": [
+        "107.95%",
+        "10.3",
+        "9.3%"
+       ],
+       "text": "Throws sonic grenades at all enemies, dealing Physical DMG equal to 107.95% ATK and reducing their Radiation DMG by 9.3% for 5s.\nWhen Becca casts her battle skill, she additionally attacks <color=#587E2E>1</color> back-row enemy, dealing Physical DMG equal to <color=#587E2E>360%</color> ATK and reducing that target's ATK by <color=#587E2E>15%</color> for <color=#587E2E>5</color>s."
+      },
+      {
+       "star": 4,
+       "skill_level": 20,
+       "args": [
+        "126.65%",
+        "10.3",
+        "13.8%"
+       ],
+       "text": "Throws sonic grenades at all enemies, dealing Physical DMG equal to 126.65% ATK and reducing their Radiation DMG by 13.8% for 5s.\nWhen Becca casts her battle skill, she additionally attacks <color=#587E2E>1</color> back-row enemy, dealing Physical DMG equal to <color=#587E2E>360%</color> ATK and reducing that target's ATK by <color=#587E2E>15%</color> for <color=#587E2E>5</color>s."
+      },
+      {
+       "star": 5,
+       "skill_level": 30,
+       "args": [
+        "188.1%",
+        "10.3",
+        "15.3%"
+       ],
+       "text": "Throws sonic grenades at all enemies, dealing Physical DMG equal to 188.1% ATK and reducing their Radiation DMG by 15.3% for 5s.\nWhen Becca casts her battle skill, she additionally attacks <color=#587E2E>1</color> back-row enemy, dealing Physical DMG equal to <color=#587E2E>360%</color> ATK and reducing that target's ATK by <color=#587E2E>15%</color> for <color=#587E2E>5</color>s."
+      }
+     ],
+     "value_note": "The client's own table gives a reduction above 100% here, which looks like a game data error. Shown as the game displays it.",
+     "at_level_40": "Throws sonic grenades at all enemies, dealing Physical DMG equal to 212.3% ATK and reducing their Radiation DMG by 16.8% for 5s.\nWhen Becca casts her battle skill, she additionally attacks <color=#587E2E>1</color> back-row enemy, dealing Physical DMG equal to <color=#587E2E>360%</color> ATK and reducing that target's ATK by <color=#587E2E>15%</color> for <color=#587E2E>5</color>s.",
+     "star_upgrades": [
+      {
+       "star": 1,
+       "text": "Deals 35% more damage."
+      },
+      {
+       "star": 2,
+       "text": "Reduces Radiation DMG by 3%"
+      },
+      {
+       "star": 3,
+       "text": "Bonus damage is increased to 70%."
+      },
+      {
+       "star": 4,
+       "text": "Increases bonus effect to 6%."
+      },
+      {
+       "star": 5,
+       "text": "Bonus damage is increased to 120%."
+      }
+     ]
+    },
+    {
+     "slot": 5,
+     "skill_des_id": 1500045,
+     "icon_sprite": "Hero_Bekka_ExclusiveGear_Skill01",
+     "skill_type": 1,
+     "effect_type": "Debuff",
+     "cooldown_s": 0,
+     "name_key": "exclusiveSkillName_50004_1",
+     "name": "Tactical Submachine Gun II",
+     "desc_key": "exclusiveSkillDes_50004_1",
+     "template": "While Becca is alive on the battlefield, additionally reduces all enemies' auto attack damage by <color=#587E2E>12%</color>.",
+     "text": "While Becca is alive on the battlefield, additionally reduces all enemies' auto attack damage by <color=#587E2E>12%</color>."
+    },
+    {
+     "slot": 6,
+     "skill_des_id": 1500046,
+     "icon_sprite": "Hero_Bekka_ExclusiveGear_Skill02",
+     "skill_type": 2,
+     "effect_type": "Debuff",
+     "cooldown_s": 0,
+     "name_key": "exclusiveSkillName_50004_2",
+     "name": "Sonic Boom II",
+     "desc_key": "exclusiveSkillDes_50004_2",
+     "template": "When Becca casts her battle skill, she additionally attacks <color=#587E2E>1</color> back-row enemy, dealing Physical DMG equal to <color=#587E2E>360%</color> ATK and reducing that target's ATK by <color=#587E2E>15%</color> for <color=#587E2E>5</color>s.",
+     "text": "When Becca casts her battle skill, she additionally attacks <color=#587E2E>1</color> back-row enemy, dealing Physical DMG equal to <color=#587E2E>360%</color> ATK and reducing that target's ATK by <color=#587E2E>15%</color> for <color=#587E2E>5</color>s."
+    },
+    {
+     "slot": 7,
+     "skill_des_id": 1500047,
+     "icon_sprite": "Hero_Bekka_ExclusiveGear_Skill03",
+     "skill_type": 4,
+     "effect_type": null,
+     "cooldown_s": 0,
+     "name_key": "exclusiveSkillName_Talent_2",
+     "name": "<color=#E3812F>[Faction Boost]</color> Tactical Mastery",
+     "desc_key": "exclusiveSkillDes_Talent_2",
+     "template": "In battle, increases Life, Attack, and Defense of all allied Tactical Heroes by <color=#587E2E>{0}%</color>",
+     "factors": [
+      7.5
+     ],
+     "text": "In battle, increases Life, Attack, and Defense of all allied Tactical Heroes by <color=#587E2E>7.5%</color>"
+    },
+    {
+     "slot": 8,
+     "skill_des_id": 1500048,
+     "icon_sprite": "Hero_Bekka_ExclusiveGear_Skill04",
+     "skill_type": 3,
+     "effect_type": "Debuff",
+     "cooldown_s": 0,
+     "name_key": "exclusiveSkillName_50004_4",
+     "name": "Noise Wave Robot",
+     "desc_key": "exclusiveSkillDes_50004_4",
+     "template": "On Bekka's 2nd battle skill or defeat, releases a Noise Wave Robot (max <color=#587E2E>1</color>), reducing all enemies' auto attack damage by <color=#587E2E>8%</color> for the battle. It dives at the enemy with the highest current ATK, self-destructs, deals <color=#587E2E>360%</color> ATK Physical DMG, and reduces their ATK by <color=#587E2E>15%</color> for <color=#587E2E>5</color>s.",
+     "text": "On Bekka's 2nd battle skill or defeat, releases a Noise Wave Robot (max <color=#587E2E>1</color>), reducing all enemies' auto attack damage by <color=#587E2E>8%</color> for the battle. It dives at the enemy with the highest current ATK, self-destructs, deals <color=#587E2E>360%</color> ATK Physical DMG, and reduces their ATK by <color=#587E2E>15%</color> for <color=#587E2E>5</color>s."
+    }
+   ]
   },
   "50005": {
    "name": "Virgilio",
@@ -7548,12 +8365,12 @@
      "name_key": "heroSkillName_Ace_3",
      "name": "Doomsday Judgment",
      "desc_key": "heroSkillDes_Ace_3",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>{1}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>{1}%</color>.",
      "factors": [
       20,
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>20%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>20%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -7862,12 +8679,12 @@
      "name_key": "heroSkillName_Ace_3",
      "name": "Doomsday Judgment",
      "desc_key": "heroSkillDes_Ace_3",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>{1}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>{1}%</color>.",
      "factors": [
       20,
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>20%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>20%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": [
@@ -8101,11 +8918,11 @@
      "name_key": "exclusiveSkillName_Talent_2",
      "name": "<color=#E3812F>[Faction Boost]</color> Tactical Mastery",
      "desc_key": "exclusiveSkillDes_Talent_2",
-     "template": "In battle, increases Life, Attack, and Defense of all allied Tactical Heroes by <color=#80af4c>{0}%</color>",
+     "template": "In battle, increases Life, Attack, and Defense of all allied Tactical Heroes by <color=#587E2E>{0}%</color>",
      "factors": [
       7.5
      ],
-     "text": "In battle, increases Life, Attack, and Defense of all allied Tactical Heroes by <color=#80af4c>7.5%</color>"
+     "text": "In battle, increases Life, Attack, and Defense of all allied Tactical Heroes by <color=#587E2E>7.5%</color>"
     },
     {
      "slot": 8,
@@ -8117,8 +8934,8 @@
      "name_key": "exclusiveSkillName_50006_4",
      "name": "<color=#E3812F>[Battle Skill Enhancement]</color> Explosive Start",
      "desc_key": "exclusiveSkillDes_50006_4",
-     "template": "At the start of battle, Leah immediately unleashes her battle skill on 2 front-row enemies, dealing <color=#80af4c>{0}%</color> Attack Radiation damage. for each Tactical Hero on your team, Leah gains 1 stack of <color=#E3812F><link=exclusiveSkillDes_50006_link02><u>[Tactical Surge]</u></link></color>",
-     "text": "At the start of battle, Leah immediately unleashes her battle skill on 2 front-row enemies, dealing <color=#80af4c>788.49%</color> Attack Radiation damage. for each Tactical Hero on your team, Leah gains 1 stack of <color=#E3812F><link=exclusiveSkillDes_50006_link02><u>[Tactical Surge]</u></link></color>"
+     "template": "At the start of battle, Leah immediately unleashes her battle skill on 2 front-row enemies, dealing <color=#587E2E>{0}%</color> Attack Radiation damage. for each Tactical Hero on your team, Leah gains 1 stack of <color=#E3812F><link=exclusiveSkillDes_50006_link02><u>[Tactical Surge]</u></link></color>",
+     "text": "At the start of battle, Leah immediately unleashes her battle skill on 2 front-row enemies, dealing <color=#587E2E>788.49%</color> Attack Radiation damage. for each Tactical Hero on your team, Leah gains 1 stack of <color=#E3812F><link=exclusiveSkillDes_50006_link02><u>[Tactical Surge]</u></link></color>"
     }
    ]
   },
@@ -8426,12 +9243,12 @@
      "name_key": "heroSkillName_Ace_3",
      "name": "Doomsday Judgment",
      "desc_key": "heroSkillDes_Ace_3",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>{1}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>{1}%</color>.",
      "factors": [
       20,
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>20%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>20%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -8741,12 +9558,12 @@
      "name_key": "heroSkillName_Ace_3",
      "name": "Doomsday Judgment",
      "desc_key": "heroSkillDes_Ace_3",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>{1}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>{1}%</color>.",
      "factors": [
       20,
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>20%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>20%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -9055,12 +9872,12 @@
      "name_key": "heroSkillName_Ace_3",
      "name": "Doomsday Judgment",
      "desc_key": "heroSkillDes_Ace_3",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>{1}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>{1}%</color>.",
      "factors": [
       20,
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>20%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>20%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -9369,12 +10186,12 @@
      "name_key": "heroSkillName_Ace_3",
      "name": "Doomsday Judgment",
      "desc_key": "heroSkillDes_Ace_3",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>{1}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>{1}%</color>.",
      "factors": [
       20,
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>20%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>20%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []
@@ -9683,12 +10500,12 @@
      "name_key": "heroSkillName_Ace_3",
      "name": "Doomsday Judgment",
      "desc_key": "heroSkillDes_Ace_3",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>{1}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>{1}%</color>.",
      "factors": [
       20,
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>20%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>20%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": [
@@ -9909,8 +10726,8 @@
      "name_key": "exclusiveSkillName_50011_2",
      "name": "Condensed Plasma II",
      "desc_key": "exclusiveSkillDes_50011_2",
-     "template": "Yana's skill applies <color=#80af4c>2</color> stacks of <color=#E3812F><link=exclusiveSkillDes_50011_link01><u>[Overload Charge]</u></link></color> to the target, max stacks equal to Assault Heroes in your team*3",
-     "text": "Yana's skill applies <color=#80af4c>2</color> stacks of <color=#E3812F><link=exclusiveSkillDes_50011_link01><u>[Overload Charge]</u></link></color> to the target, max stacks equal to Assault Heroes in your team*3"
+     "template": "Yana's skill applies <color=#587E2E>2</color> stacks of <color=#E3812F><link=exclusiveSkillDes_50011_link01><u>[Overload Charge]</u></link></color> to the target, max stacks equal to Assault Heroes in your team*3",
+     "text": "Yana's skill applies <color=#587E2E>2</color> stacks of <color=#E3812F><link=exclusiveSkillDes_50011_link01><u>[Overload Charge]</u></link></color> to the target, max stacks equal to Assault Heroes in your team*3"
     },
     {
      "slot": 7,
@@ -9922,11 +10739,11 @@
      "name_key": "exclusiveSkillName_Talent_3",
      "name": "<color=#E3812F>[Faction Boost]</color> Assault Vanguard",
      "desc_key": "exclusiveSkillDes_Talent_3",
-     "template": "In battle, increase all Assault Heroes' HP, Attack, and Defense by <color=#80af4c>{0}%</color>",
+     "template": "In battle, increase all Assault Heroes' HP, Attack, and Defense by <color=#587E2E>{0}%</color>",
      "factors": [
       7.5
      ],
-     "text": "In battle, increase all Assault Heroes' HP, Attack, and Defense by <color=#80af4c>7.5%</color>"
+     "text": "In battle, increase all Assault Heroes' HP, Attack, and Defense by <color=#587E2E>7.5%</color>"
     },
     {
      "slot": 8,
@@ -9938,8 +10755,8 @@
      "name_key": "exclusiveSkillName_50011_4",
      "name": "<color=#E3812F>[Skill Enhancement]</color> Electromagnetic Judgment",
      "desc_key": "exclusiveSkillDes_50011_4",
-     "template": "Yana's auto attack applies 1 stack of <color=#E3812F><link=exclusiveSkillDes_50011_link01><u>[Overload Charge]</u></link></color> to a random enemy in the back row, and Yana's skill deals an additional <color=#E3812F>1%<link=exclusiveSkillDes_50011_link01> damage per stack against enemies with <u></u></link>[Overload Charge]</color><color=#80af4c></color>, up to <color=#80af4c>15%</color>",
-     "text": "Yana's auto attack applies 1 stack of <color=#E3812F><link=exclusiveSkillDes_50011_link01><u>[Overload Charge]</u></link></color> to a random enemy in the back row, and Yana's skill deals an additional <color=#E3812F>1%<link=exclusiveSkillDes_50011_link01> damage per stack against enemies with <u></u></link>[Overload Charge]</color><color=#80af4c></color>, up to <color=#80af4c>15%</color>"
+     "template": "Yana's auto attack applies 1 stack of <color=#E3812F><link=exclusiveSkillDes_50011_link01><u>[Overload Charge]</u></link></color> to a random enemy in the back row, and Yana's skill deals an additional <color=#E3812F>1%<link=exclusiveSkillDes_50011_link01> damage per stack against enemies with <u></u></link>[Overload Charge]</color><color=#587E2E></color>, up to <color=#587E2E>15%</color>",
+     "text": "Yana's auto attack applies 1 stack of <color=#E3812F><link=exclusiveSkillDes_50011_link01><u>[Overload Charge]</u></link></color> to a random enemy in the back row, and Yana's skill deals an additional <color=#E3812F>1%<link=exclusiveSkillDes_50011_link01> damage per stack against enemies with <u></u></link>[Overload Charge]</color><color=#587E2E></color>, up to <color=#587E2E>15%</color>"
     }
    ]
   },
@@ -10025,7 +10842,7 @@
        "text": "Attacks the enemy with the lowest HP percentage with an SMG, dealing damage equal to 419.64% ATK."
       }
      ],
-     "at_level_40": null,
+     "at_level_40": "Attacks the enemy with the lowest HP percentage with an SMG, dealing damage equal to 486.24% ATK.",
      "star_upgrades": [
       {
        "star": 1,
@@ -10122,7 +10939,7 @@
        "text": "Tosses blades at random enemies 3 times, dealing damage equal to 797.5% ATK."
       }
      ],
-     "at_level_40": null,
+     "at_level_40": "Tosses blades at random enemies 3 times, dealing damage equal to 907.5% ATK.",
      "star_upgrades": [
       {
        "star": 1,
@@ -10213,7 +11030,7 @@
        "text": "In combat, increases Crit Rate by 30.3%."
       }
      ],
-     "at_level_40": null,
+     "at_level_40": "In combat, increases Crit Rate by 32.3%.",
      "star_upgrades": [
       {
        "star": 1,
@@ -10247,15 +11064,266 @@
      "name_key": "heroSkillName_Ace_3",
      "name": "Doomsday Judgment",
      "desc_key": "heroSkillDes_Ace_3",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>{1}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>{1}%</color>.",
      "factors": [
       20,
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>20%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>20%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>10%</color>."
     }
    ],
-   "exclusive_gear_skills": []
+   "exclusive_gear_skills": [
+    {
+     "slot": 1,
+     "skill_des_id": 1500121,
+     "icon_sprite": "Hero_Victor_ExclusiveGear_Skill01",
+     "skill_type": 1,
+     "effect_type": "Physical DMG",
+     "cooldown_s": 1.45,
+     "name_key": "exclusiveSkillName_50012_1",
+     "name": "Cartridge Submachine Gun II",
+     "desc_key": "heroSkillDes_50012_1_pro",
+     "template": "Uses a submachine gun to attack the enemy with the lowest remaining HP percentage, dealing physical damage equal to <color=#587E2E>{0}</color> ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color>",
+     "by_star": [
+      {
+       "star": 0,
+       "skill_level": 1,
+       "args": [
+        "62.03%",
+        "1.45",
+        "0%"
+       ],
+       "text": "Uses a submachine gun to attack the enemy with the lowest remaining HP percentage, dealing physical damage equal to <color=#587E2E>62.03%</color> ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color>"
+      },
+      {
+       "star": 1,
+       "skill_level": 1,
+       "args": [
+        "80.63%",
+        "1.45",
+        "0%"
+       ],
+       "text": "Uses a submachine gun to attack the enemy with the lowest remaining HP percentage, dealing physical damage equal to <color=#587E2E>80.63%</color> ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color>"
+      },
+      {
+       "star": 2,
+       "skill_level": 5,
+       "args": [
+        "117.68%",
+        "1.45",
+        "0%"
+       ],
+       "text": "Uses a submachine gun to attack the enemy with the lowest remaining HP percentage, dealing physical damage equal to <color=#587E2E>117.68%</color> ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color>"
+      },
+      {
+       "star": 3,
+       "skill_level": 10,
+       "args": [
+        "172.1%",
+        "1.45",
+        "0%"
+       ],
+       "text": "Uses a submachine gun to attack the enemy with the lowest remaining HP percentage, dealing physical damage equal to <color=#587E2E>172.1%</color> ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color>"
+      },
+      {
+       "star": 4,
+       "skill_level": 20,
+       "args": [
+        "274.24%",
+        "1.45",
+        "0%"
+       ],
+       "text": "Uses a submachine gun to attack the enemy with the lowest remaining HP percentage, dealing physical damage equal to <color=#587E2E>274.24%</color> ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color>"
+      },
+      {
+       "star": 5,
+       "skill_level": 30,
+       "args": [
+        "422.64%",
+        "1.45",
+        "0%"
+       ],
+       "text": "Uses a submachine gun to attack the enemy with the lowest remaining HP percentage, dealing physical damage equal to <color=#587E2E>422.64%</color> ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color>"
+      }
+     ],
+     "at_level_40": "Uses a submachine gun to attack the enemy with the lowest remaining HP percentage, dealing physical damage equal to <color=#587E2E>489.24%</color> ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color>",
+     "star_upgrades": [
+      {
+       "star": 1,
+       "text": "Deals 35% more damage."
+      },
+      {
+       "star": 2,
+       "text": "Bonus damage is increased to 75%."
+      },
+      {
+       "star": 3,
+       "text": "Bonus damage is increased to 130%."
+      },
+      {
+       "star": 4,
+       "text": "Bonus damage is increased to 190%."
+      },
+      {
+       "star": 5,
+       "text": "Bonus damage is increased to 265%."
+      }
+     ]
+    },
+    {
+     "slot": 2,
+     "skill_des_id": 1500122,
+     "icon_sprite": "Hero_Victor_ExclusiveGear_Skill04",
+     "skill_type": 2,
+     "effect_type": "Physical DMG",
+     "cooldown_s": 10.3,
+     "name_key": "exclusiveSkillName_50012_2",
+     "name": "Ingenious Blade Wheel II",
+     "desc_key": "heroSkillDes_50012_2_pro",
+     "template": "Throws a blade wheel to randomly attack enemies 3 times, dealing physical damage equal to <color=#587E2E>{0}</color> ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color> to the target; also reduces all damage taken by <color=#587E2E>5%</color>. Lasts until the end of battle and cannot stack.",
+     "by_star": [
+      {
+       "star": 0,
+       "skill_level": 1,
+       "args": [
+        "170.35%",
+        "10.3",
+        "0%"
+       ],
+       "text": "Throws a blade wheel to randomly attack enemies 3 times, dealing physical damage equal to <color=#587E2E>170.35%</color> ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color> to the target; also reduces all damage taken by <color=#587E2E>5%</color>. Lasts until the end of battle and cannot stack."
+      },
+      {
+       "star": 1,
+       "skill_level": 1,
+       "args": [
+        "221.46%",
+        "10.3",
+        "0%"
+       ],
+       "text": "Throws a blade wheel to randomly attack enemies 3 times, dealing physical damage equal to <color=#587E2E>221.46%</color> ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color> to the target; also reduces all damage taken by <color=#587E2E>5%</color>. Lasts until the end of battle and cannot stack."
+      },
+      {
+       "star": 2,
+       "skill_level": 5,
+       "args": [
+        "252.23%",
+        "10.3",
+        "0%"
+       ],
+       "text": "Throws a blade wheel to randomly attack enemies 3 times, dealing physical damage equal to <color=#587E2E>252.23%</color> ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color> to the target; also reduces all damage taken by <color=#587E2E>5%</color>. Lasts until the end of battle and cannot stack."
+      },
+      {
+       "star": 3,
+       "skill_level": 10,
+       "args": [
+        "372.33%",
+        "10.3",
+        "0%"
+       ],
+       "text": "Throws a blade wheel to randomly attack enemies 3 times, dealing physical damage equal to <color=#587E2E>372.33%</color> ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color> to the target; also reduces all damage taken by <color=#587E2E>5%</color>. Lasts until the end of battle and cannot stack."
+      },
+      {
+       "star": 4,
+       "skill_level": 20,
+       "args": [
+        "532.51%",
+        "10.3",
+        "0%"
+       ],
+       "text": "Throws a blade wheel to randomly attack enemies 3 times, dealing physical damage equal to <color=#587E2E>532.51%</color> ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color> to the target; also reduces all damage taken by <color=#587E2E>5%</color>. Lasts until the end of battle and cannot stack."
+      },
+      {
+       "star": 5,
+       "skill_level": 30,
+       "args": [
+        "799.13%",
+        "10.3",
+        "0%"
+       ],
+       "text": "Throws a blade wheel to randomly attack enemies 3 times, dealing physical damage equal to <color=#587E2E>799.13%</color> ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color> to the target; also reduces all damage taken by <color=#587E2E>5%</color>. Lasts until the end of battle and cannot stack."
+      }
+     ],
+     "value_note": "The client's own table gives a reduction above 100% here, which looks like a game data error. Shown as the game displays it.",
+     "at_level_40": "Throws a blade wheel to randomly attack enemies 3 times, dealing physical damage equal to <color=#587E2E>909.13%</color> ATK and applying 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color> to the target; also reduces all damage taken by <color=#587E2E>5%</color>. Lasts until the end of battle and cannot stack.",
+     "star_upgrades": [
+      {
+       "star": 1,
+       "text": "Deals 35% more damage."
+      },
+      {
+       "star": 2,
+       "text": "Increases ATK by 5% (with no stack limit) until the battle ends."
+      },
+      {
+       "star": 3,
+       "text": "Bonus damage is increased to 70%."
+      },
+      {
+       "star": 4,
+       "text": "Increases ATK by 10% (with no stack limit) until the battle ends."
+      },
+      {
+       "star": 5,
+       "text": "Bonus damage is increased to 120%."
+      }
+     ]
+    },
+    {
+     "slot": 5,
+     "skill_des_id": 1500125,
+     "icon_sprite": "Hero_Victor_ExclusiveGear_Skill01",
+     "skill_type": 1,
+     "effect_type": "Physical DMG",
+     "cooldown_s": 0,
+     "name_key": "exclusiveSkillName_50012_1",
+     "name": "Cartridge Submachine Gun II",
+     "desc_key": "exclusiveSkillDes_50012_1",
+     "template": "Viktor's auto attacks apply 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color> to the target",
+     "text": "Viktor's auto attacks apply 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color> to the target"
+    },
+    {
+     "slot": 6,
+     "skill_des_id": 1500126,
+     "icon_sprite": "Hero_Victor_ExclusiveGear_Skill04",
+     "skill_type": 2,
+     "effect_type": "Physical DMG",
+     "cooldown_s": 0,
+     "name_key": "exclusiveSkillName_50012_2",
+     "name": "Ingenious Blade Wheel II",
+     "desc_key": "exclusiveSkillDes_50012_2",
+     "template": "Viktor's combat skill applies 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color> to the target, while reducing all damage he receives by <color=#587E2E>5%</color>",
+     "text": "Viktor's combat skill applies 1 stack of <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color> to the target, while reducing all damage he receives by <color=#587E2E>5%</color>"
+    },
+    {
+     "slot": 7,
+     "skill_des_id": 1500127,
+     "icon_sprite": "Hero_Victor_ExclusiveGear_Skill03",
+     "skill_type": 4,
+     "effect_type": null,
+     "cooldown_s": 0,
+     "name_key": "exclusiveSkillName_Talent_3",
+     "name": "<color=#E3812F>[Faction Boost]</color> Assault Vanguard",
+     "desc_key": "exclusiveSkillDes_Talent_3",
+     "template": "In battle, increase all Assault Heroes' HP, Attack, and Defense by <color=#587E2E>{0}%</color>",
+     "factors": [
+      7.5
+     ],
+     "text": "In battle, increase all Assault Heroes' HP, Attack, and Defense by <color=#587E2E>7.5%</color>"
+    },
+    {
+     "slot": 8,
+     "skill_des_id": 1500128,
+     "icon_sprite": "Hero_Victor_ExclusiveGear_Skill02",
+     "skill_type": 3,
+     "effect_type": null,
+     "cooldown_s": 0,
+     "name_key": "exclusiveSkillName_50012_4",
+     "name": "Relentless Pursuit",
+     "desc_key": "exclusiveSkillDes_50012_4",
+     "template": "When Viktor casts his combat skill, he additionally deals physical damage equal to <color=#587E2E>800%</color> ATK once to the enemy unit with the most <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color> stacks.",
+     "text": "When Viktor casts his combat skill, he additionally deals physical damage equal to <color=#587E2E>800%</color> ATK once to the enemy unit with the most <color=#E3812F><link=heroSkillDes_50012_1_link><u>【Bleed】</u></link></color> stacks."
+    }
+   ]
   },
   "50013": {
    "name": "Nicole",
@@ -10561,12 +11629,12 @@
      "name_key": "heroSkillName_Ace_3",
      "name": "Doomsday Judgment",
      "desc_key": "heroSkillDes_Ace_3",
-     "template": "Increases ATK, DEF, and HP by <color=#80af4c>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>{1}%</color>.",
+     "template": "Increases ATK, DEF, and HP by <color=#587E2E>{0}%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>{1}%</color>.",
      "factors": [
       20,
       10
      ],
-     "text": "Increases ATK, DEF, and HP by <color=#80af4c>20%</color>.\nIncreases Skill Cooldown Speed by <color=#80af4c>10%</color>."
+     "text": "Increases ATK, DEF, and HP by <color=#587E2E>20%</color>.\nIncreases Skill Cooldown Speed by <color=#587E2E>10%</color>."
     }
    ],
    "exclusive_gear_skills": []

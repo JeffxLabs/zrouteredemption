@@ -3,13 +3,13 @@
     "package": "com.zroute.global",
     "app_version": "1.44.05",
     "version_code": 362,
-    "catalog_version": "V202612130146",
+    "catalog_version": "V202612161817",
     "split_sha256": {
       "base.apk": "bbb6bed4a4c840cd01bf6db37d3b7a81340af5d9ecd199a1126a7d79d07431a4",
       "base_assets.apk": "537bf41d095ac9fea730688b7b84c3463efff4df23490df1b137bb12d5115dd8",
       "config.arm64_v8a.apk": "326c6a7bb016873734fb99aa9716ad931f1649145c423674b2bc8b3bd303392e"
     },
-    "catalog_sha256": "e22c081fa21ff73f499d5fd109acb14acdb3055a9c433c08efb3bb86715e4ba7",
+    "catalog_sha256": "ec133de31356180d18dc6a382f1d2b5e91069071b1232c6f9e8afdbdeb1adc3e",
     "bundled_catalog_version": "V202611261500",
     "bundled_catalog_sha256": "b7446e40a5dbe601d2cc3a03f2afea2f4522348a5001cca3d64114053bf70574",
     "catalog_origin": "post_launch_download"
@@ -3448,7 +3448,7 @@
     ]
   },
   "capitol_and_warzone": {
-    "base_configs": 3,
+    "base_configs": 6,
     "war_frenzy_sec": 900,
     "buildings": [
       {
@@ -3525,6 +3525,46 @@
       },
       {
         "id": 105,
+        "name": "Northern Battery",
+        "type": 5,
+        "level": 7,
+        "x": 509,
+        "y": 509
+      },
+      {
+        "id": 201,
+        "name": "Nuclear Furnace",
+        "type": 1,
+        "level": 7,
+        "x": 500,
+        "y": 500
+      },
+      {
+        "id": 202,
+        "name": "Eastern Battery",
+        "type": 2,
+        "level": 7,
+        "x": 509,
+        "y": 491
+      },
+      {
+        "id": 203,
+        "name": "Western Battery",
+        "type": 3,
+        "level": 7,
+        "x": 491,
+        "y": 509
+      },
+      {
+        "id": 204,
+        "name": "Southern Battery",
+        "type": 4,
+        "level": 7,
+        "x": 491,
+        "y": 491
+      },
+      {
+        "id": 205,
         "name": "Northern Battery",
         "type": 5,
         "level": 7,
@@ -4784,18 +4824,23 @@
       "reward_groups": [
         {
           "id": 1001,
-          "servers": "146,150,154,158",
+          "servers": "146,150,154,158,163,161,167,165,169,171,175,173",
           "server_type": 3
         },
         {
           "id": 1002,
-          "servers": "1-7,12,17-96,145,151,156,159,148,152,155,157,147,149,153,160,161-7999",
+          "servers": "1-7,12,17-96,145,151,156,159,148,152,155,157,147,149,153,160,164,168,162,166,170,172,176,174,177-7999",
           "server_type": 2
         },
         {
           "id": 1003,
           "servers": "97-144",
           "server_type": 3
+        },
+        {
+          "id": 2001,
+          "servers": "",
+          "server_type": 0
         }
       ],
       "scores": [
@@ -5596,6 +5641,264 @@
           "id": 1033,
           "type": 8,
           "group": 1003,
+          "target": 50000,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_decorations_box_03",
+              "name": "UR Decoration Chest",
+              "quality": 5,
+              "count": 1
+            },
+            {
+              "type": 99,
+              "id": "item_Material_universalFragment_5",
+              "name": "UR Omni Hero Shard",
+              "quality": 5,
+              "count": 10
+            },
+            {
+              "type": 99,
+              "id": "item_UseUp_recruitCoin",
+              "name": "Recruit Card",
+              "quality": 5,
+              "count": 20
+            },
+            {
+              "type": 99,
+              "id": "item_research_info",
+              "name": "Research Data",
+              "quality": 4,
+              "count": 200
+            },
+            {
+              "type": 99,
+              "id": "item_Activity_dualCommander",
+              "name": "Silver Medal",
+              "quality": 5,
+              "count": 10000
+            }
+          ]
+        },
+        {
+          "id": 2001,
+          "type": 4,
+          "group": 2001,
+          "target": 50000,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_decorations_box_03",
+              "name": "UR Decoration Chest",
+              "quality": 5,
+              "count": 1
+            },
+            {
+              "type": 99,
+              "id": "item_Material_universalFragment_5",
+              "name": "UR Omni Hero Shard",
+              "quality": 5,
+              "count": 5
+            },
+            {
+              "type": 99,
+              "id": "item_UseUp_recruitCoin",
+              "name": "Recruit Card",
+              "quality": 5,
+              "count": 10
+            },
+            {
+              "type": 99,
+              "id": "item_research_info",
+              "name": "Research Data",
+              "quality": 4,
+              "count": 100
+            },
+            {
+              "type": 99,
+              "id": "item_Activity_dualCommander",
+              "name": "Silver Medal",
+              "quality": 5,
+              "count": 5000
+            }
+          ]
+        },
+        {
+          "id": 2002,
+          "type": 4,
+          "group": 2001,
+          "target": 50000,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_decorations_box_03",
+              "name": "UR Decoration Chest",
+              "quality": 5,
+              "count": 1
+            },
+            {
+              "type": 99,
+              "id": "item_Material_universalFragment_5",
+              "name": "UR Omni Hero Shard",
+              "quality": 5,
+              "count": 5
+            },
+            {
+              "type": 99,
+              "id": "item_UseUp_recruitCoin",
+              "name": "Recruit Card",
+              "quality": 5,
+              "count": 10
+            },
+            {
+              "type": 99,
+              "id": "item_research_info",
+              "name": "Research Data",
+              "quality": 4,
+              "count": 100
+            },
+            {
+              "type": 99,
+              "id": "item_Activity_dualCommander",
+              "name": "Silver Medal",
+              "quality": 5,
+              "count": 5000
+            }
+          ]
+        },
+        {
+          "id": 2003,
+          "type": 4,
+          "group": 2001,
+          "target": 50000,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_decorations_box_03",
+              "name": "UR Decoration Chest",
+              "quality": 5,
+              "count": 1
+            },
+            {
+              "type": 99,
+              "id": "item_Material_universalFragment_5",
+              "name": "UR Omni Hero Shard",
+              "quality": 5,
+              "count": 5
+            },
+            {
+              "type": 99,
+              "id": "item_UseUp_recruitCoin",
+              "name": "Recruit Card",
+              "quality": 5,
+              "count": 10
+            },
+            {
+              "type": 99,
+              "id": "item_research_info",
+              "name": "Research Data",
+              "quality": 4,
+              "count": 100
+            },
+            {
+              "type": 99,
+              "id": "item_Activity_dualCommander",
+              "name": "Silver Medal",
+              "quality": 5,
+              "count": 5000
+            }
+          ]
+        },
+        {
+          "id": 2004,
+          "type": 8,
+          "group": 2001,
+          "target": 50000,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_decorations_box_03",
+              "name": "UR Decoration Chest",
+              "quality": 5,
+              "count": 1
+            },
+            {
+              "type": 99,
+              "id": "item_Material_universalFragment_5",
+              "name": "UR Omni Hero Shard",
+              "quality": 5,
+              "count": 10
+            },
+            {
+              "type": 99,
+              "id": "item_UseUp_recruitCoin",
+              "name": "Recruit Card",
+              "quality": 5,
+              "count": 20
+            },
+            {
+              "type": 99,
+              "id": "item_research_info",
+              "name": "Research Data",
+              "quality": 4,
+              "count": 200
+            },
+            {
+              "type": 99,
+              "id": "item_Activity_dualCommander",
+              "name": "Silver Medal",
+              "quality": 5,
+              "count": 10000
+            }
+          ]
+        },
+        {
+          "id": 2005,
+          "type": 8,
+          "group": 2001,
+          "target": 50000,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_decorations_box_03",
+              "name": "UR Decoration Chest",
+              "quality": 5,
+              "count": 1
+            },
+            {
+              "type": 99,
+              "id": "item_Material_universalFragment_5",
+              "name": "UR Omni Hero Shard",
+              "quality": 5,
+              "count": 10
+            },
+            {
+              "type": 99,
+              "id": "item_UseUp_recruitCoin",
+              "name": "Recruit Card",
+              "quality": 5,
+              "count": 20
+            },
+            {
+              "type": 99,
+              "id": "item_research_info",
+              "name": "Research Data",
+              "quality": 4,
+              "count": 200
+            },
+            {
+              "type": 99,
+              "id": "item_Activity_dualCommander",
+              "name": "Silver Medal",
+              "quality": 5,
+              "count": 10000
+            }
+          ]
+        },
+        {
+          "id": 2006,
+          "type": 8,
+          "group": 2001,
           "target": 50000,
           "rewards": [
             {
@@ -7388,6 +7691,589 @@
         {
           "id": 48,
           "group": 1003,
+          "type": 8,
+          "rank": 1,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_cross_server_gloriousTeam_name_7d",
+              "name": "Nameplate - Glorious Legion - 7d",
+              "quality": 4,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": 49,
+          "group": 2001,
+          "type": 1,
+          "rank": 1,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_decorations_box_03",
+              "name": "UR Decoration Chest",
+              "quality": 5,
+              "count": 3
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Food_4",
+              "name": "UR Food Lv. Chest",
+              "quality": 5,
+              "count": 20
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Metal_4",
+              "name": "UR Metal Lv. Chest",
+              "quality": 5,
+              "count": 20
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Energy_4",
+              "name": "UR Oil Lv. Chest",
+              "quality": 5,
+              "count": 20
+            },
+            {
+              "type": 99,
+              "id": "item_cross_server_gloriousTeam_head_7d",
+              "name": "Frame - Glorious Legion - 7d",
+              "quality": 4,
+              "count": 1
+            },
+            {
+              "type": 99,
+              "id": "item_Activity_dualCommander",
+              "name": "Silver Medal",
+              "quality": 5,
+              "count": 50000
+            }
+          ]
+        },
+        {
+          "id": 50,
+          "group": 2001,
+          "type": 1,
+          "rank": 2,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_decorations_box_03",
+              "name": "UR Decoration Chest",
+              "quality": 5,
+              "count": 2
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Food_4",
+              "name": "UR Food Lv. Chest",
+              "quality": 5,
+              "count": 18
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Metal_4",
+              "name": "UR Metal Lv. Chest",
+              "quality": 5,
+              "count": 18
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Energy_4",
+              "name": "UR Oil Lv. Chest",
+              "quality": 5,
+              "count": 18
+            },
+            {
+              "type": 99,
+              "id": "item_Activity_dualCommander",
+              "name": "Silver Medal",
+              "quality": 5,
+              "count": 45000
+            }
+          ]
+        },
+        {
+          "id": 51,
+          "group": 2001,
+          "type": 1,
+          "rank": 3,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_decorations_box_03",
+              "name": "UR Decoration Chest",
+              "quality": 5,
+              "count": 1
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Food_4",
+              "name": "UR Food Lv. Chest",
+              "quality": 5,
+              "count": 15
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Metal_4",
+              "name": "UR Metal Lv. Chest",
+              "quality": 5,
+              "count": 15
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Energy_4",
+              "name": "UR Oil Lv. Chest",
+              "quality": 5,
+              "count": 15
+            },
+            {
+              "type": 99,
+              "id": "item_Activity_dualCommander",
+              "name": "Silver Medal",
+              "quality": 5,
+              "count": 35000
+            }
+          ]
+        },
+        {
+          "id": 52,
+          "group": 2001,
+          "type": 1,
+          "rank": 4,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_decorations_box_03",
+              "name": "UR Decoration Chest",
+              "quality": 5,
+              "count": 1
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Food_4",
+              "name": "UR Food Lv. Chest",
+              "quality": 5,
+              "count": 10
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Metal_4",
+              "name": "UR Metal Lv. Chest",
+              "quality": 5,
+              "count": 10
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Energy_4",
+              "name": "UR Oil Lv. Chest",
+              "quality": 5,
+              "count": 10
+            },
+            {
+              "type": 99,
+              "id": "item_Activity_dualCommander",
+              "name": "Silver Medal",
+              "quality": 5,
+              "count": 25000
+            }
+          ]
+        },
+        {
+          "id": 53,
+          "group": 2001,
+          "type": 2,
+          "rank": 1,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_cross_server_kingConquest_head_13d",
+              "name": "Frame - King of Conquest - 13d",
+              "quality": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": 54,
+          "group": 2001,
+          "type": 4,
+          "rank": 1,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_cross_server_gloriousTeam_name_7d",
+              "name": "Nameplate - Glorious Legion - 7d",
+              "quality": 4,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": 55,
+          "group": 2001,
+          "type": 5,
+          "rank": 1,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_season_decor_01",
+              "name": "Radiation Shelter",
+              "quality": 5,
+              "count": 3
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Food_4",
+              "name": "UR Food Lv. Chest",
+              "quality": 5,
+              "count": 20
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Metal_4",
+              "name": "UR Metal Lv. Chest",
+              "quality": 5,
+              "count": 20
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Energy_4",
+              "name": "UR Oil Lv. Chest",
+              "quality": 5,
+              "count": 20
+            },
+            {
+              "type": 99,
+              "id": "item_Activity_dualCommander",
+              "name": "Silver Medal",
+              "quality": 5,
+              "count": 50000
+            }
+          ]
+        },
+        {
+          "id": 56,
+          "group": 2001,
+          "type": 5,
+          "rank": 2,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_season_decor_01",
+              "name": "Radiation Shelter",
+              "quality": 5,
+              "count": 2
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Food_4",
+              "name": "UR Food Lv. Chest",
+              "quality": 5,
+              "count": 18
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Metal_4",
+              "name": "UR Metal Lv. Chest",
+              "quality": 5,
+              "count": 18
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Energy_4",
+              "name": "UR Oil Lv. Chest",
+              "quality": 5,
+              "count": 18
+            },
+            {
+              "type": 99,
+              "id": "item_Activity_dualCommander",
+              "name": "Silver Medal",
+              "quality": 5,
+              "count": 45000
+            }
+          ]
+        },
+        {
+          "id": 57,
+          "group": 2001,
+          "type": 5,
+          "rank": 3,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_season_decor_01",
+              "name": "Radiation Shelter",
+              "quality": 5,
+              "count": 1
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Food_4",
+              "name": "UR Food Lv. Chest",
+              "quality": 5,
+              "count": 16
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Metal_4",
+              "name": "UR Metal Lv. Chest",
+              "quality": 5,
+              "count": 16
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Energy_4",
+              "name": "UR Oil Lv. Chest",
+              "quality": 5,
+              "count": 16
+            },
+            {
+              "type": 99,
+              "id": "item_Activity_dualCommander",
+              "name": "Silver Medal",
+              "quality": 5,
+              "count": 40000
+            }
+          ]
+        },
+        {
+          "id": 58,
+          "group": 2001,
+          "type": 5,
+          "rank": 4,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_season_decor_01",
+              "name": "Radiation Shelter",
+              "quality": 5,
+              "count": 1
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Food_4",
+              "name": "UR Food Lv. Chest",
+              "quality": 5,
+              "count": 14
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Metal_4",
+              "name": "UR Metal Lv. Chest",
+              "quality": 5,
+              "count": 14
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Energy_4",
+              "name": "UR Oil Lv. Chest",
+              "quality": 5,
+              "count": 14
+            },
+            {
+              "type": 99,
+              "id": "item_Activity_dualCommander",
+              "name": "Silver Medal",
+              "quality": 5,
+              "count": 35000
+            }
+          ]
+        },
+        {
+          "id": 59,
+          "group": 2001,
+          "type": 5,
+          "rank": 5,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_decorations_box_03",
+              "name": "UR Decoration Chest",
+              "quality": 5,
+              "count": 1
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Food_4",
+              "name": "UR Food Lv. Chest",
+              "quality": 5,
+              "count": 12
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Metal_4",
+              "name": "UR Metal Lv. Chest",
+              "quality": 5,
+              "count": 12
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Energy_4",
+              "name": "UR Oil Lv. Chest",
+              "quality": 5,
+              "count": 12
+            },
+            {
+              "type": 99,
+              "id": "item_Activity_dualCommander",
+              "name": "Silver Medal",
+              "quality": 5,
+              "count": 30000
+            }
+          ]
+        },
+        {
+          "id": 60,
+          "group": 2001,
+          "type": 5,
+          "rank": 6,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_decorations_box_03",
+              "name": "UR Decoration Chest",
+              "quality": 5,
+              "count": 1
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Food_4",
+              "name": "UR Food Lv. Chest",
+              "quality": 5,
+              "count": 10
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Metal_4",
+              "name": "UR Metal Lv. Chest",
+              "quality": 5,
+              "count": 10
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Energy_4",
+              "name": "UR Oil Lv. Chest",
+              "quality": 5,
+              "count": 10
+            },
+            {
+              "type": 99,
+              "id": "item_Activity_dualCommander",
+              "name": "Silver Medal",
+              "quality": 5,
+              "count": 25000
+            }
+          ]
+        },
+        {
+          "id": 61,
+          "group": 2001,
+          "type": 5,
+          "rank": 7,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_decorations_box_03",
+              "name": "UR Decoration Chest",
+              "quality": 5,
+              "count": 1
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Food_4",
+              "name": "UR Food Lv. Chest",
+              "quality": 5,
+              "count": 10
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Metal_4",
+              "name": "UR Metal Lv. Chest",
+              "quality": 5,
+              "count": 10
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Energy_4",
+              "name": "UR Oil Lv. Chest",
+              "quality": 5,
+              "count": 10
+            },
+            {
+              "type": 99,
+              "id": "item_Activity_dualCommander",
+              "name": "Silver Medal",
+              "quality": 5,
+              "count": 22500
+            }
+          ]
+        },
+        {
+          "id": 62,
+          "group": 2001,
+          "type": 5,
+          "rank": 8,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_decorations_box_03",
+              "name": "UR Decoration Chest",
+              "quality": 5,
+              "count": 1
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Food_4",
+              "name": "UR Food Lv. Chest",
+              "quality": 5,
+              "count": 10
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Metal_4",
+              "name": "UR Metal Lv. Chest",
+              "quality": 5,
+              "count": 10
+            },
+            {
+              "type": 99,
+              "id": "item_castleBox_Energy_4",
+              "name": "UR Oil Lv. Chest",
+              "quality": 5,
+              "count": 10
+            },
+            {
+              "type": 99,
+              "id": "item_Activity_dualCommander",
+              "name": "Silver Medal",
+              "quality": 5,
+              "count": 20000
+            }
+          ]
+        },
+        {
+          "id": 63,
+          "group": 2001,
+          "type": 6,
+          "rank": 1,
+          "rewards": [
+            {
+              "type": 99,
+              "id": "item_cross_server_kingConquest_head_13d",
+              "name": "Frame - King of Conquest - 13d",
+              "quality": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": 64,
+          "group": 2001,
           "type": 8,
           "rank": 1,
           "rewards": [
@@ -10232,36 +11118,6 @@
         "id": 3,
         "season": 2,
         "servers": []
-      },
-      {
-        "id": 4,
-        "season": 3,
-        "servers": []
-      },
-      {
-        "id": 5,
-        "season": 3,
-        "servers": []
-      },
-      {
-        "id": 6,
-        "season": 4,
-        "servers": []
-      },
-      {
-        "id": 7,
-        "season": 4,
-        "servers": []
-      },
-      {
-        "id": 8,
-        "season": 5,
-        "servers": []
-      },
-      {
-        "id": 9,
-        "season": 5,
-        "servers": []
       }
     ]
   },
@@ -11736,7 +12592,7 @@
           {
             "type": 99,
             "id": "item_Hero_emergence",
-            "name": "Emergence Recruitment Ticket",
+            "name": "Divine Descent Recruitment Ticket",
             "quality": 5,
             "count": 50
           },
@@ -11793,7 +12649,7 @@
           {
             "type": 99,
             "id": "item_Hero_emergence",
-            "name": "Emergence Recruitment Ticket",
+            "name": "Divine Descent Recruitment Ticket",
             "quality": 5,
             "count": 40
           },
@@ -11850,7 +12706,7 @@
           {
             "type": 99,
             "id": "item_Hero_emergence",
-            "name": "Emergence Recruitment Ticket",
+            "name": "Divine Descent Recruitment Ticket",
             "quality": 5,
             "count": 35
           },
@@ -11893,7 +12749,7 @@
           {
             "type": 99,
             "id": "item_Hero_emergence",
-            "name": "Emergence Recruitment Ticket",
+            "name": "Divine Descent Recruitment Ticket",
             "quality": 5,
             "count": 30
           },
@@ -11936,7 +12792,7 @@
           {
             "type": 99,
             "id": "item_Hero_emergence",
-            "name": "Emergence Recruitment Ticket",
+            "name": "Divine Descent Recruitment Ticket",
             "quality": 5,
             "count": 25
           },
@@ -11979,7 +12835,7 @@
           {
             "type": 99,
             "id": "item_Hero_emergence",
-            "name": "Emergence Recruitment Ticket",
+            "name": "Divine Descent Recruitment Ticket",
             "quality": 5,
             "count": 20
           },
@@ -14144,13 +15000,13 @@
         {
           "id": 4,
           "season": 2,
-          "name": "The Order"
+          "name": "Elite Squad"
         }
       ],
       "exchange_max_num": 2,
       "replace_cd_sec": 86400,
-      "frostforge_wave_count": 180,
-      "frostforge_reward_count": 180
+      "frostforge_wave_count": 360,
+      "frostforge_reward_count": 360
     },
     "alliance_boss": {
       "levels": [

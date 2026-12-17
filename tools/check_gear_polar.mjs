@@ -6,7 +6,7 @@ import {budget,stats,priorities,matches,storeLine} from '../gear/model.mjs';
 const root=new URL('../',import.meta.url),read=f=>readFileSync(new URL(f,root),'utf8'),j=f=>JSON.parse(read(f));
 const all=j('data/equipment.json').equipment,g=j('data/gear-guide.json'),r=all.find(e=>e.id===100501),s='item_equipment_enhanceStone',c='item_equip_produce_materials_05',u='item_equipment_equipmentDrawing_legendary',m='item_equipment_equipmentDrawing_mythology';
 const p=(over={})=>({hero:50011,gear:r.id,craft:false,from:0,to:0,start:0,end:0,...over});
-assert.equal(g.center,20);assert.equal(all.length,16);assert.equal(g.heroes.length,31);
+assert.equal(g.center,20);assert.equal(all.length,16);assert.equal(g.heroes.length,32);
 assert.deepEqual(budget(r,p()).total,{});assert.deepEqual(budget(r,p({craft:true})).total,{Oil:495000,[c]:750});assert.deepEqual(budget(r,p({to:1})).total,{Oil:220000,[s]:1000});
 assert.deepEqual(budget(r,p({to:40})).total,{Oil:28600000,[s]:195000});assert.deepEqual(budget(r,p({from:40,to:40,end:25})).total,{Oil:740000000,[s]:500000,[c]:5975,[u]:50,[m]:10});
 assert.deepEqual(budget(r,p({from:40,to:40,start:24,end:25})).total,{[s]:28000,[c]:325,[m]:10});assert.equal(stats(r,40,0)[10003].value,3480);assert.ok(Math.abs(stats(r,40,0)[10030].value-.21)<1e-9);

@@ -44,16 +44,16 @@
       },
       "all": {
         "hp": {
-          "rank": 25,
-          "of": 31
+          "rank": 26,
+          "of": 32
         },
         "attack": {
           "rank": 16,
-          "of": 31
+          "of": 32
         },
         "defense": {
-          "rank": 24,
-          "of": 31
+          "rank": 25,
+          "of": 32
         }
       }
     },
@@ -540,16 +540,16 @@
       },
       "all": {
         "hp": {
-          "rank": 23,
-          "of": 31
+          "rank": 24,
+          "of": 32
         },
         "attack": {
-          "rank": 20,
-          "of": 31
+          "rank": 21,
+          "of": 32
         },
         "defense": {
-          "rank": 22,
-          "of": 31
+          "rank": 23,
+          "of": 32
         }
       }
     },
@@ -1026,29 +1026,29 @@
       "peers": {
         "hp": {
           "rank": 3,
-          "of": 6
+          "of": 7
         },
         "attack": {
-          "rank": 4,
-          "of": 6
+          "rank": 5,
+          "of": 7
         },
         "defense": {
           "rank": 3,
-          "of": 6
+          "of": 7
         }
       },
       "all": {
         "hp": {
           "rank": 3,
-          "of": 31
+          "of": 32
         },
         "attack": {
-          "rank": 21,
-          "of": 31
+          "rank": 22,
+          "of": 32
         },
         "defense": {
           "rank": 3,
-          "of": 31
+          "of": 32
         }
       }
     },
@@ -1092,7 +1092,11 @@
         "unlock_star": 0,
         "icon": "../assets/heroes/skills/10007_1.webp",
         "icon_sprite": "skill_icon_common20",
-        "gear_upgrades": [],
+        "gear_upgrades": [
+          {
+            "weapon_level": 1
+          }
+        ],
         "description": "Attacks enemies with a shotgun, dealing damage equal to 503.2% ATK.",
         "description_in_client": true,
         "template": "Attacks enemies with a shotgun, dealing damage equal to {0} ATK.",
@@ -1220,7 +1224,11 @@
         "unlock_star": 0,
         "icon": "../assets/heroes/skills/10007_2.webp",
         "icon_sprite": "skill_icon_common10",
-        "gear_upgrades": [],
+        "gear_upgrades": [
+          {
+            "weapon_level": 10
+          }
+        ],
         "description": "Provides cover with a shield, reducing front-row allies' incoming Physical DMG by 30% for 8s.",
         "description_in_client": true,
         "template": "Provides cover with a shield, reducing front-row allies' incoming Physical DMG by {0} for {2}s.",
@@ -1473,7 +1481,80 @@
         "description_in_client": true
       }
     ],
-    "exclusive_gear": null,
+    "exclusive_gear": {
+      "gear_id": 10007,
+      "weapon_icon": "../assets/heroes/ui/weapon_10007.webp",
+      "hero_art": "../assets/heroes/super_10007.webp",
+      "season_day": 3,
+      "level_cap": 30,
+      "shards_per_level_curve": 2830,
+      "strengthen_levels": 300,
+      "strengthen_shards": 13500,
+      "max_level_bonus": {
+        "Hero HP": 702792.09,
+        "Hero ATK": 8365.5,
+        "Hero DEF": 4182.75,
+        "DMG Resistance": 0.05
+      },
+      "skill_caps_at_max": [
+        40,
+        40,
+        40,
+        1
+      ],
+      "max_strengthen_personal": {
+        "Hero HP": 252000,
+        "Hero ATK": 10500,
+        "Hero DEF": 900
+      },
+      "max_strengthen_all_heroes": {
+        "Hero HP": 90000,
+        "Hero ATK": 1800,
+        "Hero DEF": 450
+      },
+      "keywords": [
+        {
+          "name": "Alloy Armor",
+          "text": "Reduces the next auto attack damage taken. Stacks up to 3 times. Taking auto attack damage removes 1 stack."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Tactical Shotgun II",
+          "description": "After every 2 auto attacks, Arnold grants 1 stack of [Alloy Armor] to 1 allied front-row unit, reducing the next auto attack damage it takes by 50%.",
+          "icon": "../assets/heroes/skills/10007_gear_5.webp"
+        },
+        {
+          "name": "Field Support II",
+          "description": "Whenever Arnold casts his battle skill, he grants 1 stack of [Alloy Armor] to each of 3 random allied units, reducing the next auto attack damage they take by 50%.",
+          "icon": "../assets/heroes/skills/10007_gear_6.webp"
+        },
+        {
+          "name": "[Faction Boost] Warrior Vanguard",
+          "description": "In battle, increases Life, Attack, and Defense of all allied Warrior Heroes by 7.5%",
+          "icon": "../assets/heroes/skills/10007_gear_7.webp"
+        },
+        {
+          "name": "[Battle Skill Enhancement] Alloy Armor",
+          "description": "Arnold's [Alloy Armor] prioritizes allied heroes with the lowest current HP in battle, and its auto attack damage reduction increases to 75%.",
+          "icon": "../assets/heroes/skills/10007_gear_8.webp"
+        }
+      ],
+      "upgraded_skills": [
+        {
+          "slot": 1,
+          "name": "Tactical Shotgun II",
+          "at_max": "Attacks enemies with a shotgun, dealing damage equal to 503.2% ATK. After every 2 auto attacks, Arnold grants 1 stack of [Alloy Armor] to 1 allied front-row unit, reducing the next auto attack damage it takes by 50%.",
+          "icon": "../assets/heroes/skills/10007_gear_1.webp"
+        },
+        {
+          "slot": 2,
+          "name": "Field Support II",
+          "at_max": "Provides cover with a shield, reducing front-row allies' incoming Physical DMG by 30% for 8s. Whenever Arnold casts his battle skill, he grants 1 stack of [Alloy Armor] to each of 3 random allied units, reducing the next auto attack damage they take by 50%.",
+          "icon": "../assets/heroes/skills/10007_gear_2.webp"
+        }
+      ]
+    },
     "insight": {
       "focus": "pvp",
       "position": "front",
@@ -1533,16 +1614,16 @@
       },
       "all": {
         "hp": {
-          "rank": 7,
-          "of": 31
+          "rank": 8,
+          "of": 32
         },
         "attack": {
-          "rank": 30,
-          "of": 31
+          "rank": 31,
+          "of": 32
         },
         "defense": {
-          "rank": 17,
-          "of": 31
+          "rank": 18,
+          "of": 32
         }
       }
     },
@@ -2029,16 +2110,16 @@
       },
       "all": {
         "hp": {
-          "rank": 22,
-          "of": 31
+          "rank": 23,
+          "of": 32
         },
         "attack": {
-          "rank": 23,
-          "of": 31
+          "rank": 24,
+          "of": 32
         },
         "defense": {
-          "rank": 21,
-          "of": 31
+          "rank": 22,
+          "of": 32
         }
       }
     },
@@ -2525,16 +2606,16 @@
       },
       "all": {
         "hp": {
-          "rank": 9,
-          "of": 31
+          "rank": 10,
+          "of": 32
         },
         "attack": {
-          "rank": 28,
-          "of": 31
+          "rank": 29,
+          "of": 32
         },
         "defense": {
-          "rank": 19,
-          "of": 31
+          "rank": 20,
+          "of": 32
         }
       }
     },
@@ -3021,16 +3102,16 @@
       },
       "all": {
         "hp": {
-          "rank": 27,
-          "of": 31
+          "rank": 28,
+          "of": 32
         },
         "attack": {
           "rank": 14,
-          "of": 31
+          "of": 32
         },
         "defense": {
-          "rank": 26,
-          "of": 31
+          "rank": 27,
+          "of": 32
         }
       }
     },
@@ -3476,8 +3557,8 @@
     "id": 30001,
     "damage_type": "Physical",
     "name": "Toxina",
-    "display_name": "Toxina",
-    "variant_note": null,
+    "display_name": "Toxina (SSR)",
+    "variant_note": "SSR Toxina. In Season 2 she is upgraded to UR Toxina (#31001), who replaces her.",
     "text_source_id": 30001,
     "quality": 4,
     "quality_name": "SSR",
@@ -3517,16 +3598,16 @@
       },
       "all": {
         "hp": {
-          "rank": 8,
-          "of": 31
+          "rank": 9,
+          "of": 32
         },
         "attack": {
-          "rank": 29,
-          "of": 31
+          "rank": 30,
+          "of": 32
         },
         "defense": {
-          "rank": 18,
-          "of": 31
+          "rank": 19,
+          "of": 32
         }
       }
     },
@@ -4014,16 +4095,16 @@
       },
       "all": {
         "hp": {
-          "rank": 26,
-          "of": 31
+          "rank": 27,
+          "of": 32
         },
         "attack": {
           "rank": 15,
-          "of": 31
+          "of": 32
         },
         "defense": {
-          "rank": 25,
-          "of": 31
+          "rank": 26,
+          "of": 32
         }
       }
     },
@@ -4510,16 +4591,16 @@
       },
       "all": {
         "hp": {
-          "rank": 29,
-          "of": 31
+          "rank": 30,
+          "of": 32
         },
         "attack": {
           "rank": 11,
-          "of": 31
+          "of": 32
         },
         "defense": {
-          "rank": 28,
-          "of": 31
+          "rank": 29,
+          "of": 32
         }
       }
     },
@@ -5007,16 +5088,16 @@
       },
       "all": {
         "hp": {
-          "rank": 28,
-          "of": 31
+          "rank": 29,
+          "of": 32
         },
         "attack": {
           "rank": 12,
-          "of": 31
+          "of": 32
         },
         "defense": {
-          "rank": 27,
-          "of": 31
+          "rank": 28,
+          "of": 32
         }
       }
     },
@@ -5503,16 +5584,16 @@
       },
       "all": {
         "hp": {
-          "rank": 19,
-          "of": 31
+          "rank": 20,
+          "of": 32
         },
         "attack": {
           "rank": 3,
-          "of": 31
+          "of": 32
         },
         "defense": {
-          "rank": 14,
-          "of": 31
+          "rank": 15,
+          "of": 32
         }
       }
     },
@@ -6086,16 +6167,16 @@
       },
       "all": {
         "hp": {
-          "rank": 10,
-          "of": 31
+          "rank": 11,
+          "of": 32
         },
         "attack": {
-          "rank": 27,
-          "of": 31
+          "rank": 28,
+          "of": 32
         },
         "defense": {
-          "rank": 20,
-          "of": 31
+          "rank": 21,
+          "of": 32
         }
       }
     },
@@ -6585,16 +6666,16 @@
       },
       "all": {
         "hp": {
-          "rank": 30,
-          "of": 31
+          "rank": 31,
+          "of": 32
         },
         "attack": {
-          "rank": 26,
-          "of": 31
+          "rank": 27,
+          "of": 32
         },
         "defense": {
-          "rank": 30,
-          "of": 31
+          "rank": 31,
+          "of": 32
         }
       }
     },
@@ -6914,6 +6995,505 @@
     }
   },
   {
+    "id": 31001,
+    "damage_type": "Physical",
+    "name": "Toxina",
+    "display_name": "Toxina (UR)",
+    "variant_note": "UR Toxina, the Season 2 upgrade of SSR Toxina (#30001), with stronger versions of her skills.",
+    "text_source_id": 30001,
+    "quality": 5,
+    "quality_name": "UR",
+    "army_type": 1,
+    "army_name": "Frontline Hero",
+    "role_short": "Frontline",
+    "role_description": "Excels at absorbing enemy damage in the frontline, boasting formidable defense with significant HP and shield growth.",
+    "role_icon": "../assets/heroes/ui/role_1.webp",
+    "camp_type": 3,
+    "camp_name": "Warrior",
+    "faction_icon": "../assets/heroes/ui/faction_3.webp",
+    "training_center": {
+      "building_id": 5044,
+      "building_name": "Warrior Training Center",
+      "level": 20
+    },
+    "base_stats": {
+      "hp": 13242,
+      "attack": 8240,
+      "defense": 10496
+    },
+    "stat_ranks": {
+      "peer_scope": "UR Frontline",
+      "peers": {
+        "hp": {
+          "rank": 4,
+          "of": 7
+        },
+        "attack": {
+          "rank": 4,
+          "of": 7
+        },
+        "defense": {
+          "rank": 4,
+          "of": 7
+        }
+      },
+      "all": {
+        "hp": {
+          "rank": 4,
+          "of": 32
+        },
+        "attack": {
+          "rank": 20,
+          "of": 32
+        },
+        "defense": {
+          "rank": 4,
+          "of": 32
+        }
+      }
+    },
+    "level_curve_id": 1,
+    "level_benefits": [
+      {
+        "source": 705,
+        "type": 10014,
+        "name": "Warrior Hero HP +",
+        "value": 0.0025
+      }
+    ],
+    "max_level": 150,
+    "image": "../assets/heroes/cards/31001.webp",
+    "rarity_logo": "../assets/heroes/ui/rarity_5.webp",
+    "camp_shield": "../assets/heroes/ui/camp_3.webp",
+    "faction_ring": "../assets/heroes/ui/faction_ring_3.webp",
+    "role_ring": "../assets/heroes/ui/role_ring_1.webp",
+    "position": "front",
+    "counters": "Assault",
+    "countered_by": "Tactical",
+    "head": "../assets/heroes/heads/31001.webp",
+    "head_sprite": "Icon_Hero_BrooksClassics",
+    "story": "Don't worry about any enemies slipping through; they are already surrounded by her.",
+    "skills": [
+      {
+        "slot": 1,
+        "group_id": 3100110,
+        "type": 1,
+        "type_name": "Auto Attack",
+        "name": "Venom Spray",
+        "name_in_client": true,
+        "effect_type": "Physical DMG",
+        "effect_type_source": "Physical DMG",
+        "is_pve_only": false,
+        "cooldown_s": 1.7,
+        "cooldown_ms": 1600,
+        "cooldown": "1.7s",
+        "unlock": "Hero Lv. 1",
+        "unlock_level": 1,
+        "unlock_star": 0,
+        "icon": "../assets/heroes/skills/31001_1.webp",
+        "icon_sprite": "Hero_Brooks_skill_01",
+        "gear_upgrades": [],
+        "description": "Spray corrosive liquid to attack enemies, dealing damage equal to 491.47% ATK",
+        "description_in_client": true,
+        "template": "Spray corrosive liquid to attack enemies, dealing damage equal to {0} ATK",
+        "by_star": [
+          {
+            "star": 0,
+            "skill_level": 1,
+            "args": [
+              "69.15%",
+              "1.7",
+              "0%"
+            ],
+            "text": "Spray corrosive liquid to attack enemies, dealing damage equal to 69.15% ATK"
+          },
+          {
+            "star": 1,
+            "skill_level": 1,
+            "args": [
+              "89.89%",
+              "1.7",
+              "0%"
+            ],
+            "text": "Spray corrosive liquid to attack enemies, dealing damage equal to 89.89% ATK"
+          },
+          {
+            "star": 2,
+            "skill_level": 5,
+            "args": [
+              "132.48%",
+              "1.7",
+              "0%"
+            ],
+            "text": "Spray corrosive liquid to attack enemies, dealing damage equal to 132.48% ATK"
+          },
+          {
+            "star": 3,
+            "skill_level": 10,
+            "args": [
+              "195.6%",
+              "1.7",
+              "0%"
+            ],
+            "text": "Spray corrosive liquid to attack enemies, dealing damage equal to 195.6% ATK"
+          },
+          {
+            "star": 4,
+            "skill_level": 20,
+            "args": [
+              "315.98%",
+              "1.7",
+              "0%"
+            ],
+            "text": "Spray corrosive liquid to attack enemies, dealing damage equal to 315.98% ATK"
+          },
+          {
+            "star": 5,
+            "skill_level": 30,
+            "args": [
+              "491.47%",
+              "1.7",
+              "0%"
+            ],
+            "text": "Spray corrosive liquid to attack enemies, dealing damage equal to 491.47% ATK"
+          }
+        ],
+        "star_upgrades": [
+          {
+            "star": 1,
+            "template": "Deals {0}% more damage.",
+            "args": [
+              "35"
+            ],
+            "text": "Deals 35% more damage."
+          },
+          {
+            "star": 2,
+            "template": "Bonus damage is increased to {0}%.",
+            "args": [
+              "75"
+            ],
+            "text": "Bonus damage is increased to 75%."
+          },
+          {
+            "star": 3,
+            "template": "Bonus damage is increased to {0}%.",
+            "args": [
+              "125"
+            ],
+            "text": "Bonus damage is increased to 125%."
+          },
+          {
+            "star": 4,
+            "template": "Bonus damage is increased to {0}%.",
+            "args": [
+              "190"
+            ],
+            "text": "Bonus damage is increased to 190%."
+          },
+          {
+            "star": 5,
+            "template": "Bonus damage is increased to {0}%.",
+            "args": [
+              "275"
+            ],
+            "text": "Bonus damage is increased to 275%."
+          }
+        ],
+        "keywords": []
+      },
+      {
+        "slot": 2,
+        "group_id": 3100120,
+        "type": 2,
+        "type_name": "Battle Skills",
+        "name": "Corrosive Venom Torrent",
+        "name_in_client": true,
+        "effect_type": "Debuff",
+        "effect_type_source": "Debuff",
+        "is_pve_only": false,
+        "cooldown_s": 9.8,
+        "cooldown_ms": 10000,
+        "cooldown": "9.8s",
+        "unlock": "Hero Lv. 5",
+        "unlock_level": 5,
+        "unlock_star": 0,
+        "icon": "../assets/heroes/skills/31001_2.webp",
+        "icon_sprite": "Hero_Brooks_skill_02",
+        "gear_upgrades": [],
+        "description": "Prioritizes the 2 front-row enemies, dealing physical damage equal to 1183.7% ATK and applying 1 stack of [Attack Down] to the targets for 4s",
+        "description_in_client": true,
+        "template": "Prioritizes the 2 front-row enemies, dealing physical damage equal to {0} ATK and applying 1 stack of [Attack Down] to the targets for 4s",
+        "by_star": [
+          {
+            "star": 0,
+            "skill_level": 1,
+            "args": [
+              "114.05%",
+              "9.8",
+              "0%"
+            ],
+            "text": "Prioritizes the 2 front-row enemies, dealing physical damage equal to 114.05% ATK and applying 1 stack of [Attack Down] to the targets for 4s"
+          },
+          {
+            "star": 1,
+            "skill_level": 1,
+            "args": [
+              "148.26%",
+              "9.8",
+              "0%"
+            ],
+            "text": "Prioritizes the 2 front-row enemies, dealing physical damage equal to 148.26% ATK and applying 1 stack of [Attack Down] to the targets for 4s"
+          },
+          {
+            "star": 2,
+            "skill_level": 5,
+            "args": [
+              "242.16%",
+              "9.8",
+              "0%"
+            ],
+            "text": "Prioritizes the 2 front-row enemies, dealing physical damage equal to 242.16% ATK and applying 1 stack of [Attack Down] to the targets for 4s"
+          },
+          {
+            "star": 3,
+            "skill_level": 10,
+            "args": [
+              "391.47%",
+              "9.8",
+              "0%"
+            ],
+            "text": "Prioritizes the 2 front-row enemies, dealing physical damage equal to 391.47% ATK and applying 1 stack of [Attack Down] to the targets for 4s"
+          },
+          {
+            "star": 4,
+            "skill_level": 20,
+            "args": [
+              "709.45%",
+              "9.8",
+              "0%"
+            ],
+            "text": "Prioritizes the 2 front-row enemies, dealing physical damage equal to 709.45% ATK and applying 1 stack of [Attack Down] to the targets for 4s"
+          },
+          {
+            "star": 5,
+            "skill_level": 30,
+            "args": [
+              "1183.7%",
+              "9.8",
+              "0%"
+            ],
+            "text": "Prioritizes the 2 front-row enemies, dealing physical damage equal to 1183.7% ATK and applying 1 stack of [Attack Down] to the targets for 4s"
+          }
+        ],
+        "star_upgrades": [
+          {
+            "star": 1,
+            "template": "Deals {0}% more damage.",
+            "args": [
+              "35"
+            ],
+            "text": "Deals 35% more damage."
+          },
+          {
+            "star": 2,
+            "template": "Bonus damage is increased to {0}%.",
+            "args": [
+              "75"
+            ],
+            "text": "Bonus damage is increased to 75%."
+          },
+          {
+            "star": 3,
+            "template": "Bonus damage is increased to {0}%.",
+            "args": [
+              "125"
+            ],
+            "text": "Bonus damage is increased to 125%."
+          },
+          {
+            "star": 4,
+            "template": "Bonus damage is increased to {0}%.",
+            "args": [
+              "190"
+            ],
+            "text": "Bonus damage is increased to 190%."
+          },
+          {
+            "star": 5,
+            "template": "Bonus damage is increased to {0}%.",
+            "args": [
+              "275"
+            ],
+            "text": "Bonus damage is increased to 275%."
+          }
+        ],
+        "keywords": []
+      },
+      {
+        "slot": 3,
+        "group_id": 3100130,
+        "type": 3,
+        "type_name": "Passive",
+        "name": "Agile Evasion",
+        "name_in_client": true,
+        "effect_type": null,
+        "effect_type_source": null,
+        "is_pve_only": true,
+        "cooldown_s": 0.0,
+        "cooldown_ms": 0,
+        "cooldown": "Passive",
+        "unlock": "Hero Lv. 21",
+        "unlock_level": 21,
+        "unlock_star": 0,
+        "icon": "../assets/heroes/skills/31001_3.webp",
+        "icon_sprite": "skill_icon_common1",
+        "gear_upgrades": [],
+        "description": "During battle, reduces damage taken from monsters by 37%, and additionally reduces all damage taken by 20%",
+        "description_in_client": true,
+        "template": "During battle, reduces damage taken from monsters by {0}, and additionally reduces all damage taken by {1}",
+        "by_star": [
+          {
+            "star": 0,
+            "skill_level": 1,
+            "args": [
+              "8.3%",
+              "4.2%"
+            ],
+            "text": "During battle, reduces damage taken from monsters by 8.3%, and additionally reduces all damage taken by 4.2%"
+          },
+          {
+            "star": 1,
+            "skill_level": 1,
+            "args": [
+              "12.3%",
+              "6.2%"
+            ],
+            "text": "During battle, reduces damage taken from monsters by 12.3%, and additionally reduces all damage taken by 6.2%"
+          },
+          {
+            "star": 2,
+            "skill_level": 5,
+            "args": [
+              "17.5%",
+              "9%"
+            ],
+            "text": "During battle, reduces damage taken from monsters by 17.5%, and additionally reduces all damage taken by 9%"
+          },
+          {
+            "star": 3,
+            "skill_level": 10,
+            "args": [
+              "23%",
+              "12%"
+            ],
+            "text": "During battle, reduces damage taken from monsters by 23%, and additionally reduces all damage taken by 12%"
+          },
+          {
+            "star": 4,
+            "skill_level": 20,
+            "args": [
+              "30%",
+              "16%"
+            ],
+            "text": "During battle, reduces damage taken from monsters by 30%, and additionally reduces all damage taken by 16%"
+          },
+          {
+            "star": 5,
+            "skill_level": 30,
+            "args": [
+              "37%",
+              "20%"
+            ],
+            "text": "During battle, reduces damage taken from monsters by 37%, and additionally reduces all damage taken by 20%"
+          }
+        ],
+        "star_upgrades": [
+          {
+            "star": 1,
+            "template": "Damage taken from monsters is additionally reduced by {0}%, and own damage taken is additionally reduced by {1}%.",
+            "args": [
+              "4",
+              "2"
+            ],
+            "text": "Damage taken from monsters is additionally reduced by 4%, and own damage taken is additionally reduced by 2%."
+          },
+          {
+            "star": 2,
+            "template": "Increases bonus effect to {0}%.",
+            "args": [
+              "8% and 4"
+            ],
+            "text": "Increases bonus effect to 8% and 4%."
+          },
+          {
+            "star": 3,
+            "template": "Increases bonus effect to {0}%.",
+            "args": [
+              "12% and 6"
+            ],
+            "text": "Increases bonus effect to 12% and 6%."
+          },
+          {
+            "star": 4,
+            "template": "Increases bonus effect to {0}%.",
+            "args": [
+              "16% and 8"
+            ],
+            "text": "Increases bonus effect to 16% and 8%."
+          },
+          {
+            "star": 5,
+            "template": "Increases bonus effect to {0}%.",
+            "args": [
+              "20% and 10"
+            ],
+            "text": "Increases bonus effect to 20% and 10%."
+          }
+        ],
+        "keywords": []
+      },
+      {
+        "slot": 4,
+        "group_id": 3100140,
+        "type": 4,
+        "type_name": "Specialty",
+        "name": "Wasteland Wanderer",
+        "name_in_client": true,
+        "effect_type": null,
+        "effect_type_source": null,
+        "is_pve_only": false,
+        "cooldown_s": 0.0,
+        "cooldown_ms": 0,
+        "cooldown": "Passive",
+        "unlock": "Hero Lv. 31 · 4★",
+        "unlock_level": 31,
+        "unlock_star": 4,
+        "icon": "../assets/heroes/skills/31001_4.webp",
+        "icon_sprite": "skill_icon_common0",
+        "gear_upgrades": [],
+        "description": "Increases ATK, DEF, and HP by 20%. Increases Skill Cooldown Speed by 10%.",
+        "description_in_client": true
+      }
+    ],
+    "exclusive_gear": null,
+    "insight": {
+      "focus": "pvp",
+      "position": "front",
+      "tags": [
+        "UR upgrade",
+        "Weakens enemy ATK",
+        "Damage reduction"
+      ],
+      "summary": "UR Toxina: the Season 2 upgrade of SSR Toxina, raising her venom shot damage and adding 20% all-damage reduction for PvP.",
+      "tips": [
+        "In Season 2, SSR Toxina (#30001) is upgraded to this UR version and UR Toxina replaces her.",
+        "Corrosive Venom Torrent deals 1,183.7% ATK at 5★ Lv. 30 (vs. 609.1% for SSR) and applies Attack Down (-10% ATK for 4s).",
+        "Agile Evasion keeps 37% monster damage reduction and adds 20% all-damage reduction against all enemies."
+      ]
+    }
+  },
+  {
     "id": 31003,
     "damage_type": "Physical",
     "name": "Aria",
@@ -6958,16 +7538,16 @@
       },
       "all": {
         "hp": {
-          "rank": 15,
-          "of": 31
+          "rank": 16,
+          "of": 32
         },
         "attack": {
           "rank": 7,
-          "of": 31
+          "of": 32
         },
         "defense": {
-          "rank": 10,
-          "of": 31
+          "rank": 11,
+          "of": 32
         }
       }
     },
@@ -7455,16 +8035,16 @@
       },
       "all": {
         "hp": {
-          "rank": 31,
-          "of": 31
+          "rank": 32,
+          "of": 32
         },
         "attack": {
-          "rank": 25,
-          "of": 31
+          "rank": 26,
+          "of": 32
         },
         "defense": {
-          "rank": 31,
-          "of": 31
+          "rank": 32,
+          "of": 32
         }
       }
     },
@@ -7828,16 +8408,16 @@
       },
       "all": {
         "hp": {
-          "rank": 11,
-          "of": 31
+          "rank": 12,
+          "of": 32
         },
         "attack": {
-          "rank": 31,
-          "of": 31
+          "rank": 32,
+          "of": 32
         },
         "defense": {
-          "rank": 29,
-          "of": 31
+          "rank": 30,
+          "of": 32
         }
       }
     },
@@ -8201,16 +8781,16 @@
       },
       "all": {
         "hp": {
-          "rank": 24,
-          "of": 31
+          "rank": 25,
+          "of": 32
         },
         "attack": {
           "rank": 17,
-          "of": 31
+          "of": 32
         },
         "defense": {
-          "rank": 23,
-          "of": 31
+          "rank": 24,
+          "of": 32
         }
       }
     },
@@ -8685,29 +9265,29 @@
       "peers": {
         "hp": {
           "rank": 2,
-          "of": 6
+          "of": 7
         },
         "attack": {
-          "rank": 5,
-          "of": 6
+          "rank": 6,
+          "of": 7
         },
         "defense": {
           "rank": 2,
-          "of": 6
+          "of": 7
         }
       },
       "all": {
         "hp": {
           "rank": 2,
-          "of": 31
+          "of": 32
         },
         "attack": {
-          "rank": 22,
-          "of": 31
+          "rank": 23,
+          "of": 32
         },
         "defense": {
           "rank": 2,
-          "of": 31
+          "of": 32
         }
       }
     },
@@ -9192,16 +9772,16 @@
       },
       "all": {
         "hp": {
-          "rank": 12,
-          "of": 31
+          "rank": 13,
+          "of": 32
         },
         "attack": {
           "rank": 10,
-          "of": 31
+          "of": 32
         },
         "defense": {
-          "rank": 7,
-          "of": 31
+          "rank": 8,
+          "of": 32
         }
       }
     },
@@ -9691,16 +10271,16 @@
       },
       "all": {
         "hp": {
-          "rank": 21,
-          "of": 31
+          "rank": 22,
+          "of": 32
         },
         "attack": {
           "rank": 1,
-          "of": 31
+          "of": 32
         },
         "defense": {
-          "rank": 16,
-          "of": 31
+          "rank": 17,
+          "of": 32
         }
       }
     },
@@ -10174,29 +10754,29 @@
       "peers": {
         "hp": {
           "rank": 1,
-          "of": 6
+          "of": 7
         },
         "attack": {
-          "rank": 6,
-          "of": 6
+          "rank": 7,
+          "of": 7
         },
         "defense": {
           "rank": 1,
-          "of": 6
+          "of": 7
         }
       },
       "all": {
         "hp": {
           "rank": 1,
-          "of": 31
+          "of": 32
         },
         "attack": {
-          "rank": 24,
-          "of": 31
+          "rank": 25,
+          "of": 32
         },
         "defense": {
           "rank": 1,
-          "of": 31
+          "of": 32
         }
       }
     },
@@ -10240,7 +10820,11 @@
         "unlock_star": 0,
         "icon": "../assets/heroes/skills/50004_1.webp",
         "icon_sprite": "skill_icon_common15",
-        "gear_upgrades": [],
+        "gear_upgrades": [
+          {
+            "weapon_level": 1
+          }
+        ],
         "description": "Attacks enemies with a submachine gun, dealing damage equal to 317.76% ATK.",
         "description_in_client": true,
         "template": "Attacks enemies with a submachine gun, dealing damage equal to {0} ATK.",
@@ -10368,7 +10952,11 @@
         "unlock_star": 0,
         "icon": "../assets/heroes/skills/50004_2.webp",
         "icon_sprite": "skill_icon_common16",
-        "gear_upgrades": [],
+        "gear_upgrades": [
+          {
+            "weapon_level": 10
+          }
+        ],
         "description": "Throws sonic grenades at all enemies, dealingPhysical DMGequal to 188.1% ATK and reducing their Radiation DMG by 15.3% for 5s.",
         "description_in_client": true,
         "template": "Throws sonic grenades at all enemies, dealingPhysical DMGequal to {0} ATK and reducing their Radiation DMG by {2} for 5s.",
@@ -10624,7 +11212,75 @@
         "description_in_client": true
       }
     ],
-    "exclusive_gear": null,
+    "exclusive_gear": {
+      "gear_id": 50004,
+      "weapon_icon": "../assets/heroes/ui/weapon_50004.webp",
+      "hero_art": "../assets/heroes/super_50004.webp",
+      "season_day": 17,
+      "level_cap": 30,
+      "shards_per_level_curve": 2830,
+      "strengthen_levels": 300,
+      "strengthen_shards": 13500,
+      "max_level_bonus": {
+        "Hero HP": 702792.09,
+        "Hero ATK": 8365.5,
+        "Hero DEF": 4182.75,
+        "DMG Resistance": 0.05
+      },
+      "skill_caps_at_max": [
+        40,
+        40,
+        40,
+        1
+      ],
+      "max_strengthen_personal": {
+        "Hero HP": 252000,
+        "Hero ATK": 10500,
+        "Hero DEF": 900
+      },
+      "max_strengthen_all_heroes": {
+        "Hero HP": 90000,
+        "Hero ATK": 1800,
+        "Hero DEF": 450
+      },
+      "keywords": [],
+      "skills": [
+        {
+          "name": "Tactical Submachine Gun II",
+          "description": "While Becca is alive on the battlefield, additionally reduces all enemies' auto attack damage by 12%.",
+          "icon": "../assets/heroes/skills/50004_gear_5.webp"
+        },
+        {
+          "name": "Sonic Boom II",
+          "description": "When Becca casts her battle skill, she additionally attacks 1 back-row enemy, dealing Physical DMG equal to 360% ATK and reducing that target's ATK by 15% for 5s.",
+          "icon": "../assets/heroes/skills/50004_gear_6.webp"
+        },
+        {
+          "name": "[Faction Boost] Tactical Mastery",
+          "description": "In battle, increases Life, Attack, and Defense of all allied Tactical Heroes by 7.5%",
+          "icon": "../assets/heroes/skills/50004_gear_7.webp"
+        },
+        {
+          "name": "Noise Wave Robot",
+          "description": "On Bekka's 2nd battle skill or defeat, releases a Noise Wave Robot (max 1), reducing all enemies' auto attack damage by 8% for the battle. It dives at the enemy with the highest current ATK, self-destructs, deals 360% ATK Physical DMG, and reduces their ATK by 15% for 5s.",
+          "icon": "../assets/heroes/skills/50004_gear_8.webp"
+        }
+      ],
+      "upgraded_skills": [
+        {
+          "slot": 1,
+          "name": "Tactical Submachine Gun II",
+          "at_max": "Attacks enemies with a submachine gun, dealing damage equal to 317.76% ATK. While Becca is alive on the battlefield, additionally reduces all enemies' auto attack damage by 12%.",
+          "icon": "../assets/heroes/skills/50004_gear_1.webp"
+        },
+        {
+          "slot": 2,
+          "name": "Sonic Boom II",
+          "at_max": "Throws sonic grenades at all enemies, dealing Physical DMG equal to 188.1% ATK and reducing their Radiation DMG by 15.3% for 5s. When Becca casts her battle skill, she additionally attacks 1 back-row enemy, dealing Physical DMG equal to 360% ATK and reducing that target's ATK by 15% for 5s.",
+          "icon": "../assets/heroes/skills/50004_gear_2.webp"
+        }
+      ]
+    },
     "insight": {
       "focus": "pvp",
       "position": "front",
@@ -10671,30 +11327,30 @@
       "peer_scope": "UR Frontline",
       "peers": {
         "hp": {
-          "rank": 4,
-          "of": 6
+          "rank": 5,
+          "of": 7
         },
         "attack": {
           "rank": 3,
-          "of": 6
+          "of": 7
         },
         "defense": {
-          "rank": 4,
-          "of": 6
+          "rank": 5,
+          "of": 7
         }
       },
       "all": {
         "hp": {
-          "rank": 4,
-          "of": 31
+          "rank": 5,
+          "of": 32
         },
         "attack": {
           "rank": 19,
-          "of": 31
+          "of": 32
         },
         "defense": {
-          "rank": 4,
-          "of": 31
+          "rank": 5,
+          "of": 32
         }
       }
     },
@@ -11181,16 +11837,16 @@
       },
       "all": {
         "hp": {
-          "rank": 14,
-          "of": 31
+          "rank": 15,
+          "of": 32
         },
         "attack": {
           "rank": 8,
-          "of": 31
+          "of": 32
         },
         "defense": {
-          "rank": 9,
-          "of": 31
+          "rank": 10,
+          "of": 32
         }
       }
     },
@@ -11764,16 +12420,16 @@
       },
       "all": {
         "hp": {
-          "rank": 17,
-          "of": 31
+          "rank": 18,
+          "of": 32
         },
         "attack": {
           "rank": 5,
-          "of": 31
+          "of": 32
         },
         "defense": {
-          "rank": 12,
-          "of": 31
+          "rank": 13,
+          "of": 32
         }
       }
     },
@@ -12266,16 +12922,16 @@
       },
       "all": {
         "hp": {
-          "rank": 13,
-          "of": 31
+          "rank": 14,
+          "of": 32
         },
         "attack": {
           "rank": 9,
-          "of": 31
+          "of": 32
         },
         "defense": {
-          "rank": 8,
-          "of": 31
+          "rank": 9,
+          "of": 32
         }
       }
     },
@@ -12749,30 +13405,30 @@
       "peer_scope": "UR Frontline",
       "peers": {
         "hp": {
-          "rank": 6,
-          "of": 6
+          "rank": 7,
+          "of": 7
         },
         "attack": {
           "rank": 1,
-          "of": 6
+          "of": 7
         },
         "defense": {
-          "rank": 6,
-          "of": 6
+          "rank": 7,
+          "of": 7
         }
       },
       "all": {
         "hp": {
-          "rank": 6,
-          "of": 31
+          "rank": 7,
+          "of": 32
         },
         "attack": {
           "rank": 13,
-          "of": 31
+          "of": 32
         },
         "defense": {
-          "rank": 6,
-          "of": 31
+          "rank": 7,
+          "of": 32
         }
       }
     },
@@ -13248,30 +13904,30 @@
       "peer_scope": "UR Frontline",
       "peers": {
         "hp": {
-          "rank": 5,
-          "of": 6
+          "rank": 6,
+          "of": 7
         },
         "attack": {
           "rank": 2,
-          "of": 6
+          "of": 7
         },
         "defense": {
-          "rank": 5,
-          "of": 6
+          "rank": 6,
+          "of": 7
         }
       },
       "all": {
         "hp": {
-          "rank": 5,
-          "of": 31
+          "rank": 6,
+          "of": 32
         },
         "attack": {
           "rank": 18,
-          "of": 31
+          "of": 32
         },
         "defense": {
-          "rank": 5,
-          "of": 31
+          "rank": 6,
+          "of": 32
         }
       }
     },
@@ -13758,16 +14414,16 @@
       },
       "all": {
         "hp": {
-          "rank": 20,
-          "of": 31
+          "rank": 21,
+          "of": 32
         },
         "attack": {
           "rank": 2,
-          "of": 31
+          "of": 32
         },
         "defense": {
-          "rank": 15,
-          "of": 31
+          "rank": 16,
+          "of": 32
         }
       }
     },
@@ -14340,16 +14996,16 @@
       },
       "all": {
         "hp": {
-          "rank": 16,
-          "of": 31
+          "rank": 17,
+          "of": 32
         },
         "attack": {
           "rank": 6,
-          "of": 31
+          "of": 32
         },
         "defense": {
-          "rank": 11,
-          "of": 31
+          "rank": 12,
+          "of": 32
         }
       }
     },
@@ -14393,7 +15049,11 @@
         "unlock_star": 0,
         "icon": "../assets/heroes/skills/50012_1.webp",
         "icon_sprite": "skill_icon_common15",
-        "gear_upgrades": [],
+        "gear_upgrades": [
+          {
+            "weapon_level": 1
+          }
+        ],
         "description": "Attacks the enemy with the lowest HP percentage with an SMG, dealing damage equal to 419.64% ATK.",
         "description_in_client": true,
         "template": "Attacks the enemy with the lowest HP percentage with an SMG, dealing damage equal to {0} ATK.",
@@ -14501,7 +15161,12 @@
             "text": "Bonus damage is increased to 265%."
           }
         ],
-        "keywords": []
+        "keywords": [
+          {
+            "name": "Bleed",
+            "text": "Deals continuous damage equal to 10% of Viktor's ATK every second for 10s. Each enemy unit can receive stacks equal to 1x the number of allied Assault Heroes, up to 5 stacks"
+          }
+        ]
       },
       {
         "slot": 2,
@@ -14521,7 +15186,11 @@
         "unlock_star": 0,
         "icon": "../assets/heroes/skills/50012_2.webp",
         "icon_sprite": "Hero_Victor_skill_02",
-        "gear_upgrades": [],
+        "gear_upgrades": [
+          {
+            "weapon_level": 10
+          }
+        ],
         "description": "Tosses blades at random enemies 3 times, dealing damage equal to 797.5% ATK.",
         "description_in_client": true,
         "template": "Tosses blades at random enemies 3 times, dealing damage equal to {0} ATK.",
@@ -14776,7 +15445,75 @@
         "description_in_client": true
       }
     ],
-    "exclusive_gear": null,
+    "exclusive_gear": {
+      "gear_id": 50012,
+      "weapon_icon": "../assets/heroes/ui/weapon_50012.webp",
+      "hero_art": "../assets/heroes/super_50012.webp",
+      "season_day": 38,
+      "level_cap": 30,
+      "shards_per_level_curve": 2830,
+      "strengthen_levels": 300,
+      "strengthen_shards": 13500,
+      "max_level_bonus": {
+        "Hero HP": 702792.09,
+        "Hero ATK": 8365.5,
+        "Hero DEF": 4182.75,
+        "DMG Resistance": 0.05
+      },
+      "skill_caps_at_max": [
+        40,
+        40,
+        40,
+        1
+      ],
+      "max_strengthen_personal": {
+        "Hero HP": 252000,
+        "Hero ATK": 10500,
+        "Hero DEF": 900
+      },
+      "max_strengthen_all_heroes": {
+        "Hero HP": 90000,
+        "Hero ATK": 1800,
+        "Hero DEF": 450
+      },
+      "keywords": [],
+      "skills": [
+        {
+          "name": "Cartridge Submachine Gun II",
+          "description": "Viktor's auto attacks apply 1 stack of [Bleed] to the target",
+          "icon": "../assets/heroes/skills/50012_gear_5.webp"
+        },
+        {
+          "name": "Ingenious Blade Wheel II",
+          "description": "Viktor's combat skill applies 1 stack of [Bleed] to the target, while reducing all damage he receives by 5%",
+          "icon": "../assets/heroes/skills/50012_gear_6.webp"
+        },
+        {
+          "name": "[Faction Boost] Assault Vanguard",
+          "description": "In battle, increase all Assault Heroes' HP, Attack, and Defense by 7.5%",
+          "icon": "../assets/heroes/skills/50012_gear_7.webp"
+        },
+        {
+          "name": "Relentless Pursuit",
+          "description": "When Viktor casts his combat skill, he additionally deals physical damage equal to 800% ATK once to the enemy unit with the most [Bleed] stacks.",
+          "icon": "../assets/heroes/skills/50012_gear_8.webp"
+        }
+      ],
+      "upgraded_skills": [
+        {
+          "slot": 1,
+          "name": "Cartridge Submachine Gun II",
+          "at_max": "Uses a submachine gun to attack the enemy with the lowest remaining HP percentage, dealing physical damage equal to 422.64% ATK and applying 1 stack of [Bleed]",
+          "icon": "../assets/heroes/skills/50012_gear_1.webp"
+        },
+        {
+          "slot": 2,
+          "name": "Ingenious Blade Wheel II",
+          "at_max": "Throws a blade wheel to randomly attack enemies 3 times, dealing physical damage equal to 799.13% ATK and applying 1 stack of [Bleed] to the target; also reduces all damage taken by 5%. Lasts until the end of battle and cannot stack.",
+          "icon": "../assets/heroes/skills/50012_gear_2.webp"
+        }
+      ]
+    },
     "insight": {
       "focus": "pvp",
       "position": "back",
@@ -14836,16 +15573,16 @@
       },
       "all": {
         "hp": {
-          "rank": 18,
-          "of": 31
+          "rank": 19,
+          "of": 32
         },
         "attack": {
           "rank": 4,
-          "of": 31
+          "of": 32
         },
         "defense": {
-          "rank": 13,
-          "of": 31
+          "rank": 14,
+          "of": 32
         }
       }
     },

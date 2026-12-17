@@ -89,3 +89,8 @@ All Tier 1–3 post-launch artwork exports, existing-page upgrades, and new inte
 - All figures reflect **Android global build `362` (`1.44.05`)** plus its live downloaded YooAsset catalog **`P1_V202612130146`** captured on `2026-12-13`.
 - Server-side feature switches, A/B tests (`ABTestGroup`/`ABTestLabel`), live server event calendars, and any future APK update (`1.45+`) remain external to this static catalog snapshot.
 - `3` config tables (`SlgArmyAttr`, `SlgMonsterAttr`, `DialogNpc`) fall outside `tools/lua54_tables.py`'s bounded literal-table parser (`SlgArmyAttr`/`SlgMonsterAttr` exceed the chunk bound and are byte-identical to `V202611261500`; `DialogNpc` changed in bytes and uses opcode `9`).
+
+## 6. Live Catalog `P1_V202612161817` Update (2026-12-16)
+
+- **Snapshot JSON**: [`data/post-launch-catalog-V202612161817.json`](../data/post-launch-catalog-V202612161817.json) (`10,356` bundles, `21,181` assets, `800` Lua config tables: `+43` added tables, `206` table updates vs `V202612130146`).
+- **Key Additions**: UR Toxina (`HeroInfo[31001]`), 3 new Season 2 Exclusive Weapons (`Arnold`, `Bekka`, `Victor`), Season 2 Polar Storm tables (`BFPersonalFurnace`, `BFTitaniumAlloyFactory`, `SeasonSnowActivity`, `RestartNuclearFurnaceTask`, `CampContest*`, `RadarEventSurvive`/`Chest`/`New`, buildings `20016`–`20025`), Career Skills expanded (`53 -> 80`), and Capitol Fort badges `301`/`302`.

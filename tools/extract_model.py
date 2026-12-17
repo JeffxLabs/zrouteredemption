@@ -606,11 +606,11 @@ def check(out_dir):
     manifest = json.loads((out_dir / "model-manifest.json").read_text(encoding="utf-8"))
     modern = manifest['source'].get('version_code') == 362
     counts = tuple(len(progression[k]) for k in ('buildings', 'research', 'benefits'))
-    assert counts == ((116, 332, 360) if modern else (99, 328, 359)), counts
+    assert counts == ((126, 332, 392) if modern else (99, 328, 359)), counts
     assert progression["construction_modifiers"]["vip_building_speed_percent_by_level"] == [0, 0, 0, 10, 10, 20, 20, 30, 30, 40, 40, 50, 50, 50, 50, 50, 50, 50, 50]
-    assert len(resources["world_resource_nodes"]) == 190 and len(resources["world_search_categories"]) == (22 if modern else 20)
+    assert len(resources["world_resource_nodes"]) == (226 if modern else 190) and len(resources["world_search_categories"]) == (31 if modern else 20)
     assert len(resources["producer_buildings"]) == 6 and len(resources["speedups"]) == 40
-    assert len(heroes["playable_heroes"]) == 32 and len(heroes["star_curve"]) == 26 and len(heroes["exclusive_gear"]) == 3
+    assert len(heroes["playable_heroes"]) == 33 and len(heroes["star_curve"]) == 26 and len(heroes["exclusive_gear"]) == 6
     assert len(equipment["equipment"]) == 16
     assert sum(len(item["strengthen_levels"]) for item in equipment["equipment"]) == 356
     assert sum(len(item["promotion_levels"]) for item in equipment["equipment"]) == 104
@@ -619,7 +619,7 @@ def check(out_dir):
     base = next(item for item in progression["buildings"] if item["id"] == 1001)
     assert base["name"] == "Base" and len(base["levels"]) == 30 and base["levels"][-1]["level"] == 30
     assert manifest["tables"]["EquipmentBase"]["rows"] == 16
-    assert manifest["coverage"]["buildings_with_incomplete_level_rows"] == ([10044, 10045, 10046, 10047, 10048, 10049, 20002, 20014] if modern else [20002, 20014])
+    assert manifest["coverage"]["buildings_with_incomplete_level_rows"] == ([10047, 10048, 10049, 20002, 20014] if modern else [20002, 20014])
     assert manifest["coverage"]["unmapped_world_resource_type_ids"] == [51, 52, 53]
     assert all(
         not level["static_optimizer_supported"]
@@ -632,7 +632,7 @@ def check(out_dir):
         if level["requires_external_state"]
     )
     check_base(out_dir)
-    print(f'ok: {counts[0]} buildings, {counts[1]} research techs, 32 heroes, 16 equipment bases, 190 resource nodes')
+    print(f'ok: {counts[0]} buildings, {counts[1]} research techs, {len(heroes["playable_heroes"])} heroes, 16 equipment bases, {len(resources["world_resource_nodes"])} resource nodes')
 
 
 def main():
