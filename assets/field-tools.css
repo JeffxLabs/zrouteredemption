@@ -134,6 +134,7 @@ html.day .map-stage{background:radial-gradient(circle at 50% 45%,#eaf1f8,#dae5f0
 @media(max-width:899px){.fieldmain .jump,.jump{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-bottom:16px}.jump::-webkit-scrollbar{display:none}.jump a{flex:none;white-space:nowrap}}
 /* The game has no icon for moving into the Dark Zone, so that card crops its guide picture */
 #mv-sources img[src$="volcano-guide-2.webp"]{object-fit:cover;object-position:50% 45%;border-radius:10px}
+.survivor-table td:nth-child(4){white-space:nowrap}
 /* Survivor rows become cards on phones and the folded Fold */
 @media(max-width:620px){
   .survivor-table,.survivor-table tbody{display:block;width:100%}
