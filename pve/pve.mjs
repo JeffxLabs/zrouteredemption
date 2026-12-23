@@ -169,24 +169,26 @@ function renderDoomsday() {
   // Lightweight SVG power curve (sampled every 6 stages + final)
   const maxPwr = stages.length ? stages[stages.length - 1][1] : 1;
   const pts = [];
+  // Drawn at the box's own width, so the labels stay their real size on every screen.
+  const W = Math.max(240, ($('dd-chart').clientWidth || 384) - 24), span = W - 32;
   for (let i = 0; i < stages.length; i += 6) {
     const [st, rec] = stages[i];
-    const x = 16 + ((st - 1) / Math.max(1, stages.length - 1)) * 328;
+    const x = 16 + ((st - 1) / Math.max(1, stages.length - 1)) * span;
     const y = 134 - (rec / maxPwr) * 114;
     pts.push(`${x.toFixed(1)},${y.toFixed(1)}`);
   }
   if (stages.length) {
     const [st, rec] = stages[stages.length - 1];
-    pts.push(`${(16 + ((st - 1) / Math.max(1, stages.length - 1)) * 328).toFixed(1)},${(134 - (rec / maxPwr) * 114).toFixed(1)}`);
+    pts.push(`${(16 + ((st - 1) / Math.max(1, stages.length - 1)) * span).toFixed(1)},${(134 - (rec / maxPwr) * 114).toFixed(1)}`);
   }
   const myY = Math.max(14, Math.min(134, 134 - (myPower / maxPwr) * 114));
   $('dd-chart').innerHTML = `
-    <svg viewBox="0 0 360 150" aria-label="Doomsday 360-stage recommended power curve">
-      <line x1="16" y1="134" x2="344" y2="134" stroke="#678da3" stroke-opacity=".35" />
+    <svg viewBox="0 0 ${W} 150" aria-label="Doomsday 360-stage recommended power curve">
+      <line x1="16" y1="134" x2="${W - 16}" y2="134" stroke="#678da3" stroke-opacity=".35" />
       <polyline fill="none" stroke="#5ab4ff" stroke-width="2.5" points="${pts.join(' ')}" />
-      <line x1="16" y1="${myY.toFixed(1)}" x2="344" y2="${myY.toFixed(1)}" stroke="#45c176" stroke-width="1.6" stroke-dasharray="5 3" />
-      <text x="20" y="${Math.max(12, myY - 4).toFixed(1)}" fill="#45c176" font-size="9" font-weight="700">Your Squad (${fmtCompact(myPower)})</text>
-      <text x="342" y="145" text-anchor="end" fill="#9fb3c8" font-size="8.5">Stage 360 (${fmtCompact(maxPwr)})</text>
+      <line x1="16" y1="${myY.toFixed(1)}" x2="${W - 16}" y2="${myY.toFixed(1)}" stroke="#45c176" stroke-width="1.6" stroke-dasharray="5 3" />
+      <text x="20" y="${Math.max(12, myY - 4).toFixed(1)}" fill="#45c176" font-size="11" font-weight="700">Your Squad (${fmtCompact(myPower)})</text>
+      <text x="${W - 18}" y="145" text-anchor="end" fill="#9fb3c8" font-size="11">Stage 360 (${fmtCompact(maxPwr)})</text>
     </svg>
   `;
 
@@ -312,6 +314,12 @@ async function init() {
     if (saved.huHours) $('hu-hours').value = saved.huHours;
     if (saved.ffGroup) $('ff-group').value = saved.ffGroup;
 
+    // Redraw the power curve when its box gets a width (it starts off screen) or changes size.
+    let chartWidth = 0;
+    new ResizeObserver(([entry]) => {
+      const width = Math.round(entry.contentRect.width);
+      if (width && Math.abs(width - chartWidth) > 8) { chartWidth = width; renderDoomsday(); }
+    }).observe($('dd-chart'));
     for (const id of ['my-power', 'pve-sort']) {
       $(id).addEventListener('input', () => { renderMonsters(); renderRallies(); renderDoomsday(); savePveState(); });
       $(id).addEventListener('change', () => { renderMonsters(); renderRallies(); renderDoomsday(); savePveState(); });

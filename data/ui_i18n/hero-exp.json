@@ -55,16 +55,16 @@
       "ko": "사이트 탐색",
       "zh": "网站导航"
     },
-    "Z Route Hero EXP": {
-      "fr": "Z Route EXP des héros",
-      "ru": "Z Route: опыт героев",
-      "tr": "Z Route Kahraman EXP",
-      "pl": "Z Route: EXP bohaterów",
-      "es": "Z Route EXP de héroes",
-      "pt": "Z Route EXP de heróis",
-      "de": "Z Route Helden-EP",
-      "ko": "Z Route 영웅 경험치",
-      "zh": "Z Route 英雄经验"
+    "Hero EXP · ZR:Reference": {
+      "fr": "EXP des héros · ZR:Reference",
+      "ru": "Опыт героев · ZR:Reference",
+      "tr": "Kahraman EXP · ZR:Reference",
+      "pl": "EXP bohaterów · ZR:Reference",
+      "es": "EXP de héroes · ZR:Reference",
+      "pt": "EXP de heróis · ZR:Reference",
+      "de": "Helden-EXP · ZR:Reference",
+      "ko": "영웅 경험치 · ZR:Reference",
+      "zh": "英雄经验 · ZR:Reference"
     },
     "Z Route: Redemption Hero EXP calculator from the game's level table: EXP per level, HQ level caps, EXP chests and Alliance Competition points.": {
       "fr": "Calculateur d'EXP des héros de Z Route: Redemption, basé sur le tableau des niveaux du jeu : EXP par niveau, limites de niveau selon le HQ, coffres d'EXP et points du Concours d'alliance.",

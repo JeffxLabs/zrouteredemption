@@ -10,21 +10,21 @@
   <meta name="apple-mobile-web-app-title" content="Z Route Codes">
   <link rel="manifest" href="../manifest.webmanifest">
   <link rel="icon" href="../assets/ui/chips.webp" type="image/webp">
-  <title>Z Route Promo Codes · Gift Redemption</title>
+  <title>Promo codes · ZR:Reference</title>
   <style>
     :root {
       --bg: #000000;
-      --surface: #0c0c0f;
-      --surface-2: #16161a;
-      --surface-3: #222227;
+      --surface: #0a0a0b;
+      --surface-2: #111113;
+      --surface-3: #18181b;
       --card-used-bg: #070709;
-      --border: rgba(255, 255, 255, 0.09);
-      --border-strong: rgba(255, 255, 255, 0.16);
-      --text-main: #f3f4f6;
-      --text-muted: #9898a2;
-      --accent: #0a84ff;
-      --accent-soft: rgba(10, 132, 255, 0.16);
-      --accent-gradient: linear-gradient(135deg, #0a84ff, #00b8ff);
+      --border: #1d1d20;
+      --border-strong: #2a2a2f;
+      --text-main: #f4f4f5;
+      --text-muted: #a1a1aa;
+      --accent: #5ab4ff;
+      --accent-soft: rgba(90, 180, 255, 0.16);
+      --accent-gradient: #f4f4f5;
       --green: #30d158;
       --green-soft: rgba(48, 209, 88, 0.15);
       --amber: #ff9f0a;
@@ -45,16 +45,16 @@
     }
 
     html.day {
-      --bg: #f2f2f7;
+      --bg: #f5f5f6;
       --surface: #ffffff;
-      --surface-2: #e5e5ea;
-      --surface-3: #d8d8df;
+      --surface-2: #f4f4f5;
+      --surface-3: #ececee;
       --card-used-bg: #ebebf0;
-      --border: rgba(0, 0, 0, 0.09);
-      --border-strong: rgba(0, 0, 0, 0.16);
-      --text-main: #111114;
-      --text-muted: #5c5c66;
-      --accent-soft: rgba(10, 132, 255, 0.12);
+      --border: #e4e4e7;
+      --border-strong: #d4d4d8;
+      --text-main: #18181b;
+      --text-muted: #52525b;
+      --accent-soft: rgba(11, 107, 203, 0.12);
       --green: #1e9e42;
       --green-soft: rgba(30, 158, 66, 0.12);
       --amber: #c97200;
@@ -62,6 +62,8 @@
       --red: #d92d20;
       --red-soft: rgba(217, 45, 32, 0.12);
       --nav-bg: rgba(249, 249, 251, 0.9);
+      --accent: #0b6bcb;
+      --accent-gradient: #18181b;
     }
 
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -72,97 +74,13 @@
       padding: 0;
       background: var(--bg);
       color: var(--text-main);
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       min-height: 100vh;
-      padding-top: calc(var(--safe-top) + 56px);
-      padding-bottom: calc(var(--safe-bottom) + 78px);
     }
 
     :focus-visible {
       outline: 2px solid var(--accent);
       outline-offset: 2px;
-    }
-
-    /* Fixed Glass Header */
-    .app-header {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 100;
-      background: var(--nav-bg);
-      backdrop-filter: blur(24px) saturate(180%);
-      -webkit-backdrop-filter: blur(24px) saturate(180%);
-      border-bottom: 1px solid var(--border);
-      padding-top: var(--safe-top);
-    }
-    .header-inner {
-      max-width: 1440px;
-      margin: 0 auto;
-      height: 52px;
-      padding: 0 16px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-    .header-title {
-      font-size: 16px;
-      font-weight: 700;
-      letter-spacing: -0.3px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      min-width: 0;
-    }
-    .header-title .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: inherit;
-      text-decoration: none;
-      white-space: nowrap;
-    }
-    .header-title .brand img { width: 22px; height: 22px; object-fit: contain; }
-    .header-badge {
-      font-size: 11px;
-      font-weight: 700;
-      background: var(--accent-soft);
-      color: var(--accent);
-      padding: 3px 8px;
-      border-radius: 999px;
-      white-space: nowrap;
-    }
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-shrink: 0;
-    }
-    .icon-btn {
-      background: var(--s1);
-      border: 1px solid var(--line2);
-      color: var(--text-main);
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
-      display: grid;
-      place-items: center;
-      font-size: 15px;
-      cursor: pointer;
-      transition: transform 0.15s ease, border-color 0.15s ease;
-    }
-    .icon-btn:active { transform: scale(0.92); }
-    .language-control select {
-      background: var(--s1);
-      border: 1px solid var(--line2);
-      color: var(--text-main);
-      border-radius: 10px;
-      height: 34px;
-      padding: 0 10px;
-      font-size: 12px;
-      font-weight: 650;
-      cursor: pointer;
     }
 
     /* Main Container */
@@ -231,10 +149,9 @@
     .btn:disabled { opacity: 0.45; cursor: not-allowed; transform: none; }
     .btn-primary {
       background: var(--accent-gradient);
-      color: #ffffff;
+      color: var(--bg);
       border: 0;
       font-weight: 700;
-      box-shadow: 0 2px 10px rgba(10, 132, 255, 0.25);
     }
     .btn-next { flex: 1 1 200px; }
     .btn-subtle {
@@ -398,7 +315,7 @@
       white-space: nowrap;
     }
     .tab-btn .tab-count {
-      font-size: 10.5px;
+      font-size: 11px;
       opacity: 0.75;
     }
     .tab-btn.active {
@@ -568,46 +485,6 @@
     }
     .toast-undo[hidden] { display: none; }
 
-    /* Fixed Bottom Navigation (phones only) */
-    .bottom-nav {
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      z-index: 100;
-      background: var(--nav-bg);
-      backdrop-filter: blur(24px) saturate(180%);
-      -webkit-backdrop-filter: blur(24px) saturate(180%);
-      border-top: 1px solid var(--border);
-      padding-bottom: var(--safe-bottom);
-      display: grid;
-      grid-template-columns: repeat(6, 1fr);
-      height: calc(56px + var(--safe-bottom));
-    }
-    @media (min-width: 900px) {
-      .bottom-nav { display: none; }
-      body { padding-bottom: 28px; }
-    }
-    .nav-item {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      color: var(--text-muted);
-      text-decoration: none;
-      font-size: 10px;
-      font-weight: 600;
-      gap: 4px;
-      transition: color 0.15s ease;
-    }
-    .nav-item:hover { color: var(--text-main); }
-    .nav-item .icon {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 20px;
-      height: 20px;
-    }
 
     @media (max-width: 440px) {
       .code-card { padding: 11px 12px; gap: 8px; }
@@ -620,22 +497,19 @@
 <link rel="stylesheet" href="../assets/site-shell.css"><script type="module" src="../assets/site-shell.mjs"></script></head>
 <body>
 
-  <header class="app-header">
-    <div class="header-inner">
-      <div class="header-title">
-        <a class="brand" href="../"><img src="../assets/ui/chips.webp" alt="" width="22" height="22">ZR:Reference</a>
-        <span class="header-badge" id="count-badge">0/0</span>
-      </div>
-      <div class="header-actions">
-        <label class="language-control">
-          <select id="language-select" aria-label="Language"></select>
-        </label>
-        <button class="icon-btn" id="btn-theme" type="button" aria-label="Switch theme" title="Toggle theme">☾</button>
-      </div>
-    </div>
-  </header>
+  <!--zr-nav-->
+<header class="zr-top"><div class="zr-top-in"><a class="brand" href="../"><img src="../assets/ui/chips.webp" alt="" width="24" height="24"><span data-no-i18n>ZR:Reference</span></a><nav class="zr-groups" aria-label="Site"><button type="button" class="zr-group" popovertarget="zr-menu-growth" data-zr-group="growth"><span>Growth</span><svg class="zr-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><button type="button" class="zr-group" popovertarget="zr-menu-heroes" data-zr-group="heroes"><span>Heroes</span><svg class="zr-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><button type="button" class="zr-group" popovertarget="zr-menu-war" data-zr-group="war"><span>War</span><svg class="zr-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><button type="button" class="zr-group" popovertarget="zr-menu-more" data-zr-group="more"><span>More</span><svg class="zr-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></nav><div class="zr-end"><label class="language-control"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><select id="language-select" aria-label="Language"></select></label><button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme"></button></div></div></header>
+<div class="zr-menu" id="zr-menu-growth" popover><p class="zr-menu-title">Growth</p><a href="../base/"><img src="../assets/buildings/1001.webp" alt="" width="30" height="30" loading="lazy"><span>Base planner</span></a><a href="../base/#producer-roi"><img src="../assets/ui/metal.webp" alt="" width="30" height="30" loading="lazy"><span>Producer ROI</span></a><a href="../research/"><img src="../assets/ui/research_data.webp" alt="" width="30" height="30" loading="lazy"><span>Research</span></a><a href="../hero-exp/"><img src="../assets/ui/hero_exp.webp" alt="" width="30" height="30" loading="lazy"><span>Hero EXP</span></a><a href="../fighter/"><img src="../assets/fighter/UVA_icon_skin_01.webp" alt="" width="30" height="30" loading="lazy"><span>Sky Fighter</span></a><a href="../troops/"><img src="../assets/troops/T10.webp" alt="" width="30" height="30" loading="lazy"><span>Troops &amp; VIP</span></a><a href="../survivors/"><img src="../assets/survivors/Pic_WorkerHalf_01.webp" alt="" width="30" height="30" loading="lazy"><span>Survivors</span></a></div>
+<div class="zr-menu" id="zr-menu-heroes" popover><p class="zr-menu-title">Heroes</p><a href="../heroes/"><img src="../assets/heroes/cards/50009.webp" alt="" width="30" height="30" loading="lazy"><span>Heroes</span></a><a href="../gear/"><img src="../assets/gear/100501.webp" alt="" width="30" height="30" loading="lazy"><span>Gear planner</span></a><a href="../gear/squad.html"><img src="../assets/gear/100301.webp" alt="" width="30" height="30" loading="lazy"><span>Squad gear</span></a><a href="../gear/exclusive.html"><img src="../assets/heroes/ui/weapon_30006.webp" alt="" width="30" height="30" loading="lazy"><span>Exclusive weapons</span></a><a href="../cosmetics/"><img src="../assets/cosmetics/base/base_11004.webp" alt="" width="30" height="30" loading="lazy"><span>Skins and cosmetics</span></a></div>
+<div class="zr-menu" id="zr-menu-war" popover><p class="zr-menu-title">War</p><a href="../svs/"><img src="../assets/svs/volcano-explosion.webp" alt="" width="30" height="30" loading="lazy"><span>SvS events</span></a><a href="../world/"><img src="../assets/world/city-warfare.webp" alt="" width="30" height="30" loading="lazy"><span>World &amp; Capitol</span></a><a href="../alliance/"><img src="../assets/ui/duel.webp" alt="" width="30" height="30" loading="lazy"><span>VS Duel &amp; Alliance</span></a><a href="../pve/"><img src="../assets/pve/Pic_zombie_01.webp" alt="" width="30" height="30" loading="lazy"><span>PvE &amp; rallies</span></a><a href="../events/"><img src="../assets/events/black-market-key.webp" alt="" width="30" height="30" loading="lazy"><span>Events &amp; shops</span></a></div>
+<div class="zr-menu" id="zr-menu-more" popover><p class="zr-menu-title">More</p><a href="../updates/"><img src="../assets/ui/power.webp" alt="" width="30" height="30" loading="lazy"><span>What’s new</span></a><a href="../season-2/"><img src="../assets/season-2/titanium.webp" alt="" width="30" height="30" loading="lazy"><span>Season 2</span></a><a href="../season-1/"><img src="../assets/season-1/icons/class-shared.webp" alt="" width="30" height="30" loading="lazy"><span>Season 1</span></a><a href="../season-1/skills/"><img src="../assets/season-1/icons/class-exp.webp" alt="" width="30" height="30" loading="lazy"><span>Season 1 class skills</span></a><a href="../codex/"><img src="../assets/ui/skill_book.webp" alt="" width="30" height="30" loading="lazy"><span>Codex</span></a><a href="../sync/"><img src="../assets/ui/exp_chest.webp" alt="" width="30" height="30" loading="lazy"><span>Account sync</span></a></div>
+<!--/zr-nav-->
 
   <main class="container">
+    <div class="zr-title">
+      <img src="../assets/ui/chips.webp" alt="" width="56" height="56">
+      <div><h1>Promo codes</h1><p>Copy gift codes and keep track of the ones you have used.</p></div>
+    </div>
     <section class="quick-panel" aria-label="Quick redeem">
       <div class="progress-row">
         <span id="progress-label"><strong>0</strong> of 0 redeemed</span>
@@ -689,26 +563,6 @@
     <button type="button" class="toast-undo" id="toast-undo" hidden>Undo</button>
   </div>
 
-  <nav class="bottom-nav">
-    <a href="../base/" class="nav-item">
-      <span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg></span>
-      <span>Base</span>
-    </a>
-    <a href="../heroes/" class="nav-item">
-      <span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg></span>
-      <span>Heroes</span>
-    </a>
-    <a href="../hero-exp/" class="nav-item">
-      <span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg></span>
-      <span>Hero EXP</span>
-    </a>
-    <a href="../research/" class="nav-item">
-      <span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg></span>
-      <span>Research</span>
-    </a>
-    <a href="../fighter/" class="nav-item"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2 6 8 6v2l-8-3v6l3 3H7l3-3v-6l-8 3v-2l8-6 2-6z"/></svg></span><span>Fighter</span></a>
-    <a href="../season-1/" class="nav-item"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 21V3m0 1h13l-2 4 2 4H5"/></svg></span><span>Season 1</span></a>
-  </nav>
 
   <script>
     const codes = [
@@ -797,14 +651,13 @@
     const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
     const container = $('codes-container');
-    const countBadge = $('count-badge');
     const toast = $('toast');
     const toastMsg = $('toast-msg');
     const toastUndo = $('toast-undo');
     const searchInput = $('search-input');
     const searchClear = $('search-clear');
     const tabBtns = document.querySelectorAll('.tab-btn');
-    const themeBtn = $('btn-theme');
+    const themeBtn = $('theme-toggle');
     const autoMarkInput = $('auto-mark');
     const copyNextBtn = $('btn-copy-next');
     const copyAllBtn = $('btn-copy-all');
@@ -948,7 +801,6 @@
       const expiredList = list.filter(c => expired.has(c) && !used.has(c));
       const unusedList = list.filter(c => !used.has(c) && !expired.has(c));
 
-      countBadge.textContent = `${usedList.length}/${total}`;
       $('progress-label').innerHTML = `<strong>${usedList.length}</strong> of ${total} redeemed`;
       $('remaining-label').textContent = `${unusedList.length} unused${expiredList.length ? ` · ${expiredList.length} expired` : ''}`;
       $('progress-fill').style.width = total ? `${Math.round((usedList.length / total) * 100)}%` : '0%';
@@ -1119,9 +971,10 @@
     function setTheme(theme) {
       const isDay = theme === 'day';
       document.documentElement.classList.toggle('day', isDay);
-      themeBtn.textContent = isDay ? '☾' : '☼';
+      themeBtn.innerHTML = isDay ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>'
+        : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
       const meta = document.querySelector('meta[name="theme-color"]');
-      if (meta) meta.content = isDay ? '#f2f2f7' : '#000000';
+      if (meta) meta.content = isDay ? '#f5f5f6' : '#000000';
       try { localStorage.setItem('theme', isDay ? 'day' : 'night'); } catch {}
     }
 
@@ -1139,5 +992,8 @@
 
     render();
   </script>
+<!--zr-tabs-->
+<nav class="zr-tabbar" aria-label="Site"><a href="../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a><button type="button" popovertarget="zr-menu-growth" data-zr-group="growth"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span>Growth</span></button><button type="button" popovertarget="zr-menu-heroes" data-zr-group="heroes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1-4.5-4.3 6.1-.8z"/></svg><span>Heroes</span></button><button type="button" popovertarget="zr-menu-war" data-zr-group="war"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 17.5 4 7V4h3l10.5 10.5M13 19l6-6M16 16l4 4M9.5 17.5 20 7V4h-3L13.5 7.5M5 13l6 6M8 16l-4 4"/></svg><span>War</span></button><button type="button" popovertarget="zr-menu-more" data-zr-group="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg><span>More</span></button></nav>
+<!--/zr-tabs-->
 </body>
 </html>

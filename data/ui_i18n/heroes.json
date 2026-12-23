@@ -2068,16 +2068,16 @@
       "ko": "게임에서는 전열(방어) 영웅을 앞에 배치하라고 안내합니다.",
       "zh": "游戏建议将前线（防御）英雄放在前排。"
     },
-    "Z Route Heroes": {
-      "fr": "Z Route Héros",
-      "ru": "Z Route: Герои",
-      "tr": "Z Route Kahramanlar",
-      "pl": "Z Route: Bohaterowie",
-      "es": "Z Route Héroes",
-      "pt": "Z Route Heróis",
-      "de": "Z Route Helden",
-      "ko": "Z Route 영웅",
-      "zh": "Z Route 英雄"
+    "Heroes · ZR:Reference": {
+      "fr": "Héros · ZR:Reference",
+      "ru": "Герои · ZR:Reference",
+      "tr": "Kahramanlar · ZR:Reference",
+      "pl": "Bohaterowie · ZR:Reference",
+      "es": "Héroes · ZR:Reference",
+      "pt": "Heróis · ZR:Reference",
+      "de": "Helden · ZR:Reference",
+      "ko": "영웅 · ZR:Reference",
+      "zh": "英雄 · ZR:Reference"
     },
     "Monroe's [Barrage Amplification] can stack {0} times (one per Warrior). The rocket bonus needs 4.": {
       "fr": "L'amplification de barrage de Monroe peut se cumuler jusqu'à {0} fois (une par guerrier). Le bonus des roquettes en exige 4.",

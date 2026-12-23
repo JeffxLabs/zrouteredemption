@@ -525,8 +525,8 @@
       "pt": "11 idiomas",
       "de": "11 Sprachen",
       "ko": "11개 언어",
-      "zh": "11 种语言",
-      "th": "รองรับ 11 ภาษา"
+      "zh": "11种语言",
+      "th": "11 ภาษา"
     },
     "Regular gear, exclusive weapons, Wall of Honor and squad allocation. Tool in English.": {
       "fr": "Équipement classique, armes exclusives, Mur d’honneur et répartition d’escouade. Outil en anglais.",
@@ -1055,18 +1055,6 @@
       "ko": "기지 레벨별 해금 내용, 그림 가이드 20개, 공식 50개.",
       "zh": "每级基地解锁的内容、20篇图文指南和50个公式。",
       "th": "สิ่งที่แต่ละเลเวลฐานปลดล็อก คู่มือภาพ 20 เรื่อง และสูตร 50 สูตร"
-    },
-    "12 languages": {
-      "fr": "12 langues",
-      "ru": "12 языков",
-      "tr": "12 dil",
-      "pl": "12 języków",
-      "es": "12 idiomas",
-      "pt": "12 idiomas",
-      "de": "12 Sprachen",
-      "ko": "12개 언어",
-      "zh": "12种语言",
-      "th": "12 ภาษา"
     },
     "Screenshots · JSON": {
       "fr": "Captures · JSON",

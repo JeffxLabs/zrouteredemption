@@ -37,7 +37,7 @@ function renderHeroPicker() {
     return `<button type="button" class="hero-card" data-hero="${w.hero_id}" aria-pressed="${active}">
       <img src="${esc(w.head)}" width="44" height="44" alt="">
       <img src="${esc(w.weapon_art)}" width="40" height="40" alt="">
-      <span><strong>${esc(w.hero_name)}</strong><small>${esc(w.faction)} · ${esc(w.role)}</small></span>
+      <span><strong>${esc(w.hero_name)}</strong><small><span>${esc(w.faction)}</span> · <span>${esc(w.role)}</span></small></span>
     </button>`;
   }).join('');
 }

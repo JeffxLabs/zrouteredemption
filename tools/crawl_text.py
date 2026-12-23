@@ -70,7 +70,7 @@ def main():
     parser.add_argument('base')
     parser.add_argument('--chromium')
     parser.add_argument('--raw', type=Path, help='also write every phrase with its numbers')
-    parser.add_argument('--lang', help='instead, print what stays English in this language (zh, ja, ko, th or ru)')
+    parser.add_argument('--lang', help='instead, print what stays English in this language (zh, ko, th or ru)')
     args = parser.parse_args()
     lang = args.lang or 'en'
     with ThreadPoolExecutor(5) as pool:

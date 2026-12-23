@@ -20,6 +20,7 @@ import {
   mergeFindingsToBundle,
   parseOcrText,
 } from './ocr-parser.mjs';
+import { hasSavedProfile } from '../assets/profile-store.mjs';
 import {
   extractVideoFrames,
   imageFileToItem,
@@ -84,7 +85,9 @@ function markDirty(flag = true) {
 function renderKpis() {
   const sum = summarizeBundleCompletion(draftBundle, CATALOGS);
   $('sync-kpis').innerHTML = [
-    { label: 'Commander HQ', value: `HQ ${sum.hq}`, sub: `${sum.squadPowerM}M squad · VIP ${draftBundle.profile.vip}` },
+    hasSavedProfile() || dirty
+      ? { label: 'Commander HQ', value: `HQ ${sum.hq}`, sub: `${sum.squadPowerM}M squad · VIP ${draftBundle.profile.vip}` }
+      : { label: 'Commander HQ', value: '—', sub: 'No profile saved yet' },
     { label: 'Heroes & Squad', value: `${sum.ownedHeroes} / 31`, sub: `${sum.squadCount} / 5 main squad slotted` },
     { label: 'Research', value: `${sum.trackedTechs} / ${sum.totalTechs}`, sub: `+${draftBundle.research.speed}% speed · ${draftBundle.research.scope}` },
     { label: 'Career Build', value: `${sum.careerClass}`, sub: `Lv.${sum.careerLevel} · ${sum.careerRanks} skill ranks` },

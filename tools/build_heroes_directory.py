@@ -42,7 +42,7 @@ WEAPON_ART = {10007, 30006, 50004, 50006, 50011, 50012}
 
 # Heroes whose text and skill sprites are in the client but who are not in the playable table.
 UNRELEASED = [10009, 10010, 20008, 40004, 40011, 40012]
-LANGUAGES = ("fr", "ru", "tr", "pl", "es", "pt", "de", "ko", "ja", "zh", "th")
+LANGUAGES = ("fr", "ru", "tr", "pl", "es", "pt", "de", "ko", "zh", "th")
 
 
 def clean(text):

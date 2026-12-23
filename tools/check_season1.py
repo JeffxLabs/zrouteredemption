@@ -37,7 +37,8 @@ class SeasonOne(unittest.TestCase):
         for route in PAGES:
             with self.subTest(route=route):
                 links = Page(route).links()
-                self.assertGreaterEqual(links.count('../' + GUIDE if route else GUIDE), 2)
+                # one menu serves both the top bar and the bottom bar
+                self.assertIn('../' + GUIDE if route else GUIDE, links)
 
     def test_home_has_a_season_guide_card(self):
         home = Page('')
@@ -69,16 +70,15 @@ class SeasonOne(unittest.TestCase):
     def test_season_bottom_navigation_matches_home(self):
         def tabs(route):
             html = (ROOT / route / 'index.html').read_text()
-            nav = re.search(r'<nav class="bottom-nav"[^>]*>(.*?)</nav>', html, re.S)
+            nav = re.search(r'<nav class="zr-tabbar"[^>]*>(.*?)</nav>', html, re.S)
             if nav is None:
-                self.fail(f'{route}: use the standard bottom navigation')
-            out = []
-            for href, icon, label in re.findall(r'<a href="([^"]+)"[^>]*>(<svg[^>]*>.*?</svg>)<span>([^<]+)</span></a>', nav[1], re.S):
-                out.append((urljoin(BASE + route, href), icon, label))
-            return out
+                self.fail(f'{route}: use the shared bottom navigation')
+            return [(urljoin(BASE + route, href) if href else menu, label)
+                    for href, menu, label in re.findall(
+                        r'<(?:a href="([^"]+)"|button type="button" popovertarget="([^"]+)")[^>]*>.*?<span>([^<]+)</span>', nav[1], re.S)]
 
         expected = tabs('')
-        self.assertEqual(len(expected), 6)
+        self.assertEqual(len(expected), 5)
         for route in (GUIDE, SKILLS):
             with self.subTest(route=route):
                 self.assertEqual(tabs(route), expected)

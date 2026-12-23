@@ -92,14 +92,14 @@ function renderMadVeinMap() {
 function renderMadVein() {
   const mv = DATA.mad_vein;
   const srcImgs = {
-    1: '../assets/svs/volcano-map.webp',
+    1: '../assets/svs/volcano-guide-2.webp',
     2: '../assets/svs/volcano-ore-fragment.webp',
     3: '../assets/svs/volcano-ore-raw.webp',
     4: '../assets/svs/volcano-ore-crystal.webp',
   };
   $('mv-sources').innerHTML = mv.sources.map(s => `
     <article class="art-card ${s.id === 4 ? 'q5' : s.id === 3 ? 'q4' : 'q3'}">
-      <img src="${srcImgs[s.id] || '../assets/svs/volcano-map.webp'}" alt="${esc(s.title)}" loading="lazy">
+      <img src="${srcImgs[s.id] || '../assets/svs/volcano-guide-2.webp'}" alt="${esc(s.title)}" loading="lazy">
       <h4>${esc(s.title)}</h4>
       <p><strong>${s.gather_per_sec}/s</strong> ${s.finish_bonus ? ` + <strong>${fmtNum(s.finish_bonus)}</strong>` : ''}</p>
       ${s.base_per_sec ? `<p>In your base: <strong>${s.base_per_sec}/s</strong></p>` : ''}

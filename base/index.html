@@ -12,7 +12,7 @@
   <link rel="apple-touch-icon" href="../icon.svg">
   <meta name="description" content="Interactive Z Route Base leveling and resource-producer return-on-investment calculators.">
   <link rel="icon" href="../assets/buildings/1001.webp" type="image/webp">
-  <title>Z Route Progression Planner</title>
+  <title>Base planner · ZR:Reference</title>
   <style>
     :root {
       color-scheme: dark;
@@ -199,15 +199,15 @@
       .metrics { grid-template-columns: 1fr 1fr; gap: 7px }
       .metric { min-height: 82px; padding: 10px }
       .metric::before { width: 20px; margin-bottom: 8px }
-      .metric-label { font-size: .6rem; letter-spacing: .05em }
+      .metric-label { font-size: .69rem; letter-spacing: .05em }
       .metric-value { font-size: 1rem; line-height: 1.1 }
-      .metric-note { margin-top: 4px; font-size: .65rem; line-height: 1.2 }
+      .metric-note { margin-top: 4px; font-size: .69rem; line-height: 1.2 }
       .work-grid { grid-template-columns: 1fr 1fr; gap: 7px }
       .work-card { min-height: 100px; padding: 10px }
       .work-name { font-size: .78rem; line-height: 1.2 }
       .work-level { margin-top: 3px; font-size: 1rem }
       .work-time { margin-top: 7px; font-size: .83rem }
-      .work-resources { font-size: .65rem }
+      .work-resources { font-size: .69rem }
       .section-head { margin-bottom: 10px }
       .section h3 { font-size: .95rem }
       .section-note { font-size: .7rem }
@@ -253,7 +253,7 @@
     }
 
     .brand > span:last-child { display:grid; line-height:1.05 }
-    .brand small { margin-top:3px; color:var(--muted); font-size:.62rem; font-weight:600; letter-spacing:.04em }
+    .brand small { margin-top:3px; color:var(--muted); font-size:.69rem; font-weight:600; letter-spacing:.04em }
     .controls-inner { padding:15px 18px }
     .controls h2 { font-size:1rem }
     .controls .hint { margin:3px 0 10px }
@@ -287,7 +287,7 @@
     .stage-buildings li, .base-step { padding:3px 0; font-size:.86rem }
     .stage-resources { gap:5px }
     .stage-resources > div { padding:6px 7px }
-    .stage-resources span { font-size:.68rem }
+    .stage-resources span { font-size:.69rem }
     .stage-details { margin-top:5px; padding-top:2px }
     .stage-details summary { min-height:32px; font-size:.8rem }
     .planning-totals { margin-top:10px; padding:10px 13px }
@@ -308,7 +308,7 @@
       select, input[type=number] { padding:7px 9px }
       .settings, .building-settings, .config-details { margin-top:7px; padding-top:6px }
       .results .result-head { margin:0 2px 4px }
-      .route-label, .version { font-size:.68rem }
+      .route-label, .version { font-size:.69rem }
       .route-title { font-size:1.05rem }
       .stage-list { grid-template-columns:1fr; gap:6px }
       .stage-card { padding:8px 10px; border-radius:14px }
@@ -409,7 +409,7 @@
       .mode { max-width:none; }
     }
 
-    .client-version { margin:0 0 4px; color:#60738e; font-size:.68rem; }
+    .client-version { margin:0 0 4px; color:#60738e; font-size:.69rem; }
     .stage-buildings .building-label { padding-left:3px; }
 
     .building-row.drill { color:#d8b4fe; border-color:#704b9d; background:#2b2040; }
@@ -461,18 +461,14 @@
     body.day th { background:#e2e8f0; color:#334155; }
     body.day td, body.day .stage-header, body.day .stage-details { border-color:#c8d0d8; }
     body.day .task, body.day .work-time, body.day footer, body.day .client-version { color:#475569; }
-    body.day .bottom-nav { background:rgba(255,255,255,.97); border-color:#c8d0d8; }
     body.day .error { background:#fff1f2; color:#9f1239; border-color:#be123c; }
     .topbar > .theme-toggle { margin-left:16px; flex-shrink:0; }
+    .base-title { padding: 14px 0 4px; }
   </style>
   <link rel="stylesheet" href="../assets/app.css">
   <style>
     /* Keep calculator surfaces while using the shared header/nav design. */
     .controls { top:calc(var(--header-h) + 16px); max-height:calc(100vh - var(--header-h) - 32px); }
-    .app-header .brand { letter-spacing:normal; }
-    .app-header .brand > span:last-child { display:inline; }
-    .app-header .language-control { margin:0; }
-    .app-header .language-control select { min-height:0; }
     .building-icon img { object-fit:contain; }
     .game-resource-icon { width:22px; height:22px; object-fit:contain; vertical-align:middle; margin-right:5px; }
     .stage-header h2 { display:flex; align-items:center; gap:8px; }
@@ -491,31 +487,27 @@
   </style>
 <link rel="stylesheet" href="../assets/site-shell.css"><script type="module" src="../assets/site-shell.mjs"></script></head>
 <body>
-  <header class="app-header">
-    <div class="header-inner">
-      <a class="brand" href="../"><img src="../assets/ui/chips.webp" alt="" width="22" height="22">ZR:Reference</a>
-      <nav class="desktop-nav" aria-label="Site"><a href="../base/" class="active" aria-current="page">Base</a><a href="../heroes/">Heroes</a><a href="../hero-exp/">Hero EXP</a><a href="../research/">Research</a><a href="../fighter/">Fighter</a><a href="../season-1/">Season 1</a></nav>
-      <label class="language-control">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
-        <select id="language-select" data-i18n-languages="en,fr,ru,tr,pl,es,pt,de,ko,ja,zh,th" aria-label="Language"></select>
-      </label>
-      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme"></button>
-    </div>
-  </header>
+  <!--zr-nav-->
+<header class="zr-top zr-wide"><div class="zr-top-in"><a class="brand" href="../"><img src="../assets/ui/chips.webp" alt="" width="24" height="24"><span data-no-i18n>ZR:Reference</span></a><nav class="zr-groups" aria-label="Site"><button type="button" class="zr-group" popovertarget="zr-menu-growth" data-zr-group="growth" data-current><span>Growth</span><svg class="zr-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><button type="button" class="zr-group" popovertarget="zr-menu-heroes" data-zr-group="heroes"><span>Heroes</span><svg class="zr-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><button type="button" class="zr-group" popovertarget="zr-menu-war" data-zr-group="war"><span>War</span><svg class="zr-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><button type="button" class="zr-group" popovertarget="zr-menu-more" data-zr-group="more"><span>More</span><svg class="zr-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></nav><div class="zr-end"><label class="language-control"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><select id="language-select" data-i18n-languages="en,fr,ru,tr,pl,es,pt,de,ko,zh,th" aria-label="Language"></select></label><button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme"></button></div></div></header>
+<nav class="zr-subnav zr-wide" aria-label="Section"><a href="./" aria-current="page"><span>Base planner</span></a><a href="../research/"><span>Research</span></a><a href="../hero-exp/"><span>Hero EXP</span></a><a href="../fighter/"><span>Sky Fighter</span></a><a href="../troops/"><span>Troops &amp; VIP</span></a><a href="../survivors/"><span>Survivors</span></a></nav>
+<div class="zr-menu" id="zr-menu-growth" popover><p class="zr-menu-title">Growth</p><a href="./" aria-current="page"><img src="../assets/buildings/1001.webp" alt="" width="30" height="30" loading="lazy"><span>Base planner</span></a><a href="./#producer-roi"><img src="../assets/ui/metal.webp" alt="" width="30" height="30" loading="lazy"><span>Producer ROI</span></a><a href="../research/"><img src="../assets/ui/research_data.webp" alt="" width="30" height="30" loading="lazy"><span>Research</span></a><a href="../hero-exp/"><img src="../assets/ui/hero_exp.webp" alt="" width="30" height="30" loading="lazy"><span>Hero EXP</span></a><a href="../fighter/"><img src="../assets/fighter/UVA_icon_skin_01.webp" alt="" width="30" height="30" loading="lazy"><span>Sky Fighter</span></a><a href="../troops/"><img src="../assets/troops/T10.webp" alt="" width="30" height="30" loading="lazy"><span>Troops &amp; VIP</span></a><a href="../survivors/"><img src="../assets/survivors/Pic_WorkerHalf_01.webp" alt="" width="30" height="30" loading="lazy"><span>Survivors</span></a></div>
+<div class="zr-menu" id="zr-menu-heroes" popover><p class="zr-menu-title">Heroes</p><a href="../heroes/"><img src="../assets/heroes/cards/50009.webp" alt="" width="30" height="30" loading="lazy"><span>Heroes</span></a><a href="../gear/"><img src="../assets/gear/100501.webp" alt="" width="30" height="30" loading="lazy"><span>Gear planner</span></a><a href="../gear/squad.html"><img src="../assets/gear/100301.webp" alt="" width="30" height="30" loading="lazy"><span>Squad gear</span></a><a href="../gear/exclusive.html"><img src="../assets/heroes/ui/weapon_30006.webp" alt="" width="30" height="30" loading="lazy"><span>Exclusive weapons</span></a><a href="../cosmetics/"><img src="../assets/cosmetics/base/base_11004.webp" alt="" width="30" height="30" loading="lazy"><span>Skins and cosmetics</span></a></div>
+<div class="zr-menu" id="zr-menu-war" popover><p class="zr-menu-title">War</p><a href="../svs/"><img src="../assets/svs/volcano-explosion.webp" alt="" width="30" height="30" loading="lazy"><span>SvS events</span></a><a href="../world/"><img src="../assets/world/city-warfare.webp" alt="" width="30" height="30" loading="lazy"><span>World &amp; Capitol</span></a><a href="../alliance/"><img src="../assets/ui/duel.webp" alt="" width="30" height="30" loading="lazy"><span>VS Duel &amp; Alliance</span></a><a href="../pve/"><img src="../assets/pve/Pic_zombie_01.webp" alt="" width="30" height="30" loading="lazy"><span>PvE &amp; rallies</span></a><a href="../events/"><img src="../assets/events/black-market-key.webp" alt="" width="30" height="30" loading="lazy"><span>Events &amp; shops</span></a></div>
+<div class="zr-menu" id="zr-menu-more" popover><p class="zr-menu-title">More</p><a href="../updates/"><img src="../assets/ui/power.webp" alt="" width="30" height="30" loading="lazy"><span>What’s new</span></a><a href="../season-2/"><img src="../assets/season-2/titanium.webp" alt="" width="30" height="30" loading="lazy"><span>Season 2</span></a><a href="../season-1/"><img src="../assets/season-1/icons/class-shared.webp" alt="" width="30" height="30" loading="lazy"><span>Season 1</span></a><a href="../season-1/skills/"><img src="../assets/season-1/icons/class-exp.webp" alt="" width="30" height="30" loading="lazy"><span>Season 1 class skills</span></a><a href="../codex/"><img src="../assets/ui/skill_book.webp" alt="" width="30" height="30" loading="lazy"><span>Codex</span></a><a href="../sync/"><img src="../assets/ui/exp_chest.webp" alt="" width="30" height="30" loading="lazy"><span>Account sync</span></a></div>
+<!--/zr-nav-->
 
   <div class="shell view-switch-wrap">
     <div class="view-switch" role="group" aria-label="Calculators">
       <a data-view="base" href="./" class="active" aria-current="page">Base planner</a>
-      <a data-view="roi" href="#producer-roi">Producer ROI</a>
+      <a data-view="roi" id="producer-roi" href="#producer-roi">Producer ROI</a>
     </div>
   </div>
 
   <main id="base-view" class="shell">
-    <section class="hero">
-      <div class="eyebrow">Base progression intelligence</div>
-      <h1>Your route to Base 30</h1>
-      <p>Select your current Base level to see every remaining upgrade through level 30.</p>
-    </section>
+    <section class="base-title"><div class="zr-title">
+      <img src="../assets/buildings/1001.webp" alt="" width="56" height="56">
+      <div><h1>Your route to Base 30</h1><p>Select your current Base level to see every remaining upgrade through level 30.</p></div>
+    </div></section>
 
     <div class="planner">
       <aside class="panel controls" aria-label="Planner inputs">
@@ -587,11 +579,10 @@
   </main>
 
   <main id="roi-view" class="shell" hidden>
-    <section class="hero">
-      <div class="eyebrow">Resource investment intelligence</div>
-      <h1>Know when a producer upgrade pays you back.</h1>
-      <p>Compare construction cost against the added hourly output of Farms, Metal and Oil producers, Training Grounds, and material factories.</p>
-    </section>
+    <section class="base-title"><div class="zr-title">
+      <img src="../assets/ui/metal.webp" alt="" width="56" height="56">
+      <div><h1>Know when a producer upgrade pays you back.</h1><p>Compare construction cost against the added hourly output of Farms, Metal and Oil producers, Training Grounds, and material factories.</p></div>
+    </div></section>
 
     <div class="planner">
       <aside class="panel controls" aria-label="ROI calculator inputs">
@@ -661,14 +652,6 @@
     </div>
   </main>
 
-  <nav class="bottom-nav" aria-label="Site">
-    <a href="../base/" class="active" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span>Base</span></a>
-    <a href="../heroes/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span>Heroes</span></a>
-    <a href="../hero-exp/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>Hero EXP</span></a>
-    <a href="../research/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.2 4.2l2.8 2.8M17 17l2.8 2.8M1 12h4M19 12h4M4.2 19.8 7 17M17 7l2.8-2.8"/></svg><span>Research</span></a>
-    <a href="../fighter/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2 6 8 6v2l-8-3v6l3 3H7l3-3v-6l-8 3v-2l8-6 2-6z"/></svg><span>Fighter</span></a>
-    <a href="../season-1/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 21V3m0 1h13l-2 4 2 4H5"/></svg><span>Season 1</span></a>
-  </nav>
 
   <footer class="shell">
     <p class="client-version">Client v1.44.05</p>
@@ -1162,7 +1145,7 @@
         if (active) link.setAttribute("aria-current", "page"); else link.removeAttribute("aria-current");
       });
       history.replaceState(null, "", roi ? `${location.pathname}${location.search}#producer-roi` : location.pathname + location.search);
-      document.title = roi ? "Z Route Producer ROI Calculator" : "Z Route Base Planner";
+      document.title = roi ? "Producer ROI · ZR:Reference" : "Base planner · ZR:Reference";
       if (roi) renderRoi();
       scrollTo({top: 0, behavior: "smooth"});
     }
@@ -1312,6 +1295,11 @@
             if (typeof localStorage !== "undefined") {
               const savedCfg = localStorage.getItem("zr_base_config_v1");
               if (savedCfg) applyConfig(JSON.parse(savedCfg));
+              else {
+                // No planner of its own yet: start from the HQ level in the saved profile, if there is one.
+                const hq = JSON.parse(localStorage.getItem("zr_commander_profile_v1") || "null")?.hq;
+                if (hq > 0) { $("current-base").value = Math.min(30, Math.floor(hq)); updateBasePicker(); renderBuildingInputs(); render(); }
+              }
             }
           } catch (_) {}
         }
@@ -1373,6 +1361,8 @@
         render();
         renderRoi();
         if (location.hash === "#producer-roi") setView("roi");
+        // The menu's Producer ROI link only changes the fragment when this page is already open.
+        addEventListener("hashchange", () => setView(location.hash === "#producer-roi" ? "roi" : "base"));
       } catch (error) {
         const message = `<div class="error" style="display:block">${escape(error.message)}</div>`;
         $("loading").innerHTML = message;
@@ -1393,5 +1383,8 @@
     document.addEventListener("languagechange", () => { if (buildings) { render(); renderRoi(); } });
     init();
   </script>
+<!--zr-tabs-->
+<nav class="zr-tabbar" aria-label="Site"><a href="../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a><button type="button" popovertarget="zr-menu-growth" data-zr-group="growth" data-current><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span>Growth</span></button><button type="button" popovertarget="zr-menu-heroes" data-zr-group="heroes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1-4.5-4.3 6.1-.8z"/></svg><span>Heroes</span></button><button type="button" popovertarget="zr-menu-war" data-zr-group="war"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 17.5 4 7V4h3l10.5 10.5M13 19l6-6M16 16l4 4M9.5 17.5 20 7V4h-3L13.5 7.5M5 13l6 6M8 16l-4 4"/></svg><span>War</span></button><button type="button" popovertarget="zr-menu-more" data-zr-group="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg><span>More</span></button></nav>
+<!--/zr-tabs-->
 </body>
 </html>

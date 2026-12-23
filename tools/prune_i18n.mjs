@@ -35,7 +35,7 @@ if (process.argv[2]) {
     const { rows, same = [] } = json(`data/ui_i18n/curated/${name}`);
     for (const key of [...Object.keys(rows), ...same]) if (all[key]) used.add(key); else find(key);
   }
-  if (/^(ja|th)\./.test(file)) for (const key of Object.keys(json('data/ui_i18n/ja_th.json').strings)) if (all[key]) used.add(key); else find(key);
+  if (/^th\./.test(file)) for (const key of Object.keys(json('data/ui_i18n/th_extra.json').strings)) if (all[key]) used.add(key); else find(key);
   const out = Object.fromEntries([...used].sort().map(key => [key, all[key]]));
   const body = `${JSON.stringify(out)}\n`;
   writeFileSync(new URL(`data/i18n_field/${file}`, root), body);

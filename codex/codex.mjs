@@ -1,5 +1,5 @@
 import { esc, fmtNum, rarityBadgeHtml } from '../assets/tool-kit.mjs';
-import { getProfile, onProfileChange, loadPageState, savePageState } from '../assets/profile-store.mjs';
+import { getProfile, hasSavedProfile, onProfileChange, loadPageState, savePageState } from '../assets/profile-store.mjs';
 import {
   calcSpeedupDiamonds,
   calcResourceDiamonds,
@@ -37,7 +37,7 @@ function renderHqRoadmap() {
   const curRow = rm.levels.find(x => x.hq === curHq) || rm.levels[0];
 
   $('hq-summary').innerHTML = `
-    <div class="kpi-card"><small>Your Profile HQ</small><strong>HQ Lv.${curHq}</strong><span>Synced with Commander Profile</span></div>
+    <div class="kpi-card"><small>Your Profile HQ</small><strong>HQ Lv.${curHq}</strong><span>${hasSavedProfile() ? 'Synced with Commander Profile' : 'Example value'}</span></div>
     <div class="kpi-card"><small>Hero Lv Cap</small><strong>Lv.${curRow.hero_lv_cap}</strong><span>Max hero level at HQ ${curHq}</span></div>
     <div class="kpi-card"><small>Alliance Helps</small><strong>${curRow.help_max_count} helps</strong><span>UI gates at HQ ${curHq}: ${curRow.ui_unlocks}</span></div>
   `;

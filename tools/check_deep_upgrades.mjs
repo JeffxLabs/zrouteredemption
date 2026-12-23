@@ -70,7 +70,7 @@ for (const it of sidx.items) {
 }
 
 // 3. Field i18n checks across all 11 non-English dictionaries
-const FIELD_LANGS = ['fr', 'ru', 'tr', 'pl', 'es', 'pt', 'de', 'ko', 'ja', 'zh', 'th'];
+const FIELD_LANGS = ['fr', 'ru', 'tr', 'pl', 'es', 'pt', 'de', 'ko', 'zh', 'th'];
 for (const code of FIELD_LANGS) {
   const dict = json(`data/i18n_field/${code}.json`);
   const keys = Object.keys(dict);

@@ -1,5 +1,5 @@
 import { loadItemIcons, rewardChipsHtml, esc, fmtNum, fmtCompact } from '../assets/tool-kit.mjs';
-import { getProfile, onProfileChange, loadPageState, savePageState } from '../assets/profile-store.mjs';
+import { getProfile, hasSavedProfile, onProfileChange, loadPageState, savePageState } from '../assets/profile-store.mjs';
 import { digSpeedMultiplier, pullSuccessChance, filterCityGroups, lookupServerSeasons, lookupGoldLeague, classifyCityPowerStatus, filterMapCities } from './model.mjs';
 
 const $ = id => document.getElementById(id);
@@ -124,7 +124,7 @@ function renderWorldMap() {
     inspectorHtml = `
       <h3>${esc(sel.name)} <span class="q-badge q${Math.min(6, sel.lv)}">Lv.${sel.lv}</span></h3>
       <p class="subtle">ID <code>#${sel.id}</code> · Coords <strong>(${sel.x}, ${sel.y})</strong> · Zone ${sel.area} · ${sel.t === 1 ? 'Season 1' : 'Standard'}</p>
-      <div class="stat"><span>vs Your Squad (${prof.squadPowerM}M)</span><b class="pwr-${status}">${esc(statusLabel)}</b></div>
+      <div class="stat"><span>${hasSavedProfile() ? 'vs Your Squad' : 'vs Example Squad'} (${prof.squadPowerM}M)</span><b class="pwr-${status}">${esc(statusLabel)}</b></div>
       <div class="stat"><span>Recommended Power</span><b>${fmtNum(sel.rec_power)}</b></div>
       ${nerfLine}
       <div class="stat"><span>Territory Buff</span><b>${esc(sel.benefit)}</b></div>

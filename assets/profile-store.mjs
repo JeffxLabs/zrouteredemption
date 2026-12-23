@@ -48,6 +48,11 @@ export function sanitizeProfile(raw) {
   };
 }
 
+/** False until the reader has entered or imported a profile; until then tools show example values. */
+export function hasSavedProfile() {
+  try { return Boolean(localStorage.getItem(PROFILE_STORAGE_KEY)); } catch (_) { return false; }
+}
+
 export function getProfile() {
   try {
     const raw = localStorage.getItem(PROFILE_STORAGE_KEY);
@@ -68,7 +73,12 @@ export function setProfile(patch) {
 }
 
 export function resetProfile() {
-  return setProfile(DEFAULT_PROFILE);
+  try { localStorage.removeItem(PROFILE_STORAGE_KEY); } catch (_) {}
+  const next = { ...DEFAULT_PROFILE };
+  try {
+    window.dispatchEvent(new CustomEvent('zr:profile-change', { detail: next }));
+  } catch (_) {}
+  return next;
 }
 
 export function onProfileChange(cb) {

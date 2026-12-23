@@ -19,7 +19,9 @@ class Copy(HTMLParser):
         self.skip = None
         self.in_rank = False
         self.selector_count = 0
-        self.feed(path.read_text())
+        html = path.read_text()
+        self.selector_count += html.count('id="language-select"')
+        self.feed(re.sub(r'<!--zr-(nav|tabs)-->.*?<!--/zr-\1-->', '', html, flags=re.S))
 
     def add(self, text):
         if text and any(char.isalpha() for char in text) and text.strip() != 'ZR:Reference':

@@ -16,10 +16,7 @@ assert.equal(map.icons[5044], 'Icon_Build_HeroCamp3', 'Use client ID mapping, no
 assert.equal(map.icons[5045], 'Icon_Build_HeroCamp1');
 assert.equal(map.icons[5046], 'Icon_Build_HeroCamp2');
 assert.ok(html.includes('href="../assets/app.css"') && html.includes('src="../assets/app.js"'));
-assert.ok(html.includes('class="app-header"') && html.includes('class="desktop-nav"'));
-const bottom = html.match(/<nav class="bottom-nav"[\s\S]*?<\/nav>/)[0];
-assert.deepEqual([...bottom.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>\s*<svg/g)].map(m => m[1]),
-  ['../base/', '../heroes/', '../hero-exp/', '../research/', '../fighter/', '../season-1/'], 'Mobile nav keeps each existing tool and adds Season 1');
+assert.ok(html.includes('class="zr-top ') && html.includes('class="zr-tabbar"'), 'shared navigation from tools/build_nav.py');
 assert.ok(!html.includes('assets/buildings/${type}.svg'));
 const precache = JSON.parse(read('sw.js').match(/const ASSETS = (\[[^\n]+\]);/)[1]);
 for (const file of precache) assert.ok(existsSync(new URL(file, root)), `Missing precache asset: ${file}`);

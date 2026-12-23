@@ -114,7 +114,8 @@ function checkPageDictionaries() {
   for (const page of ["home", "heroes", "hero-exp", "research"]) {
     const source = json(`data/ui_i18n/${page}.json`).strings;
     const htmlPath = page === "home" ? "index.html" : `${page}/index.html`; // the landing page is the site root
-    const html = read(htmlPath);
+    // The shared navigation is translated by the menu dictionaries and checked by check_nav.py.
+    const html = read(htmlPath).replace(/<!--zr-(nav|tabs)-->[\s\S]*?<!--\/zr-\1-->/g, "");
     const usedPattern = /(?:I18N\.t|\btr)\(\s*(['"])((?:\\.|(?!\1)[^\\])*)\1/g;
     let used;
     while ((used = usedPattern.exec(html))) {

@@ -1,0 +1,1325 @@
+{
+ "about": "Japanese and Thai texts for the pages whose other languages are in heroes.json, hero-exp.json, research.json, home.json and season-1.json.",
+ "strings": {
+  "ROI": {
+   "th": "คืนทุน"
+  },
+  "Planners and references for Z Route: Redemption, built from the game's own data.": {
+   "th": "ตัวช่วยวางแผนและข้อมูลอ้างอิงของ Z Route: Redemption สร้างจากข้อมูลในเกม"
+  },
+  "Plan your Base": {
+   "th": "วางแผนฐาน"
+  },
+  "Browse heroes": {
+   "th": "ดูฮีโร่"
+  },
+  "Promo Codes": {
+   "th": "โค้ดของขวัญ"
+  },
+  "GitHub ↗": {
+   "th": "GitHub ↗"
+  },
+  "Switch to light theme": {
+   "th": "เปลี่ยนเป็นธีมสว่าง"
+  },
+  "Switch to dark theme": {
+   "th": "เปลี่ยนเป็นธีมมืด"
+  },
+  "Z Route: Redemption heroes from datamined client data: skills, stats, squad bonuses, faction counters and plain-language tips.": {
+   "th": "ข้อมูลฮีโร่ Z Route: Redemption จากไฟล์เกม: สกิล ค่าสถานะ โบนัสทีม การแก้ทางฝ่าย และเคล็ดลับเข้าใจง่าย"
+  },
+  "Datamined from the game client. Tap underlined terms for details.": {
+   "th": "ข้อมูลจากไฟล์เกม แตะคำที่ขีดเส้นใต้เพื่อดูคำอธิบาย"
+  },
+  "underlined terms": {
+   "th": "คำที่ขีดเส้นใต้"
+  },
+  "Roster summary": {
+   "th": "สรุปรายชื่อฮีโร่"
+  },
+  "Sections": {
+   "th": "หัวข้อ"
+  },
+  "Squads": {
+   "th": "ทีม"
+  },
+  "Tips": {
+   "th": "เคล็ดลับ"
+  },
+  "Unreleased": {
+   "th": "ยังไม่เปิดตัว"
+  },
+  "Search heroes": {
+   "th": "ค้นหาฮีโร่"
+  },
+  "Search heroes, skills, tags": {
+   "th": "ค้นหาฮีโร่ สกิล แท็ก"
+  },
+  "Filters": {
+   "th": "ตัวกรอง"
+  },
+  "Search heroes to add": {
+   "th": "ค้นหาฮีโร่ที่จะเพิ่ม"
+  },
+  "Squad planner": {
+   "th": "วางแผนทีม"
+  },
+  "Pick a slot, then a hero. The planner applies the game's lineup bonus, counter and positioning rules.": {
+   "th": "เลือกช่องแล้วเลือกฮีโร่ ระบบใช้กฎโบนัสจัดทัพ การแก้ทาง และตำแหน่งตามเกม"
+  },
+  "Copy squad link": {
+   "th": "คัดลอกลิงก์ทีม"
+  },
+  "Add heroes": {
+   "th": "เพิ่มฮีโร่"
+  },
+  "Stat profile": {
+   "th": "ภาพรวมค่าสถานะ"
+  },
+  "Base HP against base ATK. Tanks sit to the right, damage dealers at the top. Tap a hero for details.": {
+   "th": "HP พื้นฐานเทียบกับโจมตีพื้นฐาน แทงก์อยู่ทางขวา ตัวทำดาเมจอยู่ด้านบน แตะฮีโร่เพื่อดูรายละเอียด"
+  },
+  "Factions and roles": {
+   "th": "ฝ่ายและบทบาท"
+  },
+  "Exclusive weapons (Monroe, Leah, Yana) get stronger with more heroes of their own faction. The dot shows where each hero is useful: red PvP + PvE, green PvE only, amber gathering.": {
+   "th": "อาวุธเฉพาะตัว (มอนโร ลีอาห์ ยานา) แรงขึ้นเมื่อมีฮีโร่ฝ่ายเดียวกันมากขึ้น จุดบอกว่าฮีโร่เก่งด้านไหน: แดง PvP + PvE เขียว PvE เท่านั้น เหลืองเก็บเกี่ยว"
+  },
+  "UR head start from levels": {
+   "th": "UR ได้เปรียบจากเลเวลช่วงต้น"
+  },
+  "These heroes are in the current client's text files but not in the playable hero table. They may be upcoming or retired. Effect values are unknown.": {
+   "th": "ฮีโร่เหล่านี้มีในไฟล์ข้อความของเกม แต่ไม่อยู่ในตารางฮีโร่ที่เล่นได้ อาจกำลังจะมาหรือถูกยกเลิกแล้ว ไม่ทราบค่าผลสกิล"
+  },
+  "Codes": {
+   "th": "โค้ด"
+  },
+  "Rarity": {
+   "th": "ความหายาก"
+  },
+  "Role": {
+   "th": "บทบาท"
+  },
+  "Best for": {
+   "th": "เหมาะกับ"
+  },
+  "Physical": {
+   "th": "กายภาพ"
+  },
+  "Radiation": {
+   "th": "รังสี"
+  },
+  "Weapon": {
+   "th": "อาวุธ"
+  },
+  "PvP + PvE": {
+   "th": "PvP + PvE"
+  },
+  "PvE only": {
+   "th": "PvE เท่านั้น"
+  },
+  "Frontline": {
+   "th": "แถวหน้า"
+  },
+  "Backline": {
+   "th": "แถวหลัง"
+  },
+  "Front row": {
+   "th": "แถวหน้า"
+  },
+  "Back row": {
+   "th": "แถวหลัง"
+  },
+  "{0} of {1} heroes": {
+   "th": "{0} จาก {1} ฮีโร่"
+  },
+  "No heroes match.": {
+   "th": "ไม่พบฮีโร่ที่ตรงกัน"
+  },
+  "Reset filters": {
+   "th": "ล้างตัวกรอง"
+  },
+  "Effect value not in extracted tables yet": {
+   "th": "ยังไม่มีค่าผลสกิลในตารางที่ดึงมา"
+  },
+  "unknown value": {
+   "th": "ไม่ทราบค่า"
+  },
+  "No hero-specific icon in the client atlas": {
+   "th": "ไม่มีไอคอนเฉพาะฮีโร่ในไฟล์เกม"
+  },
+  "best for {0}": {
+   "th": "เหมาะกับ {0}"
+  },
+  "{0}, {1} {2} {3}, best for {4}": {
+   "th": "{0}, {1} {2} {3}, เหมาะกับ {4}"
+  },
+  "a {0} hero": {
+   "th": "ฮีโร่ {0}"
+  },
+  "# {0} of {1} heroes": {
+   "th": "อันดับ {0} จาก {1} ฮีโร่"
+  },
+  "Beats": {
+   "th": "ชนะทาง"
+  },
+  "Weak to": {
+   "th": "แพ้ทาง"
+  },
+  "Needs {0} Lv. {1} · Max level {2}": {
+   "th": "ต้องมี {0} Lv. {1} · เลเวลสูงสุด {2}"
+  },
+  "Passive bonus: {0}": {
+   "th": "โบนัสติดตัว: {0}"
+  },
+  "Add to squad": {
+   "th": "เพิ่มเข้าทีม"
+  },
+  "Copy link": {
+   "th": "คัดลอกลิงก์"
+  },
+  "Link copied": {
+   "th": "คัดลอกลิงก์แล้ว"
+  },
+  "Copy this link": {
+   "th": "คัดลอกลิงก์นี้"
+  },
+  "Already in your squad": {
+   "th": "อยู่ในทีมแล้ว"
+  },
+  "Squad is full: remove a hero first": {
+   "th": "ทีมเต็ม นำฮีโร่ออกก่อน"
+  },
+  "Added {0} ({1}/5)": {
+   "th": "เพิ่ม {0} แล้ว ({1}/5)"
+  },
+  "Enemy side": {
+   "th": "ฝั่งศัตรู"
+  },
+  "Front": {
+   "th": "หน้า"
+  },
+  "{0} in {1} row. Select slot": {
+   "th": "{0} อยู่{1} เลือกช่อง"
+  },
+  "Add {0} more {1} heroes for +5%.": {
+   "th": "เพิ่มฮีโร่ {1} อีก {0} คน ได้ +5%"
+  },
+  "Add 3 heroes of one faction for +5%.": {
+   "th": "ใส่ฮีโร่ฝ่ายเดียวกัน 3 คน ได้ +5%"
+  },
+  "Next: +10% with 2 heroes of a second faction, or +15% with a 4th {0}.": {
+   "th": "ถัดไป: +10% ด้วยฮีโร่อีกฝ่าย 2 คน หรือ +15% ด้วย {0} คนที่ 4"
+  },
+  "Swap a hero to make it 4 {0} (+15%).": {
+   "th": "สลับหนึ่งคนให้มี {0} ครบ 4 คน (+15%)"
+  },
+  "Next: 4 {0} for +15%, or all 5 for +20%.": {
+   "th": "ถัดไป: {0} 4 คน +15% หรือครบ 5 คน +20%"
+  },
+  "Next: all 5 {0} for +20%.": {
+   "th": "ถัดไป: {0} ครบ 5 คน +20%"
+  },
+  "{0} of a faction": {
+   "th": "ฝ่ายเดียวกัน {0} คน"
+  },
+  "Your {0} heroes take 20% less damage from {1} heroes. Be careful against {2} squads: they take 20% less damage from you.": {
+   "th": "ฮีโร่ {0} ของคุณรับความเสียหายจาก {1} น้อยลง 20% ระวังทีม {2} เพราะรับความเสียหายจากคุณน้อยลง 20%"
+  },
+  "{0} is in the front row but works best in the back. The game says: put Frontline (Defense) heroes in front.": {
+   "th": "{0} อยู่แถวหน้าแต่เก่งที่สุดในแถวหลัง เกมแนะนำให้วางฮีโร่แถวหน้า (ป้องกัน) ไว้ข้างหน้า"
+  },
+  "{0} is a {1} hero in the back row. Move them to the front so they can absorb hits.": {
+   "th": "{0} เป็นฮีโร่{1}แต่อยู่แถวหลัง ย้ายไปแถวหน้าเพื่อรับการโจมตี"
+  },
+  "Damage mix: {0} Physical, {1} Radiation. Enemies with Bekka or Virgilio will blunt your Radiation damage.": {
+   "th": "สัดส่วนความเสียหาย: กายภาพ {0} รังสี {1} ศัตรูที่มีเบคก้าหรือวิจิโลจะลดความเสียหายรังสีของคุณ"
+  },
+  "Mostly Physical: Arnold-style Physical shields hurt you most.": {
+   "th": "ส่วนใหญ่เป็นกายภาพ: โล่กันกายภาพแบบอาร์โนลด์แก้ทางคุณที่สุด"
+  },
+  "A mixed squad is hard to shield against.": {
+   "th": "ทีมผสมกันโล่ได้ยากกว่า"
+  },
+  "Enemies with Bekka or Virgilio will blunt your Radiation damage.": {
+   "th": "ศัตรูที่มีเบคก้าหรือวิจิโลจะลดความเสียหายรังสีของคุณ"
+  },
+  "{0} heroes have skills that mostly work against monsters: great for zombies and rallies, weaker in PvP.": {
+   "th": "มีฮีโร่ {0} คนที่สกิลเน้นมอนสเตอร์ เก่งกับซอมบี้และรวมพล แต่อ่อนใน PvP"
+  },
+  "{0} gathering heroes (weak in combat). Use them for gathering marches.": {
+   "th": "มีฮีโร่สายเก็บเกี่ยว {0} คน (สู้ไม่เก่ง) ใช้กับทัพเก็บเกี่ยว"
+  },
+  "Carter boosts the whole squad's ATK and skill cooldown speed.": {
+   "th": "คาร์เตอร์เพิ่มโจมตีและความเร็วคูลดาวน์สกิลให้ทั้งทีม"
+  },
+  "Active: HP, ATK and DEF +{0}% in battle.": {
+   "th": "ทำงานอยู่: HP โจมตี และป้องกัน +{0}% ในการรบ"
+  },
+  "No lineup bonus yet.": {
+   "th": "ยังไม่มีโบนัสจัดทัพ"
+  },
+  "beats": {
+   "th": "ชนะทาง"
+  },
+  "Counter triangle: Warrior beats Assault, Assault beats Tactical, Tactical beats Warrior": {
+   "th": "สามเหลี่ยมแก้ทาง: นักรบชนะจู่โจม จู่โจมชนะยุทธวิธี ยุทธวิธีชนะนักรบ"
+  },
+  "Up to 5 heroes per squad. Heroes of the same faction power each other up:": {
+   "th": "ทีมละไม่เกิน 5 ฮีโร่ ฮีโร่ฝ่ายเดียวกันช่วยเสริมกัน:"
+  },
+  "Bonus in battle": {
+   "th": "โบนัสในการรบ"
+  },
+  "Game text:": {
+   "th": "ข้อความในเกม:"
+  },
+  "Warrior beats Assault, Assault beats Tactical, Tactical beats Warrior.": {
+   "th": "นักรบชนะจู่โจม จู่โจมชนะยุทธวิธี ยุทธวิธีชนะนักรบ"
+  },
+  "When your faction beats theirs, your heroes take 20% less damage from them.": {
+   "th": "เมื่อฝ่ายของคุณชนะทาง ฮีโร่ของคุณรับความเสียหายจากอีกฝ่ายน้อยลง 20%"
+  },
+  "Positioning": {
+   "th": "การวางตำแหน่ง"
+  },
+  "A squad has 2 front-row and 3 back-row slots. Frontline heroes have the HP and DEF to absorb hits, so put them in front. Backline heroes and Carter (Support) belong in the back.": {
+   "th": "หนึ่งทีมมีช่องแถวหน้า 2 และแถวหลัง 3 ฮีโร่แถวหน้ามี HP และป้องกันสูงพอรับการโจมตี จึงวางไว้ข้างหน้า ฮีโร่แถวหลังและคาร์เตอร์ (ซัพพอร์ต) อยู่ด้านหลัง"
+  },
+  "Show values at star level": {
+   "th": "แสดงค่าที่ระดับดาว"
+  },
+  "Skills": {
+   "th": "สกิล"
+  },
+  "unlocks at {0}": {
+   "th": "ปลดล็อกที่ {0}"
+  },
+  "Unlocks at {0}": {
+   "th": "ปลดล็อกที่ {0}"
+  },
+  "shown at {0}★, skill Lv. {1}": {
+   "th": "แสดงที่ {0}★ สกิล Lv. {1}"
+  },
+  "Star upgrades": {
+   "th": "การเพิ่มดาว"
+  },
+  "Weapon upgrade at Lv. {0}": {
+   "th": "อัปเกรดอาวุธที่ Lv. {0}"
+  },
+  "Unlocks on season day {0} · max level {1}": {
+   "th": "ปลดล็อกวันที่ {0} ของซีซัน · เลเวลสูงสุด {1}"
+  },
+  "At Lv. {0}: +{1} HP · +{2} ATK · +{3} DEF · +{4} DMG resistance": {
+   "th": "ที่ Lv. {0}: HP +{1} · โจมตี +{2} · ป้องกัน +{3} · ต้านความเสียหาย +{4}"
+  },
+  "Skill caps 30 → {0}": {
+   "th": "เพดานสกิล 30 → {0}"
+  },
+  "Upgrading gives ALL heroes +{0} HP · +{1} ATK · +{2} DEF": {
+   "th": "อัปเกรดแล้วฮีโร่ทุกคนได้ HP +{0} · โจมตี +{1} · ป้องกัน +{2}"
+  },
+  "Upgraded skills (5★, skill Lv. 30)": {
+   "th": "สกิลที่อัปเกรดแล้ว (5★ สกิล Lv. 30)"
+  },
+  "Weapon skills": {
+   "th": "สกิลอาวุธ"
+  },
+  "Shards": {
+   "th": "ชิ้นส่วน"
+  },
+  "Skill cap": {
+   "th": "เพดานสกิล"
+  },
+  "Specialty slot": {
+   "th": "ช่องความชำนาญ"
+  },
+  "(40 with weapon)": {
+   "th": "(40 เมื่อมีอาวุธ)"
+  },
+  "Story": {
+   "th": "เรื่องราว"
+  },
+  "Star progression": {
+   "th": "ความก้าวหน้าดาว"
+  },
+  "Hero EXP uses the client's own formula": {
+   "th": "EXP ฮีโร่ใช้สูตรเดียวกับเกม"
+  },
+  "Extra HP a UR hero gets from levels compared with other heroes: about 46% at level 1, falling to 0% at level 65": {
+   "th": "HP พิเศษที่ฮีโร่ UR ได้จากเลเวลเทียบกับฮีโร่อื่น: ราว 46% ที่เลเวล 1 ลดเหลือ 0% ที่เลเวล 65"
+  },
+  "Lv {0}: UR +{1}% HP from levels": {
+   "th": "Lv {0}: UR ได้ HP จากเลเวล +{1}%"
+  },
+  "+{0}% at Lv 1": {
+   "th": "+{0}% ที่ Lv 1"
+  },
+  "Lv 65: no difference": {
+   "th": "Lv 65: ไม่ต่างกัน"
+  },
+  "Extra HP (and ATK/DEF) a UR hero gets from levelling, compared with SSR and SR heroes. From Lv 65 levels give everyone the same, so base stats decide. 0 → 5 stars costs {0} shards. Skill books per skill: UR {1} to Lv 30 ({2} to Lv 40 with a weapon), SSR {3}.": {
+   "th": "HP (และโจมตี/ป้องกัน) พิเศษที่ฮีโร่ UR ได้จากการอัปเลเวลเทียบกับ SSR และ SR ตั้งแต่ Lv 65 ทุกคนได้เท่ากัน จึงตัดสินที่ค่าพื้นฐาน 0 → 5 ดาวใช้ {0} ชิ้นส่วน หนังสือสกิลต่อสกิล: UR {1} เล่มถึง Lv 30 ({2} เล่มถึง Lv 40 เมื่อมีอาวุธ) SSR {3} เล่ม"
+  },
+  "client 1.44.05 (catalog V202612221423): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; skill values, icons and squad rules from HeroSkillDes, HeroInfo, HeroCamp and HeroCampAttr of catalog V202612221423": {
+   "th": "ไคลเอนต์ 1.44.05 (แค็ตตาล็อก V202612221423): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive* ค่าสกิล ไอคอน และกฎทีมจาก HeroSkillDes, HeroInfo, HeroCamp และ HeroCampAttr ของแค็ตตาล็อก V202612221423"
+  },
+  "lang_hero_en.json from client catalog V202612221423": {
+   "th": "lang_hero_en.json จากแค็ตตาล็อก V202612221423"
+  },
+  "UI_HeroSkill, UI_HeroIcon and UI_Hero sprite atlases from client catalog V202610032200": {
+   "th": "ภาพ UI_HeroSkill, UI_HeroIcon และ UI_Hero จากแค็ตตาล็อก V202610032200"
+  },
+  "Skill values use the client's own formula, (starBase + starGrow × skill level) × star factor, at each star's skill-level cap. The pre-antidote crossbow Nora (#10011) is omitted: the client replaces her with Awakened Nora.": {
+   "th": "ค่าสกิลใช้สูตรของเกม (starBase + starGrow × เลเวลสกิล) × ตัวคูณดาว ที่เพดานเลเวลสกิลของแต่ละดาว ไม่รวมนอร่าหน้าไม้ก่อนได้ยาถอนพิษ (#10011) เพราะเกมเปลี่ยนเป็นนอร่าที่ปลุกพลังแล้ว"
+  },
+  "Everything runs in your browser.": {
+   "th": "ทุกอย่างทำงานในเบราว์เซอร์ของคุณ"
+  },
+  "Source on GitHub": {
+   "th": "ซอร์สบน GitHub"
+  },
+  "front": {
+   "th": "หน้า"
+  },
+  "#{0} of {1} heroes": {
+   "th": "อันดับ {0} จาก {1} ฮีโร่"
+  },
+  "Unnamed": {
+   "th": "ไม่มีชื่อ"
+  },
+  "Unnamed skill": {
+   "th": "สกิลไม่มีชื่อ"
+  },
+  "No description in the client.": {
+   "th": "ไม่มีคำอธิบายในไฟล์เกม"
+  },
+  "Scatter of base HP against base ATK for {0} heroes": {
+   "th": "แผนภาพ HP พื้นฐานเทียบกับโจมตีพื้นฐานของฮีโร่ {0} คน"
+  },
+  "Base HP →": {
+   "th": "HP พื้นฐาน →"
+  },
+  "Base ATK →": {
+   "th": "โจมตีพื้นฐาน →"
+  },
+  "Damage mix: {0} Physical, {1} Radiation.": {
+   "th": "สัดส่วนความเสียหาย: กายภาพ {0} รังสี {1}"
+  },
+  "The game says: put Frontline (Defense) heroes in front.": {
+   "th": "เกมบอกว่า: วางฮีโร่แถวหน้า (ป้องกัน) ไว้ข้างหน้า"
+  },
+  "Z Route Heroes": {
+   "th": "ฮีโร่ Z Route"
+  },
+  "Monroe's [Barrage Amplification] can stack {0} times (one per Warrior). The rocket bonus needs 4.": {
+   "th": "[เสริมห่ากระสุน] ของมอนโรซ้อนได้ {0} ครั้ง (นักรบคนละ 1) โบนัสจรวดต้องมี 4"
+  },
+  "Leah starts with {0} [Radiation Charge] stacks (2 per Tactical hero, max 10).": {
+   "th": "ลีอาห์เริ่มด้วยชาร์จรังสี {0} สแต็ก (ฮีโร่ยุทธวิธีคนละ 2 สูงสุด 10)"
+  },
+  "Yana's [Overload Charge] cap: {0} stacks (3 per Assault hero, max 15).": {
+   "th": "เพดานชาร์จโอเวอร์โหลดของยานา: {0} สแต็ก (ฮีโร่จู่โจมคนละ 3 สูงสุด 15)"
+  },
+  "1 hero has skills that mostly work against monsters: great for zombies and rallies, weaker in PvP.": {
+   "th": "มีฮีโร่ 1 คนที่สกิลเน้นมอนสเตอร์ เก่งกับซอมบี้และรวมพล แต่อ่อนใน PvP"
+  },
+  "1 gathering hero (weak in combat). Use it for gathering marches.": {
+   "th": "มีฮีโร่สายเก็บเกี่ยว 1 คน (สู้ไม่เก่ง) ใช้กับทัพเก็บเกี่ยว"
+  },
+  "Exclusive Weapons & Honor Wall": {
+   "th": "อาวุธเฉพาะตัวและกำแพงเกียรติยศ"
+  },
+  "Outfits & Weapons": {
+   "th": "ชุดและอาวุธ"
+  },
+  "Configured in HeroAppearance (live catalog V202612221423). Attribute bonuses apply to all heroes. Client-artwork-only entries do not yet have a stat row in HeroAppearance.": {
+   "th": "ชุดที่ตั้งค่าไว้ใน HeroAppearance (แค็ตตาล็อก V202612221423) โบนัสมีผลกับฮีโร่ทุกคน รายการที่มีแต่ภาพยังไม่มีค่าสถานะใน HeroAppearance"
+  },
+  "Client artwork only (unreleased)": {
+   "th": "มีแต่ภาพ (ยังไม่เปิดตัว)"
+  },
+  "Loading outfits…": {
+   "th": "กำลังโหลดชุด…"
+  },
+  "Weapon appearance": {
+   "th": "รูปลักษณ์อาวุธ"
+  },
+  "Not in HeroAppearance table yet": {
+   "th": "ยังไม่อยู่ในตาราง HeroAppearance"
+  },
+  "Could not load outfit data.": {
+   "th": "โหลดข้อมูลชุดไม่ได้"
+  },
+  "Z Route Hero EXP": {
+   "th": "EXP ฮีโร่ Z Route"
+  },
+  "Z Route: Redemption Hero EXP calculator from the game's level table: EXP per level, HQ level caps, EXP chests and Alliance Competition points.": {
+   "th": "เครื่องคำนวณ EXP ฮีโร่ Z Route: Redemption จากตารางเลเวลของเกม: EXP ต่อเลเวล เพดานตามฐาน หีบ EXP และแต้มการดวลพันธมิตร"
+  },
+  "Exact costs from the game's hero level table. Hero level is capped at HQ level × {0}.": {
+   "th": "ค่าใช้จ่ายตรงตามตารางเลเวลฮีโร่ของเกม เลเวลฮีโร่สูงสุด = เลเวลฐาน × {0}"
+  },
+  "Calculator inputs": {
+   "th": "ช่องกรอก"
+  },
+  "From level": {
+   "th": "จากเลเวล"
+  },
+  "From level down": {
+   "th": "ลดเลเวลเริ่มต้น"
+  },
+  "From level up": {
+   "th": "เพิ่มเลเวลเริ่มต้น"
+  },
+  "To level": {
+   "th": "ถึงเลเวล"
+  },
+  "To level down": {
+   "th": "ลดเลเวลเป้าหมาย"
+  },
+  "To level up": {
+   "th": "เพิ่มเลเวลเป้าหมาย"
+  },
+  "for chest sizes": {
+   "th": "ใช้คำนวณขนาดหีบ"
+  },
+  "HQ level down": {
+   "th": "ลดเลเวลฐาน"
+  },
+  "HQ level up": {
+   "th": "เพิ่มเลเวลฐาน"
+  },
+  "Points Buff research": {
+   "th": "วิจัยโบนัสคะแนน"
+  },
+  "Alliance Competition tree": {
+   "th": "สายการดวลพันธมิตร"
+  },
+  "Points Buff down": {
+   "th": "ลดโบนัสคะแนน"
+  },
+  "Points Buff up": {
+   "th": "เพิ่มโบนัสคะแนน"
+  },
+  "Lv {0} (HQ {1})": {
+   "th": "Lv {0} (ฐาน {1})"
+  },
+  "Lv {0}: max with HQ {1}": {
+   "th": "Lv {0}: สูงสุดเมื่อฐาน {1}"
+  },
+  "EXP items needed": {
+   "th": "ไอเทม EXP ที่ต้องใช้"
+  },
+  "Alliance Competition points": {
+   "th": "แต้มการดวลพันธมิตร"
+  },
+  "EXP to reach each level": {
+   "th": "EXP ที่ใช้ถึงแต่ละเลเวล"
+  },
+  "Highlighted: your range": {
+   "th": "ที่เน้นไว้: ช่วงของคุณ"
+  },
+  "HQ level caps and chests": {
+   "th": "เพดานตามเลเวลฐานและหีบ"
+  },
+  "Tap a row to plan Lv {0} → cap": {
+   "th": "แตะแถวเพื่อวางแผน Lv {0} → เพดาน"
+  },
+  "Level by level": {
+   "th": "ทีละเลเวล"
+  },
+  "Rows to show": {
+   "th": "แถวที่แสดง"
+  },
+  "Every {0}": {
+   "th": "ทุก {0}"
+  },
+  "HQ caps": {
+   "th": "เพดานตามฐาน"
+  },
+  "My range": {
+   "th": "ช่วงของฉัน"
+  },
+  "Sources: HeroLevel (EXP per level), BFCastleBase (hero level cap per HQ), CastleBox (Hero EXP chest contents), Item, PointSource and ActivityTarget (Alliance Competition) from client catalog V{0}.": {
+   "th": "ที่มา: HeroLevel (EXP ต่อเลเวล), BFCastleBase (เพดานเลเวลฮีโร่ตามฐาน), CastleBox (ของในหีบ EXP ฮีโร่), Item, PointSource และ ActivityTarget (การดวลพันธมิตร) จากแค็ตตาล็อก V{0}"
+  },
+  "The EXP table goes to Lv {0}, but HQ currently stops at {1}, which caps heroes at Lv {2}.": {
+   "th": "ตาราง EXP มีถึง Lv {0} แต่ฐานตอนนี้สูงสุด {1} ฮีโร่จึงสูงสุด Lv {2}"
+  },
+  "{0} billion": {
+   "th": "{0} พันล้าน"
+  },
+  "{0} million": {
+   "th": "{0} ล้าน"
+  },
+  "{0} thousand": {
+   "th": "{0} พัน"
+  },
+  "Lv {0} is not reachable yet: HQ stops at {1} (Lv {2})": {
+   "th": "ยังไปไม่ถึง Lv {0}: ฐานสูงสุด {1} (Lv {2})"
+  },
+  "Needs HQ {0}": {
+   "th": "ต้องมีฐาน {0}"
+  },
+  "Per hero": {
+   "th": "ต่อฮีโร่"
+  },
+  "All heroes": {
+   "th": "ฮีโร่ทั้งหมด"
+  },
+  "Last level costs": {
+   "th": "ค่าใช้จ่ายเลเวลสุดท้าย"
+  },
+  "Share of Lv {0} → {1}": {
+   "th": "สัดส่วนของ Lv {0} → {1}"
+  },
+  "per hero": {
+   "th": "ต่อฮีโร่"
+  },
+  "Chest sizes at HQ {0}": {
+   "th": "ขนาดหีบที่ฐาน {0}"
+  },
+  "{0} EXP each": {
+   "th": "{0} EXP ต่อชิ้น"
+  },
+  "Using this EXP on the hero day (day {0}) earns about {1} points: {2} point per {3} Hero EXP{4}.": {
+   "th": "ใช้ EXP นี้ในวันฮีโร่ (วันที่ {0}) ได้ราว {1} แต้ม: {2} แต้มต่อ EXP ฮีโร่ {3}{4}"
+  },
+  ", +{0}% from Points Buff Lv {1}": {
+   "th": ", +{0}% จากโบนัสคะแนน Lv {1}"
+  },
+  "HQ": {
+   "th": "ฐาน"
+  },
+  "Hero cap": {
+   "th": "เพดานฮีโร่"
+  },
+  "EXP to cap": {
+   "th": "EXP ถึงเพดาน"
+  },
+  "Last {0} levels": {
+   "th": "{0} เลเวลสุดท้าย"
+  },
+  "Not in game": {
+   "th": "ยังไม่มีในเกม"
+  },
+  "The EXP table continues to Lv {0}, but no HQ level unlocks it yet.": {
+   "th": "ตาราง EXP ต่อไปถึง Lv {0} แต่ยังไม่มีเลเวลฐานที่ปลดล็อก"
+  },
+  "HQ needed": {
+   "th": "ฐานที่ต้องใช้"
+  },
+  "EXP for level": {
+   "th": "EXP ของเลเวล"
+  },
+  "Total from Lv {0}": {
+   "th": "รวมตั้งแต่ Lv {0}"
+  },
+  "% of Lv {0}": {
+   "th": "% ของ Lv {0}"
+  },
+  "Total Hero EXP from level 1 rises steeply after level 100; reaching level 150 takes {0} EXP": {
+   "th": "EXP ฮีโร่รวมจากเลเวล 1 พุ่งสูงหลังเลเวล 100 ถึงเลเวล 150 ใช้ {0} EXP"
+  },
+  "Total Hero EXP from level {0} rises steeply after level {1}; reaching level {2} takes {3}B EXP": {
+   "th": "EXP ฮีโร่รวมจากเลเวล {0} พุ่งสูงหลังเลเวล {1} ถึงเลเวล {2} ใช้ {3}B EXP"
+  },
+  "not in game": {
+   "th": "ยังไม่มีในเกม"
+  },
+  "Lv {0} · {1} EXP total": {
+   "th": "Lv {0} · รวม {1} EXP"
+  },
+  "+{0} for this level": {
+   "th": "+{0} สำหรับเลเวลนี้"
+  },
+  "R Hero EXP Chest ({0}K EXP each)": {
+   "th": "หีบ EXP ฮีโร่ R (ชิ้นละ {0}K EXP)"
+  },
+  "SR Hero EXP Chest ({0}K EXP each)": {
+   "th": "หีบ EXP ฮีโร่ SR (ชิ้นละ {0}K EXP)"
+  },
+  "SR Hero EXP Chest ({0}M EXP each)": {
+   "th": "หีบ EXP ฮีโร่ SR (ชิ้นละ {0}M EXP)"
+  },
+  "SSR Hero EXP Chest ({0}M EXP each)": {
+   "th": "หีบ EXP ฮีโร่ SSR (ชิ้นละ {0}M EXP)"
+  },
+  "UR Hero EXP Chest ({0}M EXP each)": {
+   "th": "หีบ EXP ฮีโร่ UR (ชิ้นละ {0}M EXP)"
+  },
+  "Using this EXP on the hero day (day {0}) earns about": {
+   "th": "ใช้ EXP นี้ในวันฮีโร่ (วันที่ {0}) ได้ราว"
+  },
+  "points: {0} point per {1} Hero EXP.": {
+   "th": "แต้ม: {0} แต้มต่อ EXP ฮีโร่ {1}"
+  },
+  "{0}K Battle EXP ({1} EXP each)": {
+   "th": "EXP การรบ {0}K (ชิ้นละ {1} EXP)"
+  },
+  "Copy summary": {
+   "th": "คัดลอกสรุป"
+  },
+  "Copy a shareable URL with all trees and research speed": {
+   "th": "คัดลอกลิงก์แชร์ที่รวมทุกสายและความเร็ววิจัย"
+  },
+  "Plan link copied": {
+   "th": "คัดลอกลิงก์แผนแล้ว"
+  },
+  "Could not create a plan link. Export JSON instead.": {
+   "th": "สร้างลิงก์แผนไม่ได้ โปรดส่งออก JSON แทน"
+  },
+  "Shared plan loaded. Use Save plan to keep a named copy.": {
+   "th": "โหลดแผนที่แชร์แล้ว ใช้ “บันทึกแผน” เพื่อเก็บสำเนาพร้อมชื่อ"
+  },
+  "Could not open this plan link. The active plan was not changed.": {
+   "th": "เปิดลิงก์แผนนี้ไม่ได้ แผนปัจจุบันไม่เปลี่ยน"
+  },
+  "Saved plans": {
+   "th": "แผนที่บันทึกไว้"
+  },
+  "Plan name": {
+   "th": "ชื่อแผน"
+  },
+  "My research plan": {
+   "th": "แผนวิจัยของฉัน"
+  },
+  "Save plan": {
+   "th": "บันทึกแผน"
+  },
+  "Load plan": {
+   "th": "โหลดแผน"
+  },
+  "Delete plan": {
+   "th": "ลบแผน"
+  },
+  "No saved plans": {
+   "th": "ไม่มีแผนที่บันทึกไว้"
+  },
+  "Plan saved": {
+   "th": "บันทึกแผนแล้ว"
+  },
+  "Plan loaded": {
+   "th": "โหลดแผนแล้ว"
+  },
+  "Plan exported": {
+   "th": "ส่งออกแผนแล้ว"
+  },
+  "Saved plan deleted": {
+   "th": "ลบแผนที่บันทึกแล้ว"
+  },
+  "Could not load the plan.": {
+   "th": "โหลดแผนไม่ได้"
+  },
+  "Could not export the plan.": {
+   "th": "ส่งออกแผนไม่ได้"
+  },
+  "Saved plans could not be read.": {
+   "th": "อ่านแผนที่บันทึกไว้ไม่ได้"
+  },
+  "Overwrite the saved plan with this name?": {
+   "th": "เขียนทับแผนชื่อนี้หรือไม่?"
+  },
+  "Replace the active plan? Save or export it first to keep a backup.": {
+   "th": "แทนที่แผนปัจจุบันหรือไม่? บันทึกหรือส่งออกก่อนหากต้องการสำรอง"
+  },
+  "Delete this saved plan? The active plan will not change.": {
+   "th": "ลบแผนที่บันทึกนี้หรือไม่? แผนปัจจุบันจะไม่เปลี่ยน"
+  },
+  "Could not save the plan. Export a file for backup.": {
+   "th": "บันทึกแผนไม่ได้ โปรดส่งออกไฟล์สำรอง"
+  },
+  "Plan imported. Use Save plan to keep a named copy.": {
+   "th": "นำเข้าแผนแล้ว ใช้ “บันทึกแผน” เพื่อเก็บสำเนาพร้อมชื่อ"
+  },
+  "Import failed. Choose a valid research plan JSON file (up to 1 MB).": {
+   "th": "นำเข้าไม่สำเร็จ เลือกไฟล์ JSON แผนวิจัยที่ถูกต้อง (ไม่เกิน 1 MB)"
+  },
+  "Save all trees and research speed together. Export a JSON file to back up or transfer a plan.": {
+   "th": "บันทึกทุกสายและความเร็ววิจัยพร้อมกัน ส่งออกไฟล์ JSON เพื่อสำรองหรือย้ายแผน"
+  },
+  "Upgrade effect": {
+   "th": "ผลการอัปเกรด"
+  },
+  "Unlocks T10 Soldier Training": {
+   "th": "ปลดล็อกการฝึกทหาร T10"
+  },
+  "Effect not available in the source data.": {
+   "th": "ไม่มีข้อมูลผลในต้นฉบับ"
+  },
+  "Z Route Research": {
+   "th": "วิจัย Z Route"
+  },
+  "Z Route: Redemption research trees laid out like the in-game Institute, with costs, Research Data, times, benefits and a level planner.": {
+   "th": "สายวิจัย Z Route: Redemption จัดวางเหมือนสถาบันในเกม พร้อมค่าใช้จ่าย ข้อมูลวิจัย เวลา ผล และตัววางแผนเลเวล"
+  },
+  "Your plan is saved in this browser only.": {
+   "th": "แผนถูกบันทึกในเบราว์เซอร์นี้เท่านั้น"
+  },
+  "Layout, names, icons and unlock rules: CollegeTechType and CollegeTech (client catalog V{0}). Costs, times, Research Data, prerequisites and benefits: client tables {1} (data/progression.json). Research time shown = base time ÷ ({2} + speed bonus).": {
+   "th": "การจัดวาง ชื่อ ไอคอน และเงื่อนไขปลดล็อก: CollegeTechType และ CollegeTech (แค็ตตาล็อก V{0}) ค่าใช้จ่าย เวลา ข้อมูลวิจัย เงื่อนไข และผล: ตารางไคลเอนต์ {1} (data/progression.json) เวลาที่แสดง = เวลาพื้นฐาน ÷ ({2} + โบนัสความเร็ว)"
+  },
+  "Every Institute tree laid out as in the game. Tap a tech to plan its levels.": {
+   "th": "ทุกสายของสถาบันจัดวางเหมือนในเกม แตะเทคโนโลยีเพื่อวางแผนเลเวล"
+  },
+  "Search techs": {
+   "th": "ค้นหาเทคโนโลยี"
+  },
+  "Search techs and benefits (e.g. march speed)": {
+   "th": "ค้นหาเทคโนโลยีและผล (เช่น ความเร็วเดินทัพ)"
+  },
+  "Search results": {
+   "th": "ผลการค้นหา"
+  },
+  "Research trees": {
+   "th": "สายวิจัย"
+  },
+  "Not planned": {
+   "th": "ยังไม่วางแผน"
+  },
+  "Planned": {
+   "th": "วางแผนแล้ว"
+  },
+  "Badge: current → target / max": {
+   "th": "ป้าย: ปัจจุบัน → เป้าหมาย / สูงสุด"
+  },
+  "Plan cost": {
+   "th": "ค่าใช้จ่ายของแผน"
+  },
+  "This tree": {
+   "th": "สายนี้"
+  },
+  "Research speed bonus percent": {
+   "th": "โบนัสความเร็ววิจัย (%)"
+  },
+  "Plan whole tree": {
+   "th": "วางแผนทั้งสาย"
+  },
+  "Reset tree": {
+   "th": "รีเซ็ตสาย"
+  },
+  "Copy plan": {
+   "th": "คัดลอกแผน"
+  },
+  "{0} techs": {
+   "th": "{0} เทคโนโลยี"
+  },
+  "{0} Research Data to max all": {
+   "th": "ข้อมูลวิจัย {0} เพื่อเต็มทั้งหมด"
+  },
+  "{0} base time": {
+   "th": "เวลาพื้นฐาน {0}"
+  },
+  "Research Data to max this tree": {
+   "th": "ข้อมูลวิจัยเพื่อเต็มสายนี้"
+  },
+  "Base research time to max this tree": {
+   "th": "เวลาวิจัยพื้นฐานเพื่อเต็มสายนี้"
+  },
+  "{0} techs · {1} levels": {
+   "th": "{0} เทคโนโลยี · {1} เลเวล"
+  },
+  "Tap a tech in the tree to see its levels, costs and benefits and to plan it. The cost box adds up every planned level.": {
+   "th": "แตะเทคโนโลยีในสายเพื่อดูเลเวล ค่าใช้จ่าย ผล และวางแผน กล่องค่าใช้จ่ายรวมทุกเลเวลที่วางแผนไว้"
+  },
+  "This tech is newer than the cost tables in this site (client 1.44.05), so its costs are not shown.": {
+   "th": "เทคโนโลยีนี้ใหม่กว่าตารางค่าใช้จ่ายในเว็บนี้ (ไคลเอนต์ 1.44.05) จึงไม่แสดงค่าใช้จ่าย"
+  },
+  "Current": {
+   "th": "ปัจจุบัน"
+  },
+  "Current level down": {
+   "th": "ลดเลเวลปัจจุบัน"
+  },
+  "Current level up": {
+   "th": "เพิ่มเลเวลปัจจุบัน"
+  },
+  ", level {0} of {1}": {
+   "th": ", เลเวล {0} จาก {1}"
+  },
+  ", planned to {0}": {
+   "th": ", วางแผนถึง {0}"
+  },
+  "Target": {
+   "th": "เป้าหมาย"
+  },
+  "Target level down": {
+   "th": "ลดเลเวลเป้าหมาย"
+  },
+  "Target level": {
+   "th": "เลเวลเป้าหมาย"
+  },
+  "Target level up": {
+   "th": "เพิ่มเลเวลเป้าหมาย"
+  },
+  "Needs {0} Lv {1}": {
+   "th": "ต้องมี {0} Lv {1}"
+  },
+  "(not planned)": {
+   "th": "(ยังไม่วางแผน)"
+  },
+  "Plan missing prerequisites": {
+   "th": "วางแผนเงื่อนไขที่ขาด"
+  },
+  "Max Lv {0}": {
+   "th": "Lv สูงสุด {0}"
+  },
+  "max Lv {0}": {
+   "th": "Lv สูงสุด {0}"
+  },
+  "Tech {0}": {
+   "th": "เทคโนโลยี {0}"
+  },
+  "Institute Lv {0} · Power +{1}": {
+   "th": "สถาบัน Lv {0} · พลังรบ +{1}"
+  },
+  "Prerequisites added to plan": {
+   "th": "เพิ่มเงื่อนไขในแผนแล้ว"
+  },
+  "Whole tree planned": {
+   "th": "วางแผนทั้งสายแล้ว"
+  },
+  "Mark tree maxed": {
+   "th": "ทำเครื่องหมายสายเต็ม"
+  },
+  "Set every tech in this tree to its max level as already researched": {
+   "th": "ตั้งทุกเทคโนโลยีในสายนี้เป็นเลเวลสูงสุดที่วิจัยแล้ว"
+  },
+  "Fully researched": {
+   "th": "วิจัยครบแล้ว"
+  },
+  "Tree already fully researched": {
+   "th": "สายนี้วิจัยครบแล้ว"
+  },
+  "Mark every tech in {0} as fully researched? Current levels will be set to max.": {
+   "th": "ทำเครื่องหมายทุกเทคโนโลยีใน {0} ว่าวิจัยครบหรือไม่? เลเวลปัจจุบันจะเป็นสูงสุด"
+  },
+  "Tree marked as fully researched": {
+   "th": "ทำเครื่องหมายสายว่าวิจัยครบแล้ว"
+  },
+  "Plan actions": {
+   "th": "จัดการแผน"
+  },
+  "Reset {0}? All current and target levels in this tree will be set to 0.": {
+   "th": "รีเซ็ต {0} หรือไม่? เลเวลปัจจุบันและเป้าหมายทั้งหมดในสายนี้จะเป็น 0"
+  },
+  "Tree is already empty": {
+   "th": "สายนี้ว่างอยู่แล้ว"
+  },
+  "Tree reset": {
+   "th": "รีเซ็ตสายแล้ว"
+  },
+  "Z Route research plan: {0}": {
+   "th": "แผนวิจัย Z Route: {0}"
+  },
+  "• Nothing planned": {
+   "th": "• ยังไม่มีแผน"
+  },
+  "Plan copied": {
+   "th": "คัดลอกแผนแล้ว"
+  },
+  "No matches": {
+   "th": "ไม่พบผลลัพธ์"
+  },
+  "Institute Lv. {0}": {
+   "th": "สถาบัน Lv. {0}"
+  },
+  "Institute Lv {0}": {
+   "th": "สถาบัน Lv {0}"
+  },
+  "{0} {1}% complete": {
+   "th": "{0} สำเร็จ {1}%"
+  },
+  "Monthly Card purchased": {
+   "th": "ซื้อบัตรรายเดือนแล้ว"
+  },
+  "Early (HQ {0})": {
+   "th": "ช่วงต้น (ฐาน {0})"
+  },
+  "Endgame (HQ {0})": {
+   "th": "ช่วงท้าย (ฐาน {0})"
+  },
+  "Max (HQ {0})": {
+   "th": "สูงสุด (ฐาน {0})"
+  },
+  "Mid (HQ {0})": {
+   "th": "ช่วงกลาง (ฐาน {0})"
+  },
+  "Selected producer levels only · client costs": {
+   "th": "เฉพาะเลเวลโรงผลิตที่เลือก · ค่าใช้จ่ายจากไคลเอนต์"
+  },
+  "HQ {0}": {
+   "th": "ฐาน {0}"
+  },
+  "HQ {0}–{1}": {
+   "th": "ฐาน {0}–{1}"
+  },
+  "Hero weapon & skill cap": {
+   "th": "อาวุธฮีโร่และเพดานสกิล"
+  },
+  "Shards / Lv (Extra)": {
+   "th": "ชิ้นส่วน / Lv (พิเศษ)"
+  },
+  "Weapon skills & unlocks": {
+   "th": "สกิลอาวุธและการปลดล็อก"
+  },
+  "Exclusive Weapons & Honor Wall →": {
+   "th": "อาวุธเฉพาะตัวและกำแพงเกียรติยศ →"
+  },
+  "Resource requirements": {
+   "th": "ทรัพยากรที่ต้องใช้"
+  },
+  "Who should get this piece?": {
+   "th": "ใครควรได้ชิ้นนี้?"
+  },
+  "Choose hero · Front {0}": {
+   "th": "เลือกฮีโร่ · แถวหน้า {0}"
+  },
+  "Front {0}": {
+   "th": "แถวหน้า {0}"
+  },
+  "{0}% physical": {
+   "th": "กายภาพ {0}%"
+  },
+  "Buffs / Role": {
+   "th": "บัฟ / บทบาท"
+  },
+  "{0} squads · Def {1}": {
+   "th": "{0} ทีม · ป้องกัน {1}"
+  },
+  "Copied to clipboard": {
+   "th": "คัดลอกแล้ว"
+  },
+  "No promo codes found": {
+   "th": "ไม่พบโค้ด"
+  },
+  "Unused": {
+   "th": "ยังไม่ใช้"
+  },
+  "Used": {
+   "th": "ใช้แล้ว"
+  },
+  "{0} unused": {
+   "th": "ยังไม่ใช้ {0}"
+  },
+  "Doomsday Expedition ({0} Stages)": {
+   "th": "สำรวจวันสิ้นโลก ({0} ด่าน)"
+  },
+  "Stages": {
+   "th": "ด่าน"
+  },
+  "Build Time": {
+   "th": "เวลาก่อสร้าง"
+  },
+  "Hold duration (minutes)": {
+   "th": "เวลายึดครอง (นาที)"
+  },
+  "Builder Slots ({0}–{1})": {
+   "th": "ช่องก่อสร้าง ({0}–{1})"
+  },
+  "Base time": {
+   "th": "เวลาพื้นฐาน"
+  },
+  "Duration (minutes)": {
+   "th": "ระยะเวลา (นาที)"
+  },
+  "#{0} · minutes": {
+   "th": "#{0} · นาที"
+  },
+  "Added / hour": {
+   "th": "เพิ่มขึ้น / ชั่วโมง"
+  },
+  "Added output": {
+   "th": "ผลผลิตที่เพิ่ม"
+  },
+  "Additional time after all upgrades finish": {
+   "th": "เวลาเพิ่มหลังอัปเกรดครบ"
+  },
+  "Adjusted Base work": {
+   "th": "เวลาก่อสร้างที่ปรับแล้ว"
+  },
+  "Advanced: builders & speed bonuses": {
+   "th": "ขั้นสูง: ช่างก่อสร้างและโบนัสความเร็ว"
+  },
+  "Alpha Research": {
+   "th": "วิจัยอัลฟา"
+  },
+  "Any-of training gates choose the center needing the least remaining builder work.": {
+   "th": "เงื่อนไขที่เลือกศูนย์ใดก็ได้จะใช้ศูนย์ที่เหลืองานก่อสร้างน้อยที่สุด"
+  },
+  "Assault Center": {
+   "th": "ศูนย์จู่โจม"
+  },
+  "Auto follows the minimum route implied by your current Base. Override any exception.": {
+   "th": "อัตโนมัติจะใช้เส้นทางขั้นต่ำตามเลเวลฐานปัจจุบัน แก้ไขอาคารที่ต่างไปได้"
+  },
+  "Base only": {
+   "th": "เฉพาะฐาน"
+  },
+  "Base progression intelligence": {
+   "th": "ข้อมูลการพัฒนาฐาน"
+  },
+  "Build time": {
+   "th": "เวลาก่อสร้าง"
+  },
+  "Builder slots": {
+   "th": "ช่องก่อสร้าง"
+  },
+  "Building levels": {
+   "th": "เลเวลอาคาร"
+  },
+  "Calculators": {
+   "th": "เครื่องคำนวณ"
+  },
+  "Client v{0}": {
+   "th": "ไคลเอนต์ v{0}"
+  },
+  "Collection uptime": {
+   "th": "สัดส่วนเวลาที่เก็บผลผลิต"
+  },
+  "Compare construction cost against the added hourly output of Farms, Metal and Oil producers, Training Grounds, and material factories.": {
+   "th": "เทียบค่าก่อสร้างกับผลผลิตต่อชั่วโมงที่เพิ่มของฟาร์ม โรงโลหะ โรงน้ำมัน ลานฝึก และโรงงานวัสดุ"
+  },
+  "Costs and production are static Android-client values. Times apply the selected additive Building Speed and free-finish threshold; results cannot predict server overrides or alliance-help timing. Configuration files stay on your device—the planner does not upload or store account state.": {
+   "th": "ค่าใช้จ่ายและผลผลิตเป็นค่าคงที่จากไคลเอนต์ Android เวลาคิดตามความเร็วก่อสร้างและเวลาจบฟรีที่เลือก ผลลัพธ์ไม่รวมการปรับจากเซิร์ฟเวอร์หรือจังหวะช่วยเหลือของพันธมิตร ไฟล์ตั้งค่าอยู่ในเครื่องของคุณ ระบบไม่อัปโหลดหรือเก็บข้อมูลบัญชี"
+  },
+  "Current Base level": {
+   "th": "เลเวลฐานปัจจุบัน"
+  },
+  "Current building levels": {
+   "th": "เลเวลอาคารปัจจุบัน"
+  },
+  "Direct costs after relative weighting": {
+   "th": "ค่าใช้จ่ายโดยตรงหลังถ่วงน้ำหนัก"
+  },
+  "Direct upgrade costs": {
+   "th": "ค่าอัปเกรดโดยตรง"
+  },
+  "Each row evaluates that level alone against its marginal output gain.": {
+   "th": "แต่ละแถวคิดเฉพาะเลเวลนั้นเทียบกับผลผลิตที่เพิ่ม"
+  },
+  "Engineering": {
+   "th": "วิศวกรรม"
+  },
+  "Estimated elapsed": {
+   "th": "เวลาโดยประมาณ"
+  },
+  "Food required": {
+   "th": "อาหารที่ต้องใช้"
+  },
+  "Free-finish time": {
+   "th": "เวลาจบฟรี"
+  },
+  "From starting the first upgrade": {
+   "th": "นับจากเริ่มอัปเกรดครั้งแรก"
+  },
+  "How this is calculated": {
+   "th": "วิธีคำนวณ"
+  },
+  "Input detail": {
+   "th": "รายละเอียดที่กรอก"
+  },
+  "Interactive Z Route Base leveling and resource-producer return-on-investment calculators.": {
+   "th": "เครื่องคำนวณการอัปเลเวลฐานและการคืนทุนของโรงผลิตใน Z Route"
+  },
+  "Investment assumptions": {
+   "th": "สมมติฐานการลงทุน"
+  },
+  "Investment value": {
+   "th": "มูลค่าการลงทุน"
+  },
+  "Know when a producer upgrade pays you back.": {
+   "th": "รู้ว่าอัปเกรดโรงผลิตแล้วคืนทุนเมื่อไร"
+  },
+  "Levels above your target are allowed and count as already complete.": {
+   "th": "เลเวลที่สูงกว่าเป้าหมายใช้ได้และนับว่าเสร็จแล้ว"
+  },
+  "Loading verified client data…": {
+   "th": "กำลังโหลดข้อมูลไคลเอนต์…"
+  },
+  "Loading verified producer data…": {
+   "th": "กำลังโหลดข้อมูลโรงผลิต…"
+  },
+  "Metal required": {
+   "th": "โลหะที่ต้องใช้"
+  },
+  "No additional building upgrades needed.": {
+   "th": "ไม่ต้องอัปเกรดอาคารเพิ่ม"
+  },
+  "Oil required": {
+   "th": "น้ำมันที่ต้องใช้"
+  },
+  "Other speed": {
+   "th": "ความเร็วอื่น"
+  },
+  "Override inferred building levels": {
+   "th": "แก้ไขเลเวลอาคารที่ระบบประเมิน"
+  },
+  "Payback runtime": {
+   "th": "เวลาจนคืนทุน"
+  },
+  "Payback uses only the extra output gained by upgrading. Production continues at the last completed level during construction.": {
+   "th": "การคืนทุนคิดเฉพาะผลผลิตที่เพิ่มจากการอัปเกรด ระหว่างก่อสร้างยังผลิตที่เลเวลล่าสุดที่เสร็จ"
+  },
+  "Planner inputs": {
+   "th": "ข้อมูลสำหรับวางแผน"
+  },
+  "Planning totals": {
+   "th": "ยอดรวมของแผน"
+  },
+  "Prerequisite-aware builder schedule": {
+   "th": "ตารางช่างที่คำนึงถึงเงื่อนไขก่อนหน้า"
+  },
+  "Producer": {
+   "th": "โรงผลิต"
+  },
+  "Producer investment": {
+   "th": "การลงทุนในโรงผลิต"
+  },
+  "Profit after {0} days": {
+   "th": "กำไรหลัง {0} วัน"
+  },
+  "Profit at {0}d": {
+   "th": "กำไรที่ {0} วัน"
+  },
+  "Quick Construction research": {
+   "th": "วิจัยเร่งก่อสร้าง"
+  },
+  "ROI calculator inputs": {
+   "th": "ข้อมูลสำหรับคำนวณคืนทุน"
+  },
+  "Relative resource values": {
+   "th": "มูลค่าเทียบของทรัพยากร"
+  },
+  "Required buildings": {
+   "th": "อาคารที่ต้องมี"
+  },
+  "Resource investment intelligence": {
+   "th": "ข้อมูลการลงทุนทรัพยากร"
+  },
+  "Resources include the Base upgrade and all missing building prerequisites for this stage.": {
+   "th": "ทรัพยากรรวมการอัปเกรดฐานและอาคารเงื่อนไขที่ยังขาดทั้งหมดในขั้นนี้"
+  },
+  "Runtime after target": {
+   "th": "เวลาผลิตหลังถึงเป้าหมาย"
+  },
+  "Select your current Base level to see every remaining upgrade through level {0}.": {
+   "th": "เลือกเลเวลฐานปัจจุบันเพื่อดูอัปเกรดที่เหลือทั้งหมดจนถึงเลเวล {0}"
+  },
+  "Select your current Base level. Building overrides and speed settings are optional.": {
+   "th": "เลือกเลเวลฐานปัจจุบัน การแก้เลเวลอาคารและความเร็วจะกรอกหรือไม่ก็ได้"
+  },
+  "Selected producer levels only · original client costs": {
+   "th": "เฉพาะเลเวลโรงผลิตที่เลือก · ค่าใช้จ่ายเดิมจากไคลเอนต์"
+  },
+  "Soldier Camp": {
+   "th": "ค่ายทหาร"
+  },
+  "Stage resources": {
+   "th": "ทรัพยากรของขั้นนี้"
+  },
+  "Tactical Center": {
+   "th": "ศูนย์ยุทธวิธี"
+  },
+  "Total break-even": {
+   "th": "จุดคุ้มทุนรวม"
+  },
+  "Total to break even": {
+   "th": "เวลารวมจนคุ้มทุน"
+  },
+  "Upgrade details": {
+   "th": "รายละเอียดการอัปเกรด"
+  },
+  "Upgrade-by-upgrade ROI": {
+   "th": "คืนทุนทีละอัปเกรด"
+  },
+  "VIP and research add Building Speed. Survivors add free-finish time instead; enter the total shown in game. Alliance help and temporary buffs can go under Other speed.": {
+   "th": "VIP และวิจัยเพิ่มความเร็วก่อสร้าง ส่วนผู้รอดชีวิตเพิ่มเวลาจบฟรี ให้กรอกยอดรวมที่เห็นในเกม การช่วยจากพันธมิตรและบัฟชั่วคราวใส่ในช่องความเร็วอื่น"
+  },
+  "Value of one unit in a common comparison unit. Defaults treat Food, Metal, and Oil equally; set the produced resource to reflect how valuable it is to you.": {
+   "th": "มูลค่าของหนึ่งหน่วยในหน่วยเทียบเดียวกัน ค่าเริ่มต้นให้อาหาร โลหะ และน้ำมันเท่ากัน ตั้งค่าทรัพยากรที่ผลิตตามความสำคัญสำหรับคุณ"
+  },
+  "Warrior Center": {
+   "th": "ศูนย์นักรบ"
+  },
+  "Weighted net value from construction start": {
+   "th": "มูลค่าสุทธิถ่วงน้ำหนักนับจากเริ่มก่อสร้าง"
+  },
+  "Your progression": {
+   "th": "ความคืบหน้าของคุณ"
+  },
+  "Your route to Base {0}": {
+   "th": "เส้นทางสู่ฐาน {0}"
+  },
+  "Z Route Progression Planner": {
+   "th": "ตัววางแผนพัฒนาฐาน Z Route"
+  },
+  "infer prerequisites": {
+   "th": "ประเมินเงื่อนไขก่อนหน้า"
+  },
+  "minutes": {
+   "th": "นาที"
+  },
+  "{0} builder slots · +{1}% speed": {
+   "th": "{0} ช่องก่อสร้าง · ความเร็ว +{1}%"
+  },
+  "{0} skill shown": {
+   "th": "แสดง {0} สกิล"
+  },
+  "{0} skills shown": {
+   "th": "แสดง {0} สกิล"
+  },
+  "Filters require JavaScript. All skills and ranks are available below.": {
+   "th": "ตัวกรองต้องใช้ JavaScript สกิลและแรงก์ทั้งหมดอยู่ด้านล่าง"
+  },
+  "No skills match these filters.": {
+   "th": "ไม่มีสกิลที่ตรงกับตัวกรอง"
+  },
+  "{a}, level {0} of {1}": {
+   "th": "{a}, เลเวล {0} จาก {1}"
+  },
+  "{a} · Frontline": {
+   "th": "{a} · แถวหน้า"
+  },
+  "{a} · Backline": {
+   "th": "{a} · แถวหลัง"
+  },
+  "Change hero: {a}": {
+   "th": "เปลี่ยนฮีโร่: {a}"
+  },
+  "Back {0}": {
+   "th": "แถวหลัง {0}"
+  },
+  "Choose hero": {
+   "th": "เลือกฮีโร่"
+  },
+  "Physical damage": {
+   "th": "ความเสียหายกายภาพ"
+  },
+  "Radiation damage": {
+   "th": "ความเสียหายรังสี"
+  },
+  "Front slot {0}, empty": {
+   "th": "ช่องแถวหน้า {0} ว่าง"
+  },
+  "Back slot {0}, empty": {
+   "th": "ช่องแถวหลัง {0} ว่าง"
+  },
+  "Front slot {0}, empty, selected": {
+   "th": "ช่องแถวหน้า {0} ว่าง เลือกอยู่"
+  },
+  "Back slot {0}, empty, selected": {
+   "th": "ช่องแถวหลัง {0} ว่าง เลือกอยู่"
+  },
+  "{a}, best for {b}": {
+   "th": "{a}, เหมาะกับ {b}"
+  },
+  "{a} {0}% complete": {
+   "th": "{a} สำเร็จ {0}%"
+  },
+  "Sources: {0}. {1}. {2}.": {
+   "th": "ที่มา: {0} · {1} · {2}"
+  }
+ }
+}

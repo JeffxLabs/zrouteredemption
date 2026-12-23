@@ -24,8 +24,7 @@
 :root:lang(th) :is(body, input, select, button) { font-family: 'Noto Sans Thai', system-ui, sans-serif; }
 :root:lang(th) :is(.hero h1, .season-feature h3, .season h1, .season h2, .season .eyebrow) { letter-spacing: normal; }
 @media (max-width: 380px) {
-  :root:lang(th) .app-header .brand { font-size: 14px; }
-  :root:lang(th) .language-control select { max-width: 86px; }
+  :root:lang(th) .zr-top .brand { font-size: 13px; }
 }
 :root { --display-face: Lora, Georgia, 'Times New Roman', serif; }
 :root:lang(ko) { --display-face: 'Noto Serif CJK KR', 'Nanum Myeongjo', Batang, serif; }

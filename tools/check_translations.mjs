@@ -6,7 +6,7 @@ import { createTranslator } from '../assets/i18n-core.mjs';
 
 const root = new URL('../', import.meta.url);
 const json = rel => JSON.parse(readFileSync(new URL(rel, root), 'utf8'));
-const LANGS = ['fr', 'ru', 'tr', 'pl', 'es', 'pt', 'de', 'ko', 'ja', 'zh', 'th'];
+const LANGS = ['fr', 'ru', 'tr', 'pl', 'es', 'pt', 'de', 'ko', 'zh', 'th'];
 const translators = Object.fromEntries(LANGS.map(l => [l, createTranslator(json(`data/i18n_field/${l}.json`))]));
 const missing = [];
 const check = (lang, text, where) => {

@@ -1,23 +1,10 @@
 [hidden] { display: none !important; }
 
-.sync-cover {
-  background: linear-gradient(125deg, #0d2236, #162e3e 55%, #2b3828);
-  border: 1px solid var(--line2);
-}
-.sync-cover p { color: #d8e9f3; }
-.sync-badge-card {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-}
-.sync-badge-card img { width: 88px; height: 88px; object-fit: contain; }
-
 .sync-hero-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: 14px;
+  margin: 0 0 16px;
 }
 .sync-hero-actions button,
 .sync-action-right button,
@@ -34,7 +21,6 @@
   font-size: 0.9rem;
   line-height: 1;
 }
-.sync-cover .primary,
 .sync-action-right .primary,
 .sync-inline-controls .primary {
   padding: 0 14px;

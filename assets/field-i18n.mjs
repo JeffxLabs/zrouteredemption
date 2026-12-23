@@ -15,7 +15,6 @@ export const FIELD_LANGUAGES = [
   { code: 'pt', label: 'Português' },
   { code: 'de', label: 'Deutsch' },
   { code: 'ko', label: '한국어' },
-  { code: 'ja', label: '日本語' },
   { code: 'zh', label: '简体中文' },
   { code: 'th', label: 'ภาษาไทย' },
 ];

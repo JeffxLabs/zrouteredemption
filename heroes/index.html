@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-i18n-page-only="true" data-i18n-languages="en,fr,ru,tr,pl,es,pt,de,ko,ja,zh,th">
+<html lang="en" data-i18n-page-only="true" data-i18n-languages="en,fr,ru,tr,pl,es,pt,de,ko,zh,th">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -13,7 +13,7 @@
   <link rel="icon" href="../assets/heroes/ui/star.webp" type="image/webp">
   <script src="../i18n.js"></script>
   <script src="../i18n/heroes.js"></script>
-  <title>Z Route Heroes</title>
+  <title>Heroes · ZR:Reference</title>
   <style>
     :root {
       color-scheme: dark;
@@ -78,22 +78,7 @@
     .faint { color: var(--faint); }
 
     /* Header */
-    .app-header { position: sticky; top: 0; z-index: 40; height: var(--header-h); background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: saturate(160%) blur(14px); -webkit-backdrop-filter: saturate(160%) blur(14px); border-bottom: 1px solid var(--line); }
-    .header-inner { max-width: 1440px; height: 100%; margin: 0 auto; padding: 0 16px; display: flex; align-items: center; gap: 16px; }
-    .brand { display: flex; align-items: center; gap: 8px; font-weight: 750; font-size: 15px; letter-spacing: -.01em; text-decoration: none; color: var(--text); white-space: nowrap; }
-    .brand img { width: 22px; height: 22px; }
     .ver { font-size: 11px; font-weight: 600; color: var(--muted); border: 1px solid var(--line2); border-radius: 999px; padding: 2px 7px; }
-    .desktop-nav { display: none; margin-left: auto; gap: 2px; }
-    .desktop-nav a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: 13px; padding: 7px 11px; border-radius: 8px; }
-    .desktop-nav a:hover { color: var(--text); background: var(--s2); }
-    .desktop-nav a.active { color: var(--text); background: var(--s3); }
-    .icon-btn { margin-left: auto; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 10px; border: 1px solid var(--line2); background: var(--s1); cursor: pointer; }
-    .icon-btn svg { width: 17px; height: 17px; }
-    .language-control { height: 34px; display: inline-flex; align-items: center; gap: 5px; flex: none; padding: 0 7px; border: 1px solid var(--line2); border-radius: 10px; background: var(--s1); color: var(--muted); }
-    .language-control svg { width: 15px; height: 15px; flex: none; }
-    .language-control select { width: 83px; min-width: 0; height: 30px; padding: 0; border: 0; outline: 0; background: transparent; color: var(--text); font: inherit; font-size: 12px; font-weight: 650; }
-    @media (max-width: 520px) { .header-inner { gap: 8px; } .brand { max-width: 140px; overflow: hidden; text-overflow: ellipsis; } .ver { display: none; } .language-control { padding: 0 6px; gap: 3px; } .language-control select { width: 68px; font-size: 11px; } }
-    @media (min-width: 900px) { .desktop-nav { display: flex; } .icon-btn { margin-left: 8px; } }
 
     main { max-width: 1440px; margin: 0 auto; padding: 14px 16px 24px; }
 
@@ -183,7 +168,7 @@
     .hc-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
     .hc-stats > span { display: flex; flex-direction: column; background: var(--s2); border-radius: 8px; padding: 4px 7px; min-width: 0; }
     .hc-stats b { font-size: 13px; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
-    .hc-stats small { font-size: 10px; font-weight: 700; letter-spacing: .05em; color: var(--faint); display: flex; justify-content: space-between; gap: 4px; }
+    .hc-stats small { font-size: 11px; font-weight: 700; letter-spacing: .05em; color: var(--faint); display: flex; justify-content: space-between; gap: 4px; }
     .hc-stats small em { font-style: normal; color: var(--ur); letter-spacing: 0; }
     .hc-skills { display: flex; gap: 5px; }
     .hc-skill { display: flex; align-items: center; gap: 7px; min-width: 0; }
@@ -305,9 +290,9 @@
     .cell { background: var(--s2); border-radius: 10px; padding: 6px; display: flex; flex-wrap: wrap; gap: 4px; align-content: flex-start; min-height: 60px; }
     .mhero { border: 0; background: none; display: flex; flex-direction: column; align-items: center; gap: 2px; width: 56px; cursor: pointer; padding: 2px 0; }
     .mhero img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 2px var(--q); }
-    .mhero span { font-size: 10.5px; font-weight: 600; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .mhero span { font-size: 11px; font-weight: 600; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .mhero i { width: 6px; height: 6px; border-radius: 50%; background: var(--f); display: block; margin-top: -1px; }
-    @media (max-width: 520px) { .matrix { grid-template-columns: 44px repeat(3, minmax(0, 1fr)); gap: 4px; } .mhero { width: 40px; } .mhero img { width: 30px; height: 30px; } .mhero span { font-size: 9.5px; } .cell { padding: 4px; gap: 2px; justify-content: center; } .matrix .rh span { display: none; } .matrix .mh span { display: none; } }
+    @media (max-width: 520px) { .matrix { grid-template-columns: 44px repeat(3, minmax(0, 1fr)); gap: 4px; } .mhero { width: 40px; } .mhero img { width: 30px; height: 30px; } .mhero span { font-size: 11px; } .cell { padding: 4px; gap: 2px; justify-content: center; } .matrix .rh span { display: none; } .matrix .mh span { display: none; } }
 
     /* Unreleased */
     .un-grid { display: grid; gap: 10px; grid-template-columns: 1fr; }
@@ -351,7 +336,7 @@
     .vs b { color: var(--text); }
     .m-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
     .mstat { background: var(--s2); border-radius: 10px; padding: 7px 9px; min-width: 0; }
-    .mstat small { display: block; font-size: 10px; font-weight: 700; letter-spacing: .06em; color: var(--faint); }
+    .mstat small { display: block; font-size: 11px; font-weight: 700; letter-spacing: .06em; color: var(--faint); }
     .mstat b { font-size: 16px; font-variant-numeric: tabular-nums; }
     .mstat .bar { height: 3px; border-radius: 2px; background: var(--line2); margin: 5px 0 4px; overflow: hidden; }
     .mstat .bar i { display: block; height: 100%; background: var(--text); border-radius: 2px; }
@@ -377,7 +362,7 @@
     .wt { display: flex; flex-direction: column; align-items: center; gap: 2px; width: 30px; flex: 0 1 30px; min-width: 0; }
     .wt .col { width: 10px; height: 26px; display: flex; align-items: flex-end; background: var(--s2); border-radius: 3px; overflow: hidden; }
     .wt .col i { display: block; width: 100%; background: var(--muted); border-radius: 3px 3px 0 0; }
-    .wt span { font-size: 10px; color: var(--faint); white-space: nowrap; }
+    .wt span { font-size: 11px; color: var(--faint); white-space: nowrap; }
 .val { color: var(--good); font-weight: 700; font-variant-numeric: tabular-nums; }
     .star-pick { display: flex; gap: 4px; flex-wrap: wrap; }
     .star-pick button { display: inline-flex; align-items: center; gap: 3px; height: 28px; padding: 0 9px; border-radius: 8px; border: 1px solid var(--line2); background: var(--s1); font-weight: 700; font-size: 12px; cursor: pointer; }
@@ -409,7 +394,7 @@
     .gskill p { margin: 2px 0 0; font-size: 13px; color: var(--muted); }
     .startable { width: 100%; border-collapse: collapse; font-size: 12.5px; font-variant-numeric: tabular-nums; }
     .startable th, .startable td { padding: 6px 6px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
-    .startable th { font-size: 10.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--faint); }
+    .startable th { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--faint); }
     .stars { display: inline-flex; gap: 1px; vertical-align: -3px; }
     .stars img { width: 13px; height: 13px; }
     details.story summary { cursor: pointer; font-weight: 700; font-size: 14px; }
@@ -423,32 +408,24 @@
     footer p { margin: 0; }
 
     /* Bottom nav (phones) */
-    .bottom-nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; display: flex; justify-content: space-around; padding: 6px 4px calc(6px + var(--safe-b)); background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-top: 1px solid var(--line); }
-    .bottom-nav a { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; color: var(--faint); text-decoration: none; font-size: 10.5px; font-weight: 600; padding: 4px 0; }
-    .bottom-nav a.active { color: var(--text); }
-    .bottom-nav svg { width: 21px; height: 21px; }
-    @media (min-width: 900px) { .bottom-nav { display: none; } }
 
     @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
   </style>
 <link rel="stylesheet" href="../assets/site-shell.css"><script type="module" src="../assets/site-shell.mjs"></script></head>
 <body>
-  <header class="app-header">
-    <div class="header-inner">
-      <a class="brand" href="../"><img src="../assets/ui/chips.webp" alt="" width="22" height="22">ZR:Reference</a>
-      <nav class="desktop-nav" aria-label="Site"><a href="../base/">Base</a><a href="../heroes/" class="active" aria-current="page">Heroes</a><a href="../hero-exp/">Hero EXP</a><a href="../research/">Research</a><a href="../fighter/">Fighter</a><a href="../season-1/">Season 1</a></nav>
-      <label class="language-control">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
-        <select id="language-select" data-i18n-languages="en,fr,ru,tr,pl,es,pt,de,ko,ja,zh,th" aria-label="Language"></select>
-      </label>
-      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to light theme"></button>
-    </div>
-  </header>
+  <!--zr-nav-->
+<header class="zr-top zr-wide"><div class="zr-top-in"><a class="brand" href="../"><img src="../assets/ui/chips.webp" alt="" width="24" height="24"><span data-no-i18n>ZR:Reference</span></a><nav class="zr-groups" aria-label="Site"><button type="button" class="zr-group" popovertarget="zr-menu-growth" data-zr-group="growth"><span>Growth</span><svg class="zr-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><button type="button" class="zr-group" popovertarget="zr-menu-heroes" data-zr-group="heroes" data-current><span>Heroes</span><svg class="zr-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><button type="button" class="zr-group" popovertarget="zr-menu-war" data-zr-group="war"><span>War</span><svg class="zr-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><button type="button" class="zr-group" popovertarget="zr-menu-more" data-zr-group="more"><span>More</span><svg class="zr-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></nav><div class="zr-end"><label class="language-control"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><select id="language-select" data-i18n-languages="en,fr,ru,tr,pl,es,pt,de,ko,zh,th" aria-label="Language"></select></label><button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme"></button></div></div></header>
+<nav class="zr-subnav zr-wide" aria-label="Section"><a href="./" aria-current="page"><span>Heroes</span></a><a href="../gear/"><span>Gear planner</span></a><a href="../gear/squad.html"><span>Squad gear</span></a><a href="../gear/exclusive.html"><span>Exclusive weapons</span></a><a href="../cosmetics/"><span>Skins and cosmetics</span></a></nav>
+<div class="zr-menu" id="zr-menu-growth" popover><p class="zr-menu-title">Growth</p><a href="../base/"><img src="../assets/buildings/1001.webp" alt="" width="30" height="30" loading="lazy"><span>Base planner</span></a><a href="../base/#producer-roi"><img src="../assets/ui/metal.webp" alt="" width="30" height="30" loading="lazy"><span>Producer ROI</span></a><a href="../research/"><img src="../assets/ui/research_data.webp" alt="" width="30" height="30" loading="lazy"><span>Research</span></a><a href="../hero-exp/"><img src="../assets/ui/hero_exp.webp" alt="" width="30" height="30" loading="lazy"><span>Hero EXP</span></a><a href="../fighter/"><img src="../assets/fighter/UVA_icon_skin_01.webp" alt="" width="30" height="30" loading="lazy"><span>Sky Fighter</span></a><a href="../troops/"><img src="../assets/troops/T10.webp" alt="" width="30" height="30" loading="lazy"><span>Troops &amp; VIP</span></a><a href="../survivors/"><img src="../assets/survivors/Pic_WorkerHalf_01.webp" alt="" width="30" height="30" loading="lazy"><span>Survivors</span></a></div>
+<div class="zr-menu" id="zr-menu-heroes" popover><p class="zr-menu-title">Heroes</p><a href="./" aria-current="page"><img src="../assets/heroes/cards/50009.webp" alt="" width="30" height="30" loading="lazy"><span>Heroes</span></a><a href="../gear/"><img src="../assets/gear/100501.webp" alt="" width="30" height="30" loading="lazy"><span>Gear planner</span></a><a href="../gear/squad.html"><img src="../assets/gear/100301.webp" alt="" width="30" height="30" loading="lazy"><span>Squad gear</span></a><a href="../gear/exclusive.html"><img src="../assets/heroes/ui/weapon_30006.webp" alt="" width="30" height="30" loading="lazy"><span>Exclusive weapons</span></a><a href="../cosmetics/"><img src="../assets/cosmetics/base/base_11004.webp" alt="" width="30" height="30" loading="lazy"><span>Skins and cosmetics</span></a></div>
+<div class="zr-menu" id="zr-menu-war" popover><p class="zr-menu-title">War</p><a href="../svs/"><img src="../assets/svs/volcano-explosion.webp" alt="" width="30" height="30" loading="lazy"><span>SvS events</span></a><a href="../world/"><img src="../assets/world/city-warfare.webp" alt="" width="30" height="30" loading="lazy"><span>World &amp; Capitol</span></a><a href="../alliance/"><img src="../assets/ui/duel.webp" alt="" width="30" height="30" loading="lazy"><span>VS Duel &amp; Alliance</span></a><a href="../pve/"><img src="../assets/pve/Pic_zombie_01.webp" alt="" width="30" height="30" loading="lazy"><span>PvE &amp; rallies</span></a><a href="../events/"><img src="../assets/events/black-market-key.webp" alt="" width="30" height="30" loading="lazy"><span>Events &amp; shops</span></a></div>
+<div class="zr-menu" id="zr-menu-more" popover><p class="zr-menu-title">More</p><a href="../updates/"><img src="../assets/ui/power.webp" alt="" width="30" height="30" loading="lazy"><span>What’s new</span></a><a href="../season-2/"><img src="../assets/season-2/titanium.webp" alt="" width="30" height="30" loading="lazy"><span>Season 2</span></a><a href="../season-1/"><img src="../assets/season-1/icons/class-shared.webp" alt="" width="30" height="30" loading="lazy"><span>Season 1</span></a><a href="../season-1/skills/"><img src="../assets/season-1/icons/class-exp.webp" alt="" width="30" height="30" loading="lazy"><span>Season 1 class skills</span></a><a href="../codex/"><img src="../assets/ui/skill_book.webp" alt="" width="30" height="30" loading="lazy"><span>Codex</span></a><a href="../sync/"><img src="../assets/ui/exp_chest.webp" alt="" width="30" height="30" loading="lazy"><span>Account sync</span></a></div>
+<!--/zr-nav-->
 
   <main>
-    <div class="intro">
-      <h1>Heroes</h1><a href="../gear/">Hero Gear Planner</a> <a href="../gear/exclusive.html">Exclusive Weapons &amp; Honor Wall</a>
-      <p id="intro-sub">Datamined from the game client. Tap underlined terms for details.</p>
+    <div class="zr-title">
+      <img src="../assets/heroes/cards/50009.webp" alt="" width="56" height="56">
+      <div><h1>Heroes</h1><p id="intro-sub">Datamined from the game client. Tap underlined terms for details.</p></div>
     </div>
     <div class="pill-row" id="pills" aria-label="Roster summary"></div>
 
@@ -568,20 +545,12 @@
   <div id="pop" hidden></div>
   <div class="toast" id="toast" role="status" hidden></div>
 
-  <nav class="bottom-nav" aria-label="Site">
-    <a href="../base/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span>Base</span></a>
-    <a href="../heroes/" class="active" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span>Heroes</span></a>
-    <a href="../hero-exp/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>Hero EXP</span></a>
-    <a href="../research/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.2 4.2l2.8 2.8M17 17l2.8 2.8M1 12h4M19 12h4M4.2 19.8 7 17M17 7l2.8-2.8"/></svg><span>Research</span></a>
-    <a href="../fighter/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2 6 8 6v2l-8-3v6l3 3H7l3-3v-6l-8 3v-2l8-6 2-6z"/></svg><span>Fighter</span></a>
-    <a href="../season-1/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 21V3m0 1h13l-2 4 2 4H5"/></svg><span>Season 1</span></a>
-  </nav>
 
   <script src="heroes_data.js"></script>
   <script>
   (async () => {
     'use strict';
-    const supportedLanguages = new Set(['en', 'fr', 'ru', 'tr', 'pl', 'es', 'pt', 'de', 'ko', 'ja', 'zh', 'th']);
+    const supportedLanguages = new Set(['en', 'fr', 'ru', 'tr', 'pl', 'es', 'pt', 'de', 'ko', 'zh', 'th']);
     const localePromises = new Map();
     const englishPayload = { heroes: HEROES_DATA, meta: HEROES_META };
     function loadHeroLocale(code) {
@@ -1351,5 +1320,8 @@
     I18N.apply(document.body);
   })();
   </script>
+<!--zr-tabs-->
+<nav class="zr-tabbar" aria-label="Site"><a href="../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a><button type="button" popovertarget="zr-menu-growth" data-zr-group="growth"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span>Growth</span></button><button type="button" popovertarget="zr-menu-heroes" data-zr-group="heroes" data-current><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1-4.5-4.3 6.1-.8z"/></svg><span>Heroes</span></button><button type="button" popovertarget="zr-menu-war" data-zr-group="war"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 17.5 4 7V4h3l10.5 10.5M13 19l6-6M16 16l4 4M9.5 17.5 20 7V4h-3L13.5 7.5M5 13l6 6M8 16l-4 4"/></svg><span>War</span></button><button type="button" popovertarget="zr-menu-more" data-zr-group="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg><span>More</span></button></nav>
+<!--/zr-tabs-->
 </body>
 </html>

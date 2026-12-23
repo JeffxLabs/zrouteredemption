@@ -30,7 +30,7 @@ function renderSoldiers() {
     $('sol-portrait').src = `../assets/troops/${tier.icon}`;
     $('sol-portrait').alt = tier.name;
   }
-  $('sol-name').textContent = `T${tier.level} · ${tier.name}`;
+  $('sol-name').textContent = tier.name;
   $('sol-gate').textContent = `Barracks Lv.${tier.unlock_camp_level}${tier.tech_gate ? ` · ${tier.tech_gate.name}` : ''}`;
 
   $('sol-out').innerHTML = `

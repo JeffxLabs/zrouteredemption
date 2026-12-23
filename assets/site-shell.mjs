@@ -6,6 +6,7 @@
  */
 import {
   getProfile,
+  hasSavedProfile,
   setProfile,
   resetProfile,
   onProfileChange,
@@ -73,7 +74,11 @@ async function localSearchIndex() {
   return loaded;
 }
 
+const PERSON_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>';
+
+/** Until a profile is saved the button says so, rather than showing example numbers as the reader's own. */
 function formatProfilePillHtml(p) {
+  if (!hasSavedProfile()) return `${PERSON_ICON}<span class="zr-prof-extra">My profile</span>`;
   return `<span class="zr-profile-dot" aria-hidden="true"></span><span data-no-i18n="1">HQ ${p.hq}<span class="zr-prof-extra"> · T${p.troopTier} · ${p.squadPowerM}M</span></span>`;
 }
 
@@ -207,7 +212,7 @@ function buildProfileDrawer() {
         <h2>Commander Profile</h2>
         <button type="button" class="zr-cmd-close" id="zr-prof-close">Close</button>
       </div>
-      <p style="margin:0;color:var(--muted);font-size:13px">Syncs automatically across all calculators on this device.</p>
+      <p style="margin:0;color:var(--muted);font-size:13px">Syncs automatically across all calculators on this device.</p><p class="subtle">Fields show example values until you change one.</p>
       <div class="zr-presets" id="zr-prof-presets">
         ${PROFILE_PRESETS.map((pr, idx) => `<button type="button" data-preset="${idx}">${esc(pr.label)}</button>`).join('')}
       </div>
@@ -322,7 +327,7 @@ function buildProfileDrawer() {
 
   wrap.querySelector('#zrp-reset').addEventListener('click', () => {
     syncInputs(resetProfile());
-    statusEl.textContent = 'Profile reset to defaults.';
+    statusEl.textContent = 'Profile cleared.';
   });
 
   wrap.querySelector('#zr-prof-close').addEventListener('click', () => { wrap.hidden = true; });
@@ -342,7 +347,7 @@ async function initShell() {
   const hasPageScript = Boolean(document.querySelector('script[src*="i18n.js"]'));
   await initFieldI18n(BASE, { pageScript: hasPageScript });
 
-  const header = document.querySelector('.fieldbar') || document.querySelector('.header-inner');
+  const header = document.querySelector('.zr-end');
   if (!header) return;
 
   const searchModal = buildSearchModal();
@@ -370,31 +375,26 @@ async function initShell() {
   };
   updateProfBtn(getProfile());
   onProfileChange(updateProfBtn);
+  window.addEventListener('zr:lang-change', () => updateProfBtn(getProfile()));
   profBtn.addEventListener('click', () => profileDrawer.open());
   actions.appendChild(profBtn);
 
+  const themeBtn = header.querySelector('#theme-toggle');
   if (!hasPageScript && !header.querySelector('#language-select')) {
     const langWrap = document.createElement('label');
-    langWrap.className = 'zr-field-lang';
+    langWrap.className = 'language-control';
     langWrap.setAttribute('data-no-i18n', '1');
-    langWrap.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg><select id="zr-field-lang-select" aria-label="Language"></select>`;
+    langWrap.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><select id="language-select" aria-label="Language"></select>`;
     const sel = langWrap.querySelector('select');
     const curLang = getLang();
     sel.innerHTML = FIELD_LANGUAGES.map(l =>
       `<option value="${l.code}"${l.code === curLang ? ' selected' : ''}>${esc(l.label)}</option>`
     ).join('');
     sel.addEventListener('change', () => setLang(sel.value));
-    actions.appendChild(langWrap);
+    header.insertBefore(langWrap, themeBtn);
   }
 
-  const themeBtn = header.querySelector('#theme-toggle');
-  const langSelectCtrl = header.querySelector('.language-control');
-  const anchor = langSelectCtrl || themeBtn;
-  if (anchor) {
-    anchor.before(actions); // either control may sit in a wrapper of its own
-  } else {
-    header.appendChild(actions);
-  }
+  header.prepend(actions);
 
   document.addEventListener('keydown', ev => {
     if ((ev.ctrlKey || ev.metaKey) && ev.key.toLowerCase() === 'k') {
@@ -414,6 +414,27 @@ async function initShell() {
     }
   });
 }
+
+/** Drop-down menus sit under their button on wide screens; the section strip shows the current page. */
+function initNav() {
+  for (const menu of document.querySelectorAll('.zr-menu')) {
+    menu.addEventListener('toggle', ev => {
+      if (ev.newState !== 'open') return;
+      const button = document.querySelector(`.zr-group[data-zr-group="${menu.id.slice('zr-menu-'.length)}"]`);
+      if (!button?.offsetParent) return; // bottom-bar layout: the sheet is placed by CSS
+      const left = Math.min(button.getBoundingClientRect().left, innerWidth - menu.offsetWidth - 8);
+      menu.style.setProperty('--zr-x', `${Math.max(8, left)}px`);
+    });
+    // Same-page links do not navigate, so the menu has to close itself.
+    menu.addEventListener('click', ev => { if (ev.target.closest('a')) menu.hidePopover(); });
+  }
+  addEventListener('resize', () => document.querySelector('.zr-menu:popover-open')?.hidePopover());
+  const strip = document.querySelector('.zr-subnav');
+  const current = strip?.querySelector('[aria-current="page"]');
+  if (current) strip.scrollLeft = current.offsetLeft - strip.offsetLeft - (strip.clientWidth - current.offsetWidth) / 2;
+}
+
+initNav();
 
 if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', initShell);

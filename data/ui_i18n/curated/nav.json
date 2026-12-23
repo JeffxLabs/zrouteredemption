@@ -1,0 +1,27 @@
+{
+ "same": [],
+ "rows": {
+  "Home": ["Accueil","Главная","Ana sayfa","Start","Inicio","Início","Start","홈","首页","หน้าแรก"],
+  "Growth": ["Progrès","Развитие","Gelişim","Rozwój","Progreso","Progresso","Aufbau","성장","发展","พัฒนา"],
+  "Heroes": ["Héros","Герои","Kahramanlar","Bohaterowie","Héroes","Heróis","Helden","영웅","英雄","ฮีโร่"],
+  "War": ["Guerre","Война","Savaş","Wojna","Guerra","Guerra","Krieg","전쟁","战争","สงคราม"],
+  "More": ["Plus","Ещё","Daha","Więcej","Más","Mais","Mehr","더보기","更多","เพิ่มเติม"],
+  "Section": ["Rubrique","Раздел","Bölüm","Sekcja","Sección","Seção","Bereich","섹션","栏目","หมวด"],
+  "Base planner": ["Planificateur de base","Планировщик базы","Üs planlayıcı","Planer bazy","Planificador de base","Planejador de base","Basisplaner","기지 플래너","基地规划器","วางแผนฐาน"],
+  "Troops & VIP": ["Troupes et VIP","Войска и VIP","Birlikler ve VIP","Wojska i VIP","Tropas y VIP","Tropas e VIP","Truppen & VIP","병력 & VIP","士兵与VIP","ทหารและ VIP"],
+  "Gear planner": ["Équipement","Снаряжение","Teçhizat planı","Planer sprzętu","Plan de equipo","Plano de equipamento","Ausrüstungsplaner","장비 플래너","装备规划","วางแผนอุปกรณ์"],
+  "Squad gear": ["Équipement d'escouade","Снаряжение отряда","Manga teçhizatı","Sprzęt oddziału","Equipo del escuadrón","Equipamento do esquadrão","Trupp-Ausrüstung","부대 장비","小队装备","อุปกรณ์ทีม"],
+  "Exclusive weapons": ["Armes exclusives","Эксклюзивное оружие","Özel silahlar","Bronie ekskluzywne","Armas exclusivas","Armas exclusivas","Exklusivwaffen","전용 무기","专属武器","อาวุธเฉพาะตัว"],
+  "SvS events": ["Événements SvS","События SvS","SvS etkinlikleri","Wydarzenia SvS","Eventos SvS","Eventos SvS","SvS-Events","SvS 이벤트","SvS 活动","กิจกรรม SvS"],
+  "World & Capitol": ["Monde et Capitole","Мир и Капитолий","Dünya ve Başkent","Świat i Kapitol","Mundo y Capitolio","Mundo e Capitólio","Welt & Kapitol","월드 & 수도","世界与首都","โลกและเมืองหลวง"],
+  "VS Duel & Alliance": ["Duel VS et alliance","VS-дуэль и альянс","VS Düellosu ve İttifak","Pojedynek VS i sojusz","Duelo VS y alianza","Duelo VS e aliança","VS-Duell & Allianz","VS 결투 & 연맹","VS对决与联盟","ดวล VS และพันธมิตร"],
+  "PvE & rallies": ["PvE et ralliements","PvE и сборы","PvE ve toplu saldırılar","PvE i rajdy","PvE y reuniones","PvE e reuniões","PvE & Sammelangriffe","PvE & 집결","PvE与集结","PvE และการรวมพล"],
+  "Events & shops": ["Événements et boutiques","События и магазины","Etkinlikler ve mağazalar","Wydarzenia i sklepy","Eventos y tiendas","Eventos e lojas","Events & Shops","이벤트 & 상점","活动与商店","กิจกรรมและร้านค้า"],
+  "Season 2": ["Saison 2","Сезон 2","2. Sezon","Sezon 2","Temporada 2","Temporada 2","Saison 2","시즌 2","第2赛季","ซีซัน 2"],
+  "Season 1": ["Saison 1","Сезон 1","1. Sezon","Sezon 1","Temporada 1","Temporada 1","Saison 1","시즌 1","第1赛季","ซีซัน 1"],
+  "Season 1 class skills": ["Compétences de classe S1","Классовые навыки С1","1. Sezon sınıf becerileri","Umiejętności klas S1","Habilidades de clase T1","Habilidades de classe T1","Klassenskills Saison 1","시즌 1 직업 스킬","第1赛季职业技能","สกิลอาชีพซีซัน 1"],
+  "Promo codes": ["Codes promo","Промокоды","Promosyon kodları","Kody promocyjne","Códigos promocionales","Códigos promocionais","Promo-Codes","프로모션 코드","兑换码","โค้ดของรางวัล"],
+  "Account sync": ["Synchroniser le compte","Синхронизация аккаунта","Hesap eşitleme","Synchronizacja konta","Sincronizar cuenta","Sincronizar conta","Konto-Sync","계정 동기화","账号同步","ซิงค์บัญชี"],
+  "My profile": ["Mon profil","Мой профиль","Profilim","Mój profil","Mi perfil","Meu perfil","Mein Profil","내 프로필","我的资料","โปรไฟล์ของฉัน"]
+ }
+}

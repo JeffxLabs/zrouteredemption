@@ -18,7 +18,7 @@ from simplified_chinese import mainland, simplify
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = json.loads((ROOT / 'data/post-launch-systems-sources.json').read_text())['source']
-LANGS = ('en', 'fr', 'ru', 'tr', 'pl', 'es', 'pt', 'de', 'ko', 'ja', 'zh', 'th')
+LANGS = ('en', 'fr', 'ru', 'tr', 'pl', 'es', 'pt', 'de', 'ko', 'zh', 'th')
 TAG_RE = re.compile(r'</?(?:color|link|u|b|i|size)\b[^>]*>', re.I)
 ROMAN = {0x2160 + i: r for i, r in enumerate(('I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'))}
 S2_RULE_ACTIVITY = 1150010201

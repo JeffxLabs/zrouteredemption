@@ -52,10 +52,11 @@ const precache=JSON.parse(fs.readFileSync(path.join(root,'sw.js'),'utf8').match(
 for(const icon of images) assert.ok(precache.includes('./'+icon.replace('../','')));
 for(const page of ['index.html','base/index.html','heroes/index.html','hero-exp/index.html','research/index.html','fighter/index.html','promo-codes/index.html']) {
   const html=fs.readFileSync(path.join(root,page),'utf8');
-  const nav=html.match(/<nav class="bottom-nav"[\s\S]*?<\/nav>/)[0];
+  const nav=[...html.matchAll(/<!--zr-(nav|tabs)-->[\s\S]*?<!--\/zr-\1-->/g)].map(m => m[0]).join('');
+  assert.ok(nav.includes('class="zr-tabbar"'), page);
   const links = [...nav.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(m => m[1]);
-  assert.equal(links.length, 6, page);
-  assert.equal(links.filter(href => /^(\.\.\/)?season-1\/$/.test(href)).length, 1, page);
+  for (const route of ['fighter/', 'season-1/', 'base/', 'sync/'])
+    assert.ok(links.some(href => href.endsWith(route) || (page === `${route}index.html` && href === './')), `${page}: menu links ${route}`);
   assert.ok(!html.includes('promo-codes/"'),page+' must not link Promo Codes from navigation');
 }
 

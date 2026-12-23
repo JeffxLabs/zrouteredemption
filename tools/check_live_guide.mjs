@@ -25,7 +25,7 @@ const keys = new Set();
   else if (['desc', 'task', 'title', 'rules', 't', 'text_only'].includes(field) || (field === 'name' && /_/.test(v))) keys.add(v);
 })({ ...guide, source: null }, '');
 assert.ok(keys.size > 140, `Only ${keys.size} text keys`);
-for (const lang of ['en', 'fr', 'ru', 'tr', 'pl', 'es', 'pt', 'de', 'ko', 'ja', 'th']) {
+for (const lang of ['en', 'fr', 'ru', 'tr', 'pl', 'es', 'pt', 'de', 'ko', 'th']) {
   const text = json(`data/live_guide_text/${lang}.json`);
   for (const key of keys) assert.ok(text[key], `${lang}: missing ${key}`);
   for (const [key, value] of Object.entries(text)) assert.ok(!/<\/?(?:color|size|b|i|u|link)\b|\{\d+\}|[\u2160-\u216f]/i.test(value), `${lang}: markup in ${key}`);

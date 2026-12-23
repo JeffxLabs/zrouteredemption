@@ -20,7 +20,7 @@ from simplified_chinese import mainland, simplify
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = json.loads((ROOT / 'data/post-launch-systems-sources.json').read_text())['source']
-LANGS = ('en', 'fr', 'ru', 'tr', 'pl', 'es', 'pt', 'de', 'ko', 'ja', 'zh', 'th')
+LANGS = ('en', 'fr', 'ru', 'tr', 'pl', 'es', 'pt', 'de', 'ko', 'zh', 'th')
 GROUPS = (  # id, MapSkinInfo type, client label key
     ('base', 1, 'decorate_function_page1'), ('march', 5, 'march_skin_text01'), ('frame', 7, 'decorate_function_page3'),
     ('plate', 2, 'decorate_function_page4'), ('bubble', 4, 'common_chatBubble_name'), ('effect', 3, 'decorate_function_page2'),
