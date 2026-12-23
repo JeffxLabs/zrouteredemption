@@ -54,8 +54,8 @@ for(const page of ['index.html','base/index.html','heroes/index.html','hero-exp/
   const html=fs.readFileSync(path.join(root,page),'utf8');
   const nav=html.match(/<nav class="bottom-nav"[\s\S]*?<\/nav>/)[0];
   const links = [...nav.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(m => m[1]);
-  assert.equal(links.length, page.startsWith('promo-codes/') ? 5 : 6, page);
-  assert.equal(links.filter(href => /^(\.\.\/)?season-1\/$/.test(href)).length, page.startsWith('promo-codes/') ? 0 : 1, page);
+  assert.equal(links.length, 6, page);
+  assert.equal(links.filter(href => /^(\.\.\/)?season-1\/$/.test(href)).length, 1, page);
   assert.ok(!html.includes('promo-codes/"'),page+' must not link Promo Codes from navigation');
 }
 

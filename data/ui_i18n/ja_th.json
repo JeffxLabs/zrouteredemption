@@ -119,9 +119,6 @@
   "Import heroes, research, career skills, fighter and base from screenshots or JSON.": {
    "ja": "英雄・研究・職業スキル・戦闘機・基地を、スクリーンショットやJSONから取り込み。"
   },
-  "No mod APK": {
-   "ja": "改造APK不要"
-  },
   "T{0}–T{1} soldier costs, VS training targets, VIP {2}–{3} perks and all {4} base decorations.": {
    "ja": "T{0}～T{1}兵士の費用、VS訓練の目標、VIP{2}～{3}の特典、基地の装飾全{4}種。"
   },
@@ -2659,6 +2656,39 @@
   "Sources: {0}. {1}. {2}.": {
    "ja": "出典：{0}。{1}。{2}。",
    "th": "ที่มา: {0} · {1} · {2}"
+  },
+  "Screenshots · JSON": {
+   "ja": "スクショ · JSON"
+  },
+  "Maps · Calculators": {
+   "ja": "マップ・計算機"
+  },
+  "486 cities": {
+   "ja": "都市486"
+  },
+  "6-day VS · Tech": {
+   "ja": "6日VS・技術"
+  },
+  "Gear · Weapons": {
+   "ja": "装備・武器"
+  },
+  "T1–T10 · VIP 1–18": {
+   "ja": "T1–T10 · VIP 1–18"
+  },
+  "383 survivors": {
+   "ja": "生存者383人"
+  },
+  "Odds · 47 shops": {
+   "ja": "確率・ショップ47種"
+  },
+  "Rallies · Waves": {
+   "ja": "集結・ウェーブ"
+  },
+  "115 designs": {
+   "ja": "デザイン115種"
+  },
+  "20 guides · 50 formulas": {
+   "ja": "ガイド20・計算式50"
   }
  }
 }

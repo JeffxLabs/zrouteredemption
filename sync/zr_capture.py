@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
 """
-ZR:Reference Zero-Mod Account Capture & Parser Companion (v1)
-Works with the stock official Z Route: Redemption app — no modified APK, no root,
-no TLS interception, and no synthetic tap automation.
+ZR:Reference Account Capture & Parser Companion (v1)
+Captures and parses screenshots or exported text from Z Route: Redemption locally.
 
 Modes:
-  --adb              Interactive read-only `adb exec-out screencap -p` capture
+  --adb              Interactive `adb exec-out screencap -p` capture
   --folder <dir>     Run local tesseract OCR across PNG/JPG/WEBP screenshots
   --text <path>      Parse plain text / iOS Live Text / Google Lens output files
   --watch            Keep watching --folder for new screenshots until Ctrl+C
@@ -522,7 +521,7 @@ def run_adb_capture(capture_dir: Path, serial: str | None) -> list[Path]:
         raise SystemExit(f"No authorized ADB device detected ({check.stderr.strip() or check.stdout.strip()}).")
 
     capture_dir.mkdir(parents=True, exist_ok=True)
-    print("\nRead-only ADB Screenshot Capture (Zero Mod APK · No synthetic input)")
+    print("\nADB Screenshot Capture")
     print("Open any game screen (Profile, Base, Heroes, Research, Career Skills, Sky Fighter) and press ENTER.")
     print("Type 'done' + ENTER when finished.\n")
 
@@ -549,8 +548,8 @@ def run_adb_capture(capture_dir: Path, serial: str | None) -> list[Path]:
 
 
 def main():
-    parser = argparse.ArgumentParser(description="ZR:Reference zero-mod account exporter & screenshot/text parser")
-    parser.add_argument("--adb", action="store_true", help="Interactive read-only `adb exec-out screencap -p` capture")
+    parser = argparse.ArgumentParser(description="ZR:Reference account exporter & screenshot/text parser")
+    parser.add_argument("--adb", action="store_true", help="Interactive `adb exec-out screencap -p` capture")
     parser.add_argument("--serial", help="Specific ADB device serial")
     parser.add_argument("--capture-dir", default="./zr_captures", help="Where --adb saves PNGs (default ./zr_captures)")
     parser.add_argument("--folder", help="Folder of screenshots (.png/.jpg/.webp) to OCR with local tesseract")

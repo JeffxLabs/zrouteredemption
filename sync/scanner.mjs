@@ -1,5 +1,5 @@
 /**
- * Browser-only zero-mod-APK media scanner:
+ * Browser-only media scanner:
  * - Screen recording (.mp4/.mov/.webm) -> deduplicated keyframes via offscreen canvas
  * - Image decoding & gentle contrast upscaling for sharp OCR
  * - Local hero portrait signature builder (matches assets/heroes/heads/*.webp)

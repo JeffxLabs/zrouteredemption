@@ -876,18 +876,6 @@
       "zh": "通过截图、录屏或 JSON 导入英雄、研究、职业技能、战斗机与基地数据。",
       "th": "นำเข้าฮีโร่ วิจัย สกิลอาชีพ เครื่องบิน และฐานจากภาพหน้าจอหรือ JSON"
     },
-    "No mod APK": {
-      "fr": "Sans APK modifié",
-      "ru": "Без мод-APK",
-      "tr": "Modlu APK yok",
-      "pl": "Bez modów APK",
-      "es": "Sin APK modificado",
-      "pt": "Sem APK modificado",
-      "de": "Ohne Mod-APK",
-      "ko": "변조 APK 불필요",
-      "zh": "无需修改客户端",
-      "th": "ไม่ต้องใช้ APK ดัดแปลง"
-    },
     "T1–T10 soldier costs, VS training targets, VIP 1–18 perks and all 47 base decorations.": {
       "fr": "Coûts des soldats T1–T10, objectifs d’entraînement VS, avantages VIP 1–18 et 47 décorations.",
       "ru": "Стоимость солдат T1–T10, цели тренировки VS, бонусы VIP 1–18 и 47 украшений базы.",
@@ -1079,6 +1067,138 @@
       "ko": "12개 언어",
       "zh": "12种语言",
       "th": "12 ภาษา"
+    },
+    "Screenshots · JSON": {
+      "fr": "Captures · JSON",
+      "ru": "Скриншоты · JSON",
+      "tr": "Ekran görüntüsü · JSON",
+      "pl": "Zrzuty ekranu · JSON",
+      "es": "Capturas · JSON",
+      "pt": "Capturas · JSON",
+      "de": "Screenshots · JSON",
+      "ko": "스크린샷 · JSON",
+      "zh": "截图 · JSON",
+      "th": "ภาพหน้าจอ · JSON"
+    },
+    "Maps · Calculators": {
+      "fr": "Cartes · Calculatrices",
+      "ru": "Карты · Калькуляторы",
+      "tr": "Haritalar · Hesaplayıcılar",
+      "pl": "Mapy · Kalkulatory",
+      "es": "Mapas · Calculadoras",
+      "pt": "Mapas · Calculadoras",
+      "de": "Karten · Rechner",
+      "ko": "지도 · 계산기",
+      "zh": "地图 · 计算器",
+      "th": "แผนที่ · เครื่องคำนวณ"
+    },
+    "486 cities": {
+      "fr": "486 villes",
+      "ru": "486 городов",
+      "tr": "486 şehir",
+      "pl": "486 miast",
+      "es": "486 ciudades",
+      "pt": "486 cidades",
+      "de": "486 Städte",
+      "ko": "도시 486곳",
+      "zh": "486 座城市",
+      "th": "486 เมือง"
+    },
+    "6-day VS · Tech": {
+      "fr": "VS 6 jours · Tech",
+      "ru": "VS 6 дней · Тех.",
+      "tr": "6 günlük VS · Tek.",
+      "pl": "VS 6 dni · Tech",
+      "es": "VS 6 días · Tec.",
+      "pt": "VS 6 dias · Tec.",
+      "de": "6-Tage-VS · Tech",
+      "ko": "6일 VS · 기술",
+      "zh": "6天对决 · 科技",
+      "th": "VS 6 วัน · เทคโนโลยี"
+    },
+    "Gear · Weapons": {
+      "fr": "Équipement · Armes",
+      "ru": "Снаряжение · Оружие",
+      "tr": "Ekipman · Silahlar",
+      "pl": "Sprzęt · Broń",
+      "es": "Equipo · Armas",
+      "pt": "Equipamento · Armas",
+      "de": "Ausrüstung · Waffen",
+      "ko": "장비 · 무기",
+      "zh": "装备 · 武器",
+      "th": "อุปกรณ์ · อาวุธ"
+    },
+    "T1–T10 · VIP 1–18": {
+      "fr": "T1–T10 · VIP 1–18",
+      "ru": "T1–T10 · VIP 1–18",
+      "tr": "T1–T10 · VIP 1–18",
+      "pl": "T1–T10 · VIP 1–18",
+      "es": "T1–T10 · VIP 1–18",
+      "pt": "T1–T10 · VIP 1–18",
+      "de": "T1–T10 · VIP 1–18",
+      "ko": "T1–T10 · VIP 1–18",
+      "zh": "T1–T10 · VIP 1–18",
+      "th": "ทหาร T1–T10 · VIP 1–18"
+    },
+    "383 survivors": {
+      "fr": "383 survivants",
+      "ru": "383 выживших",
+      "tr": "383 hayatta kalan",
+      "pl": "383 ocalałych",
+      "es": "383 supervivientes",
+      "pt": "383 sobreviventes",
+      "de": "383 Überlebende",
+      "ko": "생존자 383명",
+      "zh": "383 名幸存者",
+      "th": "ผู้รอดชีวิต 383 คน"
+    },
+    "Odds · 47 shops": {
+      "fr": "Probabilités · 47 boutiques",
+      "ru": "Шансы · 47 магазинов",
+      "tr": "Oranlar · 47 mağaza",
+      "pl": "Szanse · 47 sklepów",
+      "es": "Probabilidades · 47 tiendas",
+      "pt": "Probabilidades · 47 lojas",
+      "de": "Chancen · 47 Shops",
+      "ko": "확률 · 상점 47개",
+      "zh": "概率 · 47 家商店",
+      "th": "อัตรา · 47 ร้านค้า"
+    },
+    "Rallies · Waves": {
+      "fr": "Ralliements · Vagues",
+      "ru": "Сборы · Волны",
+      "tr": "Toplanmalar · Dalgalar",
+      "pl": "Rajdy · Fale",
+      "es": "Reuniones · Oleadas",
+      "pt": "Reuniões · Ondas",
+      "de": "Rallies · Wellen",
+      "ko": "집결 · 웨이브",
+      "zh": "集结 · 波次",
+      "th": "รวมพล · เวฟ"
+    },
+    "115 designs": {
+      "fr": "115 modèles",
+      "ru": "115 обликов",
+      "tr": "115 tasarım",
+      "pl": "115 wzorów",
+      "es": "115 diseños",
+      "pt": "115 visuais",
+      "de": "115 Designs",
+      "ko": "디자인 115종",
+      "zh": "115 款外观",
+      "th": "115 แบบ"
+    },
+    "20 guides · 50 formulas": {
+      "fr": "20 guides · 50 formules",
+      "ru": "20 гайдов · 50 формул",
+      "tr": "20 rehber · 50 formül",
+      "pl": "20 poradników · 50 wzorów",
+      "es": "20 guías · 50 fórmulas",
+      "pt": "20 guias · 50 fórmulas",
+      "de": "20 Guides · 50 Formeln",
+      "ko": "가이드 20 · 공식 50",
+      "zh": "20 篇指南 · 50 个公式",
+      "th": "คู่มือ 20 · สูตร 50"
     }
   }
 }

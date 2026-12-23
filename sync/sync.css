@@ -22,7 +22,8 @@
 .sync-hero-actions button,
 .sync-action-right button,
 .sync-inline-controls button,
-.sync-inline-controls a.primary {
+.sync-inline-controls a.primary,
+.sync-inline-controls a.seg-btn {
   height: 36px;
   display: inline-flex;
   align-items: center;
@@ -30,6 +31,14 @@
   padding: 0 13px;
   margin-bottom: 0;
   white-space: nowrap;
+  font-size: 0.9rem;
+  line-height: 1;
+}
+.sync-cover .primary,
+.sync-action-right .primary,
+.sync-inline-controls .primary {
+  padding: 0 14px;
+  margin-bottom: 0;
 }
 
 .sync-summary-panel { margin-bottom: 16px; }

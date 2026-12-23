@@ -84,6 +84,7 @@
     .tool .go svg { width: 15px; height: 15px; }
     .tool .art { position: relative; display: grid; place-items: center; }
     .tool .art img { max-height: 118px; object-fit: contain; filter: drop-shadow(0 10px 18px rgba(0,0,0,.6)); transition: transform .25s ease; }
+    .tool .art img.rect { border-radius: 12px; object-fit: cover; max-width: 118px; }
     .tool:hover .art img { transform: scale(1.05); }
     .tool.heroes .art { margin: -18px -16px -16px 0; align-self: stretch; overflow: hidden; }
     .tool.heroes .art img { position: absolute; bottom: 0; right: 0; max-height: none; height: 112%; width: auto;
@@ -180,9 +181,18 @@
 
     <div class="section-head"><h2 id="war-title">War, SvS &amp; World</h2></div>
     <nav class="tools" aria-labelledby="war-title">
-      <a class="tool heroes" href="svs/"><div class="txt"><h3>SvS &amp; Cross-State Wars</h3><p>Interactive Mad Vein, Pandora 30v30 and Rust City 5v5 maps, Capitol, Gold League and Champion Duel.</p></div><div class="art"><img src="assets/svs/volcano-explosion.webp" alt="" loading="lazy"></div></a>
-      <a class="tool research" href="world/"><div class="txt"><h3>World, Capitol &amp; Odds</h3><p>Interactive 486 Mech Cities map, Capitol buffs, Radar Lv 1–15 and recruitment odds.</p></div><div class="art"><img src="assets/season-1/field-guide/world-geographic.webp" alt="" loading="lazy"></div></a>
-      <a class="tool exp" href="alliance/"><div class="txt"><h3>VS Duel &amp; Alliance Tech</h3><p>6-day VS scoring, matchmaking intel, Alliance Tech, Gift chest odds and Ambush Lv 1–12.</p></div><div class="art"><img src="assets/ui/duel.webp" alt="" loading="lazy"></div></a>
+      <a class="tool heroes" href="svs/">
+        <div class="txt"><h3>SvS &amp; Cross-State Wars</h3><p>Interactive Mad Vein, Pandora 30v30 and Rust City 5v5 maps, Capitol, Gold League and Champion Duel.</p><div class="foot"><span class="tag">Maps · Calculators</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+        <div class="art"><img class="rect" src="assets/svs/volcano-explosion.webp" alt="" loading="lazy"></div>
+      </a>
+      <a class="tool research" href="world/">
+        <div class="txt"><h3>World, Capitol &amp; Odds</h3><p>Interactive 486 Mech Cities map, Capitol buffs, Radar Lv 1–15 and recruitment odds.</p><div class="foot"><span class="tag">486 cities</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+        <div class="art"><img src="assets/season-1/field-guide/world-geographic.webp" alt="" loading="lazy"></div>
+      </a>
+      <a class="tool exp" href="alliance/">
+        <div class="txt"><h3>VS Duel &amp; Alliance Tech</h3><p>6-day VS scoring, matchmaking intel, Alliance Tech, Gift chest odds and Ambush Lv 1–12.</p><div class="foot"><span class="tag">6-day VS · Tech</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+        <div class="art"><img src="assets/ui/duel.webp" alt="" loading="lazy"></div>
+      </a>
     </nav>
 
     <div class="section-head"><h2 id="heroes-gear-title">Heroes, Gear &amp; Combat</h2></div>
@@ -191,7 +201,10 @@
         <div class="txt"><h3>Heroes</h3><p>Portraits, skills at every star, stats and squad planning.</p><div class="foot"><span class="tag"><img src="assets/heroes/ui/star.webp" alt="">Skills · Stars · Squads</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
         <div class="art"><img src="assets/heroes/cards/50009.webp" alt="" loading="lazy"></div>
       </a>
-      <a class="tool exp" href="gear/"><div class="txt"><h3>Hero Gear Planner</h3><p>Regular gear budgets, Lv 1–30 exclusive weapons, Honor Wall and squad allocation.</p></div><div class="art"><img src="assets/gear/100501.webp" alt="" loading="lazy"></div></a>
+      <a class="tool exp" href="gear/">
+        <div class="txt"><h3>Hero Gear Planner</h3><p>Regular gear budgets, Lv 1–30 exclusive weapons, Honor Wall and squad allocation.</p><div class="foot"><span class="tag">Gear · Weapons</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+        <div class="art"><img src="assets/gear/100501.webp" alt="" loading="lazy"></div>
+      </a>
       <a class="tool exp" href="hero-exp/">
         <div class="txt"><h3>Hero EXP</h3><p>EXP needed from any level to any level, with HQ caps and chests.</p><div class="foot"><span class="tag">Lv 1–175</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
         <div class="art"><img src="assets/ui/hero_exp.webp" alt="" loading="lazy"><img class="chest" src="assets/ui/exp_chest.webp" alt="" loading="lazy"></div>
@@ -216,20 +229,38 @@
         <div class="txt"><h3>Research</h3><p>Every Institute tree as in the game, with a level planner and costs.</p><div class="foot"><span class="tag"><img src="assets/ui/research_data.webp" alt="">15 trees</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
         <div class="art"><img src="assets/ui/research_data.webp" alt="" loading="lazy"></div>
       </a>
-      <a class="tool roi" href="troops/"><div class="txt"><h3>Troops, VIP &amp; Decorations</h3><p>T1–T10 soldier costs, VS training targets, VIP 1–18 perks and all 47 base decorations.</p></div><div class="art"><img src="assets/troops/T10.webp" alt="" loading="lazy"></div></a>
-      <a class="tool base" href="survivors/"><div class="txt"><h3>Survivors</h3><p>383 survivors, star-level buffs, VIP radar workers and Producer ROI totals.</p></div><div class="art"><img src="assets/survivors/Pic_WorkerHalf_01.webp" alt="" loading="lazy"></div></a>
+      <a class="tool roi" href="troops/">
+        <div class="txt"><h3>Troops, VIP &amp; Decorations</h3><p>T1–T10 soldier costs, VS training targets, VIP 1–18 perks and all 47 base decorations.</p><div class="foot"><span class="tag">T1–T10 · VIP 1–18</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+        <div class="art"><img src="assets/troops/T10.webp" alt="" loading="lazy"></div>
+      </a>
+      <a class="tool base" href="survivors/">
+        <div class="txt"><h3>Survivors</h3><p>383 survivors, star-level buffs, VIP radar workers and Producer ROI totals.</p><div class="foot"><span class="tag">383 survivors</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+        <div class="art"><img src="assets/survivors/Pic_WorkerHalf_01.webp" alt="" loading="lazy"></div>
+      </a>
       <a class="tool research" href="sync/">
-        <div class="txt"><h3>Account Sync &amp; Scanner</h3><p>Import heroes, research, career skills, fighter and base from screenshots or JSON.</p><div class="foot"><span class="tag">No mod APK</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+        <div class="txt"><h3>Account Sync &amp; Scanner</h3><p>Import heroes, research, career skills, fighter and base from screenshots or JSON.</p><div class="foot"><span class="tag">Screenshots · JSON</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
         <div class="art"><img src="assets/season-1/icons/class-shared.webp" alt="" loading="lazy"></div>
       </a>
     </nav>
 
     <div class="section-head"><h2 id="events-codex-title">Events, PvE &amp; Client Codex</h2></div>
-    <nav class="tools" aria-labelledby="events-codex-title">
-      <a class="tool exp" href="events/"><div class="txt"><h3>Events, Odds &amp; Shops</h3><p>67 Battle Passes, Black Market EV, Slot and FlipCard odds, 47 shops and Escort Trucks.</p></div><div class="art"><img src="assets/events/black-market-key.webp" alt="" loading="lazy"></div></a>
-      <a class="tool fighter" href="pve/"><div class="txt"><h3>PvE, Monsters &amp; Rallies</h3><p>1,091 monsters, 1,034 rallies, Doomsday stages, idle rewards and Frostforge waves.</p></div><div class="art"><img src="assets/pve/Pic_zombie_01.webp" alt="" loading="lazy"></div></a>
-      <a class="tool exp" href="cosmetics/"><div class="txt"><h3>Skins and cosmetics</h3><p>Base skins, march skins, frames, nameplates and chat bubbles, with bonuses and where to get them.</p></div><div class="art"><img src="assets/cosmetics/base/base_11004.webp" alt="" loading="lazy"></div></a>
-      <a class="tool research" href="codex/"><div class="txt"><h3>Codex, Guides &amp; Formulas</h3><p>What each HQ level unlocks, 20 picture guides and 50 formulas.</p></div><div class="art"><img src="assets/world/city-warfare.webp" alt="" loading="lazy"></div></a>
+    <nav class="tools pairs" aria-labelledby="events-codex-title">
+      <a class="tool exp" href="events/">
+        <div class="txt"><h3>Events, Odds &amp; Shops</h3><p>67 Battle Passes, Black Market EV, Slot and FlipCard odds, 47 shops and Escort Trucks.</p><div class="foot"><span class="tag">Odds · 47 shops</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+        <div class="art"><img src="assets/events/black-market-key.webp" alt="" loading="lazy"></div>
+      </a>
+      <a class="tool fighter" href="pve/">
+        <div class="txt"><h3>PvE, Monsters &amp; Rallies</h3><p>1,091 monsters, 1,034 rallies, Doomsday stages, idle rewards and Frostforge waves.</p><div class="foot"><span class="tag">Rallies · Waves</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+        <div class="art"><img src="assets/pve/Pic_zombie_01.webp" alt="" loading="lazy"></div>
+      </a>
+      <a class="tool exp" href="cosmetics/">
+        <div class="txt"><h3>Skins and cosmetics</h3><p>Base skins, march skins, frames, nameplates and chat bubbles, with bonuses and where to get them.</p><div class="foot"><span class="tag">115 designs</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+        <div class="art"><img src="assets/cosmetics/base/base_11004.webp" alt="" loading="lazy"></div>
+      </a>
+      <a class="tool research" href="codex/">
+        <div class="txt"><h3>Codex, Guides &amp; Formulas</h3><p>What each HQ level unlocks, 20 picture guides and 50 formulas.</p><div class="foot"><span class="tag">20 guides · 50 formulas</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+        <div class="art"><img class="rect" src="assets/world/city-warfare.webp" alt="" loading="lazy"></div>
+      </a>
     </nav>
 
     <div class="why">
