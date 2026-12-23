@@ -87,7 +87,7 @@ node('roi-survivor-output-2').value = '25';
 node('roi-survivor-free').value = '10';
 context.window.BASE_TEST.renderRoi();
 assert.ok(node('roi-output-note').textContent.includes('+25% applied output bonus'));
-assert.ok(node('roi-modifier-summary').textContent.includes('Survivor +10m'));
+assert.ok(node('roi-modifier-summary').textContent.includes('free finish 10m'));
 assert.notEqual(node('roi-payback').textContent, basePayback, 'Survivor output bonus changes the break-even calculation');
 assert.notEqual(node('roi-rows').innerHTML, baseUpgradeRows, 'Survivor free-finish time changes upgrade build times');
 context.window.BASE_TEST.setView('base');

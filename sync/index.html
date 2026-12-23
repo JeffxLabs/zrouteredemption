@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#000000">
-  <meta name="description" content="Sync your Z Route: Redemption account, heroes, research, career skills, sky fighter and base across all ZR:Reference tools without modifying the APK.">
+  <meta name="description" content="Bring your base, heroes, research, class skills, Sky Fighter, gear and survivors into every tool at once, from screenshots, copied text or a sync code.">
   <link rel="icon" href="../assets/ui/chips.webp" type="image/webp">
   <link rel="stylesheet" href="../assets/app.css?v=26">
   <link rel="stylesheet" href="../assets/field-tools.css">
@@ -21,7 +21,7 @@
       <a href="../heroes/">Heroes</a>
       <a href="../research/">Research</a>
       <a href="../fighter/">Fighter</a>
-      <a href="../season-1/skills/">Career Skills</a>
+      <a href="../season-1/skills/">Class Skills</a>
       <a href="../gear/">Gear</a>
       <a href="../survivors/">Survivors</a>
     </nav>
@@ -31,18 +31,18 @@
   <main class="fieldmain">
     <section class="cover sync-cover">
       <div>
-        <div class="kicker">100% On-Device · No Modified APK · No Login Required</div>
+        <div class="kicker">Stays on your device · No login</div>
         <h1>Account Sync &amp; Scanner</h1>
-        <p>Import your Commander Profile, Base buildings, Heroes, 15 Research trees, S1/S2 Career Skills, Sky Fighter &amp; Wingmen, Gear and Survivors in one place — from screenshots, screen recordings, Live Text paste, sync codes, or our desktop/ADB capture helper.</p>
+        <p>Bring your base, heroes, research, class skills, Sky Fighter, gear and survivors into every tool at once, from screenshots, copied text or a sync code.</p>
         <div class="sync-hero-actions">
-          <button type="button" class="primary" id="hero-upload-btn">Upload Screenshots / Video</button>
-          <button type="button" id="hero-export-btn">Download Full Backup JSON</button>
+          <button type="button" class="primary" id="hero-upload-btn">Add screenshots or videos</button>
+          <button type="button" id="hero-export-btn">Download backup</button>
           <button type="button" id="hero-code-btn">Copy Sync Code</button>
         </div>
       </div>
       <div class="sync-badge-card">
         <img src="../assets/season-1/icons/class-shared.webp" width="96" height="96" alt="">
-        <div class="stamp">Local-only storage</div>
+        <div class="stamp">Stays on your device</div>
       </div>
     </section>
 
@@ -50,11 +50,11 @@
       <div class="kpi-grid" id="sync-kpis"></div>
       <div class="sync-action-bar">
         <div class="sync-action-left">
-          <span class="sync-status-pill" id="staged-indicator" data-dirty="false">All changes saved on device</span>
+          <span class="sync-status-pill" id="staged-indicator" data-dirty="false">Saved on this device</span>
           <span class="subtle" id="last-sync-note">Ready.</span>
         </div>
         <div class="sync-action-right">
-          <button type="button" class="primary" id="open-diff-btn">Preview Diff &amp; Apply</button>
+          <button type="button" class="primary" id="open-diff-btn">Preview changes</button>
           <button type="button" id="undo-import-btn" disabled>Undo Last Import</button>
           <button type="button" id="export-bundle-btn">Export JSON</button>
           <button type="button" id="import-json-btn">Import File</button>
@@ -64,66 +64,66 @@
     </section>
 
     <nav class="pill-tabs sync-tabs" id="sync-tabs" aria-label="Account sections">
-      <button type="button" class="seg-btn" data-tab="scan" aria-pressed="true">Scan &amp; Import</button>
+      <button type="button" class="seg-btn" data-tab="scan" aria-pressed="true">Scan</button>
       <button type="button" class="seg-btn" data-tab="profile-base" aria-pressed="false">Profile &amp; Base</button>
       <button type="button" class="seg-btn" data-tab="heroes" aria-pressed="false">Heroes &amp; Squad</button>
       <button type="button" class="seg-btn" data-tab="research" aria-pressed="false">Research (15 Trees)</button>
-      <button type="button" class="seg-btn" data-tab="career" aria-pressed="false">Career Skills</button>
+      <button type="button" class="seg-btn" data-tab="career" aria-pressed="false">Class Skills</button>
       <button type="button" class="seg-btn" data-tab="fighter" aria-pressed="false">Sky Fighter</button>
       <button type="button" class="seg-btn" data-tab="gear-survivors" aria-pressed="false">Gear &amp; Survivors</button>
-      <button type="button" class="seg-btn" data-tab="companion" aria-pressed="false">Desktop / ADB Companion</button>
+      <button type="button" class="seg-btn" data-tab="companion" aria-pressed="false">Computer helper</button>
     </nav>
 
     <!-- TAB 1: SCAN & IMPORT -->
     <section class="panel sync-tabpanel" data-tabpanel="scan" id="tab-scan">
       <div class="workgrid sync-scan-grid">
         <div>
-          <h2>1. Screenshot &amp; Screen-Recording Scanner</h2>
-          <p class="subtle">Drop in-game screenshots (<code>.png</code>, <code>.jpg</code>, <code>.webp</code>), a short screen recording (<code>.mp4</code>, <code>.mov</code>, <code>.webm</code>), or any JSON plan file. Videos are automatically deduplicated into unique keyframes on your device.</p>
+          <h2>1. Screenshots and videos</h2>
+          <p class="subtle">Add screenshots, a short screen recording or a saved plan file (JSON).</p>
           <div class="sync-dropzone" id="scan-dropzone" tabindex="0" role="button" aria-label="Drop screenshots, videos or JSON files here">
             <input type="file" id="scan-file-input" multiple accept="image/*,video/*,.json,application/json" hidden>
-            <strong>Drop screenshots, screen video, or JSON here</strong>
-            <span>Or click to browse · Processed 100% in your browser</span>
+            <strong>Drop screenshots, videos or JSON files here</strong>
+            <span>Or click to choose files. Nothing is uploaded.</span>
           </div>
           <div class="sync-inline-controls">
-            <button type="button" class="primary" id="run-ocr-btn" disabled>Run On-Device OCR</button>
-            <button type="button" id="clear-queue-btn" disabled>Clear Queue</button>
-            <span class="subtle" id="ocr-progress-label">No files queued yet. (OCR WASM loads only when clicked.)</span>
+            <button type="button" class="primary" id="run-ocr-btn" disabled>Read the screenshots</button>
+            <button type="button" id="clear-queue-btn" disabled>Clear the list</button>
+            <span class="subtle" id="ocr-progress-label">No files yet.</span>
           </div>
           <div class="progress-wrap" id="ocr-progress-wrap" hidden>
-            <div class="progress-head"><span id="ocr-step-text">Preparing OCR worker…</span><span id="ocr-pct-text">0%</span></div>
+            <div class="progress-head"><span id="ocr-step-text">Loading…</span><span id="ocr-pct-text">0%</span></div>
             <div class="progress-track"><div class="progress-fill" id="ocr-progress-fill" style="width:0%"></div></div>
           </div>
           <div class="sync-queue" id="scan-queue"></div>
         </div>
 
         <div>
-          <h2>2. Smart Text &amp; Live Text / Lens Extractor</h2>
-          <p class="subtle">Zero downloads: on iOS Photos, Android Google Lens, or Windows Snipping Tool, copy the visible text from any game screen and paste below for instant parsing.</p>
+          <h2>2. Paste text</h2>
+          <p class="subtle">On iPhone, Google Lens or the Windows Snipping Tool, copy the text from a game screen and paste it here.</p>
           <div class="sync-inline-controls">
             <label style="margin:0;flex:1 1 180px">Screen hint
               <select id="text-hint-select">
-                <option value="auto">Auto-detect all game screens</option>
+                <option value="auto">Detect the screen</option>
                 <option value="profile">Commander Profile</option>
                 <option value="base">Base &amp; Buildings</option>
                 <option value="heroes">Heroes &amp; Squad</option>
                 <option value="research">Research Tree</option>
-                <option value="career">Career Skills (S1/S2)</option>
+                <option value="career">Class Skills</option>
                 <option value="fighter">Sky Fighter &amp; Wingmen</option>
                 <option value="gear">Hero Gear</option>
                 <option value="survivors">Survivors</option>
               </select>
             </label>
-            <button type="button" id="parse-text-btn" class="primary">Extract Data</button>
-            <button type="button" id="load-sample-btn">Try Sample</button>
+            <button type="button" id="parse-text-btn" class="primary">Read the text</button>
+            <button type="button" id="load-sample-btn">Try an example</button>
           </div>
           <textarea id="ocr-text-input" class="sync-textarea" rows="8" placeholder="Paste iOS Live Text, Google Lens text, or OCR output here...&#10;Example:&#10;Base Lv.27 · VIP 10 · Research Speed +145%&#10;Lucian Lv.135 5★ EW Lv.20 · Yana Lv.130 4★&#10;Quick Construction IV 5/5 · Sky Fighter Lv.95 Stage 3/5"></textarea>
 
           <hr class="sync-sep">
-          <h3>3. Portable Sync Code / Legacy Plan Import</h3>
-          <p class="subtle">Paste a <code>ZR1:...</code> sync code from another device, or import an existing Base, Research, Fighter, Profile or full Bundle JSON file.</p>
+          <h3>3. Sync code</h3>
+          <p class="subtle">Paste a sync code from another device, or import a plan you exported from one of our tools.</p>
           <div class="sync-inline-controls">
-            <input type="text" id="sync-code-input" placeholder="Paste ZR1:... or ZR1U:... code here" style="flex:1 1 220px;margin:0">
+            <input type="text" id="sync-code-input" placeholder="Paste a sync code" style="flex:1 1 220px;margin:0">
             <button type="button" id="import-code-btn">Load Sync Code</button>
           </div>
         </div>
@@ -132,13 +132,13 @@
       <div id="findings-wrap" class="sync-findings" hidden>
         <div class="sync-findings-head">
           <div>
-            <h3>Detected Account Data (<span id="findings-count">0</span>)</h3>
+            <h3>Found in your files (<span id="findings-count">0</span>)</h3>
             <p class="subtle" id="findings-screens"></p>
           </div>
           <div class="sync-inline-controls">
             <button type="button" id="findings-all-btn">Select All</button>
             <button type="button" id="findings-none-btn">Select None</button>
-            <button type="button" class="primary" id="stage-findings-btn">Stage Selected into Workspace</button>
+            <button type="button" class="primary" id="stage-findings-btn">Use selected</button>
           </div>
         </div>
         <div class="sync-findings-list" id="findings-list"></div>
@@ -148,45 +148,45 @@
     <!-- TAB 2: PROFILE & BASE -->
     <section class="panel sync-tabpanel" data-tabpanel="profile-base" id="tab-profile-base" hidden>
       <h2>Commander Profile &amp; Base Buildings</h2>
-      <p class="subtle">Shared directly with the header Commander Profile drawer, Base Planner, Producer ROI, World Map power checks, and Hero EXP caps.</p>
+      <p class="subtle">Every tool on this site uses these values.</p>
       <div class="fields sync-profile-grid" id="profile-inputs"></div>
 
       <div class="sync-subhead">
-        <h3>Base Planner Buildings &amp; Construction Research</h3>
-        <button type="button" id="infer-prereqs-btn">Auto-Fill Prerequisites from HQ</button>
+        <h3>Buildings</h3>
+        <button type="button" id="infer-prereqs-btn">Fill in from HQ level</button>
       </div>
       <div class="sync-building-grid" id="base-building-inputs"></div>
-      <h4 style="margin-top:16px">Quick Construction Research (synced with Research Planner)</h4>
+      <h4 style="margin-top:16px">Quick Construction research</h4>
       <div class="fields" id="base-research-inputs"></div>
     </section>
 
     <!-- TAB 3: HEROES & SQUAD -->
     <section class="panel sync-tabpanel" data-tabpanel="heroes" id="tab-heroes" hidden>
-      <h2>Heroes Roster &amp; Main Squad (31 Heroes)</h2>
-      <p class="subtle">Saved to <code>zr_hero_roster_v1</code> &amp; <code>heroes-squad</code> so Heroes Directory and Squad Gear Allocator stay in sync.</p>
+      <h2>Heroes and main squad</h2>
+      <p class="subtle">The Heroes page and the Squad Gear Allocator use the same list.</p>
       <div class="sync-squad-bar" id="hero-squad-bar"></div>
       <div class="sync-inline-controls" style="margin-bottom:12px">
-        <input type="search" id="hero-search-input" placeholder="Search hero name, faction, or role..." style="flex:1 1 200px;margin:0">
+        <input type="search" id="hero-search-input" placeholder="Search name, faction or role" style="flex:1 1 200px;margin:0">
         <select id="hero-filter-select" style="width:auto;margin:0">
           <option value="all">All 31 Heroes</option>
-          <option value="owned">Owned Only</option>
-          <option value="ur">UR Only</option>
+          <option value="owned">Only owned</option>
+          <option value="ur">Only UR</option>
           <option value="ssr">SSR / SR</option>
         </select>
-        <button type="button" id="heroes-mark-all-btn">Mark Filtered Owned</button>
+        <button type="button" id="heroes-mark-all-btn">Mark all shown as owned</button>
       </div>
       <div class="sync-hero-grid" id="hero-roster-grid"></div>
     </section>
 
     <!-- TAB 4: RESEARCH -->
     <section class="panel sync-tabpanel" data-tabpanel="research" id="tab-research" hidden>
-      <h2>Research Trees (15 Trees · 332 Technologies)</h2>
-      <p class="subtle">Set your current and target research levels across all Institute trees. Syncs directly with the Research Planner.</p>
+      <h2>Research</h2>
+      <p class="subtle">Set your current and target levels. The Research page uses the same values.</p>
       <div class="sync-inline-controls">
-        <label style="margin:0">Institute Tree
+        <label style="margin:0">Research tree
           <select id="res-tree-select"></select>
         </label>
-        <label style="margin:0;width:130px">Scope
+        <label style="margin:0;width:130px">Show
           <select id="res-scope-select">
             <option value="tree">Current tree</option>
             <option value="all">All trees</option>
@@ -200,16 +200,16 @@
 
     <!-- TAB 5: CAREER SKILLS -->
     <section class="panel sync-tabpanel" data-tabpanel="career" id="tab-career" hidden>
-      <h2>Season 1 &amp; Season 2 Career Skills (53 Skills)</h2>
-      <p class="subtle">Tracks your Engineer or War Leader build across Season 1 (Lv.40 cap) and Season 2 (Lv.70 cap). Syncs with the interactive Season 1 Skills page.</p>
+      <h2>Class Skills</h2>
+      <p class="subtle">The Season 1 Skills page uses the same skills.</p>
       <div class="sync-career-top">
-        <label>Active Class
+        <label>Class
           <select id="career-class-select">
-            <option value="engineer">Engineer (Build / Research / Utility)</option>
-            <option value="war-leader">War Leader (Combat / Drill / Rally)</option>
+            <option value="engineer">Engineer</option>
+            <option value="war-leader">War Leader</option>
           </select>
         </label>
-        <label>Season Cap
+        <label>Season
           <select id="career-season-select">
             <option value="S1">Season 1 (Lv.1–40)</option>
             <option value="S2">Season 2 (Lv.1–70)</option>
@@ -219,7 +219,7 @@
           <input type="number" id="career-level-input" min="1" max="70" step="1">
         </label>
         <div class="kpi-card" style="margin:0">
-          <small>Points Allocated</small>
+          <small>Points used</small>
           <strong id="career-points-total">0 pts</strong>
         </div>
       </div>
@@ -229,11 +229,11 @@
     <!-- TAB 6: SKY FIGHTER -->
     <section class="panel sync-tabpanel" data-tabpanel="fighter" id="tab-fighter" hidden>
       <h2>Sky Fighter, Components &amp; Wingman Chips</h2>
-      <p class="subtle">Syncs directly with the Sky Fighter Upgrade Planner (<code>zr-fighter-plan</code>).</p>
+      <p class="subtle">The Sky Fighter planner uses the same values.</p>
       <div class="fields" id="fighter-top-inputs"></div>
-      <h3 style="margin-top:16px">6 Fighter Components (Lv.0–12 + Progress %)</h3>
+      <h3 style="margin-top:16px">Fighter components</h3>
       <div class="sync-fighter-grid" id="fighter-comp-grid"></div>
-      <h3 style="margin-top:16px">4 Wingman Chip Slots</h3>
+      <h3 style="margin-top:16px">Wingman chips</h3>
       <div class="sync-fighter-grid" id="fighter-mod-grid"></div>
     </section>
 
@@ -241,23 +241,23 @@
     <section class="panel sync-tabpanel" data-tabpanel="gear-survivors" id="tab-gear-survivors" hidden>
       <div class="workgrid">
         <div>
-          <h2>Hero Gear &amp; Armory</h2>
-          <p class="subtle">Linked with Hero Gear Budget Planner, Squad Gear Allocator, and Exclusive Weapons.</p>
+          <h2>Gear</h2>
+          <p class="subtle">The gear planners use the same values.</p>
           <div id="gear-summary-box" class="sync-box-list"></div>
           <div class="sync-inline-controls" style="margin-top:10px">
-            <a class="seg-btn" style="text-decoration:none" href="../gear/">Open Gear Planner ↗</a>
-            <a class="seg-btn" style="text-decoration:none" href="../gear/squad.html">Open Squad Allocator ↗</a>
-            <a class="seg-btn" style="text-decoration:none" href="../gear/exclusive.html">Exclusive Weapons ↗</a>
+            <a class="seg-btn" style="text-decoration:none" href="../gear/">Gear planner</a>
+            <a class="seg-btn" style="text-decoration:none" href="../gear/squad.html">Squad Gear Allocator</a>
+            <a class="seg-btn" style="text-decoration:none" href="../gear/exclusive.html">Exclusive Weapons</a>
           </div>
 
-          <h3 style="margin-top:18px">Owned Cosmetics (<span id="cosmetics-count">0</span> / 99)</h3>
-          <p class="subtle">Base skins, March skins, Nameplates &amp; Frames synced with Codex.</p>
-          <a class="seg-btn" style="text-decoration:none;display:inline-flex" href="../codex/">Manage Cosmetics in Codex ↗</a>
+          <h3 style="margin-top:18px">Owned Cosmetics (<span id="cosmetics-count">0</span> / 115)</h3>
+          <p class="subtle">Mark the designs you own in the gallery.</p>
+          <a class="seg-btn" style="text-decoration:none;display:inline-flex" href="../cosmetics/">Skins and cosmetics</a>
         </div>
 
         <div>
-          <h2>Survivors Roster (<span id="survivor-count">0</span> / 383)</h2>
-          <p class="subtle">Quickly add or adjust owned survivors and their star levels (0–25★). Syncs directly with the Survivors Directory &amp; Producer ROI.</p>
+          <h2>Survivors (<span id="survivor-count">0</span> / 383)</h2>
+          <p class="subtle">Set the star level of each survivor you own (0–25★). The Survivors page uses the same list.</p>
           <div class="sync-inline-controls">
             <select id="surv-add-select" style="flex:1 1 200px;margin:0"></select>
             <select id="surv-add-star" style="width:120px;margin:0"></select>
@@ -270,22 +270,22 @@
 
     <!-- TAB 8: DESKTOP / ADB COMPANION -->
     <section class="panel sync-tabpanel" data-tabpanel="companion" id="tab-companion" hidden>
-      <h2>Zero-Mod Account Capture Companion &amp; Platform Guides</h2>
-      <p class="subtle"><strong>Why no APK modification or packet sniffing?</strong> Z Route: Redemption keeps live player state on game servers over encrypted TLS connections with no public API. Instead of risking your account with modified APKs, Packet MITM, or root hooks, use these clean, stock-client workflows:</p>
+      <h2>How to get your data out of the game</h2>
+      <p class="subtle">The game has no public account data, so these steps read it from your screen. They never change the game.</p>
 
       <div class="workgrid" style="margin-top:12px">
         <div class="formula-card">
-          <h3>iPhone / iPad (iOS Live Text)</h3>
+          <h3>iPhone and iPad</h3>
           <ol class="sync-steps">
-            <li>Take screenshots or a quick screen recording while scrolling your Base, Heroes, Research, Career Skills, and Fighter menus.</li>
-            <li>Drop the video/images in <strong>Scan &amp; Import</strong> above, <em>or</em> tap and hold text in Apple Photos → <strong>Copy All</strong> and paste into Smart Text Extractor.</li>
+            <li>Take screenshots or a screen recording while you scroll through your base, heroes, research, class skills and Fighter.</li>
+            <li>Add the files under Scan. You can also copy the text in Photos and paste it there.</li>
           </ol>
         </div>
         <div class="formula-card">
-          <h3>Android / Emulator / PC (ADB + Companion)</h3>
+          <h3>Android phone or emulator with a computer</h3>
           <ol class="sync-steps">
-            <li>Download <a href="zr_capture.py" download><code>zr_capture.py</code></a> (standard Python 3, zero APK modification, read-only <code>adb exec-out screencap</code>).</li>
-            <li>Capture screens as you browse manually, extract locally to <code>zr-account-bundle.json</code>, then click <strong>Import File</strong> above.</li>
+            <li>Download <a href="zr_capture.py" download><code>zr_capture.py</code></a>. It needs Python 3 and only takes screenshots.</li>
+            <li>Take screenshots while you browse the game, then import the file it saves.</li>
           </ol>
           <div class="sync-inline-controls" style="margin-top:10px">
             <a href="zr_capture.py" download="zr_capture.py" class="primary" style="text-decoration:none;border-radius:9px">Download zr_capture.py</a>
@@ -293,7 +293,7 @@
         </div>
       </div>
 
-      <h3 style="margin-top:16px">Companion CLI Commands</h3>
+      <h3 style="margin-top:16px">Commands</h3>
       <pre class="sync-codeblock"><code># 1. Interactive read-only ADB screenshot capture (works on stock Android / BlueStacks):
 python3 zr_capture.py --adb --capture-dir ./zr_captures
 
@@ -306,20 +306,20 @@ python3 zr_capture.py --text ./my_screens.txt --out zr-account-bundle.json</code
 
     <!-- DIFF PREVIEW MODAL -->
     <div class="zr-modal-backdrop sync-diff-backdrop" id="sync-diff-modal" hidden>
-      <div class="zr-cmd-dialog sync-diff-dialog" role="dialog" aria-modal="true" aria-label="Review and Apply Account Sync">
+      <div class="zr-cmd-dialog sync-diff-dialog" role="dialog" aria-modal="true" aria-label="Review changes before saving">
         <div class="zr-drawer-head" style="padding:14px 16px;border-bottom:1px solid var(--line)">
-          <h2 style="margin:0;font-size:1.15rem">Review Changes Before Saving</h2>
+          <h2 style="margin:0;font-size:1.15rem">Review changes before saving</h2>
           <button type="button" class="zr-cmd-close" id="diff-close-btn">Close</button>
         </div>
         <div class="sync-diff-body" id="diff-modal-body"></div>
         <div class="sync-diff-foot">
           <div class="sync-mode-radios">
-            <label><input type="radio" name="sync-apply-mode" value="merge" checked> Merge (keep existing targets &amp; unmentioned entries)</label>
-            <label><input type="radio" name="sync-apply-mode" value="replace"> Replace checked sections completely</label>
+            <label><input type="radio" name="sync-apply-mode" value="merge" checked> Merge with what is saved</label>
+            <label><input type="radio" name="sync-apply-mode" value="replace"> Replace the checked sections</label>
           </div>
           <div class="sync-inline-controls" style="margin:0">
             <button type="button" id="diff-cancel-btn">Cancel</button>
-            <button type="button" class="primary" id="diff-confirm-btn">Confirm &amp; Sync All Tools</button>
+            <button type="button" class="primary" id="diff-confirm-btn">Save</button>
           </div>
         </div>
       </div>

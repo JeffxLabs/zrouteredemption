@@ -217,7 +217,7 @@ async function init() {
     $('status').hidden = true;
     $('app').hidden = false;
   } catch (err) {
-    $('status').textContent = `Could not load survivor data: ${err.message}`;
+    $('status').textContent = 'This page could not load its data. Try again.';
   }
 }
 

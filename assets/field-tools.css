@@ -5,6 +5,7 @@
 /* Shared enhanced toolkit primitives (SvS, Events, PvE, Codex, Troops, World, Alliance) */
 :root{--q0:#6e7d8c;--q1:#9aa6b2;--q2:#45c176;--q3:#4ea3f5;--q4:#b67cff;--q5:#f3a83b;--q6:#f05454}
 .q-badge{display:inline-flex;align-items:center;padding:1px 7px;border-radius:999px;font-size:.74rem;font-weight:750;border:1px solid color-mix(in srgb,var(--qc,var(--line2)) 55%,transparent);color:color-mix(in srgb,var(--qc,var(--text)) 88%,var(--text));background:color-mix(in srgb,var(--qc,var(--s2)) 16%,transparent);white-space:nowrap}
+html.day .q-badge{color:color-mix(in srgb,var(--qc,var(--text)) 42%,#101418)}
 .q-badge.q1{--qc:var(--q1)}.q-badge.q2{--qc:var(--q2)}.q-badge.q3{--qc:var(--q3)}.q-badge.q4{--qc:var(--q4)}.q-badge.q5{--qc:var(--q5)}.q-badge.q6{--qc:var(--q6)}
 
 .reward-chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
@@ -31,7 +32,7 @@
 
 .banner-strip{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line2);margin:0 0 14px;background:var(--s2)}
 .banner-strip img{display:block;width:100%;max-height:210px;object-fit:cover}
-.banner-strip .cap{position:absolute;inset:auto 0 0;padding:18px 14px 10px;background:linear-gradient(to top,rgba(0,0,0,.78),transparent);color:#f3f7fa;font-size:.86rem}
+.banner-strip .cap{padding:10px 14px;border-top:1px solid var(--line2);background:var(--s2);color:var(--text);font-size:.88rem;line-height:1.45}
 
 .progress-wrap{margin:10px 0}
 .progress-head{display:flex;justify-content:space-between;gap:8px;font-size:.86rem;margin-bottom:5px;font-variant-numeric:tabular-nums}
@@ -89,14 +90,15 @@ html.day .map-stage{background:radial-gradient(circle at 50% 45%,#eaf1f8,#dae5f0
 @media(prefers-reduced-motion:reduce){.map-node,.progress-fill{transition:none}svg animate{display:none}}
 
 
-/* Covers with full-bleed official key art. The art always sits on a dark plate, so text colours are fixed. */
-.cover.art-cover{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:clamp(250px,30vw,350px);background:#0f1a22;border:1px solid #2b3d49}
-.cover.art-cover>div{max-width:min(35rem,100%);text-shadow:0 1px 14px #0f1a22}
-.cover.art-cover h1{font-size:clamp(2.2rem,5.4vw,4rem);text-wrap:balance}
+/* Covers with official key art. Text always sits on the solid plate, never on the picture:
+   the art is beside the text on wide screens and above it on narrow ones. */
+.cover.art-cover{--plate:#0f1a22;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:0;align-items:stretch;min-height:clamp(270px,30vw,350px);padding:0;background:var(--plate);border:1px solid #2b3d49}
+.cover.art-cover>div{grid-column:1;grid-row:1;align-self:center;min-width:0;padding:clamp(20px,3vw,40px) clamp(10px,1.4vw,18px) clamp(20px,3vw,40px) clamp(20px,3.4vw,42px)}
+.cover.art-cover h1{font-size:clamp(2.1rem,4.1vw,3.3rem);text-wrap:balance;overflow-wrap:break-word;hyphens:auto}
+.cover.art-cover p:not(.kicker){font-size:clamp(1rem,1.35vw,1.14rem)}
 .cover.art-cover p:last-child{margin-bottom:0}
-.cover.art-cover .cover-art{position:absolute;z-index:-2;inset:0 0 0 auto;width:min(100%,760px);height:100%;object-fit:cover;object-position:var(--focus,50% 30%);filter:none}
-.cover.art-cover::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#0f1a22 calc(100% - 760px),#0f1a22d0 calc(100% - 610px),#0f1a2240 calc(100% - 380px),#0f1a2200 calc(100% - 200px)),linear-gradient(0deg,#0f1a2280,#0f1a2200 45%)}
-@media(max-width:740px){.cover.art-cover{min-height:330px}.cover.art-cover .cover-art{height:72%;width:100%}.cover.art-cover::before{background:linear-gradient(0deg,#0f1a22 34%,#0f1a22c7 58%,#0f1a2226 100%)}}
+.cover.art-cover .cover-art{grid-column:2;grid-row:1;width:100%;height:0;min-height:100%;object-fit:cover;object-position:var(--focus,50% 30%);filter:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24%);mask-image:linear-gradient(90deg,transparent,#000 24%)}
+@media(max-width:860px){.cover.art-cover{grid-template-columns:minmax(0,1fr);min-height:0}.cover.art-cover>div{grid-row:2;padding:4px 20px 22px}.cover.art-cover .cover-art{grid-column:1;height:auto;min-height:0;aspect-ratio:2/1;max-height:300px;-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}}
 
 /* Season countdown, rule cards and event cards */
 .guide-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}

@@ -61,7 +61,7 @@ function renderBlackMarket() {
 
   const evComboMap = new Map(est.expectedCombos.map(x => [x.id, x.expectedHits]));
   $('bm-combos').innerHTML = bm.combos.map(c => `<tr>
-    <th scope="row">${c.combo_size}× ${c.symbol_id ? `Sym #${c.symbol_id}` : 'Any'}</th>
+    <th scope="row">${c.combo_size}× ${c.symbol_id ? `Symbol ${c.symbol_id}` : 'Any'}</th>
     <td>${Number(c.display_probability || 0).toFixed(4)}%</td>
     <td>${(evComboMap.get(c.id) || 0).toFixed(2)}</td>
     <td>${rewardChipsHtml(c.rewards, ICONS, '../', 6)}</td>
@@ -138,7 +138,7 @@ function renderShops() {
   } else if (sortMode === 'shop') {
     matches.sort((a, b) => a.shop.name.localeCompare(b.shop.name));
   }
-  $('shop-count').textContent = `${fmtNum(matches.length)} matching offer(s) across ${shopType === 'all' ? DATA.shops.length : 1} shop(s)`;
+  $('shop-count').textContent = `${fmtNum(matches.length)} offers`;
   $('shop-rows').innerHTML = matches.slice(0, 150).map(({ shop, entry }) => {
     const limit = entry.limit_count ? `${entry.limit_count} / reset (cap ${entry.buy_limit})` : `${entry.buy_limit}`;
     return `<tr>
@@ -174,12 +174,12 @@ function renderCasinoAndBoards() {
   if (!cb || !$('cb-kpis')) return;
   const fg = cb.flip_groups?.[0] || { floor_count: 201, max_floor: 200 };
   $('cb-kpis').innerHTML = `
-    <div class="kpi-card"><small>Slot Coin</small><strong>${esc(cb.slot_coin_item.replace(/^item_/, ''))}</strong><span>${cb.slot_combos.length} payout tiers</span></div>
+    <div class="kpi-card"><small>Slot Coin</small><strong>${'Lucky Coin'}</strong><span>${cb.slot_combos.length} payout tiers</span></div>
     <div class="kpi-card"><small>FlipCard Floors</small><strong>${fg.max_floor} floors</strong><span>${fg.floor_count} tiers · ${cb.flip_optional.length} grand prizes</span></div>
     <div class="kpi-card"><small>Lucky Board</small><strong>${cb.monopoly_tiles.length} tiles</strong><span>${cb.monopoly_stages.length} score milestones</span></div>
   `;
   $('slot-rows').innerHTML = cb.slot_combos.map(s => `<tr>
-    <th scope="row">Combo ${s.combo_type} · Sym #${s.main_symbol}${s.is_box ? ' (Box)' : ''}</th>
+    <th scope="row">Combo ${s.combo_type} · Symbol ${s.main_symbol}${s.is_box ? ' · Box' : ''}</th>
     <td><strong>${s.pct.toFixed(2)}%</strong></td>
     <td>${rewardChipsHtml(s.rewards, ICONS, '../', 4)}</td>
   </tr>`).join('');
@@ -222,22 +222,29 @@ function renderBattlePasses() {
   `;
 }
 
+/** "openServerday15_1_9999" → "From server day 15" */
+const cycleText = key => {
+  const day = String(key).match(/^openServerday(\d+)_/)?.[1];
+  if (day) return `From server day ${day}`;
+  return /_Every1Day_/.test(key) ? 'Every day' : 'Once';
+};
+
 function renderTriggerReturn() {
   const tg = DEEP?.economy_deep?.trigger_gifts;
   const rg = DEEP?.economy_deep?.return_gifts;
   if (!tg || !rg || !$('tr-kpis')) return;
   $('tr-kpis').innerHTML = `
-    <div class="kpi-card"><small>Trigger Packs</small><strong>${fmtNum(tg.total_rows)} configs</strong><span>${tg.popup_enabled_count} immediate popup triggers</span></div>
-    <div class="kpi-card"><small>Return Gifts</small><strong>${fmtNum(rg.total_rows)} configs</strong><span>Cycle windows: ${rg.top_cycles[0]?.cycle || 'day15+'}</span></div>
+    <div class="kpi-card"><small>Trigger Packs</small><strong>${fmtNum(tg.total_rows)} packs</strong><span>${tg.popup_enabled_count} open as a pop-up</span></div>
+    <div class="kpi-card"><small>Return Gifts</small><strong>${fmtNum(rg.total_rows)}</strong></div>
   `;
   $('tg-rows').innerHTML = tg.samples.map(s => `<tr>
     <th scope="row">${esc(s.name)}</th>
-    <td><code>${esc(s.cycle)}</code> (${fmtDur(s.duration_sec)})</td>
+    <td>${esc(cycleText(s.cycle))} (${fmtDur(s.duration_sec)})</td>
     <td>${rewardChipsHtml(s.rewards, ICONS, '../', 4)}</td>
   </tr>`).join('');
   $('rg-rows').innerHTML = rg.samples.map(s => `<tr>
     <th scope="row">${esc(s.name)}</th>
-    <td><code>${esc(s.cycle)}</code> (${s.frequency}×)</td>
+    <td>${esc(cycleText(s.cycle))} (${s.frequency}×)</td>
     <td>${rewardChipsHtml(s.rewards, ICONS, '../', 4)}</td>
   </tr>`).join('');
 }
@@ -265,9 +272,9 @@ async function init() {
 
     const rules = DATA.replacement_rewards.rules || [];
     const sec = rules[0]?.display_seconds || 604800;
-    $('rep-rules').textContent = `${rules.length} replacement rule groups configured; conversion button shows for ${Math.round(sec / 86400)} days (${fmtNum(sec)}s).`;
+    $('rep-rules').textContent = `You can exchange leftover event items for ${Math.round(sec / 86400)} days after the event.`;
     const repGroups = [...new Set(DATA.replacement_rewards.tiers.map(t => t.group_id))];
-    $('rep-group').innerHTML = `<option value="all">All groups (${DATA.replacement_rewards.tiers.length} tiers)</option>`
+    $('rep-group').innerHTML = `<option value="all">All groups</option>`
       + repGroups.map(g => `<option value="${g}">Group ${g}</option>`).join('');
 
     $('shop-select').innerHTML = `<option value="all">All ${DATA.shops.length} shops</option>`
@@ -329,7 +336,7 @@ async function init() {
     $('status').hidden = true;
     $('app').hidden = false;
   } catch (err) {
-    $('status').textContent = `Could not load event and shop data: ${err.message}`;
+    $('status').textContent = 'This page could not load its data. Try again.';
   }
 }
 

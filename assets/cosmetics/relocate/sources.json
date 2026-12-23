@@ -1,0 +1,33 @@
+{
+  "catalog": "V202612221423",
+  "count": 3,
+  "sprites": {
+    "relocate_9001": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Relocate01",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        118,
+        152
+      ],
+      "webp_sha256": "9120e1383713fe240009d1bad20c799ffddb62173f764eaa161724f5f748eb2e"
+    },
+    "relocate_9002": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Relocate02",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        130,
+        168
+      ],
+      "webp_sha256": "9ccf8ba9be4cc67d71f607545bb9e2bc4b64af60fda19e87bbb8088469499f3c"
+    },
+    "relocate_9003": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Relocate03",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        158,
+        162
+      ],
+      "webp_sha256": "4e9fe57d4c1183957fbba65033cad70704802f718864b2526c81efbcab0d0bf5"
+    }
+  }
+}

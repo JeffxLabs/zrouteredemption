@@ -17,7 +17,7 @@ const tagRx = /<\/?(?:color|link|u|b|i|size)\b/i;
 const phRx = /\{\d+\}/;
 const romanRx = /[\u2160-\u216f]/;
 const cjkRx = /[\u4e00-\u9fff\u3400-\u4dbf]/;
-const TRAD_ONLY = new Set([..."體臺繁發現國學車馬門萬與為這樣說話裏後點數據戰龍風長時開關東業無會來從經過對問題書務線愛聲頭號飛單買滿觀廣場圖寶貝報導選擇結業質驗邊進隊員帶據傳轉總讓壓權類觀聽歡樂區處張並變難強職斷還選認負產種術際館顯寫戶條費軍連華陽陰語勝盡遠尋過聯斬"]);
+const TRAD_ONLY = new Set([..."體臺發現國學車馬門萬與為這樣說話裏後點數據戰龍風長時開關東業無會來從經過對問題書務線愛聲頭號飛單買滿觀廣場圖寶貝報導選擇結業質驗邊進隊員帶據傳轉總讓壓權類觀聽歡樂區處張並變難強職斷還選認負產種術際館顯寫戶條費軍連華陽陰語勝盡遠尋過聯斬"]);
 
 function auditStrings(val, where) {
   if (typeof val === 'string') {

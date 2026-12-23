@@ -220,12 +220,12 @@ async function getOcrWorker(onProgress) {
           const s = document.createElement('script');
           s.src = TESSERACT_CDN;
           s.onload = () => resolve();
-          s.onerror = () => reject(new Error('Could not load on-device OCR engine (check internet connection or use Live Text / Google Lens copy-paste).'));
+          s.onerror = () => reject(new Error('The text reader could not load. Check your connection or paste the text instead.'));
           document.head.appendChild(s);
         });
       }
       const T = globalThis.Tesseract;
-      if (!T?.createWorker) throw new Error('OCR engine initialized improperly.');
+      if (!T?.createWorker) throw new Error('The text reader could not load. Check your connection or paste the text instead.');
       const worker = await T.createWorker('eng', 1, {
         logger: m => {
           if (onProgress && typeof m.progress === 'number') onProgress(m);

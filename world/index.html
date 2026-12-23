@@ -1,18 +1,18 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>World, Capitol, Mech Cities &amp; Recruitment Odds · ZR:Reference</title><meta name="description" content="Capitol titles and President decrees, Mech City open days and power gates, Radar Lv 1–15, and Recruitment drop rates and pity probabilities."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><link rel="stylesheet" href="../assets/site-shell.css"><style>.table-scroll{overflow-x:auto;max-height:380px;overflow-y:auto}</style></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>World, Capitol, Mech Cities &amp; Recruitment Odds · ZR:Reference</title><meta name="description" content="Capitol titles, Mech City open days and power needs, radar levels and recruitment odds."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><link rel="stylesheet" href="../assets/site-shell.css"><style>.table-scroll{overflow-x:auto;max-height:380px;overflow-y:auto}</style></head><body>
 <header class="fieldbar"><a class="brand" href="../"><img src="../assets/ui/chips.webp" width="22" height="22" alt="">ZR:Reference</a><nav aria-label="Related tools"><a href="../svs/">SvS Events</a><a href="../heroes/">Heroes</a><a href="../season-1/">Season 1</a><a href="../alliance/">VS Duel</a></nav><button id="theme-toggle" class="icon-btn" aria-label="Switch theme"></button></header>
-<main class="fieldmain"><header class="cover art-cover" style="--focus:70% 60%"><img class="cover-art" src="../assets/covers/world.webp" width="944" height="368" alt=""><div><p class="kicker">World intelligence · Build 362</p><h1>World, Capitol &amp; Odds</h1><p>State and Cross-State Capitol buffs, Mech City capture thresholds, Radar Lv 1–15 progression, and exact Recruitment pool drop odds.</p></div></header>
+<main class="fieldmain"><header class="cover art-cover" style="--focus:70% 60%"><img class="cover-art" src="../assets/covers/world.webp" width="944" height="368" alt=""><div><h1>World, Capitol &amp; Odds</h1><p>Capitol titles, Mech City open days and power needs, radar levels and recruitment odds.</p></div></header>
 <nav class="jump" aria-label="Page sections"><a href="#capitol">Capitol &amp; Decrees</a><a href="#mech-cities">Mech Cities</a><a href="#radar">Radar Lv 1–15</a><a href="#recruitment">Recruitment Odds</a><a href="#matchmaking">Server Matchmaking</a></nav>
-<p id="status" role="status">Loading Capitol, Mech City, Radar and Recruitment tables…</p><noscript>This interactive reference requires JavaScript.</noscript>
+<p id="status" role="status">Loading…</p><noscript>This interactive reference requires JavaScript.</noscript>
 <div id="app" hidden>
-<section id="capitol" class="panel"><p class="kicker">01 / Capitol Cabinet</p><h2>Titles &amp; President decrees</h2>
+<section id="capitol" class="panel"><h2>Titles &amp; President decrees</h2>
 <div class="workgrid">
-  <div style="overflow-x:auto"><table aria-label="Capitol titles"><thead><tr><th>Title</th><th>Scope</th><th>Buffs / Role</th></tr></thead><tbody id="cap-titles"></tbody></table></div>
-  <div style="overflow-x:auto"><table aria-label="Capitol decrees"><thead><tr><th>Decree</th><th>Effect</th><th>Duration</th><th>Cooldown</th></tr></thead><tbody id="cap-decrees"></tbody></table></div>
+  <div style="overflow-x:auto"><table><thead><tr><th>Title</th><th>Scope</th><th>Buffs / Role</th></tr></thead><tbody id="cap-titles"></tbody></table></div>
+  <div style="overflow-x:auto"><table><thead><tr><th>Decree</th><th>Effect</th><th>Duration</th><th>Cooldown</th></tr></thead><tbody id="cap-decrees"></tbody></table></div>
 </div>
-<p class="subtle">Two additional placeholder decree rows (IDs 8–9) in the client table lack localized English labels and are omitted.</p>
+
 </section>
 
-<section id="mech-cities" class="panel"><p class="kicker">02 / Mech Cities &amp; Interactive World Map</p><h2>Interactive 486-city coordinate map, power gates &amp; nerfs</h2>
+<section id="mech-cities" class="panel"><h2>Map of 486 Mech Cities</h2>
 <div class="map-toolbar">
   <select id="wm-template" aria-label="Map template"><option value="0">Normal Map (S0 · 90 cities)</option><option value="1">Season 1 Map (S1 · 396 cities)</option></select>
   <select id="wm-level" aria-label="City level filter"><option value="0">All Levels</option><option value="1">Lv.1</option><option value="2">Lv.2</option><option value="3">Lv.3</option><option value="4">Lv.4</option><option value="5">Lv.5</option><option value="6">Lv.6</option><option value="7">Lv.7</option><option value="8">Lv.8</option><option value="9">Lv.9</option><option value="10">Lv.10</option></select>
@@ -25,41 +25,41 @@
   <label class="seg-btn" style="display:inline-flex;align-items:center;gap:6px"><input id="wm-color-pwr" type="checkbox" checked> Color by My Squad Power</label>
 </div>
 <div id="wm-map-shell" class="map-shell"></div>
-<p class="subtle">Terrain march speed coefficients from <code>Parameter.lua</code>: Open Land <strong>1.0×</strong> · Black Soil <strong>0.5×</strong> · Gray Soil <strong>0.25×</strong>.</p>
-<div style="overflow-x:auto"><table aria-label="Mech City levels"><thead><tr><th>Tier</th><th>Opens</th><th>Map Count</th><th>Recommended Power</th><th>Death Rate</th><th>Rally Cap</th><th>Alliance Reward</th></tr></thead><tbody id="mech-levels"></tbody></table></div>
-<p class="subtle">The world map dataset (<code>MechCity</code>) defines 486 city entries total, including Season 1 Lv.7–10 strongholds (10 Lv.7, 17 Lv.8, 16 Lv.9, 9 Lv.10) beyond the 6 rows in <code>MechCityLevel</code>.</p>
-<details style="margin-top:12px"><summary>City group table &amp; Guard Squad Profiles (60 Garrison Groups)</summary>
+<p class="subtle">March speed: Open Land 1.0× · Black Soil 0.5× · Gray Soil 0.25×</p>
+<div style="overflow-x:auto"><table><thead><tr><th>Tier</th><th>Opens</th><th>Map Count</th><th>Recommended Power</th><th>Death Rate</th><th>Rally Cap</th><th>Alliance Reward</th></tr></thead><tbody id="mech-levels"></tbody></table></div>
+
+<details style="margin-top:12px"><summary>City groups and guard squads</summary>
 <div class="fields" style="margin-top:10px">
   <label>Season<select id="mc-season"><option value="all">All seasons</option><option value="0">Season 0 (Pre-Season)</option><option value="1">Season 1</option></select></label>
   <label>Type<select id="mc-kind"><option value="all">All types</option><option value="city">Named Cities</option><option value="stronghold">Strongholds</option></select></label>
 </div>
 <label style="display:inline-flex;align-items:center;gap:8px;margin-bottom:10px;font-size:13.5px"><input id="mc-nerfed" type="checkbox"> Show only V202612130146 nerfed cities (8)</label>
 <p id="mc-count" class="subtle"></p>
-<div class="table-scroll"><table aria-label="Mech City groups directory"><thead><tr><th>Season</th><th>Level</th><th>Name</th><th>Type</th><th>Map Count</th><th>Durability (HP)</th><th>Sample IDs</th></tr></thead><tbody id="mc-groups"></tbody></table></div>
-<h3 style="margin-top:14px">Mech City Guard Squad Profiles (<code>MechCityGuard</code>)</h3>
-<div class="table-scroll"><table aria-label="Mech City guard profiles"><thead><tr><th>Group</th><th>Garrison Type</th><th>Squads</th><th>Total HP</th><th>Virus</th><th>Rec. Power Range</th></tr></thead><tbody id="wm-guards"></tbody></table></div>
+<div class="table-scroll"><table><thead><tr><th>Season</th><th>Level</th><th>Name</th><th>Type</th><th>Map Count</th><th>Durability (HP)</th><th>Sample IDs</th></tr></thead><tbody id="mc-groups"></tbody></table></div>
+<h3 style="margin-top:14px">Guard squads</h3>
+<div class="table-scroll"><table><thead><tr><th>Group</th><th>Garrison Type</th><th>Squads</th><th>Total HP</th><th>Virus</th><th>Rec. Power Range</th></tr></thead><tbody id="wm-guards"></tbody></table></div>
 </details>
 </section>
 
-<section id="radar" class="panel"><p class="kicker">03 / Radar &amp; Dig Speed</p><h2>Radar levels 1–15</h2>
+<section id="radar" class="panel"><h2>Radar levels 1–15</h2>
 <img src="../assets/world/radar-banner.webp" alt="Radar banner" loading="lazy" style="width:100%;max-width:520px;height:auto;border-radius:12px;margin:0 0 12px;display:block">
-<div style="overflow-x:auto"><table aria-label="Radar levels"><thead><tr><th>Level</th><th>Tasks Needed</th><th>Refresh</th><th>Storage</th><th>Visible</th><th>Resource Eff.</th><th>Range</th></tr></thead><tbody id="radar-levels"></tbody></table></div>
+<div style="overflow-x:auto"><table><thead><tr><th>Level</th><th>Tasks Needed</th><th>Refresh</th><th>Storage</th><th>Visible</th><th>Resource Eff.</th><th>Range</th></tr></thead><tbody id="radar-levels"></tbody></table></div>
 <p id="radar-challenge" class="subtle" style="margin-top:10px"></p>
 <div class="fields" style="margin-top:12px"><label>Excavation participants (1–100)<input id="dig-pax" type="number" min="1" max="100" step="1" value="10"></label><div style="align-self:end;padding-bottom:12px"><strong id="dig-out"></strong></div></div>
 </section>
 
-<section id="recruitment" class="panel"><p class="kicker">04 / Recruitment Pools</p><h2>Drop rates &amp; N-ticket calculator</h2>
+<section id="recruitment" class="panel"><h2>Drop rates &amp; N-ticket calculator</h2>
 <div class="fields"><label>Pool<select id="pool-select"></select></label><label>Tickets / pulls<input id="pool-tickets" type="number" min="1" max="10000" step="1" value="50"></label></div>
 <div id="pool-meta"></div>
 <div id="pool-summary" hidden></div>
 <div class="workgrid" style="margin-top:12px">
-  <div class="table-scroll"><table aria-label="Normal pool rates"><thead><tr><th>Reward</th><th>Quality</th><th>Per Pull</th><th>≥1 in N Pulls</th></tr></thead><tbody id="pool-normal-rows"></tbody></table></div>
-  <div class="table-scroll"><table aria-label="Pity guarantee rates"><thead><tr><th>Guaranteed Pity Pool</th><th>Rate</th></tr></thead><tbody id="pool-pity-rows"></tbody></table></div>
+  <div class="table-scroll"><table><thead><tr><th>Reward</th><th>Quality</th><th>Per Pull</th><th>1 in N draws</th></tr></thead><tbody id="pool-normal-rows"></tbody></table></div>
+  <div class="table-scroll"><table><thead><tr><th>Guaranteed Pity Pool</th><th>Rate</th></tr></thead><tbody id="pool-pity-rows"></tbody></table></div>
 </div>
 </section>
 
-<section id="matchmaking" class="panel"><p class="kicker">05 / Server Matchmaking &amp; Gold League</p><h2>World Season brackets &amp; Gold League pools</h2>
-<p class="subtle">Live client schedules from <code>WorldSeason</code>, <code>AllianceGoldLeague</code>, and <code>ZoneSeasonReward</code> (catalog <code>V202612221423</code>). For Mad Vein, Capitol Conquest rules/rewards, Clash of Eight Nations, Pandora 30v30, Rust City 5v5, Gold League divisions, and Champion Duel, open <a href="../svs/"><strong>SvS &amp; Cross-State Wars →</strong></a></p>
+<section id="matchmaking" class="panel"><h2>Season and Gold League server groups</h2>
+<p class="subtle">For event rules and rewards, open <a href="../svs/">SvS &amp; War Events</a>.</p>
 <div class="fields">
   <label>Server ID<input id="server-id" type="number" min="1" max="99999" step="1" value="117"></label>
   <div style="display:flex;gap:8px;align-items:end;padding-bottom:8px;flex-wrap:wrap">
@@ -69,9 +69,9 @@
   </div>
 </div>
 <div id="server-lookup-out"></div>
-<details style="margin-top:14px"><summary>All 14 World Season schedules</summary><div class="table-scroll"><table aria-label="All World Season schedules"><thead><tr><th>ID</th><th>Season</th><th>Milestone</th><th>Servers</th><th>Match</th><th>Start → End</th><th>Caps (War/City/SH)</th></tr></thead><tbody id="ws-all-rows"></tbody></table></div></details>
-<details style="margin-top:10px"><summary>All 9 Alliance Gold League groups</summary><div class="table-scroll"><table aria-label="Alliance Gold League groups"><thead><tr><th>Group</th><th>Season</th><th>Server Count</th><th>Servers</th><th>Sorting Seeds</th></tr></thead><tbody id="gl-all-rows"></tbody></table></div></details>
-<details style="margin-top:10px"><summary>Zone Season Reward tiers</summary><div style="overflow-x:auto"><table aria-label="Zone Season Reward tiers"><thead><tr><th>Rank</th><th>Rewards</th></tr></thead><tbody id="zsr-rows"></tbody></table></div></details>
+<details style="margin-top:14px"><summary>All 14 World Season schedules</summary><div class="table-scroll"><table><thead><tr><th>ID</th><th>Season</th><th>Milestone</th><th>Servers</th><th>Match</th><th>Start → End</th><th>Caps (War/City/SH)</th></tr></thead><tbody id="ws-all-rows"></tbody></table></div></details>
+<details style="margin-top:10px"><summary>All 9 Alliance Gold League groups</summary><div class="table-scroll"><table><thead><tr><th>Group</th><th>Season</th><th>Server Count</th><th>Servers</th><th>Sorting Seeds</th></tr></thead><tbody id="gl-all-rows"></tbody></table></div></details>
+<details style="margin-top:10px"><summary>Zone Season Reward tiers</summary><div style="overflow-x:auto"><table><thead><tr><th>Rank</th><th>Rewards</th></tr></thead><tbody id="zsr-rows"></tbody></table></div></details>
 </section>
 </div>
 <footer>Global 1.44.05 / 362 · Live catalog V202612221423 · <a href="../docs/expanded-362-systems.md">Data notes</a> · <a href="../">All tools</a></footer></main><script src="../assets/app.js"></script><script src="../assets/field-offline.js"></script><script type="module" src="../assets/site-shell.mjs"></script><script type="module" src="./world.mjs"></script></body></html>

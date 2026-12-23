@@ -76,7 +76,7 @@ function markDirty(flag = true) {
   const pill = $('staged-indicator');
   if (pill) {
     pill.dataset.dirty = flag ? 'true' : 'false';
-    pill.textContent = flag ? 'Unapplied staged edits' : 'All changes saved on device';
+    pill.textContent = flag ? 'Not saved yet' : 'Saved on this device';
   }
   renderKpis();
 }
@@ -86,7 +86,7 @@ function renderKpis() {
   $('sync-kpis').innerHTML = [
     { label: 'Commander HQ', value: `HQ ${sum.hq}`, sub: `${sum.squadPowerM}M squad · VIP ${draftBundle.profile.vip}` },
     { label: 'Heroes & Squad', value: `${sum.ownedHeroes} / 31`, sub: `${sum.squadCount} / 5 main squad slotted` },
-    { label: 'Research Tracked', value: `${sum.trackedTechs} / ${sum.totalTechs}`, sub: `+${draftBundle.research.speed}% speed · ${draftBundle.research.scope}` },
+    { label: 'Research', value: `${sum.trackedTechs} / ${sum.totalTechs}`, sub: `+${draftBundle.research.speed}% speed · ${draftBundle.research.scope}` },
     { label: 'Career Build', value: `${sum.careerClass}`, sub: `Lv.${sum.careerLevel} · ${sum.careerRanks} skill ranks` },
     { label: 'Sky Fighter', value: `Lv.${sum.fighterLevel}`, sub: `${sum.equippedComps}/6 parts · ${sum.equippedChips}/4 chips` },
     { label: 'Gear & Survivors', value: `${sum.armoryCount} gear`, sub: `${sum.survivorCount} survivors · ${sum.cosmeticCount} cosmetics` },
@@ -144,7 +144,7 @@ function renderQueue() {
   $('clear-queue-btn').disabled = queueItems.length === 0;
   if (!queueItems.length) {
     $('scan-queue').innerHTML = '';
-    $('ocr-progress-label').textContent = 'No files queued yet. (OCR WASM loads only when clicked.)';
+    $('ocr-progress-label').textContent = 'No files yet.';
     return;
   }
   const doneCount = queueItems.filter(q => q.status === 'done').length;
@@ -170,14 +170,14 @@ function renderFindings() {
   $('findings-count').textContent = String(scanFindings.filter(f => f.selected !== false).length);
   $('findings-screens').textContent = scanScreens.length
     ? `Detected menus: ${scanScreens.join(', ')}`
-    : 'Review detected metrics below and stage into your workspace.';
+    : 'Check what we found below.';
 
   $('findings-list').innerHTML = scanFindings.map((f, idx) => `
     <label class="sync-finding-item">
       <input type="checkbox" data-finding-idx="${idx}" ${f.selected !== false ? 'checked' : ''}>
       <div class="sync-finding-meta">
         <b>${esc(f.label)}: ${esc(f.displayValue)}</b>
-        <small><span class="conf-pill conf-${esc(f.confidence)}">${esc(f.confidence)}</span> ${esc(f.evidence)}</small>
+        <small><span class="conf-pill conf-${esc(f.confidence)}">${esc(f.confidence)}</span> <span data-no-i18n="1">${esc(f.evidence)}</span></small>
       </div>
     </label>
   `).join('');
@@ -221,7 +221,7 @@ async function handleDroppedFiles(fileList) {
           },
         });
         queueItems.push(...frames);
-        setStatus(`Extracted ${frames.length} unique keyframes from ${file.name}. Click "Run On-Device OCR" to parse.`);
+        setStatus(`Extracted ${frames.length} unique keyframes from ${file.name}. `);
       } catch (e) {
         setStatus(e.message, true);
       } finally {
@@ -280,7 +280,7 @@ async function runBatchOcr() {
 
 async function importTextPayload(rawText, label = 'input') {
   const trimmed = String(rawText || '').trim();
-  if (!trimmed) throw new Error('Input is empty.');
+  if (!trimmed) throw new Error('Paste some text first.');
   let res;
   if (trimmed.startsWith('ZR1:')) {
     const bundle = await decodeSyncCodeAsync(trimmed, CATALOGS);
@@ -316,9 +316,9 @@ function renderProfileAndBase() {
   `).join('') + `
     <label>Active Season
       <select data-prof="season">
-        <option value="S0"${p.season === 'S0' ? ' selected' : ''}>Pre-Season (S0)</option>
-        <option value="S1"${p.season === 'S1' ? ' selected' : ''}>Season 1: Radiated Land</option>
-        <option value="S2"${p.season === 'S2' ? ' selected' : ''}>Season 2: Polar Storm</option>
+        <option value="S0"${p.season === 'S0' ? ' selected' : ''}>Pre-Season</option>
+        <option value="S1"${p.season === 'S1' ? ' selected' : ''}>Season 1</option>
+        <option value="S2"${p.season === 'S2' ? ' selected' : ''}>Season 2</option>
       </select>
     </label>
     <label>Builder Slots (1–4)
@@ -483,7 +483,7 @@ function renderCareerSkills() {
           <img src="../${esc(sk.icon)}" alt="">
           <div>
             <strong>${esc(sk.name)}</strong>
-            <div class="subtle" style="font-size:.76rem">Req Lv.${sk.require_level} · ${sk.tree === 'shared' ? 'Shared S1' : (sk.active ? 'Active' : 'Passive')}</div>
+            <div class="subtle" style="font-size:.76rem">Lv.${sk.require_level} · ${sk.tree === 'shared' ? 'Shared' : (sk.active ? 'Active' : 'Passive')}</div>
           </div>
         </div>
         <div class="sync-rank-pills">${pills}</div>
@@ -605,7 +605,7 @@ function renderGearAndSurvivors() {
   ];
   $('gear-summary-box').innerHTML = gearRows.length
     ? gearRows.join('')
-    : '<p class="subtle">No saved gear pieces or upgrade targets yet. Add gear in the Gear Planner or Armory, or scan them in Tab 1.</p>';
+    : '<p class="subtle">No gear yet. Add it in the gear planner or scan it.</p>';
 
   $('cosmetics-count').textContent = String(draftBundle.cosmetics.length);
 
@@ -626,7 +626,7 @@ function renderGearAndSurvivors() {
         <span><b>${row.star}★</b> <button type="button" data-del-surv="${row.id}" style="padding:2px 8px;height:26px">Remove</button></span>
       </div>`;
     }).join('')
-    : '<p class="subtle">No survivors added yet. Select a survivor above and click Add / Set.</p>';
+    : '<p class="subtle">No survivors yet.</p>';
 }
 
 function renderAllEditors() {
@@ -671,7 +671,7 @@ function confirmApplyDiff() {
   const chosen = [...$('diff-modal-body').querySelectorAll('input[data-diff-sec]:checked')].map(el => el.dataset.diffSec);
   const mode = document.querySelector('input[name="sync-apply-mode"]:checked')?.value || 'merge';
   if (!chosen.length) {
-    setStatus('Select at least one section to apply.', true);
+    setStatus('Select at least one item first.', true);
     return;
   }
   savedBundle = applyAccountBundle(draftBundle, CATALOGS, { sections: chosen, mode, saveUndo: true });
@@ -712,7 +712,7 @@ function wireEvents() {
       draftBundle = validateAccountBundle(savedBundle, CATALOGS);
       renderAllEditors();
       markDirty(false);
-      setStatus('Restored previous account snapshot.');
+      setStatus('Last import undone.');
     } catch (e) {
       setStatus(e.message, true);
     }
@@ -763,9 +763,9 @@ function wireEvents() {
     scanScreens = res.screens.detected;
     renderFindings();
     if (res.findings.length) {
-      setStatus(`Extracted ${res.findings.length} game metrics from pasted text. Click "Stage Selected" to apply.`);
+      setStatus(`Extracted ${res.findings.length} game metrics from pasted text. `);
     } else {
-      setStatus(res.warnings[0] || 'No metrics found in pasted text.', true);
+      setStatus(res.warnings[0] || 'We found nothing in this text.', true);
     }
   });
 
@@ -812,7 +812,7 @@ function wireEvents() {
   });
   $('stage-findings-btn').addEventListener('click', () => {
     const selected = scanFindings.filter(f => f.selected !== false);
-    if (!selected.length) { setStatus('Select at least one detected finding first.', true); return; }
+    if (!selected.length) { setStatus('Select at least one item first.', true); return; }
     const { touched, patch } = mergeFindingsToBundle(selected, CATALOGS, draftBundle);
     draftBundle = mergeAccountBundles(draftBundle, patch, CATALOGS, { sections: touched, mode: 'merge' });
     renderAllEditors();
@@ -1079,7 +1079,7 @@ async function copySyncCode() {
     await navigator.clipboard.writeText(code);
     setStatus(`Copied portable sync code (${code.length.toLocaleString('en-US')} chars) to clipboard.`);
   } catch (e) {
-    setStatus(`Sync code generated; copy failed (${e.message}).`, true);
+    setStatus('The sync code is ready, but this browser did not allow copying. Select the code and copy it yourself.', true);
   }
 }
 

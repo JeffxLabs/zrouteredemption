@@ -379,3 +379,4 @@
 @media (prefers-reduced-motion: reduce) {
   .zr-pill-btn { transition: none; }
 }
+@media (max-width: 360px) { .header-inner .language-control svg { display: none; } }

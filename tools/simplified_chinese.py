@@ -34,3 +34,13 @@ def simplify(values):
     if len(converted) != len(values):
         raise RuntimeError("Traditional-to-Simplified conversion returned an unexpected result")
     return converted
+
+
+# The client's Chinese is written for Taiwan; these words differ on the mainland even after the script is converted.
+MAINLAND = {"伺服器": "服务器", "网路": "网络", "资讯": "信息", "萤幕": "屏幕", "帐号": "账号", "透过": "通过", "程式": "程序", "软体": "软件", "连线": "连接"}
+
+
+def mainland(text):
+    for word, local in MAINLAND.items():
+        text = text.replace(word, local)
+    return text

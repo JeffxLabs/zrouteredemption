@@ -1,94 +1,130 @@
 #!/usr/bin/env python3
-"""Build compact per-language dictionaries in data/i18n_field/<lang>.json across all 11 non-English locales."""
+"""Build the per-language dictionaries in data/i18n_field/<lang>.json for all 11 non-English languages.
+
+Usage:
+  python3 tools/build_field_i18n.py [ARCHIVE_DIR]
+
+Sources, later ones win: the client's own language files, the rows in i18n.js, data/ui_i18n/<page>.json, CHROME_ROWS
+below, and data/ui_i18n/curated/*.json. tools/prune_i18n.mjs then keeps the entries that the text on the pages
+(data/ui_i18n/site_text.json, see tools/crawl_text.py) and in data/*.json needs. Keys are described in assets/i18n-core.mjs.
+"""
 import json
 import re
+import subprocess
+import sys
+import tempfile
+from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from simplified_chinese import mainland, simplify
+
 ROOT = Path(__file__).resolve().parent.parent
-LIVE_JSON = Path("/home/jeff/backups/zroute-post-launch-V202612221423/extracted-live/Json")
-OUT_DIR = ROOT / "data" / "i18n_field"
+ARCHIVE = Path(sys.argv[1]) if len(sys.argv) > 1 else Path.home() / "backups/zroute-post-launch-V202612221423"
+LIVE_JSON = ARCHIVE / "extracted-live/Json"
+UI = ROOT / "data/ui_i18n"
+LANGS = ["fr", "ru", "tr", "pl", "es", "pt", "de", "ko", "ja", "zh", "th"]  # the column order of CHROME_ROWS
+I18N_JS = ["fr", "ru", "tr", "pl", "es", "pt", "de", "ko", "ja", "zh"]
 
-LOCALE_MAP = {
-    "fr": "fr",
-    "ru": "ru",
-    "tr": "tr",
-    "pl": "pl",
-    "es": "es",
-    "pt": "pt",
-    "de": "de",
-    "ko": "ko",
-    "ja": "ja",
-    "zh": None,  # Never import _zh_tw into Simplified Chinese!
-    "th": "th",
-}
-LANGS = list(LOCALE_MAP.keys())
+TAG_RE = re.compile(r"<[^<>]*>")
+TOKEN_RE = re.compile(r"\{\d+\}|(?<!<)\d+(?:[.,:]\d+)*")  # not the 0 of <0/>
+ROMAN_MAP = str.maketrans({chr(0x2160 + i): r for i, r in enumerate("I II III IV V VI VII VIII IX X XI XII".split())})
+TRAD_ONLY = set("體臺發現國學車馬門萬與為這樣說話裏後點數據戰龍風長時開關東業無會來從經過對問題書務線愛聲頭號飛單買滿觀廣場圖寶貝報導選擇結業質驗邊進隊員帶據傳轉總讓壓權類觀聽歡樂區處張並變難強職斷還選認負產種術際館顯寫戶條費軍連華陽陰語勝盡遠尋過聯斬")
 
-TAG_RE = re.compile(r"</?(?:color|link|u|b|i|size)(?:\s*=[^>]*)?>", re.IGNORECASE)
-ROMAN_MAP = str.maketrans({
-    "\u2160": "I", "\u2161": "II", "\u2162": "III", "\u2163": "IV",
-    "\u2164": "V", "\u2165": "VI", "\u2166": "VII", "\u2167": "VIII",
-    "\u2168": "IX", "\u2169": "X", "\u216a": "XI", "\u216b": "XII",
-})
-TRAD_ONLY = set("體臺繁發現國學車馬門萬與為這樣說話裏後點數據戰龍風長時開關東業無會來從經過對問題書務線愛聲頭號飛單買滿觀廣場圖寶貝報導選擇結業質驗邊進隊員帶據傳轉總讓壓權類觀聽歡樂區處張並變難強職斷還選認負產種術際館顯寫戶條費軍連華陽陰語勝盡遠尋過聯斬")
-
-KEEP_PREFIXES = (
-    "buildingname_", "mecha_city_name", "hero_", "union_", "alliance_",
-    "benefit_", "arena_", "map_", "worker_", "skin_", "S1_Temple",
-    "S1_CityWar_Text", "S2_", "activity_name", "itemname_",
-)
+def clean(value):
+    return " ".join(TAG_RE.sub("", str(value or "").translate(ROMAN_MAP).replace("\\n", " ")).split())
 
 
-def clean_str(s):
-    if s is None:
-        return ""
-    s = str(s).translate(ROMAN_MAP)
-    s = TAG_RE.sub("", s)
-    return " ".join(s.split()).strip()
+def client_text(suffix):
+    """All client strings of one language; the hot-update file is applied last, as in the client."""
+    out = {}
+    for path in sorted(LIVE_JSON.glob(f"lang_*_{suffix}.json"), key=lambda p: ("hotUpdate" in p.name, p.name)):
+        for row in json.loads(path.read_text(encoding="utf-8")).get("datas", []):
+            if isinstance(row, dict) and row.get("id") and row.get(suffix):
+                out[str(row["id"])] = str(row[suffix])
+    return out
 
 
-def load_game_pairs(live_suffix):
-    en_by_id = {}
-    tr_by_id = {}
-    for p_en in sorted(LIVE_JSON.glob("lang_*_en.json")):
-        prefix = p_en.name[:-8]
-        p_tr = LIVE_JSON / f"{prefix}_{live_suffix}.json"
-        if not p_tr.exists():
-            continue
-        for r in json.loads(p_en.read_text(encoding="utf-8")).get("datas", []):
-            if isinstance(r, dict) and r.get("id") and r.get("en"):
-                en_by_id[str(r["id"])] = clean_str(r["en"])
-        for r in json.loads(p_tr.read_text(encoding="utf-8")).get("datas", []):
-            if isinstance(r, dict) and r.get("id") and r.get(live_suffix):
-                tr_by_id[str(r["id"])] = clean_str(r[live_suffix])
+def with_lines(english, translated):
+    """Both languages cleaned. Texts of several lines are also offered line by line, without their "1." numbers."""
     pairs = {}
-    for sid, en_val in en_by_id.items():
-        tr_val = tr_by_id.get(sid, "")
-        if not en_val or not tr_val or en_val == tr_val:
+    for key, source in english.items():
+        if key not in translated:
             continue
-        if len(en_val) > 55 or "{" in en_val or "{" in tr_val:
-            continue
-        if sid.startswith(KEEP_PREFIXES):
-            pairs.setdefault(en_val, tr_val)
-    return pairs
+        pairs[key] = clean(source), clean(translated[key])
+        lines = [[clean(re.sub(r"^\s*\d+[.、．]\s*", "", x)) for x in re.split(r"\\n|\n", t) if x.strip()] for t in (source, translated[key])]
+        if 1 < len(lines[0]) == len(lines[1]):
+            pairs.update({f"{key}#{i}": pair for i, pair in enumerate(zip(*lines))})
+    return {k: a for k, (a, _) in pairs.items()}, {k: b for k, (_, b) in pairs.items()}
 
 
-def load_ui_i18n_pairs(code):
-    """Reuse already-verified translations from data/ui_i18n/*.json (including Simplified Chinese)."""
-    pairs = {}
-    ui_dir = ROOT / "data" / "ui_i18n"
-    if not ui_dir.exists():
-        return pairs
-    for p in sorted(ui_dir.glob("*.json")):
-        d = json.loads(p.read_text(encoding="utf-8"))
-        for en_k, loc_map in d.get("strings", {}).items():
-            if not isinstance(loc_map, dict):
-                continue
-            val = loc_map.get(code)
-            if isinstance(val, str) and val.strip() and "{" not in en_k and len(en_k) <= 95:
-                if code == "zh" and any(c in TRAD_ONLY for c in val):
-                    continue
-                pairs.setdefault(en_k, val.strip())
-    return pairs
+def as_template(english, translated):
+    """Number both texts the way the site does; None when the translation words a number differently."""
+    tokens = TOKEN_RE.findall(english)
+    if not tokens:
+        return english, translated
+    count = iter(range(len(tokens)))
+    key = TOKEN_RE.sub(lambda m: f"{{{next(count)}}}", english)
+    free = defaultdict(list)
+    for i, token in enumerate(tokens):
+        free[token].append(i)
+    left = set(range(len(tokens)))
+
+    def swap(match):
+        slots = free.get(match[0])
+        if not slots:
+            return match[0]
+        slot = slots.pop(0) if len(slots) > 1 else slots[0]
+        left.discard(slot)
+        return f"{{{slot}}}"
+    value = TOKEN_RE.sub(swap, translated)
+    return None if left else (key, value)
+
+
+def official_pairs(english, translated):
+    votes = defaultdict(Counter)
+    for key, source in english.items():
+        target = translated.get(key)
+        if not target or not re.search(r"[A-Za-z]{2}", source):
+            continue
+        pair = as_template(source, target)
+        if pair:
+            votes[pair[0]][pair[1]] += 1
+            words = re.sub(r"\{\d+\}", " ", pair[0]).split()
+            names = re.findall(r"\{\d+\}", source)
+            if len(words) >= 4 and 0 < len(set(names)) <= 5 and len(TOKEN_RE.findall(source)) == len(names):
+                # The client also puts names in these slots, so offer the phrase with text slots as well.
+                slot = {n: f"{{{'abcde'[i]}}}" for i, n in enumerate(dict.fromkeys(names))}
+                votes[re.sub(r"\{\d+\}", lambda m: slot[m[0]], source)][re.sub(r"\{\d+\}", lambda m: slot.get(m[0], m[0]), target)] += 1
+    return {key: counter.most_common(1)[0][0] for key, counter in votes.items()}
+
+
+def page_rows():
+    """The rows of i18n.js, which only the older pages could use before."""
+    text = (ROOT / "i18n.js").read_text(encoding="utf-8")
+    block = text[text.index("const ROWS = [") + 13:]
+    lines = (line.strip().rstrip(",") for line in block[:block.index("\n  ];")].splitlines())
+    rows = [json.loads(line) for line in lines if line.startswith("[") and line.endswith("]")]
+    return {row[0]: dict(zip(I18N_JS, row[1:])) for row in rows}
+
+
+def curated():
+    """(English, {language: text}) from the older page dictionaries and data/ui_i18n/curated."""
+    yield from page_rows().items()
+    for path in sorted(UI.glob("*.json")):
+        strings = json.loads(path.read_text(encoding="utf-8"))
+        if "strings" in strings:
+            yield from strings["strings"].items()
+    for english, row in CHROME_ROWS.items():
+        yield english, dict(zip(LANGS, row))
+    for path in sorted((UI / "curated").glob("*.json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        for word in data.get("same", []):
+            yield word, dict.fromkeys(LANGS, word)
+        for english, row in data["rows"].items():
+            if len(row) != len(LANGS):
+                raise ValueError(f"{path.name}: {english!r} has {len(row)} translations, not {len(LANGS)}")
+            yield english, dict(zip(LANGS, row))
 
 
 # Curated shared UI chrome, tool navigation, profile drawer, Command Palette, maps & calculators
@@ -157,23 +193,30 @@ CHROME_ROWS = {
 
 
 def main():
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
-    for idx, code in enumerate(LANGS):
-        merged = {}
-        live_suffix = LOCALE_MAP[code]
-        if live_suffix:
-            merged.update(load_game_pairs(live_suffix))
-        merged.update(load_ui_i18n_pairs(code))
-        for en_key, row in CHROME_ROWS.items():
-            val = row[idx]
+    english = client_text("en")
+    rows = list(curated())
+    with tempfile.TemporaryDirectory() as folder:
+        for code in LANGS:
             if code == "zh":
-                bad = [c for c in val if c in TRAD_ONLY]
+                source = client_text("zh_tw")
+                translated = {k: mainland(v) for k, v in zip(source, simplify(source.values()))}
+            else:
+                translated = client_text(code)
+            merged = official_pairs(*with_lines(english, translated))
+            for key, row in rows:
+                value = clean(row.get(code)) if "<" not in key else " ".join((row.get(code) or "").split())
+                if not value or (value == key and code not in row):
+                    continue
+                pair = as_template(" ".join(key.split()), value)
+                merged.update([pair] if pair else [(key, value)])
+            if code == "zh":
+                bad = {k: v for k, v in merged.items() if TRAD_ONLY & set(v)}
                 if bad:
-                    raise ValueError(f"Traditional Chinese char {bad} in zh for {en_key}: {val}")
-            merged[en_key] = val
-        out_path = OUT_DIR / f"{code}.json"
-        out_path.write_text(json.dumps(merged, separators=(",", ":"), ensure_ascii=False) + "\n", encoding="utf-8")
-        print(f"Wrote {out_path.name}: {len(merged)} keys ({out_path.stat().st_size / 1024:.1f} KB)")
+                    raise ValueError(f"Traditional characters in zh: {list(bad.items())[:5]}")
+            Path(folder, f"{code}.json").write_text(json.dumps(merged, ensure_ascii=False), encoding="utf-8")
+        prune = lambda code: subprocess.run(["node", str(ROOT / "tools/prune_i18n.mjs"), f"{folder}/{code}.json"], check=True)
+        with ThreadPoolExecutor(5) as pool:
+            list(pool.map(prune, LANGS))
 
 
 if __name__ == "__main__":

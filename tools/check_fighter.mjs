@@ -112,5 +112,5 @@ assert.ok(events.languagechange);
 browser.ZR.store.set=()=>{};
 element('reset').click(); assert.equal(element('storage-warning').hidden,false);
 element('plan-name').value='Cannot persist'; element('save').click();
-assert.ok(element('status').textContent.includes('storage is unavailable'));
+assert.ok(element('status').textContent.includes('cannot be saved in your browser'));
 console.log(`Fighter checks passed: screenshots, all ${D.levels.length} states, costs, recipes, chip effects, ${images.size} original icons, validation/sharing and UI smoke tests.`);

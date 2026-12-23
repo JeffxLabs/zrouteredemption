@@ -1,10 +1,10 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>Exclusive Weapons &amp; Wall of Honor · ZR:Reference</title><meta name="description" content="Exclusive Weapon unlock and Lv 1–30 upgrade budgets, All-Squad Strengthen tracks (Lv 1–300), and Wall of Honor Lv 1–600 HP scaling."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><link rel="stylesheet" href="../assets/site-shell.css"><style>.hero-picker{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-bottom:14px}.hero-card{display:flex;align-items:center;gap:10px;text-align:left;padding:10px}.hero-card[aria-pressed=true]{border-color:var(--text);background:var(--s3)}.hero-card img{object-fit:contain;border-radius:8px}.hero-card small{display:block;color:var(--muted)}.presets{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}</style></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>Exclusive Weapons &amp; Wall of Honor · ZR:Reference</title><meta name="description" content="What it costs to level exclusive weapons, the squad Strengthen tracks and the Wall of Honor."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><link rel="stylesheet" href="../assets/site-shell.css"><style>.hero-picker{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-bottom:14px}.hero-card{display:flex;align-items:center;gap:10px;text-align:left;padding:10px}.hero-card[aria-pressed=true]{border-color:var(--text);background:var(--s3)}.hero-card img{object-fit:contain;border-radius:8px}.hero-card small{display:block;color:var(--muted)}.presets{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}</style></head><body>
 <header class="fieldbar"><a class="brand" href="../"><img src="../assets/ui/chips.webp" width="22" height="22" alt="">ZR:Reference</a><nav aria-label="Related tools"><a href="../heroes/">Heroes</a><a href="./">Gear Budget</a><a href="squad.html">Squad Allocator</a></nav><button id="theme-toggle" class="icon-btn" aria-label="Switch theme"></button></header>
-<main class="fieldmain"><header class="cover art-cover" style="--focus:50% 40%"><img class="cover-art" src="../assets/covers/gear.webp" width="800" height="687" alt=""><div><p class="kicker">Quartermaster’s desk · Build 362</p><h1>Exclusive Weapons &amp; Honor Wall</h1><p>Price Monroe, Leah, Yana, Arnold, Bekka, and Victor’s exclusive weapons (Lv 1–30), squad-wide Strengthen tracks (Lv 1–300), and post-5★ Wall of Honor (Lv 1–600).</p></div></header>
+<main class="fieldmain"><header class="cover art-cover" style="--focus:50% 40%"><img class="cover-art" src="../assets/covers/gear.webp" width="800" height="687" alt=""><div><h1>Exclusive Weapons &amp; Honor Wall</h1><p>What it costs to level exclusive weapons, the squad Strengthen tracks and the Wall of Honor.</p></div></header>
 <nav aria-label="Gear tools" class="panel"><strong>Gear tools:</strong> <a href="./">Regular Gear Budget</a> · <a href="squad.html">Squad Gear Allocator</a> · <strong>Exclusive Weapons &amp; Honor Wall</strong></nav>
-<p id="status" role="status">Loading exclusive weapon and Honor Wall tables…</p><noscript>This interactive calculator requires JavaScript.</noscript>
+<p id="status" role="status">Loading…</p><noscript>This interactive calculator requires JavaScript.</noscript>
 <div id="app" hidden>
-<section class="panel"><p class="kicker">01 / Exclusive Weapons (Lv 1–30)</p><h2>Hero weapon &amp; skill cap</h2>
+<section class="panel"><h2>Hero weapon &amp; skill cap</h2>
 <div id="hero-picker" class="hero-picker"></div>
 <div class="fields"><label>Current level<select id="ex-from"></select></label><label>Target level<select id="ex-to"></select></label></div>
 <div class="presets"><button type="button" data-ex-preset="1">Unlock Lv.1 (50)</button><button type="button" data-ex-preset="10">Lv.10 (330)</button><button type="button" data-ex-preset="20">Lv.20 (1,130)</button><button type="button" data-ex-preset="30">Lv.30 Max (2,880)</button></div>
@@ -14,15 +14,15 @@
 <div class="workgrid"><div><h3>Stats at target</h3><div id="ex-stats"></div></div><div><h3>Weapon skills &amp; unlocks</h3><div id="ex-skills"></div></div></div>
 </section>
 <div class="workgrid">
-<section class="panel"><p class="kicker">02 / All-Squad Strengthen (Lv 1–300)</p><h2>Hero ATK, HP &amp; DEF tracks</h2>
+<section class="panel"><h2>Hero ATK, HP &amp; DEF tracks</h2>
 <p class="subtle">From <code>HeroExclusiveGearStrengthen</code>. Advancing HP or DEF requires prerequisite levels in the other tracks.</p>
 <label>Stat track<select id="str-track"></select></label>
 <div class="fields"><label>From level<input id="str-from" type="number" min="0" max="300" step="1" value="0"></label><label>Target level<input id="str-to" type="number" min="0" max="300" step="1" value="100"></label></div>
 <div id="str-out"></div>
 </section>
-<section class="panel" id="honor-wall"><p class="kicker">03 / Wall of Honor (Lv 1–600)</p><h2>Post-5★ Hero HP scaling</h2>
-<p class="subtle">Quality mapping verified from client <code>HonorWallUIUtil</code>: SR (3) = +50/lv, SSR (4) = +100/lv, UR (5) = +200/lv at Lv.1–100. Promoted / extra-cost UR heroes use doubled shards (20 → 80).</p>
-<div class="fields"><label>Hero rarity<select id="hw-quality"><option value="5">UR (Quality 5)</option><option value="4">SSR (Quality 4)</option><option value="3">SR (Quality 3)</option></select></label><label class="check" style="align-self:end;padding-bottom:8px"><input id="hw-extra" type="checkbox"> Extra-cost hero (2× shards)</label></div>
+<section class="panel" id="honor-wall"><h2>Post-5★ Hero HP scaling</h2>
+<p class="subtle">HP per level from Lv.1 to Lv.100: SR +50, SSR +100, UR +200. Promoted UR heroes cost twice the shards.</p>
+<div class="fields"><label>Hero rarity<select id="hw-quality"><option value="5">UR</option><option value="4">SSR</option><option value="3">SR</option></select></label><label class="check" style="align-self:end;padding-bottom:8px"><input id="hw-extra" type="checkbox"> Extra-cost hero (2× shards)</label></div>
 <div class="fields"><label>From level<input id="hw-from" type="number" min="0" max="600" step="1" value="0"></label><label>Target level<input id="hw-to" type="number" min="0" max="600" step="1" value="100"></label></div>
 <div class="presets"><button type="button" data-hw-preset="100">Lv.100</button><button type="button" data-hw-preset="200">Lv.200</button><button type="button" data-hw-preset="300">Lv.300</button><button type="button" data-hw-preset="600">Lv.600 (Max)</button></div>
 <div id="hw-out"></div>
@@ -32,9 +32,8 @@
 </section>
 </div>
 <section id="unreleased-intel" class="panel" style="margin-top:20px">
-  <p class="kicker">04 / Datamined Unreleased Content (Live V202612221423)</p>
-  <h2>UR Promotions, Pet &amp; Unreleased Intel</h2>
-  <p class="subtle">Parsed directly from <code>Item.lua</code>, <code>HeroInfo.lua</code>, and <code>PetDog*.lua</code> in catalog <code>V202612221423</code>. Placeholders reflect live client data prior to official event activation.</p>
+  <h2>UR upgrades, dog and Nora</h2>
+  
   <div id="unrel-content"></div>
 </section>
 </div>

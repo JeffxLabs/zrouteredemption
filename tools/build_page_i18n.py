@@ -5,8 +5,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LANGUAGES = ("fr", "ru", "tr", "pl", "es", "pt", "de", "ko", "zh")
-PAGES = ("home", "heroes", "hero-exp", "research", "season-1")
-PAGE_LANGUAGES = {page: LANGUAGES + ("th",) for page in ("home", "season-1")}
+ALL_LANGUAGES = LANGUAGES + ("ja", "th")
+PAGES = ("home", "heroes", "hero-exp", "research", "season-1", "fighter", "promo-codes")
+PAGE_LANGUAGES = {
+    "home": LANGUAGES + ("th",),
+    "season-1": LANGUAGES + ("th",),
+    "fighter": ALL_LANGUAGES,
+    "promo-codes": ALL_LANGUAGES,
+}
 
 
 def page_languages(page):

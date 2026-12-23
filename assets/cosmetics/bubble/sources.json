@@ -1,0 +1,105 @@
+{
+  "catalog": "V202612221423",
+  "count": 11,
+  "sprites": {
+    "bubble_4001": {
+      "source": "SpriteAtlas/UI_Chat.spriteatlas#chat_dialogBox_common (nine-slice 420x132)",
+      "bundle": "82166a7eb57d7797ca06318f93be05d0+1cb4d137395f426d27c2709542e6d8eb",
+      "size": [
+        420,
+        132
+      ],
+      "webp_sha256": "62d81649e55d1238d6a18324f4538fe5f10a30cafcb10ea91865f403341fe5fb"
+    },
+    "bubble_4003": {
+      "source": "SpriteAtlas/UI_Chat.spriteatlas#chat_dialogBox_titanfortress (nine-slice 420x132)",
+      "bundle": "82166a7eb57d7797ca06318f93be05d0+1cb4d137395f426d27c2709542e6d8eb",
+      "size": [
+        420,
+        132
+      ],
+      "webp_sha256": "1a0489ca199a14661e96903b312fd6e9e357e219747a5ce0936f56e288f32fcb"
+    },
+    "bubble_4004": {
+      "source": "SpriteAtlas/UI_Chat.spriteatlas#chat_dialogBox_showdown01 (nine-slice 420x132)",
+      "bundle": "82166a7eb57d7797ca06318f93be05d0+1cb4d137395f426d27c2709542e6d8eb",
+      "size": [
+        420,
+        132
+      ],
+      "webp_sha256": "9ce8985dbdf213daec3561285380b1ab24699ed3ede2adfe683692941e0e2be4"
+    },
+    "bubble_4005": {
+      "source": "SpriteAtlas/UI_Chat.spriteatlas#chat_dialogBox_showdown02 (nine-slice 420x132)",
+      "bundle": "82166a7eb57d7797ca06318f93be05d0+1cb4d137395f426d27c2709542e6d8eb",
+      "size": [
+        420,
+        132
+      ],
+      "webp_sha256": "3303a8c813845dc1e55f807c4bf86c98de871735798c5f952e298083ff040978"
+    },
+    "bubble_4006": {
+      "source": "SpriteAtlas/UI_Chat.spriteatlas#chat_dialogBox_showdown03 (nine-slice 420x132)",
+      "bundle": "82166a7eb57d7797ca06318f93be05d0+1cb4d137395f426d27c2709542e6d8eb",
+      "size": [
+        420,
+        132
+      ],
+      "webp_sha256": "67f49cdc1c5be997172f2a9702b943d52e2f1ee5a4fea407e28f4e2a3240f0fe"
+    },
+    "bubble_4007": {
+      "source": "SpriteAtlas/UI_Chat.spriteatlas#chat_dialogBox_aircombat (nine-slice 420x132)",
+      "bundle": "82166a7eb57d7797ca06318f93be05d0+1cb4d137395f426d27c2709542e6d8eb",
+      "size": [
+        420,
+        132
+      ],
+      "webp_sha256": "da8165bd1e69b9315cd72024362031cb80f03e34dea8f470897fdbe7ddbefc10"
+    },
+    "bubble_4008": {
+      "source": "SpriteAtlas/UI_Chat.spriteatlas#chat_dialogBox_halloweenCarniva (nine-slice 420x132)",
+      "bundle": "82166a7eb57d7797ca06318f93be05d0+1cb4d137395f426d27c2709542e6d8eb",
+      "size": [
+        420,
+        132
+      ],
+      "webp_sha256": "a59d44710531e07cfb3a78e5303f6f7d2c188773bbeb5e6bb0c0c0de13b4f2b6"
+    },
+    "bubble_4009": {
+      "source": "SpriteAtlas/UI_Chat.spriteatlas#chat_dialogBox_equipment (nine-slice 420x132)",
+      "bundle": "82166a7eb57d7797ca06318f93be05d0+1cb4d137395f426d27c2709542e6d8eb",
+      "size": [
+        420,
+        132
+      ],
+      "webp_sha256": "1f8077bb6f7ed551556a5fc40ff7c73c6ff660662f3fa989e2aedc03340451d2"
+    },
+    "bubble_4010": {
+      "source": "SpriteAtlas/UI_Chat.spriteatlas#chat_dialogBox_Thanksgivingday (nine-slice 420x132)",
+      "bundle": "82166a7eb57d7797ca06318f93be05d0+1cb4d137395f426d27c2709542e6d8eb",
+      "size": [
+        420,
+        132
+      ],
+      "webp_sha256": "24f9abaf903e8c6abc8df9a35bedf894174134ab2068e05a80ddef2cc3b034d3"
+    },
+    "bubble_4011": {
+      "source": "SpriteAtlas/UI_Chat.spriteatlas#chat_dialogBox_ChristmasRevelry (nine-slice 420x132)",
+      "bundle": "82166a7eb57d7797ca06318f93be05d0+1cb4d137395f426d27c2709542e6d8eb",
+      "size": [
+        420,
+        132
+      ],
+      "webp_sha256": "6f3630cec45b65e9dc2942b066603be893439b1b4d75b60cb8be461edc5f2e6f"
+    },
+    "bubble_4012": {
+      "source": "SpriteAtlas/UI_Chat.spriteatlas#chat_dialogBox_NewYearsEve (nine-slice 420x132)",
+      "bundle": "82166a7eb57d7797ca06318f93be05d0+1cb4d137395f426d27c2709542e6d8eb",
+      "size": [
+        420,
+        132
+      ],
+      "webp_sha256": "8d3cfaa565ea1c7944f414d3ec057c5dd8620e5f8572b783744d192efc1b0f36"
+    }
+  }
+}

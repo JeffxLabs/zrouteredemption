@@ -1,26 +1,3 @@
-export function sumOwnedCosmeticBenefits(cosmetics, ownedIds) {
-  const owned = new Set((ownedIds || []).map(Number));
-  const map = new Map();
-  for (const item of (cosmetics || [])) {
-    if (!owned.has(Number(item.id))) continue;
-    for (const b of (item.owned_benefits || [])) {
-      const key = Number(b.type);
-      const prev = map.get(key);
-      if (prev) {
-        prev.value += Number(b.value) || 0;
-      } else {
-        map.set(key, {
-          type: key,
-          name: b.name || String(b.type),
-          param_type: Number(b.param_type) || 1,
-          value: Number(b.value) || 0,
-        });
-      }
-    }
-  }
-  return [...map.values()].sort((a, b) => a.type - b.type);
-}
-
 export function calcSpeedupDiamonds(seconds) {
   const s = Math.max(0, Number(seconds) || 0);
   if (s <= 0) return 0;

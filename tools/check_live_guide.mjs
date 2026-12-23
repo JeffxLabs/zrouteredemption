@@ -67,7 +67,7 @@ const deco = decoUpgradeCost(decoration, 0, decoration.levels.length - 1);
 const heroes = json('data/heroes.json').playable_heroes;
 const perLevel = id => heroes.find(h => h.id === id).level_benefits[0].value;
 assert.deepEqual([perLevel(31003), perLevel(31001)], [0.005, 0.0025]);
-for (const text of [`${withDrops.length} rally targets`, `On ${alwaysOn.length} of them`, `${deco.totalCost} more`, `+${num(deco.toB[10002])} Hero HP`,
+for (const text of [`${withDrops.length} rally targets`, `On ${alwaysOn.length} of them`, `Another ${deco.totalCost} copies`, `+${num(deco.toB[10002])} Hero HP`,
   `+${num(deco.toB[10003])} Hero ATK`, `+${deco.toB[10004]} Hero DEF`, `+${deco.toB[10001]} Command`, pins.catalog_version]) assert.ok(updates.includes(text), `updates page: ${text}`);
 const covered = new Set(json('data/svs_events.json').capitol_and_warzone.clash_of_eight_nations.reward_groups.flatMap(g => g.servers.split(',').filter(Boolean).flatMap(part => {
   const [a, b = a] = part.split('-').map(Number);
@@ -77,12 +77,13 @@ for (let s = 97; s <= 160; s++) assert.ok(!covered.has(s), `Server ${s} is still
 const codex = json('data/codex_systems.json'), shops = json('data/events_shops.json').shops.length;
 const decorations = json('data/base_systems.json').decorations.items.length, passes = json('data/deep_systems.json').economy_deep.battle_passes.length;
 const home = read('index.html');
+const cosmetics = json('data/cosmetics.json').items.length;
 for (const [page, texts] of Object.entries({
   'pve/index.html': [`${num(pve.monsters.length)} world monsters`, `${num(pve.rallies.length)} rally targets`],
-  'codex/index.html': [`${codex.cosmetics.length} Map skins`, `Badges (${codex.badges.length})`, `Field Guides (${codex.faq_guides.length})`],
+  'codex/index.html': [`Badges (${codex.badges.length})`, `Field Guides (${codex.faq_guides.length})`],
   'events/index.html': [`${shops} Exchange Shops`, `Battle Passes (${passes})`],
-  'troops/index.html': [`Decorations (${decorations})`],
-  'index.html': [`${num(pve.monsters.length)} monsters, ${num(pve.rallies.length)} rallies`, `${codex.cosmetics.length} cosmetics`, `${shops} shops`, `all ${decorations} base decorations`],
+  'troops/index.html': [`all ${decorations} base decorations`],
+  'index.html': [`${num(pve.monsters.length)} monsters, ${num(pve.rallies.length)} rallies`, `${shops} shops`, `all ${decorations} base decorations`],
 })) for (const text of texts) assert.ok(read(page).includes(text), `${page}: expected “${text}”`);
 
 // Links, covers and offline files.
@@ -93,7 +94,8 @@ for (const page of ['updates/index.html', 'season-2/index.html', 'index.html']) 
     const url = new URL(link.split('?')[0], new URL(page, root)), [path, hash] = url.href.split('#');
     const file = new URL(path.endsWith('/') ? `${path}index.html` : path);
     assert.ok(existsSync(file), `${page}: broken link ${link}`);
-    if (hash && !/^hero-/.test(hash) && hash !== 'producer-roi') assert.ok(readFileSync(file, 'utf8').includes(`id="${hash}"`), `${page}: no #${hash}`);
+    if (hash && !/^hero-/.test(hash) && hash !== 'producer-roi'
+      && !(link.startsWith('../cosmetics/') && json('data/cosmetics.json').groups.some(g => g.id === hash))) assert.ok(readFileSync(file, 'utf8').includes(`id="${hash}"`), `${page}: no #${hash}`);
   }
 }
 for (const file of ['./updates/', './updates/updates.mjs', './season-2/guide.mjs', './assets/live-guide.mjs', './data/live_guide.json', './data/live_guide_text/en.json']) assert.ok(cached.includes(file), `sw.js missing ${file}`);

@@ -1,0 +1,267 @@
+{
+  "catalog": "V202612221423",
+  "count": 29,
+  "sprites": {
+    "plate_3001": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_PlateSkin_common",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "f8d716080079f7e2ed55fda982c48495166e8f55068ef642b0ffded386466684"
+    },
+    "plate_3003": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_president",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "0ee22513f40f2e9eaa38655dbd7873fba292da006fe91cfba5efcd8402420047"
+    },
+    "plate_3004": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_vice_president",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "2b86f50ca8b7b6813c11702a2862ac3e47d3dfa083781a9eb54d003fe31201f7"
+    },
+    "plate_3005": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_minister_of_strategy",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "fef554257c2b8e2d1404ff25509d266d9994dd62e4787a48740af9595b83b8e9"
+    },
+    "plate_3006": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_minister_of_defense",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "5817bf16aef1e8605ca479f8b2918085569a04e9d41a0066d100753541231e73"
+    },
+    "plate_3007": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_minister_of_construction",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "1ce2dd2af7ecc8aeac9656eefdb6c012cf5b20dfdb03abc74ca2848897c41c11"
+    },
+    "plate_3008": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_minister_of_science",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "baa0388f5f4609660c66088200f2aa4961b9d6e659d821ab566f28222f19f86c"
+    },
+    "plate_3009": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_minister_of_interior",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "de7fca7f8be8ba0edd727828bf020d9d3fa8b05b5815279815abedaf5b7b633c"
+    },
+    "plate_3010": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_state_dule_winner",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "1f0bb83d802a2bdb2d82746a155af520246beb23d1a536435425d3912a6b1de8"
+    },
+    "plate_3011": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_virus",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "5a4a19deb81de9aaa2ddae81e4c2a98b2fe05de034ce175a9d65c43c5f36728d"
+    },
+    "plate_3012": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_minister_of_immaculateseal",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "39614d7107cf0f91c873e32a8b989dc3fbf4afa44fac0db8d8dbeee4f5944744"
+    },
+    "plate_3013": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_monsterclear",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "c8362fd02844045db799bbae833359d72f0f855679c4eb3075a781ed5f61da0d"
+    },
+    "plate_3014": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_titanfortress",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "0416ab47e9e3aea03d8741c7b9e415e24bb752f0ab118c67fef020de2feecccb"
+    },
+    "plate_3015": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_allianceduel",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "37b93096f759c8cda3cf2e58d83992d4838a7018cfc6ec9fd5d702187c0ddc67"
+    },
+    "plate_3016": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_doomsdayExpedition",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "7e93899451b6e61e333e8c0d1e76b7f67b4292d41164042ac862835f7bf87e8d"
+    },
+    "plate_3017": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_aircombat",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "3d19ab21898c0a8efc4558b065a8c98c4fe4e941ac790807f36efcfe067783a1"
+    },
+    "plate_3018": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_halloweenCarniva",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "2c3812c56d5d5396b12b34871a3a8c7db05184ba079cd10f4e92976ff55abc2f"
+    },
+    "plate_3019": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_WarReserveVault",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "8210e53c7cb9a6efd9c48435994038fafdc6d03ab21f105bce819f8c7b3780a8"
+    },
+    "plate_3020": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_goldLeague03",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "d505cd3446c6fd46296ba44bd56e76e13a42f8d397a358b2fca9e18947f27a41"
+    },
+    "plate_3021": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_goldLeague02",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "5ad9eeb55db2ac4388343b349c36decbb542b61bc5cdece073208d8800f09bcd"
+    },
+    "plate_3022": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_goldLeague01",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "7f2613be2a9ee693d708806613c5f81064faf7ca19c923ed4b4f691e5cdb1e6c"
+    },
+    "plate_3023": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_DailyLoginBouns",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "7001db1eef51629bfdcf5d60cfe7a243569586577e311332a1f4a149f75ec38f"
+    },
+    "plate_3024": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_Thanksgivingday",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "781a2a0b59b41c2b8dee1cb85f03755bd0e5a6a477e1bb794d9fa1518e5a2d36"
+    },
+    "plate_3025": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_DailyLoginBouns02",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "e6e2f0fc1fb50c501e312e2a96904a2c2fe3602b7a2c87f6f7c5fd334aa62604"
+    },
+    "plate_3026": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_S2showdown",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "1ff5774fcd2dd8c4abb06c8499018ee8bddd93df45f36bce6c436d9501b9c50c"
+    },
+    "plate_3027": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_S2showdown",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "1ff5774fcd2dd8c4abb06c8499018ee8bddd93df45f36bce6c436d9501b9c50c"
+    },
+    "plate_3028": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_ChristmasRevelry",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "f8c360b5d464fcdf19c1bb48ff0b352cdb5309d0622b4875e14555ff682cafe4"
+    },
+    "plate_3029": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_NewYearsEve",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "9971dc9a974c8d343ed8e439d207a2a6029bcfae47bf1fb1d9d29d6f5aa5a218"
+    },
+    "plate_3030": {
+      "source": "SpriteAtlas/WorldMap_Common.spriteatlas#Pic_namepanel_DailyLoginBouns03",
+      "bundle": "657d853a7b33f57beb0bcb9a4006aa6b+0d779c87b7d3218be875525c0d6c4689",
+      "size": [
+        320,
+        88
+      ],
+      "webp_sha256": "7c5ddfd6937ca306a05e185f6b2e00a42b5e85dbeb80c638ea148864578aa31e"
+    }
+  }
+}

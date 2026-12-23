@@ -1,0 +1,222 @@
+{
+  "catalog": "V202612221423",
+  "count": 24,
+  "sprites": {
+    "emote_1": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#world_emoji_Be_shy",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        128,
+        124
+      ],
+      "webp_sha256": "4c66d57400686623329ff8473c597e52208bd4da2892e178fd00720126c2eef2"
+    },
+    "emote_2": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#world_emoji_Cry",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        125,
+        128
+      ],
+      "webp_sha256": "2107623a1df14f204d1ebed4e9d6529d5f70cb3d9faf7d7ef03c45b6546b315a"
+    },
+    "emote_202701": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#chat_emoji_SurpriseGift",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        128,
+        112
+      ],
+      "webp_sha256": "3c83c9fba928f2424e28011c69499173d47e1cc86ae9e15c22145931ecacce1e"
+    },
+    "emote_202702": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#chat_emoji_kiss",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        123,
+        128
+      ],
+      "webp_sha256": "cc1aa2045094ff7150f15e1809bd173bc18133973587e1ab5ccdb2cbfecad6a7"
+    },
+    "emote_202703": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#world_emoji_Shy",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        128,
+        107
+      ],
+      "webp_sha256": "7627f3101f00b6599d3fda8bd1f9f63d40d19133c697579ca3a512c5832b7c6a"
+    },
+    "emote_202704": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#world_emoji_Thunderbolt",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        128,
+        125
+      ],
+      "webp_sha256": "6948684fb69f3a7329fd735b0b88027851ca53021d4984652d2b37378c1594f4"
+    },
+    "emote_202705": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#chat_emoji_BrilliantFireworks",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        128,
+        109
+      ],
+      "webp_sha256": "bbbb241e40d0314bc932560f0904f5a01d88f7a48612d4be4d14efbe19ff1575"
+    },
+    "emote_202706": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#world_emoji_AwkwardLike",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        128,
+        125
+      ],
+      "webp_sha256": "521581bce84bfccb267180bb4b9957b19f4ce7d01fb9a577db653f43ea578d54"
+    },
+    "emote_3": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#world_emoji_Grin",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        128,
+        113
+      ],
+      "webp_sha256": "265710afcd4b07569b119c44eab76ce864cb474fc5afdcdca112cc1e0978e3b0"
+    },
+    "emote_39": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#chat_emoji_wavingflag",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        120,
+        128
+      ],
+      "webp_sha256": "d51d6e23a0667677cbffe0ac47cd6a0c5e46fbe44cd4bddb54235256972ef6ea"
+    },
+    "emote_4": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#world_emoji_Laugh",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        123,
+        128
+      ],
+      "webp_sha256": "c318b42145e26e85bbf903197c6f3c56cbc7d42372a15719b3ee297dc6150f7f"
+    },
+    "emote_40": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#chat_emoji_champion",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        128,
+        120
+      ],
+      "webp_sha256": "d8d4193f1d67e9ead0fdd26e95daa994b88832516bc59279fb0c92b7fe4222ea"
+    },
+    "emote_41": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#world_emoji_Take_Cheers",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        128,
+        122
+      ],
+      "webp_sha256": "f5ecf995f6ac7647d9fe515ccefb752f2c8984e4ba5bd9dea318578113961696"
+    },
+    "emote_5": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#world_emoji_Like",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        128,
+        112
+      ],
+      "webp_sha256": "a5c7d4296ef582fa5f5c7a6b0990742aa3f0456330a793207a5719428d85fbcb"
+    },
+    "emote_52": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#world_emoji_ThrowMoney",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        128,
+        110
+      ],
+      "webp_sha256": "b74c82230b6f1b151c78857673864f8e8849d6d59948f3e2834386bb924a2553"
+    },
+    "emote_53": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#chat_emoji_royalchest",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        128,
+        111
+      ],
+      "webp_sha256": "3c6dcbfa997b878a1590b5a5c8f2a0572dc4c60627035ee5ffff2048b141c198"
+    },
+    "emote_54": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#chat_emoji_thanksgiving",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        128,
+        120
+      ],
+      "webp_sha256": "f2a455dff11c806496e8133024cf82ddafb0d068e8d55da6a3299ed0880b647c"
+    },
+    "emote_55": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#chat_emoji_flowers",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        128,
+        122
+      ],
+      "webp_sha256": "11afc6011b12d25e82aa236d7a74aac809ac79116f0a70dc93594ffccbc8f3de"
+    },
+    "emote_56": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#chat_emoji_Scared",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        124,
+        128
+      ],
+      "webp_sha256": "4667750dda3f8100d9209c431e98c423d20a6c6239b4209f5a550ad900eca6f5"
+    },
+    "emote_57": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#chat_emoji_CelebratingVictory",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        128,
+        114
+      ],
+      "webp_sha256": "9adbebb2a26334ca5b9214b2a6e91d6250acc3d1d6bfe26de8c68017b17d9bcd"
+    },
+    "emote_58": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#chat_emoji_Warm",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        128,
+        122
+      ],
+      "webp_sha256": "df15a2461f6f1f77679cf820f91e23ff18507a1ecfde90932cb171b2c59203da"
+    },
+    "emote_59": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#world_emoji_Cold",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        128,
+        111
+      ],
+      "webp_sha256": "5e9a46b357299ebc4e584b613d302031f450b4709f6485c8045873f97157af4e"
+    },
+    "emote_6": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#world_emoji_Take_offence",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        128,
+        111
+      ],
+      "webp_sha256": "fff6d8c88b21c710ca9a6de7898ce08f1c751222e95280a286d735425b05e917"
+    },
+    "emote_7": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#chat_emoji_welcome",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        128,
+        117
+      ],
+      "webp_sha256": "55d76b509993bdb7edc8501b8f6a97253ba78d59a1bef9b2c95f8b270de42af6"
+    }
+  }
+}

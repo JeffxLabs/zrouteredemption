@@ -1,39 +1,39 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>Events, Odds &amp; Shops · ZR:Reference</title><meta name="description" content="Black Market Treasure weights, key budget EV estimator and combos, Prize Draw and Turntable 50%/90% confidence odds, 7-day Reward Replacement tiers, 47 exchange shops, and Escort Truck rewards."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><link rel="stylesheet" href="../assets/site-shell.css"><style>.table-scroll{overflow-x:auto;max-height:420px;overflow-y:auto}.table-scroll th{position:sticky;top:0;background:var(--s1)}</style></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>Events, Odds &amp; Shops · ZR:Reference</title><meta name="description" content="Black Market, Prize Draw and Turntable odds, 47 shops, 67 battle passes and daily Escort Truck loot."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><link rel="stylesheet" href="../assets/site-shell.css"><style>.table-scroll{overflow-x:auto;max-height:420px;overflow-y:auto}.table-scroll th{position:sticky;top:0;background:var(--s1)}</style></head><body>
 <header class="fieldbar"><a class="brand" href="../"><img src="../assets/ui/chips.webp" width="22" height="22" alt="">ZR:Reference</a><nav aria-label="Related tools"><a href="../svs/">SvS Events</a><a href="../world/">World &amp; Odds</a><a href="../pve/">PvE &amp; Rallies</a><a href="../codex/">Codex &amp; Formulas</a></nav><button id="theme-toggle" class="icon-btn" aria-label="Switch theme"></button></header>
-<main class="fieldmain"><header class="cover art-cover" style="--focus:50% 60%"><img class="cover-art" src="../assets/covers/events.webp" width="900" height="533" alt=""><div><p class="kicker">Live catalog V202612221423 · Build 362</p><h1>Events, Odds &amp; Shops</h1><p>Inspect Black Market Treasure symbol weights and combo EV, price multi-draw turntable 50% and 90% confidence pulls, browse 47 in-game shops, and calculate daily 4-cart Escort Truck yields.</p></div></header>
+<main class="fieldmain"><header class="cover art-cover" style="--focus:50% 60%"><img class="cover-art" src="../assets/covers/events.webp" width="900" height="533" alt=""><div><h1>Events, Odds &amp; Shops</h1><p>Black Market, Prize Draw and Turntable odds, 47 shops, 67 battle passes and daily Escort Truck loot.</p></div></header>
 <nav class="jump" aria-label="Page sections"><a href="#black-market">Black Market</a><a href="#draw-odds">Draws &amp; Turntable</a><a href="#casino-boards">Casino, FlipCard &amp; Board</a><a href="#battle-passes">Battle Passes (67)</a><a href="#shops">47 Exchange Shops</a><a href="#escort">Escort Trucks</a><a href="#trigger-return">Trigger &amp; Return Packs</a></nav>
-<p id="status" role="status">Loading V202612221423 event, pool, shop, and escort tables…</p><noscript>This interactive tool requires JavaScript.</noscript>
+<p id="status" role="status">Loading…</p><noscript>This interactive tool requires JavaScript.</noscript>
 <div id="app" hidden>
-<section id="black-market" class="panel"><p class="kicker">01 / Black Market Treasure</p><h2>Symbols, key EV estimator &amp; combo payouts</h2>
-<div class="banner-strip"><img src="../assets/events/black-market-banner.webp" alt="Black Market Treasure" loading="lazy"><div class="cap">Black Market Treasure — 9 weighted symbols, 19 winning match combos, and 15 daily milestones.</div></div>
+<section id="black-market" class="panel"><h2>Symbols, prizes and average value</h2>
+<div class="banner-strip"><img src="../assets/events/black-market-banner.webp" alt="Black Market Treasure" loading="lazy"><div class="cap">Black Market Treasure: 9 symbols, 19 winning combos and 15 daily milestones.</div></div>
 <div class="fields">
   <label>Black Market Keys held<input id="bm-keys" type="number" min="0" max="100000" step="5" value="100"></label>
   <div id="bm-kpis" class="kpi-grid" style="margin:0"></div>
 </div>
-<h3>Symbol roll weights &amp; expected hits (9 symbols)</h3>
+<h3>Symbol chances</h3>
 <div id="bm-symbols-grid" class="art-grid"></div>
 <div class="workgrid" style="margin-top:12px">
-  <div><h3>Winning combo matrix (19 combos)</h3><div class="table-scroll"><table aria-label="Black Market combo payouts"><thead><tr><th>Combo</th><th>Client Odds %</th><th>EV Hits</th><th>Rewards</th></tr></thead><tbody id="bm-combos"></tbody></table></div></div>
-  <div><h3>Daily collection milestones (15)</h3><div class="table-scroll"><table aria-label="Black Market daily milestones"><thead><tr><th>ID</th><th>Symbol</th><th>Target</th><th>Rewards</th></tr></thead><tbody id="bm-milestones"></tbody></table></div></div>
+  <div><h3>Winning combo matrix (19 combos)</h3><div class="table-scroll"><table><thead><tr><th>Combo</th><th>Client Odds %</th><th>EV Hits</th><th>Rewards</th></tr></thead><tbody id="bm-combos"></tbody></table></div></div>
+  <div><h3>Daily collection milestones (15)</h3><div class="table-scroll"><table><thead><tr><th>ID</th><th>Symbol</th><th>Target</th><th>Rewards</th></tr></thead><tbody id="bm-milestones"></tbody></table></div></div>
 </div>
 </section>
 
-<section id="draw-odds" class="panel"><p class="kicker">02 / Prize Draw &amp; Magic Box Turntable</p><h2>Exact pool odds, N-draw chance &amp; 50%/90% confidence pulls</h2>
+<section id="draw-odds" class="panel"><h2>Prize odds and how many draws you need</h2>
 <div class="fields">
   <label>Pool<select id="pool-kind"></select></label>
   <label>Number of draws<input id="draw-count" type="number" min="0" max="10000" step="1" value="20"></label>
 </div>
 <p id="pool-info" class="subtle"></p>
-<div class="table-scroll"><table aria-label="Draw pool probabilities"><thead><tr><th>ID</th><th>Reward</th><th>Per Draw</th><th>≥1 in N</th><th>50% / 90% Pulls</th><th>Avg Draws</th></tr></thead><tbody id="pool-rows"></tbody></table></div>
+<div class="table-scroll"><table><thead><tr><th>ID</th><th>Reward</th><th>Per Draw</th><th>1 in N draws</th><th>50% / 90% draws</th><th>Avg Draws</th></tr></thead><tbody id="pool-rows"></tbody></table></div>
 </section>
 
-<section id="replacement" class="panel"><p class="kicker">03 / Reward Replacement Table</p><h2>Event currency &amp; item conversions</h2>
+<section id="replacement" class="panel"><h2>Event currency &amp; item conversions</h2>
 <p id="rep-rules" class="subtle"></p>
 <div class="fields"><label>Replacement group<select id="rep-group"><option value="all">All groups (30 tiers)</option></select></label></div>
-<div class="table-scroll"><table aria-label="Reward replacement conversion tiers"><thead><tr><th>ID</th><th>Group</th><th>Source Item</th><th>Target Item</th></tr></thead><tbody id="rep-rows"></tbody></table></div>
+<div class="table-scroll"><table><thead><tr><th>ID</th><th>Group</th><th>Source Item</th><th>Target Item</th></tr></thead><tbody id="rep-rows"></tbody></table></div>
 </section>
 
-<section id="shops" class="panel"><p class="kicker">04 / Exchange &amp; Event Shops</p><h2>All 47 in-game shops</h2>
+<section id="shops" class="panel"><h2>All 47 in-game shops</h2>
 <div id="shop-pills" class="pill-tabs">
   <button type="button" class="seg-btn" data-cur="all" aria-pressed="true">All currencies</button>
   <button type="button" class="seg-btn" data-cur="Diamonds" aria-pressed="false">Diamonds</button>
@@ -47,41 +47,41 @@
 </div>
 <label>Search item, shop, or currency<input id="shop-search" type="search" placeholder="e.g. Shard, Speedup, Diamonds, Arena"></label>
 <p id="shop-count" class="subtle"></p>
-<div class="table-scroll"><table aria-label="Exchange and event shop items"><thead><tr><th>Shop</th><th>Item</th><th>Price</th><th>Buy Limit</th></tr></thead><tbody id="shop-rows"></tbody></table></div>
-<p id="shop-cap-note" class="subtle" hidden>Showing the first 150 matching shop entries. Filter by shop or keyword to view others.</p>
+<div class="table-scroll"><table><thead><tr><th>Shop</th><th>Item</th><th>Price</th><th>Buy Limit</th></tr></thead><tbody id="shop-rows"></tbody></table></div>
+<p id="shop-cap-note" class="subtle" hidden>Only the first 150 are shown. Use the filters to find more.</p>
 </section>
 
-<section id="escort" class="panel"><p class="kicker">05 / Escort Truck Rewards</p><h2>Daily truck limits, 4-cart yield &amp; HQ brackets</h2>
+<section id="escort" class="panel"><h2>Daily limits and rewards</h2>
 <div class="banner-strip"><img src="../assets/events/escort-train.webp" alt="Escort Train" loading="lazy" style="object-fit:contain;max-height:170px"><div class="cap">Escort Trucks &amp; Alliance Train — Select your HQ level and rarity to compute your full 4-cart daily payout.</div></div>
 <div id="escort-params"></div>
 <div class="fields" style="margin-top:12px">
   <label>Base HQ level (1–30)<input id="escort-hq" type="number" min="1" max="30" step="1" value="25"></label>
   <label>Truck quality tier<select id="escort-rarity"><option value="0">All qualities (1–6)</option><option value="1">Tier 1</option><option value="2">Tier 2</option><option value="3">Tier 3</option><option value="4">Tier 4</option><option value="5">Tier 5</option><option value="6">Tier 6</option></select></label>
 </div>
-<div class="table-scroll"><table aria-label="Escort truck rewards"><thead><tr><th>Truck Tier</th><th>HQ Bracket</th><th>Per-Cart Rewards</th><th>Daily 4-Cart Yield</th></tr></thead><tbody id="escort-rows"></tbody></table></div>
+<div class="table-scroll"><table><thead><tr><th>Truck Tier</th><th>HQ Bracket</th><th>Per-Cart Rewards</th><th>Daily 4-Cart Yield</th></tr></thead><tbody id="escort-rows"></tbody></table></div>
 </section>
 
-<section id="casino-boards" class="panel"><p class="kicker">06 / Casino, FlipCard &amp; Lucky Board Odds</p><h2>Slot combos, FlipCard (200 floors) &amp; Monopoly board tiles</h2>
+<section id="casino-boards" class="panel"><h2>Slots, FlipCard and Lucky Board</h2>
 <div id="cb-kpis" class="kpi-grid"></div>
 <div class="workgrid">
   <div>
-    <h3>Slot Machine Combos (<code>SlotCombineReward</code>)</h3>
-    <div class="table-scroll"><table aria-label="Slot machine combo odds"><thead><tr><th>Type / Sym</th><th>Client Odds</th><th>Rewards</th></tr></thead><tbody id="slot-rows"></tbody></table></div>
+    <h3>Slot combos</h3>
+    <div class="table-scroll"><table><thead><tr><th>Type / Symbol</th><th>Client Odds</th><th>Rewards</th></tr></thead><tbody id="slot-rows"></tbody></table></div>
   </div>
   <div>
-    <h3>FlipCard Pool &amp; Grand Prizes (<code>FlipCard</code>)</h3>
-    <div class="table-scroll"><table aria-label="FlipCard basic and optional rewards"><thead><tr><th>Pool / Chance</th><th>Rewards</th></tr></thead><tbody id="flip-rows"></tbody></table></div>
+    <h3>FlipCard prizes</h3>
+    <div class="table-scroll"><table><thead><tr><th>Pool / Chance</th><th>Rewards</th></tr></thead><tbody id="flip-rows"></tbody></table></div>
   </div>
 </div>
-<details style="margin-top:12px"><summary>Lucky Board Monopoly Tiles (26) &amp; Stage Score Milestones (7)</summary>
+<details style="margin-top:12px"><summary>Lucky Board tiles and milestones</summary>
   <div class="workgrid" style="margin-top:10px">
-    <div class="table-scroll"><table aria-label="Monopoly board tiles"><thead><tr><th>Tile</th><th>Effect / Description</th></tr></thead><tbody id="mono-tiles"></tbody></table></div>
-    <div class="table-scroll"><table aria-label="Monopoly stage rewards"><thead><tr><th>Score</th><th>Rewards</th></tr></thead><tbody id="mono-stages"></tbody></table></div>
+    <div class="table-scroll"><table><thead><tr><th>Tile</th><th>Effect / Description</th></tr></thead><tbody id="mono-tiles"></tbody></table></div>
+    <div class="table-scroll"><table><thead><tr><th>Score</th><th>Rewards</th></tr></thead><tbody id="mono-stages"></tbody></table></div>
   </div>
 </details>
 </section>
 
-<section id="battle-passes" class="panel"><p class="kicker">07 / Battle Pass Explorer (67 Populated Passes)</p><h2>Free vs. Epic vs. Legendary Pass Track Comparison</h2>
+<section id="battle-passes" class="panel"><h2>Compare the pass tracks</h2>
 <div class="fields">
   <label>Search Battle Pass<input id="bp-q" type="search" placeholder="Filter by title, type, hero shard…"></label>
   <label>Select Pass<select id="bp-select"></select></label>
@@ -89,16 +89,16 @@
 <div id="bp-detail"></div>
 </section>
 
-<section id="trigger-return" class="panel"><p class="kicker">08 / Pop-up Trigger Packs (900) &amp; Comeback Return Gifts (436)</p><h2>Pack triggers &amp; returning-player incentives</h2>
+<section id="trigger-return" class="panel"><h2>Trigger packs and comeback gifts</h2>
 <div id="tr-kpis" class="kpi-grid"></div>
 <div class="workgrid">
   <div>
-    <h3>Notable Trigger Pack Samples (<code>TriggerGift</code>)</h3>
-    <div class="table-scroll"><table aria-label="Trigger pack samples"><thead><tr><th>Pack</th><th>Cycle / Window</th><th>Rewards</th></tr></thead><tbody id="tg-rows"></tbody></table></div>
+    <h3>Trigger packs</h3>
+    <div class="table-scroll"><table><thead><tr><th>Pack</th><th>Cycle / Window</th><th>Rewards</th></tr></thead><tbody id="tg-rows"></tbody></table></div>
   </div>
   <div>
-    <h3>Comeback Return Gift Cycles (<code>ReturnGift</code>)</h3>
-    <div class="table-scroll"><table aria-label="Return gift samples"><thead><tr><th>Pack</th><th>Cycle</th><th>Rewards</th></tr></thead><tbody id="rg-rows"></tbody></table></div>
+    <h3>Comeback gifts</h3>
+    <div class="table-scroll"><table><thead><tr><th>Pack</th><th>Cycle</th><th>Rewards</th></tr></thead><tbody id="rg-rows"></tbody></table></div>
   </div>
 </div>
 </section>

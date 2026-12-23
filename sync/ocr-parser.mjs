@@ -698,7 +698,7 @@ export function parseOcrText(rawText, catalogs = {}, { hint = 'auto' } = {}) {
 
   const findingList = [...findings.values()];
   if (!findingList.length) {
-    warnings.push('No structured Z Route game metrics matched this text. Try pasting zoomed menus (Commander Profile, Base Buildings, Hero Detail, Research Tree, Career Skills, or Sky Fighter) or switch to manual tabs.');
+    warnings.push('We found nothing in this text. Try a larger screenshot, or enter the values yourself.');
   }
 
   return {

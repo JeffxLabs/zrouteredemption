@@ -1,18 +1,18 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>PvE, Monsters &amp; Rallies · ZR:Reference</title><meta name="description" content="All 1,091 world monsters and 1,034 alliance rallies with stamina efficiency, squad power comparisons, item drops, Dawn Break, Abyss Boss, Zombie Siege, and Queen's Revenge."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><link rel="stylesheet" href="../assets/site-shell.css"><style>.table-scroll{overflow-x:auto;max-height:420px;overflow-y:auto}.table-scroll th{position:sticky;top:0;background:var(--s1)}.mob-cell{display:inline-flex;align-items:center;gap:8px}.mob-thumb{width:36px;height:36px;border-radius:6px;object-fit:cover;object-position:top;background:var(--s2);flex:none}.fieldmain td:last-child,.fieldmain th:last-child{text-align:left}</style></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>PvE, Monsters &amp; Rallies · ZR:Reference</title><meta name="description" content="1,091 monsters and 1,034 rallies by stamina, power and drops, plus Dawn Break, Abyss Boss, Zombie Siege and Queen’s Revenge."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><link rel="stylesheet" href="../assets/site-shell.css"><style>.table-scroll{overflow-x:auto;max-height:420px;overflow-y:auto}.table-scroll th{position:sticky;top:0;background:var(--s1)}.mob-cell{display:inline-flex;align-items:center;gap:8px}.mob-thumb{width:36px;height:36px;border-radius:6px;object-fit:cover;object-position:top;background:var(--s2);flex:none}.fieldmain td:last-child,.fieldmain th:last-child{text-align:left}</style></head><body>
 <header class="fieldbar"><a class="brand" href="../"><img src="../assets/ui/chips.webp" width="22" height="22" alt="">ZR:Reference</a><nav aria-label="Related tools"><a href="../svs/">SvS Events</a><a href="../heroes/">Heroes</a><a href="../events/">Events &amp; Shops</a><a href="../world/">World &amp; Odds</a></nav><button id="theme-toggle" class="icon-btn" aria-label="Switch theme"></button></header>
-<main class="fieldmain"><header class="cover art-cover" style="--focus:50% 25%"><img class="cover-art" src="../assets/covers/pve.webp" width="860" height="653" alt=""><div><p class="kicker">Combat &amp; PvE encyclopedia · Build 362</p><h1>PvE, Monsters &amp; Rallies</h1><p>Filter and sort 1,091 world monsters and 1,034 alliance rallies by stamina efficiency and squad power, plus Dawn Break, Abyss Boss, Zombie Siege, and Queen’s Revenge.</p></div></header>
+<main class="fieldmain"><header class="cover art-cover" style="--focus:50% 25%"><img class="cover-art" src="../assets/covers/pve.webp" width="860" height="653" alt=""><div><h1>PvE, Monsters &amp; Rallies</h1><p>1,091 monsters and 1,034 rallies by stamina, power and drops, plus Dawn Break, Abyss Boss, Zombie Siege and Queen’s Revenge.</p></div></header>
 <nav class="jump" aria-label="Page sections"><a href="#monsters">World Monsters</a><a href="#rallies">Alliance Rallies</a><a href="#doomsday-curve">Doomsday 360 &amp; AFK</a><a href="#frostforge">Frostforge 180 &amp; Radar</a><a href="#dawn-abyss">Dawn Break &amp; Abyss Boss</a><a href="#siege-queen">Zombie Siege &amp; Queen’s Revenge</a></nav>
-<p id="status" role="status">Loading V202612221423 PvE monster, rally, siege, and boss tables…</p><noscript>This interactive reference requires JavaScript.</noscript>
+<p id="status" role="status">Loading…</p><noscript>This interactive reference requires JavaScript.</noscript>
 <div id="app" hidden>
 <section class="panel"><p class="kicker">Squad Readiness &amp; Global Sort</p>
 <div class="fields">
-  <label>My Squad Power (color-codes rec. power)<input id="my-power" type="number" min="0" max="500000000" step="100000" value="5000000"></label>
+  <label>My Squad Power<input id="my-power" type="number" min="0" max="500000000" step="100000" value="5000000"></label>
   <label>Sort targets by<select id="pve-sort"><option value="default">Default table order</option><option value="level-asc">Level (low to high)</option><option value="level-desc">Level (high to low)</option><option value="exp-stam">Highest Hero EXP / Stamina</option><option value="res-stam">Highest Resources / Stamina</option></select></label>
 </div>
-<p class="subtle">Power legend: <span class="pwr-ok">Green ≤ 100%</span> · <span class="pwr-near">Amber 100–125%</span> · <span class="pwr-hard">Red &gt; 125%</span></p>
+<p class="subtle">Green ≤ 100% · Amber 100–125% · Red &gt; 125%</p>
 </section>
 
-<section id="monsters" class="panel"><p class="kicker">01 / World Monsters (SlgMonsterInfo)</p><h2>Filter 1,091 world monsters</h2>
+<section id="monsters" class="panel"><h2>Filter 1,091 world monsters</h2>
 <div class="fields">
   <label>Category<select id="mon-cat"><option value="all">All categories</option></select></label>
   <label>Search monster or reward<input id="mon-q" type="search" placeholder="e.g. Mutant, Giant Invader, Recruit Card"></label>
@@ -20,11 +20,11 @@
   <label>Max level<input id="mon-max" type="number" min="0" max="999" step="1" value="999"></label>
 </div>
 <p id="mon-count" class="subtle"></p>
-<div class="table-scroll"><table aria-label="World monsters directory"><thead><tr><th>Monster</th><th>Category</th><th>Lv</th><th>Stamina</th><th>Rec. Power</th><th>EXP / Stam</th><th>Rewards &amp; First Kill</th></tr></thead><tbody id="mon-rows"></tbody></table></div>
-<p id="mon-cap" class="subtle" hidden>Showing the first 120 matching monsters. Narrow category, level range, or search to view others.</p>
+<div class="table-scroll"><table><thead><tr><th>Monster</th><th>Category</th><th>Lv</th><th>Stamina</th><th>Rec. Power</th><th>EXP / Stam</th><th>Rewards &amp; First Kill</th></tr></thead><tbody id="mon-rows"></tbody></table></div>
+<p id="mon-cap" class="subtle" hidden>Only the first 120 are shown. Use the filters to find more.</p>
 </section>
 
-<section id="rallies" class="panel"><p class="kicker">02 / Alliance Rallies &amp; Elites (SlgRallyInfo)</p><h2>Filter 1,034 rally targets</h2><p class="subtle">Joiner drops show the chance of each result from one roll. Event drops only pay out while that event is running.</p>
+<section id="rallies" class="panel"><h2>Filter 1,034 rally targets</h2><p class="subtle">Joiner drops show the chance for one roll. Event drops only appear while that event runs.</p>
 <div class="fields">
   <label>Category<select id="ral-cat"><option value="all">All categories</option></select></label>
   <label>Search target or drop<input id="ral-q" type="search" placeholder="e.g. Mutant, Dominator, Combat Chip"></label>
@@ -32,69 +32,69 @@
   <label>Min / Max level<span style="display:flex;gap:6px"><input id="ral-min" type="number" min="0" max="999" step="1" value="0" aria-label="Minimum rally level"><input id="ral-max" type="number" min="0" max="999" step="1" value="999" aria-label="Maximum rally level"></span></label>
 </div>
 <p id="ral-count" class="subtle"></p>
-<div class="table-scroll"><table aria-label="Alliance rallies directory"><thead><tr><th>Rally Target</th><th>Category</th><th>Lv</th><th>Req HQ</th><th>Stamina</th><th>Rec. Power</th><th>Rally Rewards, Joiner Rewards &amp; Drops</th></tr></thead><tbody id="ral-rows"></tbody></table></div>
-<p id="ral-cap" class="subtle" hidden>Showing the first 120 matching rallies. Narrow category, level range, or search to view others.</p>
+<div class="table-scroll"><table><thead><tr><th>Rally Target</th><th>Category</th><th>Lv</th><th>Req HQ</th><th>Stamina</th><th>Rec. Power</th><th>Rewards and drops</th></tr></thead><tbody id="ral-rows"></tbody></table></div>
+<p id="ral-cap" class="subtle" hidden>Only the first 120 are shown. Use the filters to find more.</p>
 </section>
 
 <div id="dawn-abyss" class="workgrid">
-  <section class="panel"><p class="kicker">03 / Dawn Break (15 tiers)</p><h2>Reinforcement time windows</h2>
+  <section class="panel"><h2>Reinforcement time windows</h2>
   <div class="banner-strip"><img src="../assets/svs/dawn-break.webp" alt="Dawn Break" loading="lazy"><div class="cap">Live <code>V202612221423</code> tables set <code>one_time_soldier</code> to <strong>99</strong> across all 15 tiers.</div></div>
-  <div class="table-scroll"><table aria-label="Dawn Break tiers"><thead><tr><th>Tier ID</th><th>Min–Max Time</th><th>Max Soldiers</th><th>Per-Dispatch Cap</th></tr></thead><tbody id="dawn-rows"></tbody></table></div>
+  <div class="table-scroll"><table><thead><tr><th>Tier ID</th><th>Min–Max Time</th><th>Max Soldiers</th><th>Per-Dispatch Cap</th></tr></thead><tbody id="dawn-rows"></tbody></table></div>
   </section>
-  <section class="panel"><p class="kicker">03b / Abyss Boss (18 tiers)</p><h2>Damage tier rewards</h2>
+  <section class="panel"><h2>Damage tier rewards</h2>
   <div class="banner-strip"><img src="../assets/svs/weekend-boss.webp" alt="Abyss and Weekend Boss" loading="lazy"><div class="cap">Filter by reward group to inspect Abyss Boss damage milestone chests.</div></div>
   <div class="fields"><label>Reward group<select id="abyss-grp"><option value="all">All groups</option></select></label></div>
-  <div class="table-scroll"><table aria-label="Abyss Boss rewards"><thead><tr><th>Group</th><th>Damage Tier</th><th>Rewards</th></tr></thead><tbody id="abyss-rows"></tbody></table></div>
+  <div class="table-scroll"><table><thead><tr><th>Group</th><th>Damage Tier</th><th>Rewards</th></tr></thead><tbody id="abyss-rows"></tbody></table></div>
   </section>
 </div>
 
-<section id="siege-queen" class="panel"><p class="kicker">04 / Zombie Siege &amp; Queen’s Revenge</p><h2>Siege waves &amp; city challenge rules</h2>
-<div class="banner-strip"><img src="../assets/svs/queens-revenge.webp" alt="Victor Counterattack and Siege" loading="lazy"><div class="cap">Zombie Siege waves (180 total) &amp; guard chests + Queen’s Revenge city assault parameters (75 configs).</div></div>
+<section id="siege-queen" class="panel"><h2>Siege waves &amp; city challenge rules</h2>
+<div class="banner-strip"><img src="../assets/svs/queens-revenge.webp" alt="Victor Counterattack and Siege" loading="lazy"><div class="cap">Zombie Siege: 180 waves and guard chests. Queen’s Revenge: 75 difficulty setups.</div></div>
 <div class="fields">
   <label>Zombie Siege stage<select id="siege-stage"></select></label>
   <label>Queen’s Revenge diff group<select id="queen-grp"><option value="all">All groups (75 tiers)</option></select></label>
 </div>
 <div class="workgrid">
   <div><h3>Zombie Siege waves &amp; guard rewards</h3>
-  <div class="table-scroll"><table aria-label="Zombie Siege waves"><thead><tr><th>Stage / Wave</th><th>Spawn</th><th>March</th><th>Wait</th></tr></thead><tbody id="siege-wave-rows"></tbody></table></div>
-  <div class="table-scroll" style="margin-top:10px"><table aria-label="Zombie Siege rewards"><thead><tr><th>Stage / Type</th><th>Guard Wave</th><th>Rewards</th></tr></thead><tbody id="siege-reward-rows"></tbody></table></div></div>
-  <div><h3>Queen’s Revenge cities (75 configs)</h3>
-  <div class="table-scroll"><table aria-label="Queen's Revenge city difficulties"><thead><tr><th>Order</th><th>City ID</th><th>Lv</th><th>Diff Group</th><th>Atk / Def Cap</th><th>Chest ID</th></tr></thead><tbody id="queen-rows"></tbody></table></div></div>
+  <div class="table-scroll"><table><thead><tr><th>Stage / Wave</th><th>Spawn</th><th>March</th><th>Wait</th></tr></thead><tbody id="siege-wave-rows"></tbody></table></div>
+  <div class="table-scroll" style="margin-top:10px"><table><thead><tr><th>Stage / Type</th><th>Guard Wave</th><th>Rewards</th></tr></thead><tbody id="siege-reward-rows"></tbody></table></div></div>
+  <div><h3>Queen’s Revenge</h3>
+  <div class="table-scroll"><table><thead><tr><th>Order</th><th>City ID</th><th>Lv</th><th>Diff Group</th><th>Atk / Def Cap</th><th>Chest ID</th></tr></thead><tbody id="queen-rows"></tbody></table></div></div>
 </div>
 </section>
 
-<section id="doomsday-curve" class="panel"><p class="kicker">05 / Doomsday Expedition (360) &amp; AFK HangUp (647)</p><h2>Expedition Power Curve, FrontLine Push &amp; AFK Idle Loot</h2>
+<section id="doomsday-curve" class="panel"><h2>Expeditions, FrontLine Push and idle rewards</h2>
 <div class="workgrid">
   <div>
     <h3>Doomsday Expedition (360 Stages)</h3>
     <div id="dd-kpis" class="kpi-grid"></div>
     <div id="dd-chart" class="map-stage" style="padding:12px"></div>
-    <label style="margin-top:10px">Filter Doomsday stages (min stage)<input id="dd-min-stage" type="number" min="1" max="360" step="10" value="1"></label>
-    <div class="table-scroll" style="max-height:260px"><table aria-label="Doomsday Expedition stages"><thead><tr><th>Stage</th><th>Recommended Power</th><th>Quick-Clear (1.2×)</th><th>Status</th></tr></thead><tbody id="dd-rows"></tbody></table></div>
+    <label style="margin-top:10px">Show Doomsday stages from stage<input id="dd-min-stage" type="number" min="1" max="360" step="10" value="1"></label>
+    <div class="table-scroll" style="max-height:260px"><table><thead><tr><th>Stage</th><th>Recommended Power</th><th>Quick-Clear (1.2×)</th><th>Status</th></tr></thead><tbody id="dd-rows"></tbody></table></div>
   </div>
   <div>
-    <h3 id="afk-hangup">AFK Idle HangUp Calculator (647 Stages)</h3>
+    <h3 id="afk-hangup">Idle reward calculator</h3>
     <div class="fields">
-      <label>Campaign HangUp Stage (1–647)<input id="hu-stage" type="number" min="1" max="647" step="1" value="150"></label>
+      <label>Campaign stage (1–647)<input id="hu-stage" type="number" min="1" max="647" step="1" value="150"></label>
       <label>Idle Hours (cap 8h)<input id="hu-hours" type="number" min="1" max="8" step="0.5" value="8"></label>
     </div>
     <div id="hu-kpis" class="kpi-grid"></div>
-    <details style="margin-top:12px"><summary>FrontLine Push Chapters 1–15 (HQ 16–30 Gates) &amp; Campaign Overview</summary>
+    <details style="margin-top:12px"><summary>FrontLine Push chapters</summary>
       <p id="exp-summary" class="subtle" style="margin-top:8px"></p>
-      <div class="table-scroll" style="max-height:260px"><table aria-label="FrontLine Push chapters"><thead><tr><th>Chapter</th><th>Min HQ</th><th>Stages</th><th>Chapter Rewards</th></tr></thead><tbody id="fl-rows"></tbody></table></div>
+      <div class="table-scroll" style="max-height:260px"><table><thead><tr><th>Chapter</th><th>Min HQ</th><th>Stages</th><th>Chapter Rewards</th></tr></thead><tbody id="fl-rows"></tbody></table></div>
     </details>
   </div>
 </div>
 </section>
 
-<section id="frostforge" class="panel"><p class="kicker">06 / Season 2 Frostforge Legion (180 Waves) &amp; Radar Narratives (2,178 Nodes)</p><h2>Frostforge Alliance Defense Waves &amp; Exploration</h2>
+<section id="frostforge" class="panel"><h2>Frostforge Legion and radar stories</h2>
 <div class="fields">
   <label>Frostforge Wave Group<select id="ff-group"></select></label>
   <div id="radar-summary-kpi" class="kpi-grid" style="margin:0"></div>
 </div>
 <div class="workgrid" style="margin-top:10px">
-  <div class="table-scroll"><table aria-label="Frostforge wave milestone rewards"><thead><tr><th>Wave</th><th>Interval</th><th>Rewards</th></tr></thead><tbody id="ff-rows"></tbody></table></div>
-  <div class="table-scroll"><table aria-label="Radar narrative sample events"><thead><tr><th>Event Group</th><th>Storyline</th><th>Nodes</th></tr></thead><tbody id="rad-story-rows"></tbody></table></div>
+  <div class="table-scroll"><table><thead><tr><th>Wave</th><th>Interval</th><th>Rewards</th></tr></thead><tbody id="ff-rows"></tbody></table></div>
+  <div class="table-scroll"><table><thead><tr><th>Event Group</th><th>Storyline</th><th>Nodes</th></tr></thead><tbody id="rad-story-rows"></tbody></table></div>
 </div>
 </section>
 </div>

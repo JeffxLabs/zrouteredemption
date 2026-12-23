@@ -1,7 +1,6 @@
 import { esc, fmtNum, rarityBadgeHtml } from '../assets/tool-kit.mjs';
 import { getProfile, onProfileChange, loadPageState, savePageState } from '../assets/profile-store.mjs';
 import {
-  sumOwnedCosmeticBenefits,
   calcSpeedupDiamonds,
   calcResourceDiamonds,
   calcFortressBuffTotal,
@@ -16,42 +15,18 @@ import {
 } from './model.mjs';
 
 const $ = id => document.getElementById(id);
-const STORAGE_KEY = 'zr_owned_cosmetics_v1';
 
 let DATA = null;
 let DEEP = null;
-let ownedIds = new Set();
 let hqFilter = 'all';
-
-function loadOwned() {
-  try {
-    const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
-    if (Array.isArray(raw)) ownedIds = new Set(raw.map(Number).filter(Number.isFinite));
-  } catch (_) {
-    ownedIds = new Set();
-  }
-}
-
-function saveOwned() {
-  try { localStorage.setItem(STORAGE_KEY, JSON.stringify([...ownedIds])); } catch (_) {}
-}
 
 function saveCodexState() {
   savePageState('codex', {
     hqFilter,
     faqSelect: $('faq-select').value,
-    cosCat: $('cos-cat').value,
     formulaCat: $('formula-cat').value,
     profPool: $('prof-pool').value,
   });
-}
-
-function fmtBenefits(list) {
-  if (!list || !list.length) return '—';
-  return list.map(b => {
-    const val = b.param_type === 1 ? `+${(Math.round(b.value * 10000) / 100)}%` : `+${fmtNum(b.value)}`;
-    return `${esc(b.name)} ${val}`;
-  }).join(' · ');
 }
 
 function renderHqRoadmap() {
@@ -88,7 +63,6 @@ function renderHqRoadmap() {
 
   $('server-day-rows').innerHTML = (rm.server_days || []).map(sd => `
     <div class="diff-card">
-      <span class="diff-pill ${prof.serverDay >= sd.day ? 'RETHEME' : 'BALANCE'}">Day ${sd.day}${prof.serverDay >= sd.day ? ' · Active' : ''}</span>
       <h4>${esc(sd.label)}</h4>
       <p class="subtle" style="margin:4px 0 0">${esc(sd.detail)}</p>
     </div>
@@ -105,53 +79,6 @@ function renderFaq() {
       <p>${esc(st.description)}</p>
     </article>
   `).join('');
-}
-
-function renderCosmeticTotals() {
-  const sums = sumOwnedCosmeticBenefits(DATA.cosmetics, [...ownedIds]);
-  if (!ownedIds.size) {
-    $('cosmetic-totals').innerHTML = '<p class="subtle">Check owned cosmetics below to compute your stacked permanent owned bonuses (saved locally in your browser).</p>';
-    return;
-  }
-  const cards = [
-    `<div class="kpi-card"><small>Owned Cosmetics</small><strong>${ownedIds.size}</strong><span>Active in browser storage</span></div>`,
-    ...sums.map(b => {
-      const val = b.param_type === 1 ? `+${(Math.round(b.value * 10000) / 100)}%` : `+${fmtNum(b.value)}`;
-      return `<div class="kpi-card"><small>${esc(b.name)}</small><strong>${esc(val)}</strong></div>`;
-    }),
-  ];
-  $('cosmetic-totals').innerHTML = `<div class="kpi-grid">${cards.join('')}</div>`;
-}
-
-function visibleCosmetics() {
-  const cat = $('cos-cat').value;
-  const q = $('cos-q').value.trim().toLowerCase();
-  const ownedOnly = $('cos-owned-only').checked;
-  return DATA.cosmetics.filter(c => {
-    if (cat !== 'all' && c.category !== cat) return false;
-    if (ownedOnly && !ownedIds.has(c.id)) return false;
-    if (q) {
-      const ob = (c.owned_benefits || []).map(b => b.name).join(' ');
-      const eb = (c.equipped_benefits || []).map(b => b.name).join(' ');
-      if (!`${c.name} ${c.category} ${ob} ${eb}`.toLowerCase().includes(q)) return false;
-    }
-    return true;
-  });
-}
-
-function renderCosmetics() {
-  const rows = visibleCosmetics();
-  $('cos-rows').innerHTML = rows.map(c => {
-    const ico = c.icon ? `<img class="inline-ico" src="../assets/codex/cosmetics/${esc(c.icon)}" width="28" height="28" alt="" loading="lazy">` : '';
-    return `<tr>
-      <td><input type="checkbox" class="cos-own" data-id="${c.id}" aria-label="Own ${esc(c.name)}"${ownedIds.has(c.id) ? ' checked' : ''}></td>
-      <th scope="row">${ico}${esc(c.name)}</th>
-      <td>${esc(c.category)}</td>
-      <td>${rarityBadgeHtml(c.quality) || `Q${c.quality}`}</td>
-      <td>${fmtBenefits(c.owned_benefits)}</td>
-      <td>${fmtBenefits(c.equipped_benefits)}</td>
-    </tr>`;
-  }).join('') || '<tr><td colspan="6">No cosmetics match these filters.</td></tr>';
 }
 
 function renderFormulasCalc() {
@@ -201,26 +128,22 @@ function renderFormulasCalc() {
   $('fc-sc-out').innerHTML = `Score: <strong>${fmtNum(softD)}</strong> (${rawD > 20000 ? `${Math.round(softD * 100 / rawD)}% of linear above 20K` : '100% linear'})`;
 }
 
+/** Rows the engine keeps from an older dragon game do nothing here, so they are not listed. */
+const gameFormulas = () => (DEEP?.formulas_full || []).filter(f => !f.legacy_engine);
+
 function renderFormulaTable() {
-  const rows = DEEP?.formulas_full || DATA.formulas.map(f => ({
-    id: f.id,
-    category: 'Core',
-    title: f.name,
-    explanation: f.summary,
-    formula: f.expression,
-    legacy_engine: false,
-  }));
+  const rows = gameFormulas();
   const cat = $('formula-cat').value;
   const q = $('formula-q').value.trim().toLowerCase();
   const filtered = rows.filter(f => {
     if (cat !== 'all' && f.category !== cat) return false;
-    if (q && !`${f.id} ${f.category} ${f.title} ${f.explanation} ${f.formula}`.toLowerCase().includes(q)) return false;
+    if (q && !`${f.id} ${f.category} ${f.title} ${f.formula}`.toLowerCase().includes(q)) return false;
     return true;
   });
   $('formula-rows').innerHTML = filtered.map(f => `<tr>
     <th scope="row" id="formula-${f.id}">${f.id}</th>
-    <td><span class="q-badge ${f.legacy_engine ? 'q1' : 'q3'}">${esc(f.category)}</span></td>
-    <td><strong>${esc(f.title)}</strong><div class="subtle">${esc(f.explanation)}</div></td>
+    <td><span class="q-badge q3">${esc(f.category)}</span></td>
+    <td><strong>${esc(f.title)}</strong></td>
     <td><code>${esc(f.formula)}</code></td>
   </tr>`).join('') || '<tr><td colspan="4">No formulas match that filter.</td></tr>';
 }
@@ -229,23 +152,17 @@ function renderPatchDiff() {
   const pd = DEEP?.patch_diff;
   if (!pd || !$('diff-cards')) return;
   $('diff-cards').innerHTML = (pd.highlights || []).map(h => {
-    const cls = h.tag.split(/\s+/)[0].replace(/[^A-Z]/g, '');
     return `<article class="diff-card">
-      <span class="diff-pill ${cls}">${esc(h.tag)}</span>
       <h3>${esc(h.title)}</h3>
       <p class="subtle" style="margin:0">${esc(h.detail)}</p>
     </article>`;
   }).join('');
 
   const nerfs = (pd.nerfed_cities || []).map(n =>
-    `<li><strong>Lv.${n.level} ${esc(n.name)}</strong> (${n.count}×): <s>${fmtNum(n.old_hp)}</s> → <strong>${fmtNum(n.new_hp)} HP</strong> (IDs: <code>${n.city_ids.join(', ')}</code>)</li>`
+    `<li><strong>Lv.${n.level} ${esc(n.name)}</strong> (${n.count}×): <s>${fmtNum(n.old_hp)}</s> → <strong>${fmtNum(n.new_hp)} HP</strong></li>`
   ).join('');
-  const ab = pd.ab_summary || {};
   $('diff-details').innerHTML = `
-    <p><strong>8 Nerfed Mech Cities in <code>V202612130146</code>:</strong></p>
     <ul>${nerfs}</ul>
-    <p><strong>Active Geo &amp; Feature A/B Tests (${ab.group_count} groups / ${ab.label_count} slices):</strong></p>
-    <ul>${(ab.notable_buckets || []).map(b => `<li>Group <code>${b.group}</code> (${esc(b.target)}): ${esc(b.purpose)}</li>`).join('')}</ul>
   `;
 }
 
@@ -270,23 +187,11 @@ async function init() {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     DATA = await res.json();
     DEEP = resDeep.ok ? await resDeep.json() : null;
-    loadOwned();
 
     const saved = loadPageState('codex', {});
     if (saved.hqFilter) hqFilter = saved.hqFilter;
 
     $('faq-select').innerHTML = DATA.faq_guides.map(g => `<option value="${g.id}">${esc(g.title)} (${g.steps.length} steps)</option>`).join('');
-    const cosCats = [...new Set(DATA.cosmetics.map(c => c.category))].sort();
-    $('cos-cat').innerHTML = `<option value="all">All categories (${DATA.cosmetics.length})</option>`
-      + cosCats.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
-
-    $('march-rows').innerHTML = DATA.march_skins.map(m => `<tr>
-      <th scope="row">${m.id}</th>
-      <td>${esc(m.name)}</td>
-      <td>${m.attack_offset}</td>
-      <td><code>${m.world_skill_id}</code></td>
-    </tr>`).join('');
-
     $('badge-grid').innerHTML = DATA.badges.map(b => `
       <article class="art-card q${b.quality || 0}">
         ${b.icon ? `<img src="../assets/codex/badges/${esc(b.icon)}" alt="${esc(b.name)}" loading="lazy">` : ''}
@@ -303,7 +208,7 @@ async function init() {
       <td>${Math.round(f.available_sec / 3600)}h</td>
     </tr>`).join('');
 
-    const allFormulas = DEEP?.formulas_full || DATA.formulas;
+    const allFormulas = gameFormulas();
     const fCats = [...new Set(allFormulas.map(f => f.category || 'Core'))];
     $('formula-cat').innerHTML = `<option value="all">All categories (${allFormulas.length})</option>`
       + fCats.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
@@ -314,7 +219,6 @@ async function init() {
     $('prof-pool').innerHTML = DATA.profession_card_pools.map(p => `<option value="${p.pool_no}">Pool #${p.pool_no} (${p.entry_count} entries, top ${p.top_entries.length})</option>`).join('');
 
     if (saved.faqSelect) $('faq-select').value = saved.faqSelect;
-    if (saved.cosCat) $('cos-cat').value = saved.cosCat;
     if (saved.formulaCat) $('formula-cat').value = saved.formulaCat;
     if (saved.profPool) $('prof-pool').value = saved.profPool;
 
@@ -329,31 +233,6 @@ async function init() {
     });
 
     $('faq-select').addEventListener('change', () => { renderFaq(); saveCodexState(); });
-    $('cos-cat').addEventListener('change', () => { renderCosmetics(); saveCodexState(); });
-    $('cos-q').addEventListener('input', renderCosmetics);
-    $('cos-owned-only').addEventListener('change', renderCosmetics);
-    $('cos-rows').addEventListener('change', e => {
-      const cb = e.target.closest('.cos-own');
-      if (!cb) return;
-      const id = Number(cb.dataset.id);
-      if (cb.checked) ownedIds.add(id);
-      else ownedIds.delete(id);
-      saveOwned();
-      renderCosmeticTotals();
-    });
-    $('cos-select-all').addEventListener('click', () => {
-      for (const c of visibleCosmetics()) ownedIds.add(c.id);
-      saveOwned();
-      renderCosmeticTotals();
-      renderCosmetics();
-    });
-    $('cos-clear').addEventListener('click', () => {
-      ownedIds.clear();
-      saveOwned();
-      renderCosmeticTotals();
-      renderCosmetics();
-    });
-
     $('f-speed-presets').addEventListener('click', e => {
       const btn = e.target.closest('button[data-min]');
       if (!btn) return;
@@ -379,8 +258,6 @@ async function init() {
 
     renderHqRoadmap();
     renderFaq();
-    renderCosmeticTotals();
-    renderCosmetics();
     renderFormulasCalc();
     renderFormulaTable();
     renderPatchDiff();
@@ -388,7 +265,7 @@ async function init() {
     $('status').hidden = true;
     $('app').hidden = false;
   } catch (err) {
-    $('status').textContent = `Could not load codex data: ${err.message}`;
+    $('status').textContent = 'This page could not load its data. Try again.';
   }
 }
 

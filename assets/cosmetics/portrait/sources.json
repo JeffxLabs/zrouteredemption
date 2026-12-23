@@ -1,0 +1,51 @@
+{
+  "catalog": "V202612221423",
+  "count": 5,
+  "sprites": {
+    "portrait_100000": {
+      "source": "UI_Sprite/Others/PlayerHead/Icon/Icon_playerHead_man2.png",
+      "bundle": "9335ff05fab005096bf58c2000b34fb0",
+      "size": [
+        179,
+        200
+      ],
+      "webp_sha256": "229c89f77852ef93c6fc3c3fa39a60680c7de790ef0659d32953ba2670a4f7c8"
+    },
+    "portrait_90001": {
+      "source": "UI_Sprite/Others/PlayerHead/Icon/Icon_playerHead_man1.png",
+      "bundle": "b62723fc249749c70235a49cbdeb60f8",
+      "size": [
+        200,
+        200
+      ],
+      "webp_sha256": "06731717e59597cb236e739615c21300012f9bcb2fa5b266564bd64ca4b30df4"
+    },
+    "portrait_90002": {
+      "source": "UI_Sprite/Others/PlayerHead/Icon/Icon_playerHead_man7.png",
+      "bundle": "425ca58757291ab88c1c2713c3d064d4",
+      "size": [
+        198,
+        200
+      ],
+      "webp_sha256": "27024d61a85cefee70d58b0a79c79edacaf10dd9ec7df17552cc137e6c0d759f"
+    },
+    "portrait_90007": {
+      "source": "UI_Sprite/Others/PlayerHead/Icon/Icon_playerHead_woman1.png",
+      "bundle": "8440f04d5f3ace4999635d2b3587ca68",
+      "size": [
+        175,
+        200
+      ],
+      "webp_sha256": "91f4d7a251382614389f7c680bc8440b880dbcb7bf6c6d7441869a7a12e5d30f"
+    },
+    "portrait_90008": {
+      "source": "UI_Sprite/Others/PlayerHead/Icon/Icon_playerHead_woman2.png",
+      "bundle": "f7c37fb1b178f936dcfaca29e9a5416f",
+      "size": [
+        200,
+        195
+      ],
+      "webp_sha256": "b9caad368865424c4140be52cde6e3e7450fc88fa3ca7301c64373180d161b4d"
+    }
+  }
+}

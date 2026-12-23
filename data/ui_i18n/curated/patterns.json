@@ -1,0 +1,12 @@
+{"same":["ZR:Reference","Discord","Twitter","VK","Android","iPhone","iPad","EXP","Python","ID"],"rows":{
+"{a} current":["{a} (actuel)","{a}: сейчас","{a} (mevcut)","{a} (obecnie)","{a} (actual)","{a} (atual)","{a} (aktuell)","{a} (현재)","{a}（現在）","{a}（当前）","{a} (ปัจจุบัน)"],
+"{a} target":["{a} (objectif)","{a}: цель","{a} (hedef)","{a} (cel)","{a} (objetivo)","{a} (meta)","{a} (Ziel)","{a} (목표)","{a}（目標）","{a}（目标）","{a} (เป้าหมาย)"],
+"Quantity for {a}":["Quantité : {a}","Количество: {a}","Miktar: {a}","Ilość: {a}","Cantidad: {a}","Quantidade: {a}","Anzahl: {a}","수량: {a}","数量：{a}","数量：{a}","จำนวน: {a}"],
+"{a}: who gets it first?":["{a} : qui en premier ?","{a}: кому сначала?","{a}: önce kime?","{a}: kto pierwszy?","{a}: ¿quién primero?","{a}: quem primeiro?","{a}: Wer zuerst?","{a}: 누구에게 먼저 줄까요?","{a}：誰に先に渡す？","{a}：先给谁？","{a}: ให้ใครก่อน?"],
+"Selected: {a}":["Sélection : {a}","Выбрано: {a}","Seçilen: {a}","Wybrano: {a}","Selección: {a}","Selecionado: {a}","Ausgewählt: {a}","선택: {a}","選択中：{a}","已选：{a}","เลือกแล้ว: {a}"],
+"Removed {a}.":["{a} retiré.","Удалено: {a}.","{a} kaldırıldı.","Usunięto: {a}.","{a} eliminado.","{a} removido.","{a} entfernt.","{a} 제거됨.","{a}を削除しました。","已移除{a}。","ลบ {a} แล้ว"],
+"Selected heroes: {a}":["Héros choisis : {a}","Выбранные герои: {a}","Seçilen kahramanlar: {a}","Wybrani bohaterowie: {a}","Héroes elegidos: {a}","Heróis escolhidos: {a}","Gewählte Helden: {a}","선택한 영웅: {a}","選択した英雄：{a}","已选英雄：{a}","ฮีโร่ที่เลือก: {a}"],
+"Hold {a}":["Tenir {a}","Удерживать: {a}","{a} elde tut","Utrzymuj: {a}","Mantener {a}","Manter {a}","{a} halten","{a} 점령","{a}を占領","占领{a}","ยึด {a}"],
+"{0} steps":["{0} étapes","шагов: {0}","{0} adım","kroki: {0}","{0} pasos","{0} passos","{0} Schritte","{0}단계","{0}ステップ","{0}步","{0} ขั้นตอน"],
+"Pool ({0} servers)":["Groupe ({0} serveurs)","Группа (серверов: {0})","Grup ({0} sunucu)","Grupa (serwery: {0})","Grupo ({0} servidores)","Grupo ({0} servidores)","Gruppe ({0} Server)","그룹 (서버 {0}개)","グループ（{0}サーバー）","分组（{0}个服务器）","กลุ่ม ({0} เซิร์ฟเวอร์)"]
+}}

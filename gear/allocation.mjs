@@ -21,7 +21,7 @@ export function members(team,guide){
   });return active;
 }
 export function importTeam(raw,guide){
-  if(!/^\d+(,\d+){4}$/.test(raw??''))throw Error('No five-position squad found. Save one in the Heroes directory first.');
+  if(!/^\d+(,\d+){4}$/.test(raw??''))throw Error('No saved squad found. Build one on the Heroes page first.');
   const team=raw.split(',').map(n=>({id:Number(n),focus:'normal'}));
   if(!members(team,guide).length)throw Error('The directory squad is empty.');return team;
 }

@@ -60,6 +60,7 @@ The Heroes Directory now marks the SR Soldier Load claim as unverified instead o
 - [`docs/hero-exp-guide.md`](docs/hero-exp-guide.md) is a comprehensive Hero EXP guide with Level 1–175 costs, HQ gating (HQ × 5), milestone brackets, and Alliance Duel VS Thursday event scoring.
 
 All JSON values are direct client-table facts or explicitly identified interpretations. Raw tables, localization assets, bundles, and APKs are not included.
+- [`data/cosmetics.json`](data/cosmetics.json) and `data/cosmetics_text/` describe the [`cosmetics/`](cosmetics/) gallery (bonuses and sources for each design), built by `tools/build_cosmetics.py` with pictures from `tools/export_cosmetics_art.py`, and checked by `node tools/check_cosmetics.mjs`.
 
 ## Optimizer model
 
@@ -96,5 +97,7 @@ The refresh reads generated Lua 5.4 table constructors without executing client 
 The planner accepts `?current=N` to open directly at a Base level, for example `https://jeffxlabs.github.io/zrouteredemption/base/?current=26`. Changing the current level updates the shareable URL.
 
 ## Localization
+
+The whole site is available in English plus 11 languages. Page sentences are collected with `tools/crawl_text.py` into `data/ui_i18n/site_text.json`, hand-written translations live in `data/ui_i18n/curated/`, and `python3 tools/build_field_i18n.py` builds `data/i18n_field/` (set `MISSING=<dir>` to list what is still English). `node tools/check_translations.mjs` checks the hand-written text, hero write-ups, skill effects and cosmetics in every language.
 
 Heroes, Hero EXP and Research are available in English, French, Russian, Turkish, Polish, Spanish, Portuguese, German, Korean and Simplified Chinese (the Capitol event site's languages); the language choice is shared site-wide through `i18n.js`. Game text (hero names, skills, keywords, benefits, research techs, squad rules, items) uses the client's official translations; Simplified Chinese is converted from the client's Traditional Chinese. Our own text is translated in `data/ui_i18n/`, `data/hero_insights_i18n/`, `data/hero_notes_i18n.json` and `data/hero_skill_template_i18n.json`. Rebuild with `python3 tools/build_heroes_directory.py`, `python3 tools/build_research_data.py`, `python3 tools/build_hero_exp_i18n.py` and `python3 tools/build_page_i18n.py` (the game-text steps need the client language files in a local, git-ignored `.i18n-src/`), then check with `node tools/check_localization.js`.

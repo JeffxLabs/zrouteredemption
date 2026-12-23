@@ -1,0 +1,60 @@
+{
+  "catalog": "V202612221423",
+  "count": 6,
+  "sprites": {
+    "fighter_6001": {
+      "source": "UI_Sprite/Others/UAV/UAV_pic_skin_common.png",
+      "bundle": "f6b0548dd3b2db793b0612101fb444ed",
+      "size": [
+        360,
+        244
+      ],
+      "webp_sha256": "6e4b33db589168175f9ade3b8e18fd2167559fbcaa872e43d06d1c72f3bfc438"
+    },
+    "fighter_6002": {
+      "source": "UI_Sprite/Others/UAV/UAV_pic_skin_1.png",
+      "bundle": "618c56863615d6c55e559eeaede6d614",
+      "size": [
+        360,
+        299
+      ],
+      "webp_sha256": "01e79f84fbb062e6dde1593d77c6fd9603a74612256a661c8c37b5b7359ae415"
+    },
+    "fighter_6003": {
+      "source": "UI_Sprite/Others/UAV/UAV_pic_skin_2.png",
+      "bundle": "08c2827ca2713fe3fda11e883d57f443",
+      "size": [
+        360,
+        305
+      ],
+      "webp_sha256": "072730faa0f5b20ef4e5fccf0282056bfa70cad3b7d157bbbbb23f41f57dbc88"
+    },
+    "fighter_6004": {
+      "source": "UI_Sprite/Others/UAV/UAV_pic_skin_3.png",
+      "bundle": "4cf6bf0ef3fc9c94cc5241e19df61aba",
+      "size": [
+        360,
+        351
+      ],
+      "webp_sha256": "9e1d29c7eca69b724a041f9521b7e04d383346e0ae60b8956c8a80bdf7b4ae56"
+    },
+    "fighter_6005": {
+      "source": "UI_Sprite/Others/UAV/UAV_pic_skin_4.png",
+      "bundle": "de993720956020c9ef8e99d75e67a9a4",
+      "size": [
+        360,
+        168
+      ],
+      "webp_sha256": "5a132769867230364e374a3b94edf7fd2e0b86770338d0f95456fbcf9df4d25f"
+    },
+    "fighter_6006": {
+      "source": "UI_Sprite/Others/UAV/UAV_pic_skin_5.png",
+      "bundle": "ef28669545abe30ceec85e1db9e5733e",
+      "size": [
+        360,
+        301
+      ],
+      "webp_sha256": "6a9b9b9e338d9fb319af3956ec05296843bc5c9e4c5df3bc716e4b863752e944"
+    }
+  }
+}

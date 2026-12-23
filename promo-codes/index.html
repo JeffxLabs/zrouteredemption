@@ -371,6 +371,7 @@
       border-radius: 12px;
       gap: 3px;
     }
+    @media (max-width: 480px) { .filter-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     .tab-btn {
       height: 30px;
       border: 0;
@@ -641,11 +642,11 @@
     <div class="extras-row">
       <details class="drawer">
         <summary>How to redeem in-game</summary>
-        <p>Open <strong>Z Route: Redemption</strong> → tap your <strong>Avatar</strong> (top-left) → <strong>Settings</strong> → <strong>Gift Code</strong>, then paste a code and confirm. Each code works once per character; older or server-specific codes may show as expired.</p>
+        <p>In the game, tap your <strong>Avatar</strong> → <strong>Settings</strong> → <strong>Gift Code</strong>. Paste a code and confirm. Each code works once per character. Old or server-specific codes may show as expired.</p>
       </details>
       <details class="drawer">
         <summary>Add a personal / alliance code</summary>
-        <p>Saved only on this device so you can track newly posted Discord or alliance codes alongside the main list.</p>
+        <p>Add codes from Discord or your alliance. They are saved on this device only.</p>
         <form class="add-form" id="add-code-form">
           <input type="text" id="add-code-input" class="add-input" placeholder="e.g. ZRR2026NEW" maxlength="32" autocomplete="off" aria-label="New promo code">
           <button type="submit" class="btn btn-primary">Add</button>
@@ -945,7 +946,8 @@
 
       const nextUnused = unusedList[0] || null;
       copyNextBtn.disabled = !nextUnused;
-      copyNextBtn.textContent = nextUnused ? `Copy next: ${nextUnused}` : 'All codes redeemed';
+      copyNextBtn.replaceChildren(nextUnused ? 'Copy next: ' : 'All codes redeemed');
+      if (nextUnused) copyNextBtn.insertAdjacentHTML('beforeend', `<span data-no-i18n>${nextUnused}</span>`);
       copyAllBtn.disabled = unusedList.length === 0;
       resetBtn.disabled = usedList.length === 0 && expiredList.length === 0;
 
@@ -985,7 +987,7 @@
         return `
           <article class="code-card ${cardCls}" data-code="${esc(code)}">
             <div class="card-info">
-              <div class="code-title">${esc(code)}</div>
+              <div class="code-title" data-no-i18n>${esc(code)}</div>
               <div class="code-meta">
                 ${dt?.recent && !isUsed && !isExp ? '<span class="pill pill-new">New</span>' : ''}
                 <span class="pill ${src.cls}">${esc(src.label)}</span>

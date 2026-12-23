@@ -1,10 +1,10 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>Troops, VIP 1–18 &amp; Base Decorations · ZR:Reference</title><meta name="description" content="T1–T10 soldier stats, training and healing batch calculator, VIP 1–18 curves and perks, and all 47 base decorations."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><style>.pick-deco{border:0;background:none;padding:0;color:var(--accent,#5ab4ff);font-weight:700;text-align:left}.table-scroll{overflow-x:auto;max-height:380px;overflow-y:auto}.table-scroll th{position:sticky;top:0;background:var(--s1)}</style><link rel="stylesheet" href="../assets/site-shell.css"></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>Troops, VIP 1–18 &amp; Base Decorations · ZR:Reference</title><meta name="description" content="Training and healing costs for T1–T10, VIP 1–18 perks and all 47 base decorations."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><style>.pick-deco{border:0;background:none;padding:0;color:var(--accent,#5ab4ff);font-weight:700;text-align:left}.table-scroll{overflow-x:auto;max-height:380px;overflow-y:auto}.table-scroll th{position:sticky;top:0;background:var(--s1)}</style><link rel="stylesheet" href="../assets/site-shell.css"></head><body>
 <header class="fieldbar"><a class="brand" href="../"><img src="../assets/ui/chips.webp" width="22" height="22" alt="">ZR:Reference</a><nav aria-label="Related tools"><a href="../base/">Base</a><a href="../survivors/">Survivors</a><a href="../alliance/">VS Duel</a></nav><button id="theme-toggle" class="icon-btn" aria-label="Switch theme"></button></header>
-<main class="fieldmain"><header class="cover art-cover" style="--focus:50% 70%"><img class="cover-art" src="../assets/covers/troops.webp" width="808" height="610" alt=""><div><p class="kicker">Account progression · Build 362</p><h1>Troops, VIP &amp; Decorations</h1><p>Batch-price T1–T10 training and healing, solve VS Day 5 target counts, map VIP 1–18 EXP curves, and budget all 47 base decorations with in-game icons.</p></div></header>
+<main class="fieldmain"><header class="cover art-cover" style="--focus:50% 70%"><img class="cover-art" src="../assets/covers/troops.webp" width="808" height="610" alt=""><div><h1>Troops, VIP &amp; Decorations</h1><p>Training and healing costs for T1–T10, VIP 1–18 perks and all 47 base decorations.</p></div></header>
 <nav class="jump" aria-label="Page sections"><a href="#soldiers">T1–T10 Soldiers</a><a href="#vip">VIP 1–18</a><a href="#decorations">Base Decorations</a></nav>
-<p id="status" role="status">Loading build 362 soldier, VIP and decoration tables…</p><noscript>This interactive reference requires JavaScript.</noscript>
+<p id="status" role="status">Loading…</p><noscript>This interactive reference requires JavaScript.</noscript>
 <div id="app" hidden>
-<section id="soldiers" class="panel"><p class="kicker">01 / Soldiers</p><h2>T1–T10 Training &amp; Healing</h2>
+<section id="soldiers" class="panel"><h2>T1–T10 Training &amp; Healing</h2>
 <div class="workgrid">
   <div>
     <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px"><img id="sol-portrait" src="../assets/troops/T10.webp" width="56" height="56" alt="Selected soldier" style="border-radius:10px;background:var(--s2);object-fit:contain"><div><h3 id="sol-name" style="margin:0">Tier 10</h3><span id="sol-gate" class="subtle"></span></div></div>
@@ -14,13 +14,13 @@
   </div>
   <div><div id="sol-out"></div><div id="sol-vs-out" style="margin-top:8px"></div></div>
 </div>
-<div style="overflow-x:auto;margin-top:14px"><table aria-label="T1 to T10 soldiers"><thead><tr><th>Tier</th><th>Gate</th><th>Power</th><th>Load</th><th>Food</th><th>Metal</th><th>Train / Heal</th><th>ATK / DEF / HP</th><th>VS Day 5</th></tr></thead><tbody id="soldier-rows"></tbody></table></div>
-<details style="margin-top:12px"><summary>Faction counter matrix (Warrior · Tactical · Assault)</summary>
+<div style="overflow-x:auto;margin-top:14px"><table><thead><tr><th>Tier</th><th>Gate</th><th>Power</th><th>Load</th><th>Food</th><th>Metal</th><th>Train / Heal</th><th>ATK / DEF / HP</th><th>VS Day 5</th></tr></thead><tbody id="soldier-rows"></tbody></table></div>
+<details style="margin-top:12px"><summary>Faction counters</summary>
 <table><thead><tr><th>Attacker</th><th>Defender</th><th>Damage Factor</th></tr></thead><tbody id="restraint-rows"></tbody></table>
 </details>
 </section>
 
-<section id="vip" class="panel"><p class="kicker">02 / VIP 1–18</p><h2>VIP EXP curve &amp; perks</h2>
+<section id="vip" class="panel"><h2>VIP EXP curve &amp; perks</h2>
 <div class="workgrid">
   <div>
     <div class="fields"><label>Current VIP<select id="vip-from"></select></label><label>Target VIP<select id="vip-to"></select></label></div>
@@ -28,16 +28,16 @@
   </div>
   <div><h3>Perk comparison</h3><div id="vip-perks"></div></div>
 </div>
-<details style="margin-top:12px"><summary>Full VIP 1–18 EXP &amp; daily free pack table</summary>
+<details style="margin-top:12px"><summary>VIP levels and daily packs</summary>
 <div class="table-scroll"><table><thead><tr><th>Level</th><th>Total EXP</th><th>Step EXP</th><th>Daily Free Pack</th></tr></thead><tbody id="vip-matrix"></tbody></table></div>
 </details>
 </section>
 
-<section id="decorations" class="panel"><p class="kicker">03 / Decorations (47)</p><h2>Base decoration upgrades</h2>
+<section id="decorations" class="panel"><h2>Base decoration upgrades</h2>
 <div class="workgrid">
   <div>
     <div class="fields"><label>Quality<select id="deco-quality"><option value="0">All qualities</option><option value="4">Quality 4</option><option value="3">Quality 3</option><option value="2">Quality 2</option></select></label><label>Search<input id="deco-search" type="search" placeholder="e.g. Tesla, Lion, Golf"></label></div>
-    <div class="table-scroll"><table aria-label="Base decorations"><thead><tr><th>Decoration</th><th>Quality</th><th>Max</th><th>Max Benefits</th></tr></thead><tbody id="deco-rows"></tbody></table></div>
+    <div class="table-scroll"><table><thead><tr><th>Decoration</th><th>Quality</th><th>Max</th><th>Max Benefits</th></tr></thead><tbody id="deco-rows"></tbody></table></div>
   </div>
   <div>
     <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px"><img id="deco-portrait" src="../assets/troops/deco_10001.webp" width="56" height="56" alt="Selected decoration" style="border-radius:10px;background:var(--s2);object-fit:contain"><h3 id="deco-title" style="margin:0">Select a decoration</h3></div>

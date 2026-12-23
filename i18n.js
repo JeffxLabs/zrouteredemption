@@ -13,7 +13,7 @@
     {code: "ko", locale: "ko-KR", label: "한국어"},
     {code: "ja", locale: "ja-JP", label: "日本語"},
     {code: "zh", locale: "zh-CN", label: "简体中文"},
-    {code: "th", locale: "th-TH", label: "ภาษาไทย", pageDictionary: true}
+    {code: "th", locale: "th-TH", label: "ภาษาไทย"}
   ];
   const LANGUAGE_CODES = new Set(LANGUAGES.map(item => item.code));
   const STORAGE_KEYS = ["zroute-lang", "zroute-language", "zroute-locale", "language"];
@@ -205,7 +205,7 @@
   for (const row of ROWS) {
     const english = row[0];
     LANGUAGES.forEach((language, index) => {
-      dictionaries[language.code][english] = row[index] || english;
+      if (row[index]) dictionaries[language.code][english] = row[index];
     });
   }
 
@@ -238,13 +238,7 @@
     return raw.split(",").map(value => value.trim()).filter(Boolean);
   }
 
-  // New page-dictionary locales must not appear on untranslated tools.
-  function availableOnPage(code) {
-    return !languageInfo(code).pageDictionary || !!global.PAGE_I18N?.[code];
-  }
-
   function contentLanguage(code = currentLanguage, doc = documentObject()) {
-    if (!availableOnPage(code)) return "en";
     if (doc?.documentElement?.dataset.i18nPageOnly !== "true") return code;
     const allowed = allowedPageLanguages(doc);
     return allowed.length && !allowed.includes(code) ? "en" : code;
@@ -285,6 +279,12 @@
     return queryLanguage() || readStorage() || browserLanguage() || "en";
   }
 
+  // The site-wide dictionary (assets/field-i18n.mjs) covers what a page dictionary does not.
+  function shared(english) {
+    const found = global.ZR_TRANSLATE?.(english, currentLanguage);
+    return found && found !== english.trim() ? english.match(/^\s*/)[0] + found + english.match(/\s*$/)[0] : null;
+  }
+
   function t(english, values) {
     if (typeof english !== "string") return english;
     const pageDictionary = global.PAGE_I18N?.[currentLanguage];
@@ -303,7 +303,8 @@
       }
     }
     const pageOnly = documentObject()?.documentElement?.dataset.i18nPageOnly === "true";
-    const translated = pageTranslation || (!pageOnly ? dictionaries[currentLanguage]?.[english] : undefined) || english;
+    const translated = pageTranslation || (!pageOnly ? dictionaries[currentLanguage]?.[english] : undefined)
+      || shared(english) || english;
     if (Array.isArray(values)) return translated.replace(/\{(\d+)\}/g, (_, index) => values[+index] ?? "");
     return translated;
   }
@@ -314,7 +315,7 @@
     const element = node.nodeType === 1 ? node : node.parentElement;
     if (!element) return false;
     if (["SCRIPT", "STYLE", "NOSCRIPT", "TEMPLATE"].includes(element.tagName)) return true;
-    return Boolean(element.closest?.("[data-i18n-ignore], script, style, noscript, template"));
+    return Boolean(element.closest?.("[data-i18n-ignore], [data-no-i18n], code, script, style, noscript, template"));
   }
 
   function translateTextNode(node) {
@@ -451,7 +452,7 @@
     const selector = doc?.getElementById("language-select");
     if (selector) {
       const allowed = allowedPageLanguages(doc);
-      const selected = !availableOnPage(code) || (allowed.length && !allowed.includes(code)) ? "en" : code;
+      const selected = allowed.length && !allowed.includes(code) ? "en" : code;
       if (selector.value !== selected) selector.value = selected;
     }
     if (options.persist !== false) persist(code);
@@ -473,7 +474,7 @@
     const allowed = allowedPageLanguages(doc);
     if (!selectorReady) {
       while (selector.firstChild) selector.removeChild(selector.firstChild);
-      const choices = LANGUAGES.filter(({code}) => availableOnPage(code) && (!allowed.length || allowed.includes(code)));
+      const choices = LANGUAGES.filter(({code}) => !allowed.length || allowed.includes(code));
       for (const language of choices) {
         const option = doc.createElement("option");
         option.value = language.code;

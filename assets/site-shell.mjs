@@ -19,6 +19,7 @@ import {
   FIELD_LANGUAGES,
   getLang,
   setLang,
+  loadTranslator,
   initFieldI18n,
 } from './field-i18n.mjs';
 
@@ -56,6 +57,22 @@ async function loadSearchIndex() {
   return searchCache || { categories: [], items: [] };
 }
 
+/** The index in the reader's language; English words still match. */
+let shownIndex = null;
+async function localSearchIndex() {
+  const lang = getLang();
+  if (shownIndex?.lang === lang) return shownIndex;
+  const [idx, find] = await Promise.all([loadSearchIndex(), loadTranslator(lang, BASE).catch(() => null)]);
+  const tr = text => (find && text && find(text)) || text;
+  const items = idx.items.map(it => {
+    const [title, sub, cat] = [tr(it.t), tr(it.s), tr(it.c)];
+    return { ...it, title, sub, cat, hay: `${title} ${sub} ${cat} ${it.t} ${it.s} ${it.c} ${it.k || ''}`.toLowerCase() };
+  });
+  const loaded = { lang, tr, items, categories: idx.categories };
+  if (items.length) shownIndex = loaded;
+  return loaded;
+}
+
 function formatProfilePillHtml(p) {
   return `<span class="zr-profile-dot" aria-hidden="true"></span><span data-no-i18n="1">HQ ${p.hq}<span class="zr-prof-extra"> · T${p.troopTier} · ${p.squadPowerM}M</span></span>`;
 }
@@ -71,11 +88,11 @@ function buildSearchModal() {
         <input type="search" id="zr-cmd-input" placeholder="Search tools, heroes, cities, formulas…" autocomplete="off">
         <button type="button" class="zr-cmd-close" id="zr-cmd-close">Esc</button>
       </div>
-      <div class="zr-cmd-cats" id="zr-cmd-cats"></div>
+      <div class="zr-cmd-cats" id="zr-cmd-cats" data-no-i18n="1"></div>
       <div class="zr-cmd-list" id="zr-cmd-list" data-no-i18n="1"></div>
       <div class="zr-cmd-foot">
-        <span id="zr-cmd-count" data-no-i18n="1">Type to search across all client databases</span>
-        <span data-no-i18n="1">↑/↓ navigate · Enter open</span>
+        <span id="zr-cmd-count" data-no-i18n="1"></span>
+        <span>↑/↓ choose · Enter open</span>
       </div>
     </div>
   `;
@@ -90,10 +107,10 @@ function buildSearchModal() {
   let matches = [];
 
   async function renderList() {
-    const idx = await loadSearchIndex();
+    const idx = await localSearchIndex();
     const cats = ['All', ...(idx.categories || [])];
     catsEl.innerHTML = cats.map(c =>
-      `<button type="button" class="zr-cmd-cat" data-cat="${esc(c)}" aria-pressed="${c === activeCat}">${esc(c)}</button>`
+      `<button type="button" class="zr-cmd-cat" data-cat="${esc(c)}" aria-pressed="${c === activeCat}">${esc(idx.tr(c))}</button>`
     ).join('');
     catsEl.querySelectorAll('button').forEach(btn => {
       btn.addEventListener('click', () => {
@@ -112,17 +129,16 @@ function buildSearchModal() {
     } else {
       matches = [];
       for (const it of pool) {
-        const hay = `${it.t} ${it.s} ${it.c} ${it.k || ''}`.toLowerCase();
-        if (terms.every(term => hay.includes(term))) {
+        if (terms.every(term => it.hay.includes(term))) {
           matches.push(it);
           if (matches.length >= 60) break;
         }
       }
     }
     if (activeIdx >= matches.length) activeIdx = 0;
-    countEl.textContent = `${matches.length} shown · ${pool.length} indexed`;
+    countEl.textContent = `${matches.length} / ${pool.length}`;
     if (!matches.length) {
-      listEl.innerHTML = '<div style="padding:18px;text-align:center;color:var(--muted)">No matching entries found.</div>';
+      listEl.innerHTML = `<div style="padding:18px;text-align:center;color:var(--muted)">${esc(idx.tr('No matches.'))}</div>`;
       return;
     }
     listEl.innerHTML = matches.map((it, i) => {
@@ -132,10 +148,10 @@ function buildSearchModal() {
       return `<a class="zr-cmd-item${i === activeIdx ? ' active' : ''}" href="${esc(BASE + it.u)}" data-idx="${i}">
         ${ico}
         <div class="zr-cmd-main">
-          <div class="zr-cmd-title">${esc(it.t)}</div>
-          <div class="zr-cmd-sub">${esc(it.s)}</div>
+          <div class="zr-cmd-title">${esc(it.title)}</div>
+          <div class="zr-cmd-sub">${esc(it.sub)}</div>
         </div>
-        <span class="zr-cmd-badge">${esc(it.c)}</span>
+        <span class="zr-cmd-badge">${esc(it.cat)}</span>
       </a>`;
     }).join('');
     listEl.querySelectorAll('a').forEach(a => {
@@ -171,6 +187,7 @@ function buildSearchModal() {
   });
 
   return {
+    el: wrap,
     open() {
       wrap.hidden = false;
       renderList().then(() => input.focus());
@@ -314,6 +331,7 @@ function buildProfileDrawer() {
   syncInputs();
 
   return {
+    el: wrap,
     open() { syncInputs(); wrap.hidden = false; },
     close() { wrap.hidden = true; },
     isOpen() { return !wrap.hidden; },
@@ -321,8 +339,8 @@ function buildProfileDrawer() {
 }
 
 async function initShell() {
-  const isPageOnlyI18n = document.documentElement.dataset.i18nPageOnly === 'true' || Boolean(document.querySelector('script[src*="i18n.js"]'));
-  await initFieldI18n(BASE, { skipAutoTranslate: isPageOnlyI18n });
+  const hasPageScript = Boolean(document.querySelector('script[src*="i18n.js"]'));
+  await initFieldI18n(BASE, { pageScript: hasPageScript });
 
   const header = document.querySelector('.fieldbar') || document.querySelector('.header-inner');
   if (!header) return;
@@ -355,7 +373,7 @@ async function initShell() {
   profBtn.addEventListener('click', () => profileDrawer.open());
   actions.appendChild(profBtn);
 
-  if (!isPageOnlyI18n && !header.querySelector('#language-select')) {
+  if (!hasPageScript && !header.querySelector('#language-select')) {
     const langWrap = document.createElement('label');
     langWrap.className = 'zr-field-lang';
     langWrap.setAttribute('data-no-i18n', '1');
@@ -371,10 +389,9 @@ async function initShell() {
 
   const themeBtn = header.querySelector('#theme-toggle');
   const langSelectCtrl = header.querySelector('.language-control');
-  if (langSelectCtrl) {
-    header.insertBefore(actions, langSelectCtrl);
-  } else if (themeBtn) {
-    header.insertBefore(actions, themeBtn);
+  const anchor = langSelectCtrl || themeBtn;
+  if (anchor) {
+    anchor.before(actions); // either control may sit in a wrapper of its own
   } else {
     header.appendChild(actions);
   }

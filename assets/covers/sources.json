@@ -1,6 +1,6 @@
 {
   "catalog": "V202612221423",
-  "count": 11,
+  "count": 12,
   "sprites": {
     "alliance": {
       "source": "UI_Sprite/Banner/Activity/AllianceConfrontate_banner01.png (crop 0,0,995,640)",
@@ -19,6 +19,15 @@
         455
       ],
       "webp_sha256": "8dd1cf1c367da02a639bb331e7a7f28a31c1a37108be2fdeeefcf666628ed78c"
+    },
+    "cosmetics": {
+      "source": "UI_Sprite/Banner/CastleSkinShop/heroskin_shop_banner.png",
+      "bundle": "995607361a80dc42f2260a6dc7a526b5",
+      "size": [
+        1080,
+        574
+      ],
+      "webp_sha256": "aceae11d84fb837feb1c199b3f55a372555995453ac9da482a153965adb681ff"
     },
     "events": {
       "source": "UI_Sprite/Banner/Activity/shop_bg_market_01.png (crop 0,0,1080,640)",

@@ -35,11 +35,11 @@ function renderMadVeinMap() {
   const zones = DATA.mad_vein.zones || [];
   const colors = ['#ef4444', '#f97316', '#eab308', '#a855f7', '#3b82f6'];
   const zoneMeta = {
-    1: 'Volcano Core (0–11 tiles): Restricted eruption epicenter.',
-    2: 'Inner Blast Margin (12–20 tiles): Intense volcanic shockwave ring.',
-    3: 'Crystal Vein Ring (20–50 tiles): Rich Jutium Crystals + Raw Ore spawns.',
-    4: 'Dark Zone (51–100 tiles): Grants +40 pts/sec passive stay income + vein spawns.',
-    5: 'Outer Perimeter (101–150 tiles): Staging edge up to 150-tile radius cap.',
+    1: 'Volcano Core: 0–11 tiles. You cannot enter.',
+    2: 'Volcano edge: 12–20 tiles.',
+    3: 'Crystal ring: 20–50 tiles. The most Jutium Crystals.',
+    4: 'Dark Zone: 51–100 tiles. +40 points per second while you stay.',
+    5: 'Outer area: 101–150 tiles.',
   };
 
   // Concentric SVG rings from outermost (zone 5 = r 150) down to innermost (zone 1 = r 14)
@@ -101,21 +101,21 @@ function renderMadVein() {
     <article class="art-card ${s.id === 4 ? 'q5' : s.id === 3 ? 'q4' : 'q3'}">
       <img src="${srcImgs[s.id] || '../assets/svs/volcano-map.webp'}" alt="${esc(s.title)}" loading="lazy">
       <h4>${esc(s.title)}</h4>
-      <p><strong>${s.gather_per_sec}/s</strong> gather${s.finish_bonus ? ` + <strong>${fmtNum(s.finish_bonus)}</strong> finish` : ''}</p>
-      ${s.base_per_sec ? `<p>Base tick: <strong>${s.base_per_sec}/s</strong> (cap ${fmtCompact(s.base_capacity)})</p>` : ''}
+      <p><strong>${s.gather_per_sec}/s</strong> ${s.finish_bonus ? ` + <strong>${fmtNum(s.finish_bonus)}</strong>` : ''}</p>
+      ${s.base_per_sec ? `<p>In your base: <strong>${s.base_per_sec}/s</strong></p>` : ''}
     </article>
   `).join('');
   $('mv-stages').innerHTML = mv.stages.map(s => `<span class="q-badge q3">${s.id}. ${esc(s.name)} (${fmtDur(s.duration_sec)})</span>`).join('');
-  $('mv-notes').innerHTML = [...mv.key_notes, `Configured Volcano server groups: ${mv.server_groups.map(n => `S${n}`).join(', ')}`].map(n => `• ${esc(n)}`).join('<br>');
+  $('mv-notes').innerHTML = [...mv.key_notes].map(n => `<div>• ${esc(n)}</div>`).join('');
 
   const cfgs = Object.keys(mv.activity_chests).sort();
-  $('mv-cfg').innerHTML = cfgs.map((c, idx) => `<option value="${esc(c)}">Server Tier ${idx + 1} (${esc(c)})</option>`).join('');
+  $('mv-cfg').innerHTML = cfgs.map((c, idx) => `<option value="${esc(c)}">Server Tier ${idx + 1}</option>`).join('');
 
   $('mv-waves').innerHTML = mv.waves.map(w => {
     const mins = (w.battle_sec / 60).toFixed(1).replace(/\.0$/, '');
     return `<div class="wave-pill${w.is_major_eruption ? ' major' : ''}">${mins}m${w.is_major_eruption ? '<br><small>Eruption</small>' : ''}</div>`;
   }).join('');
-  $('mv-zones').textContent = 'Jutium distance density bands (tiles from volcano): ' + mv.zones.map(z => `${z.distance_min}-${z.distance_max}`).join(' · ');
+  $('mv-zones').textContent = '';
 
   renderMadVeinMap();
   updateMadVeinCalc();
@@ -138,7 +138,7 @@ function updateMadVeinCalc() {
   const status = madVeinChestStatus(chests, score.total);
 
   $('mv-kpis').innerHTML = `
-    <div class="kpi-card"><small>Projected Jutium</small><strong>${fmtNum(score.total)}</strong><span>DZ ${fmtCompact(score.darkZonePts)} · Frag ${fmtCompact(score.fragmentPts)}</span></div>
+    <div class="kpi-card"><small>Projected Jutium</small><strong>${fmtNum(score.total)}</strong><span>Dark Zone ${fmtCompact(score.darkZonePts)} · Fragments ${fmtCompact(score.fragmentPts)}</span></div>
     <div class="kpi-card"><small>Raw + Crystal</small><strong>${fmtCompact(score.rawGatherPts + score.rawBasePts + score.crystalGatherPts + score.crystalBasePts)}</strong><span>Base ${fmtCompact(score.rawBasePts + score.crystalBasePts)}</span></div>
     <div class="kpi-card"><small>Chests Unlocked</small><strong>${status.unlockedCount} / ${status.totalChests}</strong><span>${status.nextChest ? `${fmtNum(status.neededForNext)} to next` : 'All 9 unlocked'}</span></div>
   `;
@@ -391,13 +391,13 @@ function renderRustCityMap() {
     </div>
     <div class="map-inspector">
       <h3>#${cur.id} ${esc(cur.name)}</h3>
-      <p class="subtle">Coords: <strong>(${cur.x}, ${cur.y})</strong> · Shield: <strong>${cur.shield_sec}s</strong> · Union: <strong>+${cur.union_safe} safe</strong> / +${cur.union_plunderable} plunder/s · Personal Def/Break: <strong>${cur.personal_defend} / ${cur.personal_break}</strong></p>
+      <p class="subtle">Coords: <strong>(${cur.x}, ${cur.y})</strong> · Shield: <strong>${cur.shield_sec}s</strong> · Alliance: <strong>+${cur.union_safe} safe</strong> / +${cur.union_plunderable} plunder/s · Personal Def/Break: <strong>${cur.personal_defend} / ${cur.personal_break}</strong></p>
       <div class="fields" style="margin-top:8px">
         <label>Hold (min)<input id="rc-hold-min" type="number" min="1" max="30" step="1" value="${rustHoldMin}"></label>
         <label>Airdrops captured<input id="rc-airdrops" type="number" min="0" max="30" step="1" value="${rustAirdrops}"></label>
       </div>
       <div class="kpi-grid">
-        <div class="kpi-card"><small>Squad / Union Score</small><strong>${fmtNum(sim.unionTotalPoints)}</strong><span>Safe ${fmtNum(sim.unionSafePoints)} · Plunder ${fmtNum(sim.unionPlunderablePoints)}</span></div>
+        <div class="kpi-card"><small>Squad / Alliance Score</small><strong>${fmtNum(sim.unionTotalPoints)}</strong><span>Safe ${fmtNum(sim.unionSafePoints)} · Plunder ${fmtNum(sim.unionPlunderablePoints)}</span></div>
         <div class="kpi-card"><small>Personal Estimate</small><strong>${fmtNum(sim.personalEstimate)}</strong><span>Click forts on map to toggle</span></div>
       </div>
     </div>
@@ -528,7 +528,7 @@ function renderRecurring() {
   </tr>`).join('');
   const s2 = rm.season2_wars;
   $('s2-factions-cap').textContent = `Factions: ${[...new Set(s2.factions.map(f => f.name))].join(' vs ')} · Replace CD: ${fmtDur(s2.replace_cd_sec)}`;
-  $('s2-legion-cap').textContent = `Frostforge Legion: ${s2.frostforge_wave_count} wave tiers & ${s2.frostforge_reward_count} reward tiers`;
+  $('s2-legion-cap').textContent = `Frostforge Legion: ${s2.frostforge_wave_count} waves`;
 
   renderSecretTasks();
 }
@@ -619,7 +619,7 @@ async function init() {
     $('status').hidden = true;
     $('app').hidden = false;
   } catch (err) {
-    $('status').textContent = `Could not load SvS event data: ${err.message}`;
+    $('status').textContent = 'This page could not load its data. Try again.';
   }
 }
 

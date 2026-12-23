@@ -30,6 +30,7 @@ COVERS = {
     'codex': ('UI_Sprite/Banner/Activity/Hunt_banner_1.png', None, 960),
     'gear': ('UI_Sprite/Banner/Mall/Activity_banner_pic_value_equipment.png', None, 800),
     'season-2': ('UI_Sprite/Banner/Season/ActEntry/season_banner_s2_main.png', (14, 14, 1024, 528), 1010),
+    'cosmetics': ('UI_Sprite/Banner/CastleSkinShop/heroskin_shop_banner.png', None, 1080),
 }
 SEASON2 = {
     **{f'countdown-{n:02d}': (f'UI_Sprite/Bg/Season/foresight_bg_s2_{n:02d}.png', (0, 300, 922, 1220), 560) for n in range(1, 8)},

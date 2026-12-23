@@ -141,7 +141,7 @@ async function init() {
     });
     renderTab('furnace');
   } catch (err) {
-    host.innerHTML = `<p class="subtle">Could not load Season 2 Polar Storm data: ${esc(err.message)}</p>`;
+    host.innerHTML = `<p class="subtle">This page could not load its data. Try again.</p>`;
   }
 }
 

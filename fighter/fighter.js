@@ -89,7 +89,7 @@
       const a = plan.state.current.modules[slot], b = plan.state.target.modules[slot];
       const item = D.modules[b.id] || D.modules[a.id] || Object.values(D.modules).find(m => m.slot === slot);
       const copies = M.moduleCopies(a,b);
-      const note = copies !== null ? `${fmt(copies)} additional copies of this exact chip to reach the target star step.` : 'Different/empty chips: compare effects, not an upgrade path. Acquisition and inventory are not included.';
+      const note = copies !== null ? `${fmt(copies)} more copies needed.` : 'These are different chips, so there is no upgrade cost.';
       return `<article class="wingman-card"><header><img src="${esc(item.icon)}" alt=""><h3>${esc(item.type)}</h3></header><div class="pair">${moduleControl('current',slot)}${moduleControl('target',slot)}</div><p class="note">${esc(note)}</p></article>`;
     }).join('');
   }
@@ -102,7 +102,7 @@
   }
   function persistSaved(next) {
     const text = JSON.stringify(next); store.set(SAVED,text);
-    if (store.get(SAVED) !== text) throw new Error('Browser storage is unavailable or full. Export this plan or copy its URL instead.');
+    if (store.get(SAVED) !== text) throw new Error('This plan cannot be saved in your browser. Export it or copy its URL to keep it.');
     saved = next;
   }
   function render() {
@@ -115,7 +115,7 @@
       const cost = budget.costs[id] || 0, owned = id === 'item_drone_data' ? s.holdings.chips : s.holdings.parts;
       return `<div class="total"><span><img src="${esc(item.icon)}" alt=""> ${esc(item.name)}</span><b>${fmt(cost)}</b><small>Need to acquire: ${fmt(Math.max(0,cost-owned))}</small></div>`;
     }).join('') + `<div class="total"><span>Upgrade clicks</span><b>${fmt(budget.normalClicks + budget.stageClicks)}</b><small>${fmt(budget.stageClicks)} Key Upgrade clicks</small></div>`;
-    $('budget-note').textContent = budget.hasBonus ? 'No-bonus budget: normal-level clicks assume ordinary progress only. The client config contains bonus progress, so actual spending may be lower. RNG and carry-over are not predicted. Key Upgrade costs are fixed.' : 'Fixed Key Upgrade budget for this path. Component recipes, wingman acquisition and evolution are separate below.';
+    $('budget-note').textContent = budget.hasBonus ? 'Bonus progress is random, so you may spend less than this.' : 'Components, chips and evolution are not included here.';
     $('upgrade-rows').innerHTML = `<table><thead><tr><th>From → to</th><th>Clicks</th><th>Combat Chips</th><th>Fighter Parts</th></tr></thead><tbody>${budget.rows.map(x => `<tr><td>${rowLabel(x.from)} → ${rowLabel(x.to)}</td><td>${fmt(x.clicks)}</td><td>${fmt(x.costs.item_drone_data || 0)}</td><td>${fmt(x.costs.item_drone_part || 0)}</td></tr>`).join('') || '<tr><td colspan="4">No Fighter upgrades selected.</td></tr>'}</tbody></table>`;
     $('components').innerHTML = componentCards();
     $('component-stats').innerHTML = benefitTable(a.components,b.components);
@@ -126,7 +126,7 @@
     $('extra-controls').innerHTML = ['HP','ATK','DEF'].map((name,i) => `<label>Other Fighter ${name}${num(`data-field="other" data-slot="${i}"`,s.other[i],1e9)}</label>`).join('') +
       ['current','target'].map(which => `<label>${sideNames[which]} evolution level (0 = inactive)${num(`data-field="evolution" data-side="${which}"`,s[which].evolution,900)}</label>`).join('');
     const xp = M.evolutionXp(s.current.evolution,s.target.evolution);
-    $('evolution-note').textContent = xp === null ? 'Evolution activation/reversal costs are not established and are not included. Stats and chip amplification can still be compared.' : `Evolution progress required: ${fmt(xp)} XP (before any current evolution progress). This is XP, not a count of Combat Chips; feed-item conversion and activation costs are not included.`;
+    $('evolution-note').textContent = xp === null ? 'The cost of turning evolution on is not known.' : `Evolution progress required: ${fmt(xp)} XP`;
     $('modules').innerHTML = moduleCards();
     $('plan-name').value = plan.name;
     savedMenu(); persistActive(); $('planner').hidden = false;

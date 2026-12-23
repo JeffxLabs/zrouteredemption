@@ -8,7 +8,6 @@ import { filterCityGroups, lookupServerSeasons, lookupGoldLeague } from '../worl
 import { multiDrawChance, expectedDraws, filterShopEntries, filterEscortTrucks } from '../events/model.mjs';
 import { filterMonsters, filterRallies, filterSiegeByStage } from '../pve/model.mjs';
 import {
-  sumOwnedCosmeticBenefits,
   calcSpeedupDiamonds,
   calcResourceDiamonds,
   calcFortressBuffTotal,
@@ -135,8 +134,6 @@ assert.equal(codexSystems.badges.length, 26);
 assert.equal(codexSystems.fireworks.length, 3);
 assert.equal(codexSystems.formulas.length, 19);
 assert.equal(codexSystems.profession_card_pools.length, 2);
-const cosSum = sumOwnedCosmeticBenefits(codexSystems.cosmetics, [codexSystems.cosmetics[0].id]);
-assert.ok(cosSum.length >= 1);
 assert.equal(calcSpeedupDiamonds(0), 0);
 assert.equal(calcSpeedupDiamonds(3600), 180);
 assert.equal(calcResourceDiamonds('food', 2500), 3);

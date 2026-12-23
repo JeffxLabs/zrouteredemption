@@ -42,7 +42,7 @@ WEAPON_ART = {10007, 30006, 50004, 50006, 50011, 50012}
 
 # Heroes whose text and skill sprites are in the client but who are not in the playable table.
 UNRELEASED = [10009, 10010, 20008, 40004, 40011, 40012]
-LANGUAGES = ("fr", "ru", "tr", "pl", "es", "pt", "de", "ko", "zh")
+LANGUAGES = ("fr", "ru", "tr", "pl", "es", "pt", "de", "ko", "ja", "zh", "th")
 
 
 def clean(text):
@@ -317,7 +317,7 @@ def main():
             if n or d or icon.exists():
                 uskills.append({"slot": slot, "name": clean(n) if n else None, "description": clean(d) if d else None,
                                 "icon": f"../assets/heroes/skills/{uid}_{slot}.webp" if icon.exists() else None})
-        unreleased.append({"id": uid, "name": clean(lang.get(f"hero_{uid}")), "story": clean(lang.get(f"hero_story_{uid}"))[:400] or None, "skills": uskills})
+        unreleased.append({"id": uid, "name": clean(lang.get(f"hero_{uid}")), "story": clean(lang.get(f"hero_story_{uid}")) or None, "skills": uskills})
 
     meta = {
         "sources": {
@@ -522,7 +522,7 @@ def main():
         for unreleased in loc_meta["unreleased"]:
             uid = unreleased["id"]
             unreleased["name"] = source_text(f"hero_{uid}", unreleased.get("name") or "")
-            unreleased["story"] = source_text(f"hero_story_{uid}", unreleased.get("story") or "")[:400] or None
+            unreleased["story"] = source_text(f"hero_story_{uid}", unreleased.get("story") or "") or None
             for skill in unreleased["skills"]:
                 skill["name"] = source_text(f"heroSkillName_{uid}_{skill['slot']}", skill.get("name") or "") or None
                 skill["description"] = localized_template(f"heroSkillDes_{uid}_{skill['slot']}", skill.get("description") or "", unknown=True) or None

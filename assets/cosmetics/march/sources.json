@@ -1,0 +1,69 @@
+{
+  "catalog": "V202612221423",
+  "count": 7,
+  "sprites": {
+    "march_8001": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Nml_Skin",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        142,
+        152
+      ],
+      "webp_sha256": "f5023ec437e2619f51e26370c8ef353639c3d60e4924fa95b0ae94155b5f4adb"
+    },
+    "march_8002": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_S1Season_Skin 1",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        155,
+        148
+      ],
+      "webp_sha256": "7e164ebef89a97bfa381cf580f1e1e69aa11b6003c722e3fae7fc484cbe5551a"
+    },
+    "march_8003": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_March_Skin01",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        151,
+        150
+      ],
+      "webp_sha256": "a26c8b06feb65f74ae9a1d520cf613b66d17e3a6ab55480e3be18aeb962ffd46"
+    },
+    "march_8004": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_March_Skin02",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        152,
+        147
+      ],
+      "webp_sha256": "245811c393c87fd2dbd2bc5c16e39fe3b9042a1a1ae46040e752d51a194c3a32"
+    },
+    "march_8005": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_March_Skin03",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        160,
+        140
+      ],
+      "webp_sha256": "a91109b48bfe62b3c1fb48b4d95bf74493ec8bba06c502be31a6f7c3fe8fb963"
+    },
+    "march_8006": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_March_Skin04",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        156,
+        152
+      ],
+      "webp_sha256": "569befd843637efe1a14eeb65398bd58b56601dea0998c2e41b6f01d842d7bf2"
+    },
+    "march_8007": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_March_Skin05",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        156,
+        152
+      ],
+      "webp_sha256": "4faf46605d7a428ee09c3fc45bb053ad84b8a5fbe851ae80d3844112ea0d6b04"
+    }
+  }
+}

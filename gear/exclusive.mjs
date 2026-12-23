@@ -78,13 +78,13 @@ function renderExclusive() {
       const def = DATA.benefit_defs[String(b.type)];
       return `<div class="stat"><span>${esc(def?.name || b.type)}</span><b>${esc(formatBenefit(def, b.value))}</b></div>`;
     }).join('')
-    : '<p class="subtle">Unlock at Lv.1 with 50 matching shards to activate stats.</p>';
+    : '<p class="subtle">Unlock the weapon with 50 shards first.</p>';
 
   const skills = w.exclusive_gear?.skills || [];
   const upgraded = w.exclusive_gear?.upgraded_skills || [];
   $('ex-skills').innerHTML = [
-    ...skills.map(s => `<div class="stat"><span><strong>${esc(s.name)}</strong> (Lv.${s.unlock_level})</span><small>${esc(s.description)}</small></div>`),
-    ...upgraded.map(s => `<div class="stat"><span><strong>${esc(s.name)}</strong> (Lv.${s.unlock_level} upgrade)</span><small>${esc(s.at_max)}</small></div>`),
+    ...skills.map(s => `<div class="stat"><span><strong>${esc(s.name)}</strong> ${s.unlock_level ? `(Lv.${s.unlock_level})` : ''}</span><small>${esc(s.description)}</small></div>`),
+    ...upgraded.map(s => `<div class="stat"><span><strong>${esc(s.name)}</strong> </span><small>${esc(s.at_max)}</small></div>`),
   ].join('');
 }
 
@@ -151,42 +151,32 @@ function renderUnreleasedIntel() {
     </div>` : ''}
     <div class="workgrid" style="margin-top:14px">
       <div class="formula-card">
-        <h3>SSR → UR Promotions</h3>
+        <h3>SSR → UR</h3>
         <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
           <img src="../${esc(aria.ssr_head)}" width="44" height="44" alt="SSR Aria" style="border-radius:8px">
           <span>→</span>
           <img src="../${esc(aria.ur_head)}" width="48" height="48" alt="UR Aria" style="border-radius:8px;border:2px solid #f5b301">
-          <div class="subtle"><strong>${esc(aria.name)}</strong> · <code>#${aria.ur_id}</code> · Honor Lv.${aria.max_honor_level}</div>
+          <div class="subtle"><strong>UR Aria</strong> · Honor Lv.${aria.max_honor_level}</div>
         </div>
-        <p class="subtle">${esc(aria.note)}</p>
-        <div class="stat"><span>UR Aria Stats</span><b>HP ${fmtNum(aria.base_stats.hp)} · ATK ${fmtNum(aria.base_stats.atk)} · DEF ${fmtNum(aria.base_stats.def)}</b></div>
+        <p class="subtle">Season 1. You get back the Mythic Hall shards you spent on SSR Aria.</p>
+        <div class="stat"><span>Base Stats</span><b>HP ${fmtNum(aria.base_stats.hp)} · ATK ${fmtNum(aria.base_stats.atk)} · DEF ${fmtNum(aria.base_stats.def)}</b></div>
         ${toxina ? `<hr style="border-color:var(--line);margin:12px 0">
         <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
           <img src="../${esc(toxina.ssr_head)}" width="44" height="44" alt="SSR Toxina" style="border-radius:8px">
           <span>→</span>
           <img src="../${esc(toxina.ur_head)}" width="48" height="48" alt="UR Toxina" style="border-radius:8px;border:2px solid #f5b301">
-          <div class="subtle"><strong>${esc(toxina.name)}</strong> · <code>#${toxina.ur_id}</code> · Honor Lv.${toxina.max_honor_level}</div>
+          <div class="subtle"><strong>UR Toxina</strong> · Honor Lv.${toxina.max_honor_level}</div>
         </div>
-        <p class="subtle">${esc(toxina.note)}</p>
-        <div class="stat"><span>UR Toxina Stats</span><b>HP ${fmtNum(toxina.base_stats.hp)} · ATK ${fmtNum(toxina.base_stats.atk)} · DEF ${fmtNum(toxina.base_stats.def)}</b></div>` : ''}
+        <p class="subtle">Season 2. She gains Venom Spray, and Agile Evasion adds −20% damage taken.</p>
+        <div class="stat"><span>Base Stats</span><b>HP ${fmtNum(toxina.base_stats.hp)} · ATK ${fmtNum(toxina.base_stats.atk)} · DEF ${fmtNum(toxina.base_stats.def)}</b></div>` : ''}
       </div>
       <div class="formula-card">
-        <h3>Camp Pet Dog: ${esc(dinki.name)} &amp; Nora Awakening</h3>
-        <p class="subtle"><strong>${esc(dinki.name)}</strong> (${esc(dinki.source_event)}): alternates <strong>${fmtDur(dinki.rest_duration_sec)}</strong> rest and <strong>${fmtDur(dinki.search_duration_sec)}</strong> supply search. Petting cuts rest by <strong>30m</strong> (${dinki.interactions.length} triggers).</p>
-        <p class="subtle"><strong>Nora Awakening (Hero #${nora.hero_id}):</strong> Collect ${(nora.items || []).map(x => esc(x.name)).join(', ')} to heal and recruit Nora.</p>
+        <h3>${esc(dinki.name)}</h3>
+        <p class="subtle">Your dog rests for ${dinki.rest_duration_sec / 3600} hours, then searches for supplies for ${dinki.search_duration_sec / 3600} hours. Each of ${dinki.interactions.length} pets per rest saves 30 minutes.</p>
+        <h3>Nora Awakening</h3>
+        <p class="subtle">Collect the crossbow, glasses, belt, guitar and puppy to heal Nora. She then joins your team.</p>
       </div>
     </div>
-    <h3 style="margin-top:14px">Unreleased UR Hero Stubs (<code>HeroInfo.lua</code>)</h3>
-    <div style="overflow-x:auto"><table><thead><tr><th>ID</th><th>Name</th><th>Quality</th><th>Class</th><th>Base Stats</th><th>Status</th></tr></thead><tbody>
-      ${(u.unreleased_heroes || []).map(h => `<tr>
-        <th scope="row"><code>#${h.id}</code></th>
-        <td><strong>${esc(h.name)}</strong></td>
-        <td><span class="q-badge q${h.quality}">UR Q${h.quality}</span></td>
-        <td>${esc(h.army_type)}</td>
-        <td>HP ${fmtNum(h.base_hp)} / ATK ${fmtNum(h.base_atk)}</td>
-        <td>${h.is_named ? 'Named placeholder stub' : 'Unnamed Q5 stub'}</td>
-      </tr>`).join('')}
-    </tbody></table></div>
   `;
 }
 
@@ -266,7 +256,7 @@ async function init() {
     $('status').hidden = true;
     $('app').hidden = false;
   } catch (err) {
-    $('status').textContent = `Could not load exclusive gear data: ${err.message}`;
+    $('status').textContent = 'This page could not load its data. Try again.';
   }
 }
 

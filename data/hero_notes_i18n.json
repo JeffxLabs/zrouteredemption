@@ -9,7 +9,9 @@
       "pt": "Nora Desperta, obtida no Projeto de Despertar da Nora (a missão do antídoto). No cliente, ela substitui a Nora com besta do início da história (#10011), que não aparece na lista.",
       "de": "Erwachte Nora, freigeschaltet über Noras Erwachungsprojekt (die Gegenmittel-Questreihe). Im Client ersetzt sie die Armbrust-Nora vom Anfang (#10011), die hier nicht aufgeführt ist.",
       "ko": "Nora 각성 프로젝트(해독제 퀘스트)를 통해 해금되는 각성 Nora입니다. 클라이언트에서 초반 석궁 Nora(#10011)를 대체하므로 목록에 포함되지 않습니다.",
-      "zh": "觉醒Nora，可通过Nora觉醒计划（解毒剂任务线）解锁。客户端中她取代了剧情前期的弩手Nora（#10011），因此此处不列出。"
+      "zh": "觉醒Nora，可通过Nora觉醒计划（解毒剂任务线）解锁。客户端中她取代了剧情前期的弩手Nora（#10011），因此此处不列出。",
+      "ja": "覚醒Nora。覚醒プロジェクト（解毒剤クエスト）で解放。クライアントでは序盤のクロスボウNora（#10011）と入れ替わるため、そちらは掲載していません。",
+      "th": "Nora ที่ปลุกพลังแล้ว ปลดล็อกผ่านโปรเจกต์ปลุกพลัง Nora (เควสต์ยาถอนพิษ) ในเกมเธอมาแทน Nora หน้าไม้ช่วงต้นเรื่อง (#10011) จึงไม่ได้แสดงรายการนั้น"
     },
     "SSR Aria. In Season 1 she is upgraded to UR Aria (#31003), who replaces her.": {
       "fr": "Aria SSR. En saison 1, elle devient Aria UR (#31003), qui la remplace.",
@@ -20,7 +22,9 @@
       "pt": "Aria SSR. Na Temporada 1, ela evolui para Aria UR (#31003), que a substitui.",
       "de": "SSR-Aria. In Saison 1 wird sie zu UR-Aria (#31003) verbessert und von ihr ersetzt.",
       "ko": "SSR Aria입니다. 시즌 1에 UR Aria(#31003)로 승급하며, UR이 이 영웅을 대체합니다.",
-      "zh": "SSR Aria。第1赛季会升级为UR Aria（#31003），并由后者取代。"
+      "zh": "SSR Aria。第1赛季会升级为UR Aria（#31003），并由后者取代。",
+      "ja": "SSR Aria。シーズン1でUR Aria（#31003）に強化され、入れ替わります。",
+      "th": "SSR Aria ในซีซัน 1 จะอัปเป็น UR Aria (#31003) ซึ่งมาแทน"
     },
     "UR Aria, the Season 1 upgrade of SSR Aria (#30003), with stronger versions of her skills.": {
       "fr": "Aria UR, l'évolution de l'Aria SSR (#30003) de la saison 1, avec des compétences plus puissantes.",
@@ -31,7 +35,9 @@
       "pt": "Aria UR é a versão aprimorada da Aria SSR (#30003) na Temporada 1, com habilidades mais fortes.",
       "de": "UR-Aria ist das Saison-1-Upgrade von SSR-Aria (#30003) und hat stärkere Fähigkeiten.",
       "ko": "UR Aria는 시즌 1에서 SSR Aria(#30003)가 강화된 모습이며 스킬이 더 강력합니다.",
-      "zh": "UR Aria是第1赛季对SSR Aria（#30003）的升级版，技能效果更强。"
+      "zh": "UR Aria是第1赛季对SSR Aria（#30003）的升级版，技能效果更强。",
+      "ja": "UR Aria：SSR Aria（#30003）のシーズン1強化版で、スキルが強化されています。",
+      "th": "UR Aria การอัปเกรดซีซัน 1 ของ SSR Aria (#30003) สกิลแรงขึ้น"
     },
     "The client's own table gives a reduction above 100% here, which looks like a game data error. Shown as the game displays it.": {
       "fr": "La table du client indique ici une réduction supérieure à 100 %, probablement une erreur de données du jeu. Valeur affichée telle quelle.",
@@ -42,7 +48,9 @@
       "pt": "A tabela do cliente indica uma redução acima de 100%, o que parece ser um erro nos dados do jogo. Exibido como aparece no jogo.",
       "de": "Die Clienttabelle zeigt hier eine Schadensreduktion über 100% an, vermutlich ein Spieldatenfehler. Angezeigt wie im Spiel.",
       "ko": "클라이언트 표에 100%를 초과하는 감소량이 표시됩니다. 게임 데이터 오류로 보이며, 게임에 표시된 그대로입니다.",
-      "zh": "客户端表格此处给出的减伤超过100%，可能是游戏数据错误。此处按游戏显示原样呈现。"
+      "zh": "客户端表格此处给出的减伤超过100%，可能是游戏数据错误。此处按游戏显示原样呈现。",
+      "ja": "クライアントの表ではここが100%を超える軽減になっており、データの誤りと思われます。ゲームの表示どおりに載せています。",
+      "th": "ตารางของเกมให้ค่าลดเกิน 100% ตรงนี้ ดูเหมือนข้อมูลเกมผิด แสดงตามที่เกมแสดง"
     },
     "Exclusive-weapon talent that raises HP, ATK and DEF of all allied heroes of the weapon's faction.": {
       "fr": "Talent d'arme exclusive qui augmente les PV, l'ATQ et la DÉF de tous les héros alliés de la faction de l'arme.",
@@ -53,7 +61,9 @@
       "pt": "Talento da arma exclusiva que aumenta PV, ATQ e DEF de todos os heróis aliados da facção da arma.",
       "de": "Talent der Exklusivwaffe, das HP, ATK und VTD aller verbündeten Helden ihrer Fraktion erhöht.",
       "ko": "전용 무기 진영에 속한 모든 아군 영웅의 HP, 공격력, 방어력을 높이는 전용 무기 특성입니다.",
-      "zh": "专属武器天赋，可提升该武器所属阵营所有友方英雄的生命、攻击和防御。"
+      "zh": "专属武器天赋，可提升该武器所属阵营所有友方英雄的生命、攻击和防御。",
+      "ja": "武器の陣営の味方英雄全員のHP・攻撃力・防御力を上げる専用武器の特技。",
+      "th": "พรสวรรค์อาวุธเฉพาะตัวที่เพิ่ม HP โจมตี และป้องกันให้ฮีโร่พันธมิตรทุกคนในฝ่ายของอาวุธ"
     },
     "Faction Boost": {
       "fr": "Bonus de faction",
@@ -64,7 +74,9 @@
       "pt": "Bônus de facção",
       "de": "Fraktionsbonus",
       "ko": "진영 강화",
-      "zh": "阵营强化"
+      "zh": "阵营强化",
+      "ja": "陣営ブースト",
+      "th": "บูสต์ฝ่าย"
     },
     "Warrior": {
       "fr": "Guerrier",
@@ -75,7 +87,9 @@
       "pt": "Guerreiro",
       "de": "Krieger",
       "ko": "용사형",
-      "zh": "勇士"
+      "zh": "勇士",
+      "ja": "戦士",
+      "th": "นักรบ"
     },
     "Tactical": {
       "fr": "Tactique",
@@ -86,7 +100,9 @@
       "pt": "Tático",
       "de": "Taktisch",
       "ko": "전략형",
-      "zh": "战略"
+      "zh": "战略",
+      "ja": "戦術",
+      "th": "ยุทธวิธี"
     },
     "Assault": {
       "fr": "Assaut",
@@ -97,7 +113,9 @@
       "pt": "Ataque",
       "de": "Angriff",
       "ko": "돌격형",
-      "zh": "突击"
+      "zh": "突击",
+      "ja": "突撃",
+      "th": "จู่โจม"
     },
     "Radiation DMG": {
       "fr": "DGT de radiation",
@@ -108,7 +126,9 @@
       "pt": "Dano de Radiação",
       "de": "Strahlungsschaden",
       "ko": "방사능 피해",
-      "zh": "辐射伤害"
+      "zh": "辐射伤害",
+      "ja": "放射線ダメージ",
+      "th": "ความเสียหายรังสี"
     },
     "Radiation damage": {
       "fr": "Dégâts de radiation",
@@ -119,7 +139,9 @@
       "pt": "dano de radiação",
       "de": "Strahlungsschaden",
       "ko": "방사능 피해",
-      "zh": "辐射伤害"
+      "zh": "辐射伤害",
+      "ja": "放射線ダメージ",
+      "th": "ความเสียหายรังสี"
     },
     "Physical DMG": {
       "fr": "DGT physiques",
@@ -130,7 +152,9 @@
       "pt": "Dano Físico",
       "de": "Physischer Schaden",
       "ko": "물리 피해",
-      "zh": "物理伤害"
+      "zh": "物理伤害",
+      "ja": "物理ダメージ",
+      "th": "ความเสียหายกายภาพ"
     },
     "Physical damage": {
       "fr": "Dégâts physiques",
@@ -141,7 +165,9 @@
       "pt": "dano físico",
       "de": "physischer Schaden",
       "ko": "물리 피해",
-      "zh": "物理伤害"
+      "zh": "物理伤害",
+      "ja": "物理ダメージ",
+      "th": "ความเสียหายกายภาพ"
     },
     "DEF": {
       "fr": "DÉF",
@@ -152,7 +178,9 @@
       "pt": "DEF",
       "de": "VTD",
       "ko": "방어",
-      "zh": "防御"
+      "zh": "防御",
+      "ja": "防御力",
+      "th": "ป้องกัน"
     },
     "ATK": {
       "fr": "ATQ",
@@ -163,7 +191,9 @@
       "pt": "ATQ",
       "de": "ATK",
       "ko": "공격",
-      "zh": "攻击"
+      "zh": "攻击",
+      "ja": "攻撃力",
+      "th": "โจมตี"
     },
     "front-row": {
       "fr": "première ligne",
@@ -174,7 +204,9 @@
       "pt": "linha de frente",
       "de": "vordere Reihe",
       "ko": "전열",
-      "zh": "前排"
+      "zh": "前排",
+      "ja": "前列",
+      "th": "แถวหน้า"
     },
     "front row": {
       "fr": "première ligne",
@@ -185,7 +217,9 @@
       "pt": "linha de frente",
       "de": "vordere Reihe",
       "ko": "전열",
-      "zh": "前排"
+      "zh": "前排",
+      "ja": "前列",
+      "th": "แถวหน้า"
     },
     "front enemies": {
       "fr": "ennemis de première ligne",
@@ -196,7 +230,9 @@
       "pt": "inimigos na linha de frente",
       "de": "Gegner in der vorderen Reihe",
       "ko": "전열 적",
-      "zh": "前排敌人"
+      "zh": "前排敌人",
+      "ja": "前列の敵",
+      "th": "ศัตรูแถวหน้า"
     },
     "back-row": {
       "fr": "arrière-garde",
@@ -207,7 +243,9 @@
       "pt": "retaguarda",
       "de": "hintere Reihe",
       "ko": "후열",
-      "zh": "后排"
+      "zh": "后排",
+      "ja": "後列",
+      "th": "แถวหลัง"
     },
     "back row": {
       "fr": "arrière-garde",
@@ -218,7 +256,9 @@
       "pt": "retaguarda",
       "de": "hintere Reihe",
       "ko": "후열",
-      "zh": "后排"
+      "zh": "后排",
+      "ja": "後列",
+      "th": "แถวหลัง"
     },
     "back enemies": {
       "fr": "ennemis d'arrière-garde",
@@ -229,7 +269,9 @@
       "pt": "inimigos da retaguarda",
       "de": "Gegner in der hinteren Reihe",
       "ko": "후열 적",
-      "zh": "后排敌人"
+      "zh": "后排敌人",
+      "ja": "後列の敵",
+      "th": "ศัตรูแถวหลัง"
     },
     "Monsters": {
       "fr": "Monstres",
@@ -240,7 +282,9 @@
       "pt": "Monstros",
       "de": "Monster",
       "ko": "몬스터",
-      "zh": "怪物"
+      "zh": "怪物",
+      "ja": "モンスター",
+      "th": "มอนสเตอร์"
     },
     "monsters": {
       "fr": "monstres",
@@ -251,7 +295,9 @@
       "pt": "monstros",
       "de": "Monster",
       "ko": "몬스터",
-      "zh": "怪物"
+      "zh": "怪物",
+      "ja": "モンスター",
+      "th": "มอนสเตอร์"
     },
     "A squad has 2 front-row slots.": {
       "fr": "Une escouade a 2 places en première ligne.",
@@ -262,7 +308,9 @@
       "pt": "O esquadrão tem 2 posições na frente.",
       "de": "Ein Trupp hat 2 Plätze in der vorderen Reihe.",
       "ko": "부대에는 전열 슬롯이 2개 있습니다.",
-      "zh": "小队有2个前排位置。"
+      "zh": "小队有2个前排位置。",
+      "ja": "小隊には前列が2枠あります。",
+      "th": "หนึ่งทีมมีช่องแถวหน้า 2 ช่อง"
     },
     "The 3 rear slots of a squad, where Backline heroes deal damage from safety.": {
       "fr": "Les 3 places arrière d'une escouade, où les héros d'arrière-garde attaquent à l'abri.",
@@ -273,7 +321,9 @@
       "pt": "Os 3 espaços de trás do esquadrão, onde os heróis da retaguarda causam dano em segurança.",
       "de": "Die 3 hinteren Plätze eines Trupps, von denen Helden der hinteren Reihe sicher Schaden verursachen.",
       "ko": "후열 영웅이 안전하게 공격하는 부대의 뒤쪽 슬롯 3개입니다.",
-      "zh": "小队的3个后排位置，后排英雄可在此安全输出。"
+      "zh": "小队的3个后排位置，后排英雄可在此安全输出。",
+      "ja": "小隊の後列3枠。後列の英雄が安全な位置からダメージを与えます。",
+      "th": "ช่องแถวหลัง 3 ช่องของทีม ฮีโร่แถวหลังทำดาเมจจากจุดปลอดภัย"
     },
     "Zombies and other PvE enemies (wild, rally and event monsters). Skills that mention monsters do nothing against players.": {
       "fr": "Les zombies et autres ennemis JcE (monstres sauvages, de ralliement et d'événement). Les compétences visant les monstres n'ont aucun effet contre les joueurs.",
@@ -284,7 +334,9 @@
       "pt": "Zumbis e outros inimigos PvE (monstros selvagens, de ataque conjunto e de evento). Habilidades contra monstros não afetam jogadores.",
       "de": "Zombies und andere PvE-Gegner (wilde, Rallye- und Eventmonster). Fähigkeiten gegen Monster wirken nicht gegen Spieler.",
       "ko": "좀비와 기타 PvE 적(야생, 집결, 이벤트 몬스터)입니다. 몬스터를 언급하는 스킬은 플레이어에게 효과가 없습니다.",
-      "zh": "僵尸及其他PvE敌人（野外、集结和活动怪物）。针对怪物的技能对玩家无效。"
+      "zh": "僵尸及其他PvE敌人（野外、集结和活动怪物）。针对怪物的技能对玩家无效。",
+      "ja": "ゾンビなどのPvE敵（野生・集結・イベントのモンスター）。モンスターと書かれたスキルはプレイヤーには効きません。",
+      "th": "ซอมบี้และศัตรู PvE อื่น (มอนสเตอร์ป่า รวมพล และกิจกรรม) สกิลที่ระบุมอนสเตอร์ไม่มีผลกับผู้เล่น"
     },
     "Hero faction. {0} beats {1}: {0} heroes take 20% less damage from {1} heroes. {2} beats {0}.": {
       "fr": "Faction du héros. {0} bat {1} : les héros {0} subissent 20 % de dégâts en moins face aux héros {1}. {2} bat {0}.",
@@ -295,7 +347,9 @@
       "pt": "Facção do herói. {0} vence {1}: heróis de {0} recebem 20% menos dano dos de {1}. {2} vence {0}.",
       "de": "Heldenfraktion. {0} kontert {1}: {0}-Helden erleiden 20% weniger Schaden von {1}-Helden. {2} kontert {0}.",
       "ko": "영웅의 진영입니다. {0}은(는) {1}에 우위이며, {0} 영웅은 {1} 영웅에게 받는 피해가 20% 감소합니다. {2}은(는) {0}에 우위입니다.",
-      "zh": "英雄所属阵营。{0}克制{1}：{0}阵营英雄受到{1}阵营英雄的伤害降低20%。{2}克制{0}。"
+      "zh": "英雄所属阵营。{0}克制{1}：{0}阵营英雄受到{1}阵营英雄的伤害降低20%。{2}克制{0}。",
+      "ja": "英雄の陣営。{0}は{1}に有利：{0}の英雄は{1}の英雄から受けるダメージが20%減ります。{2}は{0}に有利です。",
+      "th": "ฝ่ายของฮีโร่ {0} ชนะ {1}: ฮีโร่ {0} รับความเสียหายจากฮีโร่ {1} น้อยลง 20% ส่วน {2} ชนะ {0}"
     },
     "Barrage Amplification": {
       "fr": "Amplification de Barrage",
@@ -306,7 +360,9 @@
       "pt": "Amplificação de Rajada",
       "de": "Sperrfeuer-Verstärkung",
       "ko": "탄막 증폭",
-      "zh": "弹幕增幅"
+      "zh": "弹幕增幅",
+      "ja": "Barrage Amplification",
+      "th": "Barrage Amplification"
     },
     "Radiation Charge": {
       "fr": "Charge de radiation",
@@ -317,7 +373,9 @@
       "pt": "Carga de Radiação",
       "de": "Strahlungsladung",
       "ko": "방사능 충전",
-      "zh": "辐射充能"
+      "zh": "辐射充能",
+      "ja": "Radiation Charge",
+      "th": "Radiation Charge"
     },
     "Overload Charge": {
       "fr": "Surcharge",
@@ -328,7 +386,9 @@
       "pt": "Sobrecarga",
       "de": "Überladung",
       "ko": "과부하 전하",
-      "zh": "超载电荷"
+      "zh": "超载电荷",
+      "ja": "Overload Charge",
+      "th": "Overload Charge"
     },
     "Monroe's [Barrage Amplification] can stack {0} times (one per Warrior). The rocket bonus needs 4.": {
       "fr": "[Amplification de Barrage] de Monroe peut se cumuler {0} fois (une par héros Guerrier). Le bonus de roquette en demande 4.",
@@ -339,7 +399,9 @@
       "pt": "[Amplificação de Rajada] de Monroe pode acumular {0} vezes (uma por Guerreiro). O bônus do foguete exige 4.",
       "de": "Monroes [Sperrfeuer-Verstärkung] kann sich {0}-mal stapeln (einmal pro Krieger). Für den Raketenbonus sind 4 nötig.",
       "ko": "Monroe의 [탄막 증폭]은 {0}회 중첩됩니다(용사형 1명당 1회). 로켓 보너스에는 4회가 필요합니다.",
-      "zh": "Monroe的[弹幕增幅]最多可叠加{0}层（每名勇士型英雄1层）。火箭加成需要4层。"
+      "zh": "Monroe的[弹幕增幅]最多可叠加{0}层（每名勇士型英雄1层）。火箭加成需要4层。",
+      "ja": "Monroeの[Barrage Amplification]は{0}回まで重なります（戦士1人につき1回）。ロケットのボーナスには4回必要です。",
+      "th": "[Barrage Amplification] ของ Monroe ซ้อนได้ {0} ครั้ง (นักรบคนละ 1) โบนัสจรวดต้องมี 4"
     },
     "Leah starts with {0} [Radiation Charge] stacks (2 per Tactical hero, max 10).": {
       "fr": "Leah commence avec {0} charges de [Charge de radiation] (2 par héros Tactique, 10 max.).",
@@ -350,7 +412,9 @@
       "pt": "Leah começa com {0} acúmulos de [Carga de Radiação] (2 por herói Tático, máx. 10).",
       "de": "Leah startet mit {0} Stapeln [Strahlungsladung] (2 pro Taktischem Helden, max. 10).",
       "ko": "Leah는 [방사능 충전] {0}중첩으로 시작합니다(전략형 영웅당 2, 최대 10).",
-      "zh": "Leah以{0}层[辐射充能]开始战斗（每名战略型英雄提供2层，最多10层）。"
+      "zh": "Leah以{0}层[辐射充能]开始战斗（每名战略型英雄提供2层，最多10层）。",
+      "ja": "Leahは[Radiation Charge]{0}スタックで開始します（戦術英雄1人につき2、最大10）。",
+      "th": "Leah เริ่มด้วย [Radiation Charge] {0} สแต็ก (ฮีโร่ยุทธวิธีคนละ 2 สูงสุด 10)"
     },
     "Yana's [Overload Charge] cap: {0} stacks (3 per Assault hero, max 15).": {
       "fr": "Plafond de [Surcharge] de Yana : {0} charges (3 par héros Assaut, 15 max.).",
@@ -361,7 +425,9 @@
       "pt": "Limite de [Sobrecarga] de Yana: {0} acúmulos (3 por herói de Ataque, máx. 15).",
       "de": "Yanas [Überladung]-Limit: {0} Stapel (3 pro Angriff-Helden, max. 15).",
       "ko": "Yana의 [과부하 전하] 최대 중첩: {0}(돌격형 영웅당 3, 최대 15).",
-      "zh": "Yana的[超载电荷]上限：{0}层（每名突击型英雄3层，最多15层）。"
+      "zh": "Yana的[超载电荷]上限：{0}层（每名突击型英雄3层，最多15层）。",
+      "ja": "Yanaの[Overload Charge]の上限：{0}スタック（突撃英雄1人につき3、最大15）。",
+      "th": "เพดาน [Overload Charge] ของ Yana: {0} สแต็ก (ฮีโร่จู่โจมคนละ 3 สูงสุด 15)"
     },
     "Monroe, Leah and Yana are exclusive-weapon heroes": {
       "fr": "Monroe, Leah et Yana sont liées aux armes exclusives",
@@ -372,7 +438,9 @@
       "pt": "Monroe, Leah e Yana usam armas exclusivas",
       "de": "Monroe, Leah und Yana sind Exklusivwaffen-Helden",
       "ko": "Monroe, Leah, Yana는 전용 무기 영웅입니다",
-      "zh": "Monroe、Leah和Yana是专属武器英雄"
+      "zh": "Monroe、Leah和Yana是专属武器英雄",
+      "ja": "Monroe、Leah、Yanaは専用武器の英雄です",
+      "th": "Monroe, Leah และ Yana เป็นฮีโร่ที่มีอาวุธเฉพาะตัว"
     },
     "SSR Toxina. In Season 2 she is upgraded to UR Toxina (#31001), who replaces her.": {
       "fr": "Toxina SSR. En Saison 2, elle est promue en Toxina UR (#31001), qui la remplace.",
@@ -383,7 +451,9 @@
       "pt": "Toxina SSR. Na Temporada 2 ela é promovida para Toxina UR (#31001), que a substitui.",
       "de": "SSR Toxina. In Saison 2 wird sie zu UR Toxina (#31001) aufgewertet, die sie ersetzt.",
       "ko": "SSR 톡시나입니다. 시즌 2에서 UR 톡시나(#31001)로 승급하여 대체됩니다.",
-      "zh": "SSR 托克西娜。在第2赛季她会晋升并替换为 UR 托克西娜（#31001）。"
+      "zh": "SSR 托克西娜。在第2赛季她会晋升并替换为 UR 托克西娜（#31001）。",
+      "ja": "SSR Toxina。シーズン2でUR Toxina（#31001）に強化され、入れ替わります。",
+      "th": "SSR Toxina ในซีซัน 2 จะอัปเป็น UR Toxina (#31001) ซึ่งมาแทน"
     },
     "UR Toxina, the Season 2 upgrade of SSR Toxina (#30001), with stronger versions of her skills.": {
       "fr": "Toxina UR, l'évolution Saison 2 de Toxina SSR (#30001), avec des compétences plus puissantes.",
@@ -394,7 +464,9 @@
       "pt": "Toxina UR, a evolução da Temporada 2 de Toxina SSR (#30001), com versões mais fortes de suas habilidades.",
       "de": "UR Toxina, das Saison-2-Upgrade von SSR Toxina (#30001) mit stärkeren Versionen ihrer Fähigkeiten.",
       "ko": "UR 톡시나, SSR 톡시나(#30001)의 시즌 2 승급 형태로 더 강력한 스킬을 보유합니다.",
-      "zh": "UR 托克西娜，SSR 托克西娜（#30001）在第2赛季的晋升版本，拥有更强力的技能。"
+      "zh": "UR 托克西娜，SSR 托克西娜（#30001）在第2赛季的晋升版本，拥有更强力的技能。",
+      "ja": "UR Toxina：SSR Toxina（#30001）のシーズン2強化版で、スキルが強化されています。",
+      "th": "UR Toxina การอัปเกรดซีซัน 2 ของ SSR Toxina (#30001) สกิลแรงขึ้น"
     }
   }
 }

@@ -174,7 +174,7 @@ function renderRadarCalc() {
   const pax = Math.max(1, Math.min(100, Math.round(Number($('dig-pax').value) || 1)));
   $('dig-pax').value = String(pax);
   const mult = digSpeedMultiplier(pax);
-  $('dig-out').textContent = `${pax} participant${pax === 1 ? '' : 's'} → ${mult.toLocaleString('en-US')}× speed (${(mult / 100).toFixed(2)}× of 10-player baseline)`;
+  $('dig-out').textContent = `${pax} participant${pax === 1 ? '' : 's'} → ${mult.toLocaleString('en-US')}× speed (${(mult / 100).toFixed(2)}× the speed of 10 players)`;
 }
 
 function renderCityGroups() {
@@ -188,7 +188,7 @@ function renderCityGroups() {
     let hpCell = g.hp.toLocaleString('en-US');
     if (g.nerfed_from_hp) {
       const dropPct = Math.round(((g.nerfed_from_hp - g.hp) / g.nerfed_from_hp) * 100);
-      hpCell = `<s>${g.nerfed_from_hp.toLocaleString('en-US')}</s> → <strong>${g.hp.toLocaleString('en-US')}</strong> <small>(-${dropPct}% in V202612130146)</small>`;
+      hpCell = `<s>${g.nerfed_from_hp.toLocaleString('en-US')}</s> → <strong>${g.hp.toLocaleString('en-US')}</strong> <small>(-${dropPct}%)</small>`;
     }
     return `<tr>
       <th scope="row">${esc(g.season_label)}</th>
@@ -331,7 +331,7 @@ async function init() {
       <td>${m.recommend_power.toLocaleString('en-US')}</td>
       <td>${Math.round(m.soldier_death_rate * 100)}%</td>
       <td>${m.rally_limit}</td>
-      <td>${m.alliance_reward_count}× ${esc(m.alliance_reward_item || '')} (Cross: ${m.cross_reward_count})</td>
+      <td>${m.alliance_reward_count}× ${esc(m.alliance_reward_item || '')} (cross-server: ${m.cross_reward_count})</td>
     </tr>`).join('');
 
     if (WMAP && $('wm-guards')) {
@@ -354,9 +354,9 @@ async function init() {
       <td>+${Math.round((r.basic_resource_eff - 1) * 100)}%</td>
       <td>${r.min_dist}–${r.max_dist}</td>
     </tr>`).join('');
-    $('radar-challenge').textContent = `Radar Challenge Lv.1–${DATA.radar.challenge_levels.length} maps 1:1 to Base Lv.1–${DATA.radar.challenge_levels[DATA.radar.challenge_levels.length - 1].base_level}. Client bundles ${DATA.radar.task_summary.total_tasks.toLocaleString('en-US')} task templates (${DATA.radar.task_summary.assistable_tasks} assistable).`;
+    $('radar-challenge').textContent = '';
 
-    $('pool-select').innerHTML = DATA.recruitment.pools.map(p => `<option value="${p.id}">${esc(p.name)} — ${esc(p.stage_note)}</option>`).join('');
+    $('pool-select').innerHTML = DATA.recruitment.pools.map(p => `<option value="${p.id}">${esc(p.name)} — ${esc(p.stage_note.replace(/ \(HeroRecruit\w*\)/, ''))}</option>`).join('');
 
     $('ws-all-rows').innerHTML = MATCHMAKING.world_seasons.map(s => `<tr>
       <th scope="row">#${s.id}${s.is_new_in_live ? ' <small>(New)</small>' : ''}</th>
@@ -431,7 +431,7 @@ async function init() {
     $('status').hidden = true;
     $('app').hidden = false;
   } catch (err) {
-    $('status').textContent = `Could not load world tables: ${err.message}`;
+    $('status').textContent = 'This page could not load its data. Try again.';
   }
 }
 

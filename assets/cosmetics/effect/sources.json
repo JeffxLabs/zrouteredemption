@@ -1,0 +1,96 @@
+{
+  "catalog": "V202612221423",
+  "count": 10,
+  "sprites": {
+    "effect_2002": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_CityAura02",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        167,
+        167
+      ],
+      "webp_sha256": "e16ceb5059167e5f0d3ba6011fac58a5b7373a344fe8ae3fdfc57238e719f5eb"
+    },
+    "effect_2003": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_CityAura01",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        142,
+        161
+      ],
+      "webp_sha256": "74a62ebff9dfa534dccaccc287e770c6e2e6ad2ea83e68d724e265287b9c28e1"
+    },
+    "effect_2004": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_CityAura03",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        159,
+        160
+      ],
+      "webp_sha256": "1ba1993e9c847a0a69cbcf32f6bfeccbc342d6be40648a65de0f775b71cbd66d"
+    },
+    "effect_2005": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_CityAura04",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        158,
+        149
+      ],
+      "webp_sha256": "3a2257b401f88faf720de2f0cf47e3a8e5117cc98a21a190e5af900876410594"
+    },
+    "effect_2006": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_CityAura05",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        156,
+        148
+      ],
+      "webp_sha256": "904164cb83b7b5bdb414347698fa77b1094a73db8a7bfd33cb7dbcd5591dedd9"
+    },
+    "effect_2007": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_CityAura06",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        151,
+        147
+      ],
+      "webp_sha256": "c5dc830da396625445d933280fd3600f9dade39e60ac124863ce2dd5788f3ee3"
+    },
+    "effect_2008": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_CityAura07",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        164,
+        154
+      ],
+      "webp_sha256": "0e90094d299e1736d84d649a64ba88ff4ca1db247317e1e1d1782474822acb1d"
+    },
+    "effect_2009": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_CityAura08",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        168,
+        158
+      ],
+      "webp_sha256": "81ac110c398fe5256acde24349410940af87b95d56f8686fffafb6447b8b9e81"
+    },
+    "effect_2010": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_CityAura09",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        148,
+        168
+      ],
+      "webp_sha256": "54c25bcbf412e47e66df17c0d86a127d48d7bce2aa086b850bec50bacc9fc664"
+    },
+    "effect_2011": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_CityAura10",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        161,
+        159
+      ],
+      "webp_sha256": "1283756a0b40b620962a2056bc71dd5fc42c67d0f36ad696c6a1714d8f43bf78"
+    }
+  }
+}

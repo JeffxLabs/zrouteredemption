@@ -4,8 +4,8 @@
 Usage: python3 tools/build_live_guide.py ARCHIVE_DIR
 
 Writes data/live_guide.json (structure, art keys, rewards) and data/live_guide_text/<lang>.json
-(the client's own wording in each language it ships). The client has no Simplified Chinese
-text for these rows, so zh falls back to English in the page rather than showing Traditional.
+(the client's own wording in each language it ships). zh is the client's Traditional Chinese
+converted to Simplified.
 """
 import argparse
 import json
@@ -14,10 +14,11 @@ from pathlib import Path
 
 from build_post_launch_systems import RESOURCE_NAMES, as_list
 from lua54_tables import parse, restore, rows
+from simplified_chinese import mainland, simplify
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = json.loads((ROOT / 'data/post-launch-systems-sources.json').read_text())['source']
-LANGS = ('en', 'fr', 'ru', 'tr', 'pl', 'es', 'pt', 'de', 'ko', 'ja', 'th')
+LANGS = ('en', 'fr', 'ru', 'tr', 'pl', 'es', 'pt', 'de', 'ko', 'ja', 'zh', 'th')
 TAG_RE = re.compile(r'</?(?:color|link|u|b|i|size)\b[^>]*>', re.I)
 ROMAN = {0x2160 + i: r for i, r in enumerate(('I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'))}
 S2_RULE_ACTIVITY = 1150010201
@@ -62,11 +63,14 @@ def main():
     text = {}
     for lang in LANGS:
         text[lang] = {}
+        suffix = 'zh_tw' if lang == 'zh' else lang
         # Hot-update rows replace the packaged string, so they load last.
-        for path in sorted((live / 'Json').glob(f'lang_*_{lang}.json'), key=lambda p: ('hotUpdate' in p.name, p.name)):
+        for path in sorted((live / 'Json').glob(f'lang_*_{suffix}.json'), key=lambda p: ('hotUpdate' in p.name, p.name)):
             for row in json.loads(path.read_text())['datas']:
-                if row.get(lang):
-                    text[lang][str(row['id'])] = row[lang]
+                if row.get(suffix):
+                    text[lang][str(row['id'])] = row[suffix]
+        if lang == 'zh':
+            text[lang] = {k: mainland(v) for k, v in zip(text[lang], simplify(text[lang].values()))}
     used = set()
 
     def t(key):

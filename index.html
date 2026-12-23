@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-i18n-page-only="true" data-i18n-languages="en,fr,ru,tr,pl,es,pt,de,ko,zh,th">
+<html lang="en" data-i18n-page-only="true" data-i18n-languages="en,fr,ru,tr,pl,es,pt,de,ko,ja,zh,th">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -38,8 +38,9 @@
       -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 24%, #000 76%, transparent 100%); mask-image: linear-gradient(to right, transparent 0%, #000 24%, #000 76%, transparent 100%); }
     .lineup img:nth-child(2), .lineup img:nth-child(4) { height: 94%; filter: brightness(.85); z-index: 1; }
     .lineup img:nth-child(3) { height: 100%; filter: none; z-index: 2; }
-    .hero-copy { position: relative; z-index: 3; padding: 0 22px 20px; margin-top: -26px; }
+    .hero-copy { position: relative; z-index: 3; padding: 0 22px 20px; margin-top: 4px; }
     .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 11.5px; font-weight: 750; letter-spacing: .09em; text-transform: uppercase; color: var(--ur); }
+    html.day .hero .eyebrow { color: #7a5600; }
     .eyebrow img { width: 18px; height: 18px; object-fit: contain; }
     .hero h1 { margin: 9px 0 0; font: 650 clamp(37px, 8.5vw, 72px)/1.03 var(--display-face); letter-spacing: -.055em; color: var(--text); }
     @media (min-width: 900px) {
@@ -72,7 +73,9 @@
     .tool h3 { margin: 0; font-size: 18px; letter-spacing: -.01em; }
     .tool p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.45; }
     .tool .tag { display: inline-flex; align-items: center; gap: 6px; height: 24px; padding: 0 9px; border-radius: 999px;
-      border: 1px solid color-mix(in srgb, var(--glow) 35%, var(--line2)); color: color-mix(in srgb, var(--glow) 75%, var(--text)); font-size: 11.5px; font-weight: 700; }
+      border: 1px solid color-mix(in srgb, var(--glow) 35%, var(--line2)); color: color-mix(in srgb, var(--glow) var(--tag-mix, 45%), var(--text)); font-size: 11.5px; font-weight: 700; }
+    html.day .tool .tag { --tag-mix: 30%; }
+    .tool .tag { background: color-mix(in srgb, var(--s1, var(--bg)) 95%, transparent); }
     .tool .tag img { width: 15px; height: 15px; object-fit: contain; }
     .tool .foot { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 6px; }
     .tool .go { flex: none; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%;
@@ -100,10 +103,17 @@
     .tool.season-feature .txt { gap: 4px; }
     .tool.season-feature .eyebrow { color: var(--lead); font-size: .8rem; font-weight: 700; }
     .tool.season-feature h3 { font: 650 clamp(1.85rem, 4.5vw, 2.7rem)/1.1 var(--display-face); letter-spacing: -.035em; text-wrap: balance; }
-    .tool.season-feature > .bg { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--focus); }
-    .tool.season-feature::before { z-index: -1; inset: 0; width: auto; height: auto; border-radius: 0; opacity: 1;
-      background: linear-gradient(90deg, rgb(var(--plate) / 92%) 0%, rgb(var(--plate) / 70%) 45%, rgb(var(--plate) / 5%) 85%),
-        linear-gradient(0deg, rgb(var(--plate) / 88%), rgb(var(--plate) / 0%) 70%); }
+    /* Text stays on the solid plate; the art starts beside it (wide) or above it (narrow). */
+    .tool.season-feature { background: rgb(var(--plate)); }
+    .tool.season-feature > .bg { position: absolute; z-index: -2; inset: 0 0 auto; width: 100%; height: 150px; object-fit: cover; object-position: var(--focus);
+      -webkit-mask-image: linear-gradient(#000 68%, transparent); mask-image: linear-gradient(#000 68%, transparent); }
+    .tool.season-feature::before { display: none; }
+    .tool.season-feature, .tool.season-feature.wide { min-height: 0; padding-top: 152px; }
+    @media (min-width: 560px) {
+      .tool.season-feature, .tool.season-feature.wide { min-height: 190px; padding-top: 18px; grid-template-columns: minmax(0, 46%) minmax(0, 1fr); }
+      .tool.season-feature > .bg { inset: 0 0 0 auto; width: 56%; height: 100%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 30%); mask-image: linear-gradient(90deg, transparent, #000 30%); }
+      .tool.season-feature .go { justify-self: end; }
+    }
     .tool.season-feature p { color: #e6ebe8; max-width: 44ch; font-size: .9rem; text-wrap: pretty; }
     .tool.season-feature .go { width: 44px; height: 44px; color: #fff; background: rgb(var(--plate) / 80%); border: 1px solid var(--glow); }
     .tool.season-feature:focus-visible { outline-color: var(--glow); outline-offset: -4px; }
@@ -129,7 +139,7 @@
       <nav class="desktop-nav" aria-label="Site"><a href="base/">Base</a><a href="heroes/">Heroes</a><a href="hero-exp/">Hero EXP</a><a href="research/">Research</a><a href="fighter/">Fighter</a><a href="season-1/">Season 1</a></nav>
       <label class="language-control">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
-        <select id="language-select" data-i18n-languages="en,fr,ru,tr,pl,es,pt,de,ko,zh,th" aria-label="Language"></select>
+        <select id="language-select" data-i18n-languages="en,fr,ru,tr,pl,es,pt,de,ko,ja,zh,th" aria-label="Language"></select>
       </label>
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme"></button>
     </div>
@@ -217,13 +227,14 @@
     <div class="section-head"><h2 id="events-codex-title">Events, PvE &amp; Client Codex</h2></div>
     <nav class="tools" aria-labelledby="events-codex-title">
       <a class="tool exp" href="events/"><div class="txt"><h3>Events, Odds &amp; Shops</h3><p>67 Battle Passes, Black Market EV, Slot and FlipCard odds, 47 shops and Escort Trucks.</p></div><div class="art"><img src="assets/events/black-market-key.webp" alt="" loading="lazy"></div></a>
-      <a class="tool fighter" href="pve/"><div class="txt"><h3>PvE, Monsters &amp; Rallies</h3><p>1,091 monsters, 1,034 rallies, Doomsday 360 curve, AFK HangUp and Frostforge 180 waves.</p></div><div class="art"><img src="assets/pve/Pic_zombie_01.webp" alt="" loading="lazy"></div></a>
-      <a class="tool research" href="codex/"><div class="txt"><h3>Codex, Guides &amp; Formulas</h3><p>HQ 1–30 unlock roadmap, 20 visual guides, 116 cosmetics, 63 formulas and live patch diff.</p></div><div class="art"><img src="assets/world/city-warfare.webp" alt="" loading="lazy"></div></a>
+      <a class="tool fighter" href="pve/"><div class="txt"><h3>PvE, Monsters &amp; Rallies</h3><p>1,091 monsters, 1,034 rallies, Doomsday stages, idle rewards and Frostforge waves.</p></div><div class="art"><img src="assets/pve/Pic_zombie_01.webp" alt="" loading="lazy"></div></a>
+      <a class="tool exp" href="cosmetics/"><div class="txt"><h3>Skins and cosmetics</h3><p>Base skins, march skins, frames, nameplates and chat bubbles, with bonuses and where to get them.</p></div><div class="art"><img src="assets/cosmetics/base/base_11004.webp" alt="" loading="lazy"></div></a>
+      <a class="tool research" href="codex/"><div class="txt"><h3>Codex, Guides &amp; Formulas</h3><p>What each HQ level unlocks, 20 picture guides and 50 formulas.</p></div><div class="art"><img src="assets/world/city-warfare.webp" alt="" loading="lazy"></div></a>
     </nav>
 
     <div class="why">
       <div><img src="assets/ui/chips.webp" alt=""><p style="margin:0"><b>From the game's own tables</b><span>Costs, times and stats come from the Android client (v1.44.05).</span></p></div>
-      <div><img src="assets/ui/skill_book.webp" alt=""><p style="margin:0"><b>11 languages</b><span>Switch language at any time from the header.</span></p></div>
+      <div><img src="assets/ui/skill_book.webp" alt=""><p style="margin:0"><b>12 languages</b><span>Switch language at any time from the header.</span></p></div>
       <div><img src="assets/ui/duel.webp" alt=""><p style="margin:0"><b>Plans stay on your device</b><span>No account needed. Export a file or share a link to move a plan.</span></p></div>
     </div>
 

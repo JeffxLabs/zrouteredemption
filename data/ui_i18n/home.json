@@ -1019,6 +1019,66 @@
       "ko": "7일 카운트다운, 그림으로 보는 규칙, 용광로, 눈보라, 기지를 따뜻하게 유지하는 방법.",
       "zh": "七天倒计时、图解规则、熔炉、暴风雪，以及如何让基地保持温暖。",
       "th": "นับถอยหลัง 7 วัน กฎพร้อมภาพประกอบ เตาหลอม พายุหิมะ และวิธีทำให้ฐานอบอุ่น"
+    },
+    "1,091 monsters, 1,034 rallies, Doomsday stages, idle rewards and Frostforge waves.": {
+      "fr": "1,091 monstres, 1,034 ralliements, étapes Apocalypse, gains passifs et vagues de Forgegivre.",
+      "ru": "1,091 монстров, 1,034 сборов, этапы Судного дня, пассивные награды и волны Морозной кузни.",
+      "tr": "1,091 canavar, 1,034 birleşme, Kıyamet aşamaları, boşta ödülleri ve Buzocağı dalgaları.",
+      "pl": "1,091 potworów, 1,034 zgrupowań, etapy Zagłady, nagrody bezczynności i fale Mroźnej Kuźni.",
+      "es": "1,091 monstruos, 1,034 asaltos, fases del Apocalipsis, recompensas pasivas y oleadas de Forjaescarcha.",
+      "pt": "1,091 monstros, 1,034 ataques, fases do Apocalipse, recompensas passivas e ondas da Forja Gélida.",
+      "de": "1,091 Monster, 1,034 Sammelangriffe, Weltuntergangs-Etappen, Leerlauf-Beute und Frostschmiede-Wellen.",
+      "ko": "몬스터 1,091개, 집결 1,034개, 종말 스테이지, 방치 보상, 서리대장간 웨이브.",
+      "zh": "1,091个怪物、1,034个集结、末日关卡、挂机奖励和冰霜熔炉军团波次。",
+      "th": "มอนสเตอร์ 1,091 ตัว รวมพล 1,034 รายการ ด่านวันสิ้นโลก รางวัลขณะพัก และเวฟกองทัพหลอมเยือกแข็ง"
+    },
+    "Skins and cosmetics": {
+      "fr": "Apparences et cosmétiques",
+      "ru": "Облики и украшения",
+      "tr": "Görünümler ve kozmetikler",
+      "pl": "Skórki i kosmetyki",
+      "es": "Aspectos y cosméticos",
+      "pt": "Visuais e cosméticos",
+      "de": "Skins und Kosmetik",
+      "ko": "외형과 꾸미기",
+      "zh": "外观与装扮",
+      "th": "สกินและของตกแต่ง"
+    },
+    "Base skins, march skins, frames, nameplates and chat bubbles, with bonuses and where to get them.": {
+      "fr": "Apparences de Base et de marche, cadres, plaques et bulles, avec leurs bonus et où les obtenir.",
+      "ru": "Облики Базы и марша, рамки, таблички и облачка чата: бонусы и где получить.",
+      "tr": "Üs ve yürüyüş görünümleri, çerçeveler, isim plakaları ve sohbet balonları; bonusları ve kaynaklarıyla.",
+      "pl": "Skórki Bazy i marszu, ramki, tabliczki i dymki z premiami i miejscem zdobycia.",
+      "es": "Aspectos de Base y marcha, marcos, placas y burbujas, con bonificaciones y dónde conseguirlos.",
+      "pt": "Visuais da Base e de marcha, molduras, placas e balões, com bônus e onde obter.",
+      "de": "Basis- und Marsch-Skins, Rahmen, Namensschilder und Sprechblasen mit Boni und Fundort.",
+      "ko": "기지·행군 외형, 테두리, 명패, 말풍선의 보너스와 획득처.",
+      "zh": "基地外观、行军外观、头像框、铭牌和聊天气泡，附加成与获取方式。",
+      "th": "สกินฐาน เดินทัพ กรอบ ป้ายชื่อ และกรอบข้อความ พร้อมโบนัสและวิธีได้มา"
+    },
+    "What each HQ level unlocks, 20 picture guides and 50 formulas.": {
+      "fr": "Ce que chaque niveau de Base débloque, 20 guides illustrés et 50 formules.",
+      "ru": "Что открывает каждый уровень Базы, 20 гидов в картинках и 50 формул.",
+      "tr": "Her üs seviyesinin açtıkları, 20 resimli rehber ve 50 formül.",
+      "pl": "Co odblokowuje każdy poziom Bazy, poradniki w obrazkach (20) i wzory (50).",
+      "es": "Lo que desbloquea cada nivel de Base, 20 guías ilustradas y 50 fórmulas.",
+      "pt": "O que cada nível da Base libera, 20 guias ilustrados e 50 fórmulas.",
+      "de": "Was jede Basis-Stufe freischaltet, 20 Bildanleitungen und 50 Formeln.",
+      "ko": "기지 레벨별 해금 내용, 그림 가이드 20개, 공식 50개.",
+      "zh": "每级基地解锁的内容、20篇图文指南和50个公式。",
+      "th": "สิ่งที่แต่ละเลเวลฐานปลดล็อก คู่มือภาพ 20 เรื่อง และสูตร 50 สูตร"
+    },
+    "12 languages": {
+      "fr": "12 langues",
+      "ru": "12 языков",
+      "tr": "12 dil",
+      "pl": "12 języków",
+      "es": "12 idiomas",
+      "pt": "12 idiomas",
+      "de": "12 Sprachen",
+      "ko": "12개 언어",
+      "zh": "12种语言",
+      "th": "12 ภาษา"
     }
   }
 }

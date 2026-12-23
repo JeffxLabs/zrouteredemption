@@ -497,7 +497,7 @@
       <nav class="desktop-nav" aria-label="Site"><a href="../base/" class="active" aria-current="page">Base</a><a href="../heroes/">Heroes</a><a href="../hero-exp/">Hero EXP</a><a href="../research/">Research</a><a href="../fighter/">Fighter</a><a href="../season-1/">Season 1</a></nav>
       <label class="language-control">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
-        <select id="language-select" data-i18n-languages="en,fr,ru,tr,pl,es,pt,de,ko,zh" aria-label="Language"></select>
+        <select id="language-select" data-i18n-languages="en,fr,ru,tr,pl,es,pt,de,ko,ja,zh,th" aria-label="Language"></select>
       </label>
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme"></button>
     </div>
@@ -609,9 +609,9 @@
           </div>
           <details class="settings survivor-settings" open>
             <summary><img src="../assets/buildings/1001.webp" alt=""> Survivor buff modifiers</summary>
-            <p class="advanced-note">Enter your current totals from the in-game Survivor/bonus screen. The values are not guessed; benefit names and IDs come from the client data. <a href="../survivors/">Calculate from your assigned Survivors →</a></p>
+            <p class="advanced-note">Enter the totals from the Survivor screen in the game. <a href="../survivors/">Calculate from your assigned Survivors →</a></p>
             <div id="roi-survivor-shared-inputs" class="settings-grid"></div>
-            <p class="advanced-note">Resource output benefits apply to the matching Food, Metal, or Oil producer.</p>
+            <p class="advanced-note">Each bonus applies to buildings that make the same resource.</p>
             <div id="roi-survivor-output-inputs" class="settings-grid"></div>
           </details>
           <details class="settings" open>
@@ -653,7 +653,7 @@
 
           <section class="panel section">
             <h3>How this is calculated</h3>
-            <p class="section-note">The building keeps producing at its last completed level while the next upgrade builds. Break-even credits that intermediate output above your starting level and compares it with the selected upgrades' direct Food, Metal, and Oil costs; the 30-day result deducts each upgrade cost when that upgrade starts. Survivor Food/Metal/Oil Output buffs increase matching producer output, while the Survivor Free Building Speedup Time benefit reduces build time. Relative values convert unlike inputs and output into one comparison unit. Base prerequisite costs are excluded because they benefit the whole account, not only this producer.</p>
+            <p class="section-note">The building keeps producing while it upgrades. The result compares the extra output with the cost of the upgrades. Costs of other buildings you must upgrade first are not included.</p>
           </section>
           </div>
         </div>
@@ -1259,8 +1259,7 @@
         $("roi-cost-note").textContent = "Selected producer levels only · original client costs";
         $("roi-investment").textContent = compact(Math.round(cumulative.investmentValue));
         $("roi-investment-note").textContent = "Direct costs after relative weighting";
-        const survivorOutput = [1, 2, 3].includes(producer.output_type) ? assumptions.survivorOutput[producer.output_type] : 0;
-        $("roi-modifier-summary").textContent = `Applied: Building Speed +${number(Number(assumptions.speedPercent.toFixed(3)))}% · free finish ${time(assumptions.freeSeconds)} total (Survivor +${time(assumptions.survivorFreeSeconds)}) · ${producer.output_name} output bonus +${number(Number(assumptions.productionBonusPercent.toFixed(3)))}% (Survivor portion +${number(Number(survivorOutput.toFixed(3)))}%) · collection uptime ${number(Number((assumptions.utilization * 100).toFixed(3)))}%.`;
+        $("roi-modifier-summary").textContent = `Applied: Building Speed +${number(Number(assumptions.speedPercent.toFixed(3)))}% · free finish ${time(assumptions.freeSeconds)} · output +${number(Number(assumptions.productionBonusPercent.toFixed(3)))}%`;
         $("roi-profit").textContent = number(Math.round(profit30));
         $("roi-profit").classList.toggle("negative", profit30 < 0);
         $("roi-rows").innerHTML = upgrades.map(item => {

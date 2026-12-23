@@ -1,0 +1,2664 @@
+{
+ "about": "Japanese and Thai texts for the pages whose other languages are in heroes.json, hero-exp.json, research.json, home.json and season-1.json.",
+ "strings": {
+  "Hero Gear Planner": {
+   "ja": "英雄装備プランナー"
+  },
+  "Start Radiated Land: build Virus Resistance, pick class skills, and plan your first outpost.": {
+   "ja": "放射能の地の始め方：ウイルス耐性を上げ、職業スキルを選び、最初の前哨基地を計画しましょう。"
+  },
+  "Season 1 guide": {
+   "ja": "シーズン1ガイド"
+  },
+  "ROI": {
+   "ja": "投資回収",
+   "th": "คืนทุน"
+  },
+  "Site": {
+   "ja": "サイト"
+  },
+  "Switch theme": {
+   "ja": "テーマを切り替え"
+  },
+  "ZR:Reference · Z Route: Redemption tools": {
+   "ja": "ZR:Reference · Z Route: Redemption ツール"
+  },
+  "Planners and references for Z Route: Redemption, built from the game's own client data.": {
+   "ja": "ゲームのクライアントデータから作った、Z Route: Redemptionのプランナーと資料集。"
+  },
+  "Z Route: Redemption toolkit": {
+   "ja": "Z Route: Redemption ツールキット"
+  },
+  "Planners and references for Z Route: Redemption, built from the game's own data.": {
+   "ja": "ゲーム内データから作った、Z Route: Redemptionのプランナーと資料集。",
+   "th": "ตัวช่วยวางแผนและข้อมูลอ้างอิงของ Z Route: Redemption สร้างจากข้อมูลในเกม"
+  },
+  "Plan your Base": {
+   "ja": "基地を計画する",
+   "th": "วางแผนฐาน"
+  },
+  "Browse heroes": {
+   "ja": "英雄を見る",
+   "th": "ดูฮีโร่"
+  },
+  "Tools": {
+   "ja": "ツール"
+  },
+  "Every remaining upgrade to Base {0}, with build times and resource costs.": {
+   "ja": "基地Lv.{0}までの残りの強化を、建設時間と必要資源つきで表示。"
+  },
+  "See when a Food, Metal or Oil producer upgrade pays for itself.": {
+   "ja": "食糧・金属・石油の生産施設を強化して、いつ元が取れるかを計算。"
+  },
+  "Payback time": {
+   "ja": "回収期間"
+  },
+  "Portraits, skills at every star, stats and squad planning.": {
+   "ja": "肖像、★ごとのスキル、ステータス、小隊編成。"
+  },
+  "Skills · Stars · Squads": {
+   "ja": "スキル・★・小隊"
+  },
+  "EXP needed from any level to any level, with HQ caps and chests.": {
+   "ja": "任意のレベル間に必要なEXPを、基地の上限や宝箱つきで計算。"
+  },
+  "Every Institute tree as in the game, with a level planner and costs.": {
+   "ja": "ゲームと同じ研究ツリーを、レベル計画と費用つきで掲載。"
+  },
+  "Sky Fighter upgrade budgets, loadouts and wingman chips.": {
+   "ja": "蒼穹戦闘機の強化費用、編成、僚機チップ。"
+  },
+  "Loadouts · Chips": {
+   "ja": "編成・チップ"
+  },
+  "From the game's own tables": {
+   "ja": "ゲーム内のデータ表がもと"
+  },
+  "Costs, times and stats come from the Android client (v{0}).": {
+   "ja": "費用・時間・ステータスはAndroid版クライアント（v{0}）のデータです。"
+  },
+  "Switch language at any time from the header.": {
+   "ja": "言語はヘッダーからいつでも切り替えられます。"
+  },
+  "Plans stay on your device": {
+   "ja": "計画は端末内に保存"
+  },
+  "No account needed. Export a file or share a link to move a plan.": {
+   "ja": "アカウント不要。ファイルの書き出しやリンク共有で計画を移せます。"
+  },
+  "Fan-made and not affiliated with the game's developer. Values may differ from server-side changes.": {
+   "ja": "ファンが作った非公式サイトで、開発元とは関係ありません。サーバー側の変更により数値が異なる場合があります。"
+  },
+  "Troops, VIP & Decorations": {
+   "ja": "兵士・VIP・装飾"
+  },
+  "Codex, Guides & Formulas": {
+   "ja": "コーデックス・ガイド・計算式"
+  },
+  "SvS & Cross-State Wars": {
+   "ja": "SvSとサーバー間戦争"
+  },
+  "Events, PvE & Client Codex": {
+   "ja": "イベント・PvE・データ集"
+  },
+  "Interactive Mad Vein, Pandora {0}v{1} and Rust City {2}v{3} maps, Capitol, Gold League and Champion Duel.": {
+   "ja": "マッドヴェイン、パンドラ{0}v{1}、ラストシティ{2}v{3}の操作できるマップ、国会、ゴールドリーグ、チャンピオンデュエル。"
+  },
+  "Interactive {0} Mech Cities map, Capitol buffs, Radar Lv {1}–{2} and recruitment odds.": {
+   "ja": "機械都市{0}か所の操作できるマップ、国会のバフ、レーダーLv{1}～{2}、募集確率。"
+  },
+  "{0}-day VS scoring, matchmaking intel, Alliance Tech, Gift chest odds and Ambush Lv {1}–{2}.": {
+   "ja": "{0}日間のVSポイント、マッチングの仕組み、ギルド技術、ギフト宝箱の確率、ハントLv{1}～{2}。"
+  },
+  "Regular gear budgets, Lv {0}–{1} exclusive weapons, Honor Wall and squad allocation.": {
+   "ja": "通常装備の費用、専用武器Lv{0}～{1}、栄誉の壁、小隊への配分。"
+  },
+  "{0} survivors, star-level buffs, VIP radar workers and Producer ROI totals.": {
+   "ja": "生存者{0}人、★ごとのバフ、VIPレーダー作業員、生産施設の回収合計。"
+  },
+  "Import heroes, research, career skills, fighter and base from screenshots or JSON.": {
+   "ja": "英雄・研究・職業スキル・戦闘機・基地を、スクリーンショットやJSONから取り込み。"
+  },
+  "No mod APK": {
+   "ja": "改造APK不要"
+  },
+  "T{0}–T{1} soldier costs, VS training targets, VIP {2}–{3} perks and all {4} base decorations.": {
+   "ja": "T{0}～T{1}兵士の費用、VS訓練の目標、VIP{2}～{3}の特典、基地の装飾全{4}種。"
+  },
+  "{0} Battle Passes, Black Market EV, Slot and FlipCard odds, {1} shops and Escort Trucks.": {
+   "ja": "バトルパス{0}種、闇市の期待値、スロットとカードめくりの確率、ショップ{1}種、護送トラック。"
+  },
+  "Featured guides": {
+   "ja": "おすすめガイド"
+  },
+  "Lucky Street and six more events, a new base decoration, rally joiner drops and changed values.": {
+   "ja": "ラッキーストリートほか6つのイベント、新しい基地装飾、集結参加者のドロップ、変更された数値。"
+  },
+  "Season 2 guide": {
+   "ja": "シーズン2ガイド"
+  },
+  "Season {0} guide": {
+   "ja": "シーズン{0}ガイド"
+  },
+  "Promo Codes": {
+   "ja": "ギフトコード",
+   "th": "โค้ดของขวัญ"
+  },
+  "GitHub ↗": {
+   "ja": "GitHub ↗",
+   "th": "GitHub ↗"
+  },
+  "Switch to light theme": {
+   "ja": "ライトテーマに切り替え",
+   "th": "เปลี่ยนเป็นธีมสว่าง"
+  },
+  "Switch to dark theme": {
+   "ja": "ダークテーマに切り替え",
+   "th": "เปลี่ยนเป็นธีมมืด"
+  },
+  "Z Route: Redemption heroes from datamined client data: skills, stats, squad bonuses, faction counters and plain-language tips.": {
+   "ja": "Z Route: Redemptionの英雄データ：スキル、ステータス、小隊ボーナス、陣営相性、わかりやすいコツ。",
+   "th": "ข้อมูลฮีโร่ Z Route: Redemption จากไฟล์เกม: สกิล ค่าสถานะ โบนัสทีม การแก้ทางฝ่าย และเคล็ดลับเข้าใจง่าย"
+  },
+  "Datamined from the game client. Tap underlined terms for details.": {
+   "ja": "ゲームのクライアントデータが元です。下線のある用語をタップすると説明が出ます。",
+   "th": "ข้อมูลจากไฟล์เกม แตะคำที่ขีดเส้นใต้เพื่อดูคำอธิบาย"
+  },
+  "underlined terms": {
+   "ja": "下線のある用語",
+   "th": "คำที่ขีดเส้นใต้"
+  },
+  "Roster summary": {
+   "ja": "英雄一覧のまとめ",
+   "th": "สรุปรายชื่อฮีโร่"
+  },
+  "Sections": {
+   "ja": "セクション",
+   "th": "หัวข้อ"
+  },
+  "Squads": {
+   "ja": "小隊",
+   "th": "ทีม"
+  },
+  "Tips": {
+   "ja": "コツ",
+   "th": "เคล็ดลับ"
+  },
+  "Unreleased": {
+   "ja": "未実装",
+   "th": "ยังไม่เปิดตัว"
+  },
+  "Search heroes": {
+   "ja": "英雄を検索",
+   "th": "ค้นหาฮีโร่"
+  },
+  "Search heroes, skills, tags": {
+   "ja": "英雄・スキル・タグを検索",
+   "th": "ค้นหาฮีโร่ สกิล แท็ก"
+  },
+  "Filters": {
+   "ja": "絞り込み",
+   "th": "ตัวกรอง"
+  },
+  "Search heroes to add": {
+   "ja": "追加する英雄を検索",
+   "th": "ค้นหาฮีโร่ที่จะเพิ่ม"
+  },
+  "Squad planner": {
+   "ja": "小隊プランナー",
+   "th": "วางแผนทีม"
+  },
+  "Pick a slot, then a hero. The planner applies the game's lineup bonus, counter and positioning rules.": {
+   "ja": "枠を選んでから英雄を選びます。編成ボーナス・相性・配置はゲームのルールどおりに計算します。",
+   "th": "เลือกช่องแล้วเลือกฮีโร่ ระบบใช้กฎโบนัสจัดทัพ การแก้ทาง และตำแหน่งตามเกม"
+  },
+  "Copy squad link": {
+   "ja": "小隊リンクをコピー",
+   "th": "คัดลอกลิงก์ทีม"
+  },
+  "Add heroes": {
+   "ja": "英雄を追加",
+   "th": "เพิ่มฮีโร่"
+  },
+  "Stat profile": {
+   "ja": "ステータス分布",
+   "th": "ภาพรวมค่าสถานะ"
+  },
+  "Base HP against base ATK. Tanks sit to the right, damage dealers at the top. Tap a hero for details.": {
+   "ja": "基礎HPと基礎攻撃力の分布。タンクは右、アタッカーは上に並びます。英雄をタップすると詳細が出ます。",
+   "th": "HP พื้นฐานเทียบกับโจมตีพื้นฐาน แทงก์อยู่ทางขวา ตัวทำดาเมจอยู่ด้านบน แตะฮีโร่เพื่อดูรายละเอียด"
+  },
+  "Factions and roles": {
+   "ja": "陣営と役割",
+   "th": "ฝ่ายและบทบาท"
+  },
+  "Exclusive weapons (Monroe, Leah, Yana) get stronger with more heroes of their own faction. The dot shows where each hero is useful: red PvP + PvE, green PvE only, amber gathering.": {
+   "ja": "専用武器（モンロー、リア、ヤナ）は同じ陣営の英雄が多いほど強くなります。点は使いどころ：赤はPvP + PvE、緑はPvEのみ、黄は採集。",
+   "th": "อาวุธเฉพาะตัว (มอนโร ลีอาห์ ยานา) แรงขึ้นเมื่อมีฮีโร่ฝ่ายเดียวกันมากขึ้น จุดบอกว่าฮีโร่เก่งด้านไหน: แดง PvP + PvE เขียว PvE เท่านั้น เหลืองเก็บเกี่ยว"
+  },
+  "UR head start from levels": {
+   "ja": "レベルによるURの初期差",
+   "th": "UR ได้เปรียบจากเลเวลช่วงต้น"
+  },
+  "These heroes are in the current client's text files but not in the playable hero table. They may be upcoming or retired. Effect values are unknown.": {
+   "ja": "現在のクライアントのテキストにはありますが、使用できる英雄の表にはありません。今後の登場か、廃止された英雄かもしれません。効果の数値は不明です。",
+   "th": "ฮีโร่เหล่านี้มีในไฟล์ข้อความของเกม แต่ไม่อยู่ในตารางฮีโร่ที่เล่นได้ อาจกำลังจะมาหรือถูกยกเลิกแล้ว ไม่ทราบค่าผลสกิล"
+  },
+  "Codes": {
+   "ja": "コード",
+   "th": "โค้ด"
+  },
+  "Rarity": {
+   "ja": "レア度",
+   "th": "ความหายาก"
+  },
+  "Role": {
+   "ja": "役割",
+   "th": "บทบาท"
+  },
+  "Best for": {
+   "ja": "向いている用途",
+   "th": "เหมาะกับ"
+  },
+  "Physical": {
+   "ja": "物理",
+   "th": "กายภาพ"
+  },
+  "Radiation": {
+   "ja": "放射線",
+   "th": "รังสี"
+  },
+  "Weapon": {
+   "ja": "武器",
+   "th": "อาวุธ"
+  },
+  "PvP + PvE": {
+   "ja": "PvP + PvE",
+   "th": "PvP + PvE"
+  },
+  "PvE only": {
+   "ja": "PvEのみ",
+   "th": "PvE เท่านั้น"
+  },
+  "Frontline": {
+   "ja": "前列",
+   "th": "แถวหน้า"
+  },
+  "Backline": {
+   "ja": "後列",
+   "th": "แถวหลัง"
+  },
+  "Front row": {
+   "ja": "前列",
+   "th": "แถวหน้า"
+  },
+  "Back row": {
+   "ja": "後列",
+   "th": "แถวหลัง"
+  },
+  "{0} of {1} heroes": {
+   "ja": "英雄{1}人中{0}人",
+   "th": "{0} จาก {1} ฮีโร่"
+  },
+  "No heroes match.": {
+   "ja": "該当する英雄がいません。",
+   "th": "ไม่พบฮีโร่ที่ตรงกัน"
+  },
+  "Reset filters": {
+   "ja": "絞り込みを解除",
+   "th": "ล้างตัวกรอง"
+  },
+  "Effect value not in extracted tables yet": {
+   "ja": "効果の数値は、抽出した表にまだありません",
+   "th": "ยังไม่มีค่าผลสกิลในตารางที่ดึงมา"
+  },
+  "unknown value": {
+   "ja": "数値不明",
+   "th": "ไม่ทราบค่า"
+  },
+  "No hero-specific icon in the client atlas": {
+   "ja": "クライアントに専用アイコンがありません",
+   "th": "ไม่มีไอคอนเฉพาะฮีโร่ในไฟล์เกม"
+  },
+  "best for {0}": {
+   "ja": "{0}向き",
+   "th": "เหมาะกับ {0}"
+  },
+  "{0}, {1} {2} {3}, best for {4}": {
+   "ja": "{0}、{1} {2} {3}、{4}向き",
+   "th": "{0}, {1} {2} {3}, เหมาะกับ {4}"
+  },
+  "a {0} hero": {
+   "ja": "{0}の英雄",
+   "th": "ฮีโร่ {0}"
+  },
+  "# {0} of {1} heroes": {
+   "ja": "英雄{1}人中{0}位",
+   "th": "อันดับ {0} จาก {1} ฮีโร่"
+  },
+  "Beats": {
+   "ja": "有利",
+   "th": "ชนะทาง"
+  },
+  "Weak to": {
+   "ja": "不利",
+   "th": "แพ้ทาง"
+  },
+  "Needs {0} Lv. {1} · Max level {2}": {
+   "ja": "{0} Lv. {1}が必要・最大レベル{2}",
+   "th": "ต้องมี {0} Lv. {1} · เลเวลสูงสุด {2}"
+  },
+  "Passive bonus: {0}": {
+   "ja": "パッシブボーナス：{0}",
+   "th": "โบนัสติดตัว: {0}"
+  },
+  "Add to squad": {
+   "ja": "小隊に追加",
+   "th": "เพิ่มเข้าทีม"
+  },
+  "Copy link": {
+   "ja": "リンクをコピー",
+   "th": "คัดลอกลิงก์"
+  },
+  "Link copied": {
+   "ja": "リンクをコピーしました",
+   "th": "คัดลอกลิงก์แล้ว"
+  },
+  "Copy this link": {
+   "ja": "このリンクをコピー",
+   "th": "คัดลอกลิงก์นี้"
+  },
+  "Already in your squad": {
+   "ja": "すでに小隊にいます",
+   "th": "อยู่ในทีมแล้ว"
+  },
+  "Squad is full: remove a hero first": {
+   "ja": "小隊は満員です。先に英雄を外してください",
+   "th": "ทีมเต็ม นำฮีโร่ออกก่อน"
+  },
+  "Added {0} ({1}/5)": {
+   "ja": "{0}を追加しました（{1}/5）",
+   "th": "เพิ่ม {0} แล้ว ({1}/5)"
+  },
+  "Enemy side": {
+   "ja": "敵側",
+   "th": "ฝั่งศัตรู"
+  },
+  "Front": {
+   "ja": "前",
+   "th": "หน้า"
+  },
+  "{0} in {1} row. Select slot": {
+   "ja": "{1}の{0}。枠を選択",
+   "th": "{0} อยู่{1} เลือกช่อง"
+  },
+  "Add {0} more {1} heroes for +5%.": {
+   "ja": "{1}の英雄をあと{0}人入れると+5%。",
+   "th": "เพิ่มฮีโร่ {1} อีก {0} คน ได้ +5%"
+  },
+  "Add 3 heroes of one faction for +5%.": {
+   "ja": "同じ陣営の英雄を3人入れると+5%。",
+   "th": "ใส่ฮีโร่ฝ่ายเดียวกัน 3 คน ได้ +5%"
+  },
+  "Next: +10% with 2 heroes of a second faction, or +15% with a 4th {0}.": {
+   "ja": "次：別の陣営の英雄2人で+10%、または4人目の{0}で+15%。",
+   "th": "ถัดไป: +10% ด้วยฮีโร่อีกฝ่าย 2 คน หรือ +15% ด้วย {0} คนที่ 4"
+  },
+  "Swap a hero to make it 4 {0} (+15%).": {
+   "ja": "1人入れ替えて{0}を4人にしましょう（+15%）。",
+   "th": "สลับหนึ่งคนให้มี {0} ครบ 4 คน (+15%)"
+  },
+  "Next: 4 {0} for +15%, or all 5 for +20%.": {
+   "ja": "次：{0}4人で+15%、5人全員で+20%。",
+   "th": "ถัดไป: {0} 4 คน +15% หรือครบ 5 คน +20%"
+  },
+  "Next: all 5 {0} for +20%.": {
+   "ja": "次：5人全員を{0}にすると+20%。",
+   "th": "ถัดไป: {0} ครบ 5 คน +20%"
+  },
+  "{0} of a faction": {
+   "ja": "同じ陣営{0}人",
+   "th": "ฝ่ายเดียวกัน {0} คน"
+  },
+  "Your {0} heroes take 20% less damage from {1} heroes. Be careful against {2} squads: they take 20% less damage from you.": {
+   "ja": "{0}の英雄は{1}の英雄から受けるダメージが20%減ります。{2}の小隊には注意：相手が受けるダメージが20%減ります。",
+   "th": "ฮีโร่ {0} ของคุณรับความเสียหายจาก {1} น้อยลง 20% ระวังทีม {2} เพราะรับความเสียหายจากคุณน้อยลง 20%"
+  },
+  "{0} is in the front row but works best in the back. The game says: put Frontline (Defense) heroes in front.": {
+   "ja": "{0}は前列にいますが、後列のほうが活躍します。ゲームの説明でも、前列（防御）の英雄を前に置くよう勧めています。",
+   "th": "{0} อยู่แถวหน้าแต่เก่งที่สุดในแถวหลัง เกมแนะนำให้วางฮีโร่แถวหน้า (ป้องกัน) ไว้ข้างหน้า"
+  },
+  "{0} is a {1} hero in the back row. Move them to the front so they can absorb hits.": {
+   "ja": "{0}は{1}の英雄ですが後列にいます。前に出して攻撃を受け止めさせましょう。",
+   "th": "{0} เป็นฮีโร่{1}แต่อยู่แถวหลัง ย้ายไปแถวหน้าเพื่อรับการโจมตี"
+  },
+  "Damage mix: {0} Physical, {1} Radiation. Enemies with Bekka or Virgilio will blunt your Radiation damage.": {
+   "ja": "ダメージの内訳：物理{0}、放射線{1}。敵にベッカやヴィジロがいると放射線ダメージが弱まります。",
+   "th": "สัดส่วนความเสียหาย: กายภาพ {0} รังสี {1} ศัตรูที่มีเบคก้าหรือวิจิโลจะลดความเสียหายรังสีของคุณ"
+  },
+  "Mostly Physical: Arnold-style Physical shields hurt you most.": {
+   "ja": "ほぼ物理：アーノルドのような物理シールドが一番の苦手です。",
+   "th": "ส่วนใหญ่เป็นกายภาพ: โล่กันกายภาพแบบอาร์โนลด์แก้ทางคุณที่สุด"
+  },
+  "A mixed squad is hard to shield against.": {
+   "ja": "混成の小隊はシールドで防がれにくくなります。",
+   "th": "ทีมผสมกันโล่ได้ยากกว่า"
+  },
+  "Enemies with Bekka or Virgilio will blunt your Radiation damage.": {
+   "ja": "敵にベッカやヴィジロがいると放射線ダメージが弱まります。",
+   "th": "ศัตรูที่มีเบคก้าหรือวิจิโลจะลดความเสียหายรังสีของคุณ"
+  },
+  "{0} heroes have skills that mostly work against monsters: great for zombies and rallies, weaker in PvP.": {
+   "ja": "モンスター相手が中心のスキルを持つ英雄が{0}人います。ゾンビや集結には強力ですが、PvPでは弱めです。",
+   "th": "มีฮีโร่ {0} คนที่สกิลเน้นมอนสเตอร์ เก่งกับซอมบี้และรวมพล แต่อ่อนใน PvP"
+  },
+  "{0} gathering heroes (weak in combat). Use them for gathering marches.": {
+   "ja": "採集向きの英雄が{0}人います（戦闘は苦手）。採集部隊で使いましょう。",
+   "th": "มีฮีโร่สายเก็บเกี่ยว {0} คน (สู้ไม่เก่ง) ใช้กับทัพเก็บเกี่ยว"
+  },
+  "Carter boosts the whole squad's ATK and skill cooldown speed.": {
+   "ja": "カーターは小隊全体の攻撃力とスキルのクールダウン速度を上げます。",
+   "th": "คาร์เตอร์เพิ่มโจมตีและความเร็วคูลดาวน์สกิลให้ทั้งทีม"
+  },
+  "Active: HP, ATK and DEF +{0}% in battle.": {
+   "ja": "発動中：戦闘中のHP・攻撃力・防御力+{0}%。",
+   "th": "ทำงานอยู่: HP โจมตี และป้องกัน +{0}% ในการรบ"
+  },
+  "No lineup bonus yet.": {
+   "ja": "編成ボーナスはまだありません。",
+   "th": "ยังไม่มีโบนัสจัดทัพ"
+  },
+  "beats": {
+   "ja": "は次に有利：",
+   "th": "ชนะทาง"
+  },
+  "Counter triangle: Warrior beats Assault, Assault beats Tactical, Tactical beats Warrior": {
+   "ja": "相性の三角形：戦士は突撃に、突撃は戦術に、戦術は戦士に有利",
+   "th": "สามเหลี่ยมแก้ทาง: นักรบชนะจู่โจม จู่โจมชนะยุทธวิธี ยุทธวิธีชนะนักรบ"
+  },
+  "Up to 5 heroes per squad. Heroes of the same faction power each other up:": {
+   "ja": "1小隊に英雄は5人まで。同じ陣営の英雄がそろうと強くなります：",
+   "th": "ทีมละไม่เกิน 5 ฮีโร่ ฮีโร่ฝ่ายเดียวกันช่วยเสริมกัน:"
+  },
+  "Bonus in battle": {
+   "ja": "戦闘中のボーナス",
+   "th": "โบนัสในการรบ"
+  },
+  "Game text:": {
+   "ja": "ゲーム内の文：",
+   "th": "ข้อความในเกม:"
+  },
+  "Warrior beats Assault, Assault beats Tactical, Tactical beats Warrior.": {
+   "ja": "戦士は突撃に、突撃は戦術に、戦術は戦士に有利です。",
+   "th": "นักรบชนะจู่โจม จู่โจมชนะยุทธวิธี ยุทธวิธีชนะนักรบ"
+  },
+  "When your faction beats theirs, your heroes take 20% less damage from them.": {
+   "ja": "自分の陣営が有利なとき、相手から受けるダメージが20%減ります。",
+   "th": "เมื่อฝ่ายของคุณชนะทาง ฮีโร่ของคุณรับความเสียหายจากอีกฝ่ายน้อยลง 20%"
+  },
+  "Positioning": {
+   "ja": "配置",
+   "th": "การวางตำแหน่ง"
+  },
+  "A squad has 2 front-row and 3 back-row slots. Frontline heroes have the HP and DEF to absorb hits, so put them in front. Backline heroes and Carter (Support) belong in the back.": {
+   "ja": "小隊には前列2枠と後列3枠があります。前列の英雄はHPと防御力が高く攻撃を受け止められるので前に。後列の英雄とカーター（補助）は後ろに置きましょう。",
+   "th": "หนึ่งทีมมีช่องแถวหน้า 2 และแถวหลัง 3 ฮีโร่แถวหน้ามี HP และป้องกันสูงพอรับการโจมตี จึงวางไว้ข้างหน้า ฮีโร่แถวหลังและคาร์เตอร์ (ซัพพอร์ต) อยู่ด้านหลัง"
+  },
+  "Show values at star level": {
+   "ja": "★ごとの数値を表示",
+   "th": "แสดงค่าที่ระดับดาว"
+  },
+  "Skills": {
+   "ja": "スキル",
+   "th": "สกิล"
+  },
+  "unlocks at {0}": {
+   "ja": "{0}で解放",
+   "th": "ปลดล็อกที่ {0}"
+  },
+  "Unlocks at {0}": {
+   "ja": "{0}で解放",
+   "th": "ปลดล็อกที่ {0}"
+  },
+  "shown at {0}★, skill Lv. {1}": {
+   "ja": "{0}★・スキルLv. {1}の数値",
+   "th": "แสดงที่ {0}★ สกิล Lv. {1}"
+  },
+  "Star upgrades": {
+   "ja": "★の強化",
+   "th": "การเพิ่มดาว"
+  },
+  "Weapon upgrade at Lv. {0}": {
+   "ja": "Lv. {0}で武器強化",
+   "th": "อัปเกรดอาวุธที่ Lv. {0}"
+  },
+  "Unlocks on season day {0} · max level {1}": {
+   "ja": "シーズン{0}日目に解放・最大レベル{1}",
+   "th": "ปลดล็อกวันที่ {0} ของซีซัน · เลเวลสูงสุด {1}"
+  },
+  "At Lv. {0}: +{1} HP · +{2} ATK · +{3} DEF · +{4} DMG resistance": {
+   "ja": "Lv. {0}：HP+{1}・攻撃力+{2}・防御力+{3}・ダメージ耐性+{4}",
+   "th": "ที่ Lv. {0}: HP +{1} · โจมตี +{2} · ป้องกัน +{3} · ต้านความเสียหาย +{4}"
+  },
+  "Skill caps 30 → {0}": {
+   "ja": "スキル上限 30 → {0}",
+   "th": "เพดานสกิล 30 → {0}"
+  },
+  "Upgrading gives ALL heroes +{0} HP · +{1} ATK · +{2} DEF": {
+   "ja": "強化すると全英雄がHP+{0}・攻撃力+{1}・防御力+{2}",
+   "th": "อัปเกรดแล้วฮีโร่ทุกคนได้ HP +{0} · โจมตี +{1} · ป้องกัน +{2}"
+  },
+  "Upgraded skills (5★, skill Lv. 30)": {
+   "ja": "強化後のスキル（5★・スキルLv. 30）",
+   "th": "สกิลที่อัปเกรดแล้ว (5★ สกิล Lv. 30)"
+  },
+  "Weapon skills": {
+   "ja": "武器スキル",
+   "th": "สกิลอาวุธ"
+  },
+  "Shards": {
+   "ja": "欠片",
+   "th": "ชิ้นส่วน"
+  },
+  "Skill cap": {
+   "ja": "スキル上限",
+   "th": "เพดานสกิล"
+  },
+  "Specialty slot": {
+   "ja": "特技枠",
+   "th": "ช่องความชำนาญ"
+  },
+  "(40 with weapon)": {
+   "ja": "（武器ありで40）",
+   "th": "(40 เมื่อมีอาวุธ)"
+  },
+  "Story": {
+   "ja": "ストーリー",
+   "th": "เรื่องราว"
+  },
+  "Star progression": {
+   "ja": "★の進み方",
+   "th": "ความก้าวหน้าดาว"
+  },
+  "Hero EXP uses the client's own formula": {
+   "ja": "英雄EXPはゲームの計算式どおりです",
+   "th": "EXP ฮีโร่ใช้สูตรเดียวกับเกม"
+  },
+  "Extra HP a UR hero gets from levels compared with other heroes: about 46% at level 1, falling to 0% at level 65": {
+   "ja": "UR英雄がほかの英雄よりレベルで多く得るHP：レベル1で約46%、レベル65で0%になります",
+   "th": "HP พิเศษที่ฮีโร่ UR ได้จากเลเวลเทียบกับฮีโร่อื่น: ราว 46% ที่เลเวล 1 ลดเหลือ 0% ที่เลเวล 65"
+  },
+  "Lv {0}: UR +{1}% HP from levels": {
+   "ja": "Lv {0}：レベルによるHP UR +{1}%",
+   "th": "Lv {0}: UR ได้ HP จากเลเวล +{1}%"
+  },
+  "+{0}% at Lv 1": {
+   "ja": "Lv 1で+{0}%",
+   "th": "+{0}% ที่ Lv 1"
+  },
+  "Lv 65: no difference": {
+   "ja": "Lv 65：差なし",
+   "th": "Lv 65: ไม่ต่างกัน"
+  },
+  "Extra HP (and ATK/DEF) a UR hero gets from levelling, compared with SSR and SR heroes. From Lv 65 levels give everyone the same, so base stats decide. 0 → 5 stars costs {0} shards. Skill books per skill: UR {1} to Lv 30 ({2} to Lv 40 with a weapon), SSR {3}.": {
+   "ja": "UR英雄がSSR・SR英雄よりレベルアップで多く得るHP（攻撃力・防御力も）。Lv 65からは全員同じなので、基礎ステータスで差がつきます。0 → 5★の欠片は{0}個。スキルブックはスキル1つにつき、URはLv 30まで{1}冊（武器ありでLv 40まで{2}冊）、SSRは{3}冊。",
+   "th": "HP (และโจมตี/ป้องกัน) พิเศษที่ฮีโร่ UR ได้จากการอัปเลเวลเทียบกับ SSR และ SR ตั้งแต่ Lv 65 ทุกคนได้เท่ากัน จึงตัดสินที่ค่าพื้นฐาน 0 → 5 ดาวใช้ {0} ชิ้นส่วน หนังสือสกิลต่อสกิล: UR {1} เล่มถึง Lv 30 ({2} เล่มถึง Lv 40 เมื่อมีอาวุธ) SSR {3} เล่ม"
+  },
+  "client 1.44.05 (catalog V202612221423): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; skill values, icons and squad rules from HeroSkillDes, HeroInfo, HeroCamp and HeroCampAttr of catalog V202612221423": {
+   "ja": "クライアント1.44.05（カタログV202612221423）：HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*。スキル値・アイコン・小隊ルールはカタログV202612221423のHeroSkillDes, HeroInfo, HeroCamp, HeroCampAttr",
+   "th": "ไคลเอนต์ 1.44.05 (แค็ตตาล็อก V202612221423): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive* ค่าสกิล ไอคอน และกฎทีมจาก HeroSkillDes, HeroInfo, HeroCamp และ HeroCampAttr ของแค็ตตาล็อก V202612221423"
+  },
+  "lang_hero_en.json from client catalog V202612221423": {
+   "ja": "カタログV202612221423のlang_hero_en.json",
+   "th": "lang_hero_en.json จากแค็ตตาล็อก V202612221423"
+  },
+  "UI_HeroSkill, UI_HeroIcon and UI_Hero sprite atlases from client catalog V202610032200": {
+   "ja": "カタログV202610032200のUI_HeroSkill, UI_HeroIcon, UI_Hero画像",
+   "th": "ภาพ UI_HeroSkill, UI_HeroIcon และ UI_Hero จากแค็ตตาล็อก V202610032200"
+  },
+  "Skill values use the client's own formula, (starBase + starGrow × skill level) × star factor, at each star's skill-level cap. The pre-antidote crossbow Nora (#10011) is omitted: the client replaces her with Awakened Nora.": {
+   "ja": "スキル値はゲームの計算式（starBase + starGrow × スキルレベル）× ★係数で、各★のスキル上限レベルのものです。解毒前のクロスボウのノラ（#10011）は、覚醒ノラに置き換わるため載せていません。",
+   "th": "ค่าสกิลใช้สูตรของเกม (starBase + starGrow × เลเวลสกิล) × ตัวคูณดาว ที่เพดานเลเวลสกิลของแต่ละดาว ไม่รวมนอร่าหน้าไม้ก่อนได้ยาถอนพิษ (#10011) เพราะเกมเปลี่ยนเป็นนอร่าที่ปลุกพลังแล้ว"
+  },
+  "Everything runs in your browser.": {
+   "ja": "すべてブラウザ内で動作します。",
+   "th": "ทุกอย่างทำงานในเบราว์เซอร์ของคุณ"
+  },
+  "Source on GitHub": {
+   "ja": "GitHubのソース",
+   "th": "ซอร์สบน GitHub"
+  },
+  "front": {
+   "ja": "前",
+   "th": "หน้า"
+  },
+  "#{0} of {1} heroes": {
+   "ja": "英雄{1}人中{0}位",
+   "th": "อันดับ {0} จาก {1} ฮีโร่"
+  },
+  "Exclusive weapons": {
+   "ja": "専用武器"
+  },
+  "Unnamed": {
+   "ja": "名称なし",
+   "th": "ไม่มีชื่อ"
+  },
+  "Unnamed skill": {
+   "ja": "名称のないスキル",
+   "th": "สกิลไม่มีชื่อ"
+  },
+  "No description in the client.": {
+   "ja": "クライアントに説明がありません。",
+   "th": "ไม่มีคำอธิบายในไฟล์เกม"
+  },
+  "Scatter of base HP against base ATK for {0} heroes": {
+   "ja": "英雄{0}人の基礎HPと基礎攻撃力の散布図",
+   "th": "แผนภาพ HP พื้นฐานเทียบกับโจมตีพื้นฐานของฮีโร่ {0} คน"
+  },
+  "Base HP →": {
+   "ja": "基礎HP →",
+   "th": "HP พื้นฐาน →"
+  },
+  "Base ATK →": {
+   "ja": "基礎攻撃力 →",
+   "th": "โจมตีพื้นฐาน →"
+  },
+  "Damage mix: {0} Physical, {1} Radiation.": {
+   "ja": "ダメージの内訳：物理{0}、放射線{1}。",
+   "th": "สัดส่วนความเสียหาย: กายภาพ {0} รังสี {1}"
+  },
+  "The game says: put Frontline (Defense) heroes in front.": {
+   "ja": "ゲームの説明：前列（防御）の英雄は前に置きましょう。",
+   "th": "เกมบอกว่า: วางฮีโร่แถวหน้า (ป้องกัน) ไว้ข้างหน้า"
+  },
+  "Z Route Heroes": {
+   "ja": "Z Route 英雄",
+   "th": "ฮีโร่ Z Route"
+  },
+  "Monroe's [Barrage Amplification] can stack {0} times (one per Warrior). The rocket bonus needs 4.": {
+   "ja": "モンローの弾幕増幅は{0}回まで重なります（戦士1人につき1回）。ロケットのボーナスには4回必要です。",
+   "th": "[เสริมห่ากระสุน] ของมอนโรซ้อนได้ {0} ครั้ง (นักรบคนละ 1) โบนัสจรวดต้องมี 4"
+  },
+  "Leah starts with {0} [Radiation Charge] stacks (2 per Tactical hero, max 10).": {
+   "ja": "リアは放射線チャージ{0}スタックで始まります（戦術英雄1人につき2、最大10）。",
+   "th": "ลีอาห์เริ่มด้วยชาร์จรังสี {0} สแต็ก (ฮีโร่ยุทธวิธีคนละ 2 สูงสุด 10)"
+  },
+  "Yana's [Overload Charge] cap: {0} stacks (3 per Assault hero, max 15).": {
+   "ja": "ヤナの過負荷チャージの上限：{0}スタック（突撃英雄1人につき3、最大15）。",
+   "th": "เพดานชาร์จโอเวอร์โหลดของยานา: {0} สแต็ก (ฮีโร่จู่โจมคนละ 3 สูงสุด 15)"
+  },
+  "1 hero has skills that mostly work against monsters: great for zombies and rallies, weaker in PvP.": {
+   "ja": "モンスター相手が中心のスキルを持つ英雄が1人います。ゾンビや集結には強力ですが、PvPでは弱めです。",
+   "th": "มีฮีโร่ 1 คนที่สกิลเน้นมอนสเตอร์ เก่งกับซอมบี้และรวมพล แต่อ่อนใน PvP"
+  },
+  "1 gathering hero (weak in combat). Use it for gathering marches.": {
+   "ja": "採集向きの英雄が1人います（戦闘は苦手）。採集部隊で使いましょう。",
+   "th": "มีฮีโร่สายเก็บเกี่ยว 1 คน (สู้ไม่เก่ง) ใช้กับทัพเก็บเกี่ยว"
+  },
+  "Exclusive Weapons & Honor Wall": {
+   "ja": "専用武器と栄誉の壁",
+   "th": "อาวุธเฉพาะตัวและกำแพงเกียรติยศ"
+  },
+  "Outfits & Weapons": {
+   "ja": "衣装と武器",
+   "th": "ชุดและอาวุธ"
+  },
+  "Configured in HeroAppearance (live catalog V202612221423). Attribute bonuses apply to all heroes. Client-artwork-only entries do not yet have a stat row in HeroAppearance.": {
+   "ja": "ライブカタログV202612221423のHeroAppearanceに登録済みの衣装です。ボーナスは全英雄に効きます。画像だけのものは、まだHeroAppearanceに数値がありません。",
+   "th": "ชุดที่ตั้งค่าไว้ใน HeroAppearance (แค็ตตาล็อก V202612221423) โบนัสมีผลกับฮีโร่ทุกคน รายการที่มีแต่ภาพยังไม่มีค่าสถานะใน HeroAppearance"
+  },
+  "Client artwork only (unreleased)": {
+   "ja": "画像のみ（未実装）",
+   "th": "มีแต่ภาพ (ยังไม่เปิดตัว)"
+  },
+  "Loading outfits…": {
+   "ja": "衣装を読み込み中…",
+   "th": "กำลังโหลดชุด…"
+  },
+  "Weapon appearance": {
+   "ja": "武器の見た目",
+   "th": "รูปลักษณ์อาวุธ"
+  },
+  "Not in HeroAppearance table yet": {
+   "ja": "HeroAppearanceの表にまだありません",
+   "th": "ยังไม่อยู่ในตาราง HeroAppearance"
+  },
+  "Could not load outfit data.": {
+   "ja": "衣装データを読み込めませんでした。",
+   "th": "โหลดข้อมูลชุดไม่ได้"
+  },
+  "Z Route Hero EXP": {
+   "ja": "Z Route 英雄EXP",
+   "th": "EXP ฮีโร่ Z Route"
+  },
+  "Z Route: Redemption Hero EXP calculator from the game's level table: EXP per level, HQ level caps, EXP chests and Alliance Competition points.": {
+   "ja": "ゲームのレベル表から作ったZ Route: Redemptionの英雄EXP計算機：レベルごとのEXP、基地レベルの上限、EXP宝箱、ギルド対抗戦のポイント。",
+   "th": "เครื่องคำนวณ EXP ฮีโร่ Z Route: Redemption จากตารางเลเวลของเกม: EXP ต่อเลเวล เพดานตามฐาน หีบ EXP และแต้มการดวลพันธมิตร"
+  },
+  "Exact costs from the game's hero level table. Hero level is capped at HQ level × {0}.": {
+   "ja": "ゲームの英雄レベル表どおりの正確な費用です。英雄レベルの上限は基地レベル×{0}です。",
+   "th": "ค่าใช้จ่ายตรงตามตารางเลเวลฮีโร่ของเกม เลเวลฮีโร่สูงสุด = เลเวลฐาน × {0}"
+  },
+  "Calculator inputs": {
+   "ja": "入力",
+   "th": "ช่องกรอก"
+  },
+  "From level": {
+   "ja": "開始レベル",
+   "th": "จากเลเวล"
+  },
+  "From level down": {
+   "ja": "開始レベルを下げる",
+   "th": "ลดเลเวลเริ่มต้น"
+  },
+  "From level up": {
+   "ja": "開始レベルを上げる",
+   "th": "เพิ่มเลเวลเริ่มต้น"
+  },
+  "To level": {
+   "ja": "目標レベル",
+   "th": "ถึงเลเวล"
+  },
+  "To level down": {
+   "ja": "目標レベルを下げる",
+   "th": "ลดเลเวลเป้าหมาย"
+  },
+  "To level up": {
+   "ja": "目標レベルを上げる",
+   "th": "เพิ่มเลเวลเป้าหมาย"
+  },
+  "for chest sizes": {
+   "ja": "宝箱の中身の計算用",
+   "th": "ใช้คำนวณขนาดหีบ"
+  },
+  "HQ level down": {
+   "ja": "基地レベルを下げる",
+   "th": "ลดเลเวลฐาน"
+  },
+  "HQ level up": {
+   "ja": "基地レベルを上げる",
+   "th": "เพิ่มเลเวลฐาน"
+  },
+  "Points Buff research": {
+   "ja": "ポイントバフの研究",
+   "th": "วิจัยโบนัสคะแนน"
+  },
+  "Alliance Competition tree": {
+   "ja": "ギルド対抗戦ツリー",
+   "th": "สายการดวลพันธมิตร"
+  },
+  "Points Buff down": {
+   "ja": "ポイントバフを下げる",
+   "th": "ลดโบนัสคะแนน"
+  },
+  "Points Buff up": {
+   "ja": "ポイントバフを上げる",
+   "th": "เพิ่มโบนัสคะแนน"
+  },
+  "Lv {0} (HQ {1})": {
+   "ja": "Lv {0}（基地{1}）",
+   "th": "Lv {0} (ฐาน {1})"
+  },
+  "Lv {0}: max with HQ {1}": {
+   "ja": "Lv {0}：基地{1}での上限",
+   "th": "Lv {0}: สูงสุดเมื่อฐาน {1}"
+  },
+  "EXP items needed": {
+   "ja": "必要なEXPアイテム",
+   "th": "ไอเทม EXP ที่ต้องใช้"
+  },
+  "Alliance Competition points": {
+   "ja": "ギルド対抗戦のポイント",
+   "th": "แต้มการดวลพันธมิตร"
+  },
+  "EXP to reach each level": {
+   "ja": "各レベルに必要なEXP",
+   "th": "EXP ที่ใช้ถึงแต่ละเลเวล"
+  },
+  "Highlighted: your range": {
+   "ja": "強調表示：選んだ範囲",
+   "th": "ที่เน้นไว้: ช่วงของคุณ"
+  },
+  "HQ level caps and chests": {
+   "ja": "基地レベルの上限と宝箱",
+   "th": "เพดานตามเลเวลฐานและหีบ"
+  },
+  "Tap a row to plan Lv {0} → cap": {
+   "ja": "行をタップするとLv {0} → 上限を計算",
+   "th": "แตะแถวเพื่อวางแผน Lv {0} → เพดาน"
+  },
+  "Level by level": {
+   "ja": "レベル別",
+   "th": "ทีละเลเวล"
+  },
+  "Rows to show": {
+   "ja": "表示する行",
+   "th": "แถวที่แสดง"
+  },
+  "Every {0}": {
+   "ja": "{0}ごと",
+   "th": "ทุก {0}"
+  },
+  "HQ caps": {
+   "ja": "基地の上限",
+   "th": "เพดานตามฐาน"
+  },
+  "My range": {
+   "ja": "選んだ範囲",
+   "th": "ช่วงของฉัน"
+  },
+  "Sources: HeroLevel (EXP per level), BFCastleBase (hero level cap per HQ), CastleBox (Hero EXP chest contents), Item, PointSource and ActivityTarget (Alliance Competition) from client catalog V{0}.": {
+   "ja": "出典：HeroLevel（レベルごとのEXP）、BFCastleBase（基地ごとの英雄レベル上限）、CastleBox（英雄EXP宝箱の中身）、Item、PointSource、ActivityTarget（ギルド対抗戦）。カタログV{0}。",
+   "th": "ที่มา: HeroLevel (EXP ต่อเลเวล), BFCastleBase (เพดานเลเวลฮีโร่ตามฐาน), CastleBox (ของในหีบ EXP ฮีโร่), Item, PointSource และ ActivityTarget (การดวลพันธมิตร) จากแค็ตตาล็อก V{0}"
+  },
+  "The EXP table goes to Lv {0}, but HQ currently stops at {1}, which caps heroes at Lv {2}.": {
+   "ja": "EXP表はLv {0}までありますが、基地は今のところ{1}までなので、英雄の上限はLv {2}です。",
+   "th": "ตาราง EXP มีถึง Lv {0} แต่ฐานตอนนี้สูงสุด {1} ฮีโร่จึงสูงสุด Lv {2}"
+  },
+  "{0} billion": {
+   "ja": "{0}B",
+   "th": "{0} พันล้าน"
+  },
+  "{0} million": {
+   "ja": "{0}百万",
+   "th": "{0} ล้าน"
+  },
+  "{0} thousand": {
+   "ja": "{0}千",
+   "th": "{0} พัน"
+  },
+  "Lv {0} is not reachable yet: HQ stops at {1} (Lv {2})": {
+   "ja": "Lv {0}にはまだ届きません：基地は{1}まで（Lv {2}）",
+   "th": "ยังไปไม่ถึง Lv {0}: ฐานสูงสุด {1} (Lv {2})"
+  },
+  "Needs HQ {0}": {
+   "ja": "基地{0}が必要",
+   "th": "ต้องมีฐาน {0}"
+  },
+  "Per hero": {
+   "ja": "英雄1人あたり",
+   "th": "ต่อฮีโร่"
+  },
+  "All heroes": {
+   "ja": "全英雄",
+   "th": "ฮีโร่ทั้งหมด"
+  },
+  "Last level costs": {
+   "ja": "最後のレベルの費用",
+   "th": "ค่าใช้จ่ายเลเวลสุดท้าย"
+  },
+  "Share of Lv {0} → {1}": {
+   "ja": "Lv {0} → {1}に占める割合",
+   "th": "สัดส่วนของ Lv {0} → {1}"
+  },
+  "per hero": {
+   "ja": "英雄1人あたり",
+   "th": "ต่อฮีโร่"
+  },
+  "Chest sizes at HQ {0}": {
+   "ja": "基地{0}での宝箱の中身",
+   "th": "ขนาดหีบที่ฐาน {0}"
+  },
+  "{0} EXP each": {
+   "ja": "1個{0} EXP",
+   "th": "{0} EXP ต่อชิ้น"
+  },
+  "Using this EXP on the hero day (day {0}) earns about {1} points: {2} point per {3} Hero EXP{4}.": {
+   "ja": "英雄の日（{0}日目）にこのEXPを使うと約{1}ポイント：英雄EXP{3}ごとに{2}ポイント{4}。",
+   "th": "ใช้ EXP นี้ในวันฮีโร่ (วันที่ {0}) ได้ราว {1} แต้ม: {2} แต้มต่อ EXP ฮีโร่ {3}{4}"
+  },
+  ", +{0}% from Points Buff Lv {1}": {
+   "ja": "、ポイントバフLv {1}で+{0}%",
+   "th": ", +{0}% จากโบนัสคะแนน Lv {1}"
+  },
+  "HQ": {
+   "ja": "基地",
+   "th": "ฐาน"
+  },
+  "Hero cap": {
+   "ja": "英雄の上限",
+   "th": "เพดานฮีโร่"
+  },
+  "EXP to cap": {
+   "ja": "上限までのEXP",
+   "th": "EXP ถึงเพดาน"
+  },
+  "Last {0} levels": {
+   "ja": "最後の{0}レベル",
+   "th": "{0} เลเวลสุดท้าย"
+  },
+  "Not in game": {
+   "ja": "未実装",
+   "th": "ยังไม่มีในเกม"
+  },
+  "The EXP table continues to Lv {0}, but no HQ level unlocks it yet.": {
+   "ja": "EXP表はLv {0}まで続きますが、解放できる基地レベルがまだありません。",
+   "th": "ตาราง EXP ต่อไปถึง Lv {0} แต่ยังไม่มีเลเวลฐานที่ปลดล็อก"
+  },
+  "HQ needed": {
+   "ja": "必要な基地",
+   "th": "ฐานที่ต้องใช้"
+  },
+  "EXP for level": {
+   "ja": "そのレベルのEXP",
+   "th": "EXP ของเลเวล"
+  },
+  "Total from Lv {0}": {
+   "ja": "Lv {0}からの合計",
+   "th": "รวมตั้งแต่ Lv {0}"
+  },
+  "% of Lv {0}": {
+   "ja": "Lv {0}に対する%",
+   "th": "% ของ Lv {0}"
+  },
+  "Total Hero EXP from level 1 rises steeply after level 100; reaching level 150 takes {0} EXP": {
+   "ja": "レベル1からの英雄EXP合計は、レベル100を過ぎると急に増え、レベル150までに{0} EXPかかります",
+   "th": "EXP ฮีโร่รวมจากเลเวล 1 พุ่งสูงหลังเลเวล 100 ถึงเลเวล 150 ใช้ {0} EXP"
+  },
+  "Total Hero EXP from level {0} rises steeply after level {1}; reaching level {2} takes {3}B EXP": {
+   "ja": "レベル{0}からの英雄EXP合計は、レベル{1}を過ぎると急に増え、レベル{2}までに{3}B EXPかかります",
+   "th": "EXP ฮีโร่รวมจากเลเวล {0} พุ่งสูงหลังเลเวล {1} ถึงเลเวล {2} ใช้ {3}B EXP"
+  },
+  "not in game": {
+   "ja": "未実装",
+   "th": "ยังไม่มีในเกม"
+  },
+  "Lv {0} · {1} EXP total": {
+   "ja": "Lv {0}・合計{1} EXP",
+   "th": "Lv {0} · รวม {1} EXP"
+  },
+  "+{0} for this level": {
+   "ja": "このレベルで+{0}",
+   "th": "+{0} สำหรับเลเวลนี้"
+  },
+  "R Hero EXP Chest ({0}K EXP each)": {
+   "ja": "R 英雄EXP宝箱（1個{0}K EXP）",
+   "th": "หีบ EXP ฮีโร่ R (ชิ้นละ {0}K EXP)"
+  },
+  "SR Hero EXP Chest ({0}K EXP each)": {
+   "ja": "SR 英雄EXP宝箱（1個{0}K EXP）",
+   "th": "หีบ EXP ฮีโร่ SR (ชิ้นละ {0}K EXP)"
+  },
+  "SR Hero EXP Chest ({0}M EXP each)": {
+   "ja": "SR 英雄EXP宝箱（1個{0}M EXP）",
+   "th": "หีบ EXP ฮีโร่ SR (ชิ้นละ {0}M EXP)"
+  },
+  "SSR Hero EXP Chest ({0}M EXP each)": {
+   "ja": "SSR 英雄EXP宝箱（1個{0}M EXP）",
+   "th": "หีบ EXP ฮีโร่ SSR (ชิ้นละ {0}M EXP)"
+  },
+  "UR Hero EXP Chest ({0}M EXP each)": {
+   "ja": "UR 英雄EXP宝箱（1個{0}M EXP）",
+   "th": "หีบ EXP ฮีโร่ UR (ชิ้นละ {0}M EXP)"
+  },
+  "Using this EXP on the hero day (day {0}) earns about": {
+   "ja": "英雄の日（{0}日目）にこのEXPを使うと約",
+   "th": "ใช้ EXP นี้ในวันฮีโร่ (วันที่ {0}) ได้ราว"
+  },
+  "points: {0} point per {1} Hero EXP.": {
+   "ja": "ポイント：英雄EXP{1}ごとに{0}ポイント。",
+   "th": "แต้ม: {0} แต้มต่อ EXP ฮีโร่ {1}"
+  },
+  "{0}K Battle EXP ({1} EXP each)": {
+   "ja": "戦闘EXP {0}K（1個{1} EXP）",
+   "th": "EXP การรบ {0}K (ชิ้นละ {1} EXP)"
+  },
+  "Copy summary": {
+   "ja": "概要をコピー",
+   "th": "คัดลอกสรุป"
+  },
+  "Copy a shareable URL with all trees and research speed": {
+   "ja": "全ツリーと研究速度を含む共有URLをコピー",
+   "th": "คัดลอกลิงก์แชร์ที่รวมทุกสายและความเร็ววิจัย"
+  },
+  "Plan link copied": {
+   "ja": "計画のリンクをコピーしました",
+   "th": "คัดลอกลิงก์แผนแล้ว"
+  },
+  "Could not create a plan link. Export JSON instead.": {
+   "ja": "計画のリンクを作れませんでした。代わりにJSONを書き出してください。",
+   "th": "สร้างลิงก์แผนไม่ได้ โปรดส่งออก JSON แทน"
+  },
+  "Shared plan loaded. Use Save plan to keep a named copy.": {
+   "ja": "共有された計画を読み込みました。「計画を保存」で名前をつけて残せます。",
+   "th": "โหลดแผนที่แชร์แล้ว ใช้ “บันทึกแผน” เพื่อเก็บสำเนาพร้อมชื่อ"
+  },
+  "Could not open this plan link. The active plan was not changed.": {
+   "ja": "この計画のリンクを開けませんでした。今の計画はそのままです。",
+   "th": "เปิดลิงก์แผนนี้ไม่ได้ แผนปัจจุบันไม่เปลี่ยน"
+  },
+  "Saved plans": {
+   "ja": "保存した計画",
+   "th": "แผนที่บันทึกไว้"
+  },
+  "Plan name": {
+   "ja": "計画の名前",
+   "th": "ชื่อแผน"
+  },
+  "My research plan": {
+   "ja": "自分の研究計画",
+   "th": "แผนวิจัยของฉัน"
+  },
+  "Save plan": {
+   "ja": "計画を保存",
+   "th": "บันทึกแผน"
+  },
+  "Load plan": {
+   "ja": "計画を読み込む",
+   "th": "โหลดแผน"
+  },
+  "Delete plan": {
+   "ja": "計画を削除",
+   "th": "ลบแผน"
+  },
+  "No saved plans": {
+   "ja": "保存した計画はありません",
+   "th": "ไม่มีแผนที่บันทึกไว้"
+  },
+  "Plan saved": {
+   "ja": "計画を保存しました",
+   "th": "บันทึกแผนแล้ว"
+  },
+  "Plan loaded": {
+   "ja": "計画を読み込みました",
+   "th": "โหลดแผนแล้ว"
+  },
+  "Plan exported": {
+   "ja": "計画を書き出しました",
+   "th": "ส่งออกแผนแล้ว"
+  },
+  "Saved plan deleted": {
+   "ja": "保存した計画を削除しました",
+   "th": "ลบแผนที่บันทึกแล้ว"
+  },
+  "Could not load the plan.": {
+   "ja": "計画を読み込めませんでした。",
+   "th": "โหลดแผนไม่ได้"
+  },
+  "Could not export the plan.": {
+   "ja": "計画を書き出せませんでした。",
+   "th": "ส่งออกแผนไม่ได้"
+  },
+  "Saved plans could not be read.": {
+   "ja": "保存した計画を読み取れませんでした。",
+   "th": "อ่านแผนที่บันทึกไว้ไม่ได้"
+  },
+  "Overwrite the saved plan with this name?": {
+   "ja": "この名前の保存済み計画を上書きしますか？",
+   "th": "เขียนทับแผนชื่อนี้หรือไม่?"
+  },
+  "Replace the active plan? Save or export it first to keep a backup.": {
+   "ja": "今の計画を置き換えますか？残したい場合は先に保存か書き出しをしてください。",
+   "th": "แทนที่แผนปัจจุบันหรือไม่? บันทึกหรือส่งออกก่อนหากต้องการสำรอง"
+  },
+  "Delete this saved plan? The active plan will not change.": {
+   "ja": "この保存済み計画を削除しますか？今の計画は変わりません。",
+   "th": "ลบแผนที่บันทึกนี้หรือไม่? แผนปัจจุบันจะไม่เปลี่ยน"
+  },
+  "Could not save the plan. Export a file for backup.": {
+   "ja": "計画を保存できませんでした。バックアップ用にファイルを書き出してください。",
+   "th": "บันทึกแผนไม่ได้ โปรดส่งออกไฟล์สำรอง"
+  },
+  "Plan imported. Use Save plan to keep a named copy.": {
+   "ja": "計画を取り込みました。「計画を保存」で名前をつけて残せます。",
+   "th": "นำเข้าแผนแล้ว ใช้ “บันทึกแผน” เพื่อเก็บสำเนาพร้อมชื่อ"
+  },
+  "Import failed. Choose a valid research plan JSON file (up to 1 MB).": {
+   "ja": "取り込めませんでした。有効な研究計画のJSONファイル（1 MBまで）を選んでください。",
+   "th": "นำเข้าไม่สำเร็จ เลือกไฟล์ JSON แผนวิจัยที่ถูกต้อง (ไม่เกิน 1 MB)"
+  },
+  "Save all trees and research speed together. Export a JSON file to back up or transfer a plan.": {
+   "ja": "全ツリーと研究速度をまとめて保存します。バックアップや移行にはJSONを書き出してください。",
+   "th": "บันทึกทุกสายและความเร็ววิจัยพร้อมกัน ส่งออกไฟล์ JSON เพื่อสำรองหรือย้ายแผน"
+  },
+  "Upgrade effect": {
+   "ja": "強化の効果",
+   "th": "ผลการอัปเกรด"
+  },
+  "Unlocks T10 Soldier Training": {
+   "ja": "T10兵士の訓練を解放",
+   "th": "ปลดล็อกการฝึกทหาร T10"
+  },
+  "Effect not available in the source data.": {
+   "ja": "元データに効果がありません。",
+   "th": "ไม่มีข้อมูลผลในต้นฉบับ"
+  },
+  "Z Route Research": {
+   "ja": "Z Route 研究",
+   "th": "วิจัย Z Route"
+  },
+  "Z Route: Redemption research trees laid out like the in-game Institute, with costs, Research Data, times, benefits and a level planner.": {
+   "ja": "ゲーム内の研究所と同じ配置のZ Route: Redemption研究ツリー。費用、研究資料、時間、効果、レベル計画つき。",
+   "th": "สายวิจัย Z Route: Redemption จัดวางเหมือนสถาบันในเกม พร้อมค่าใช้จ่าย ข้อมูลวิจัย เวลา ผล และตัววางแผนเลเวล"
+  },
+  "Your plan is saved in this browser only.": {
+   "ja": "計画はこのブラウザだけに保存されます。",
+   "th": "แผนถูกบันทึกในเบราว์เซอร์นี้เท่านั้น"
+  },
+  "Layout, names, icons and unlock rules: CollegeTechType and CollegeTech (client catalog V{0}). Costs, times, Research Data, prerequisites and benefits: client tables {1} (data/progression.json). Research time shown = base time ÷ ({2} + speed bonus).": {
+   "ja": "配置・名称・アイコン・解放条件：CollegeTechTypeとCollegeTech（カタログV{0}）。費用・時間・研究資料・前提・効果：クライアント表{1}（data/progression.json）。表示の研究時間＝基本時間÷（{2}＋速度ボーナス）。",
+   "th": "การจัดวาง ชื่อ ไอคอน และเงื่อนไขปลดล็อก: CollegeTechType และ CollegeTech (แค็ตตาล็อก V{0}) ค่าใช้จ่าย เวลา ข้อมูลวิจัย เงื่อนไข และผล: ตารางไคลเอนต์ {1} (data/progression.json) เวลาที่แสดง = เวลาพื้นฐาน ÷ ({2} + โบนัสความเร็ว)"
+  },
+  "Every Institute tree laid out as in the game. Tap a tech to plan its levels.": {
+   "ja": "研究所の全ツリーをゲームと同じ配置で表示。技術をタップするとレベルを計画できます。",
+   "th": "ทุกสายของสถาบันจัดวางเหมือนในเกม แตะเทคโนโลยีเพื่อวางแผนเลเวล"
+  },
+  "Search techs": {
+   "ja": "技術を検索",
+   "th": "ค้นหาเทคโนโลยี"
+  },
+  "Search techs and benefits (e.g. march speed)": {
+   "ja": "技術や効果を検索（例：行軍速度）",
+   "th": "ค้นหาเทคโนโลยีและผล (เช่น ความเร็วเดินทัพ)"
+  },
+  "Search results": {
+   "ja": "検索結果",
+   "th": "ผลการค้นหา"
+  },
+  "Research trees": {
+   "ja": "研究ツリー",
+   "th": "สายวิจัย"
+  },
+  "Not planned": {
+   "ja": "未計画",
+   "th": "ยังไม่วางแผน"
+  },
+  "Planned": {
+   "ja": "計画済み",
+   "th": "วางแผนแล้ว"
+  },
+  "Badge: current → target / max": {
+   "ja": "バッジ：現在 → 目標 / 最大",
+   "th": "ป้าย: ปัจจุบัน → เป้าหมาย / สูงสุด"
+  },
+  "Plan cost": {
+   "ja": "計画の費用",
+   "th": "ค่าใช้จ่ายของแผน"
+  },
+  "This tree": {
+   "ja": "このツリー",
+   "th": "สายนี้"
+  },
+  "All trees": {
+   "ja": "全ツリー"
+  },
+  "Research speed bonus percent": {
+   "ja": "研究速度ボーナス（%）",
+   "th": "โบนัสความเร็ววิจัย (%)"
+  },
+  "Plan whole tree": {
+   "ja": "ツリー全体を計画",
+   "th": "วางแผนทั้งสาย"
+  },
+  "Reset tree": {
+   "ja": "ツリーをリセット",
+   "th": "รีเซ็ตสาย"
+  },
+  "Copy plan": {
+   "ja": "計画をコピー",
+   "th": "คัดลอกแผน"
+  },
+  "{0} trees": {
+   "ja": "{0}ツリー"
+  },
+  "{0} techs": {
+   "ja": "技術{0}個",
+   "th": "{0} เทคโนโลยี"
+  },
+  "{0} Research Data to max all": {
+   "ja": "すべて最大まで研究資料{0}",
+   "th": "ข้อมูลวิจัย {0} เพื่อเต็มทั้งหมด"
+  },
+  "{0} base time": {
+   "th": "เวลาพื้นฐาน {0}"
+  },
+  "Research Data to max this tree": {
+   "ja": "このツリーを最大にする研究資料",
+   "th": "ข้อมูลวิจัยเพื่อเต็มสายนี้"
+  },
+  "Base research time to max this tree": {
+   "ja": "このツリーを最大にする基本研究時間",
+   "th": "เวลาวิจัยพื้นฐานเพื่อเต็มสายนี้"
+  },
+  "{0} techs · {1} levels": {
+   "ja": "技術{0}個・{1}レベル",
+   "th": "{0} เทคโนโลยี · {1} เลเวล"
+  },
+  "Tap a tech in the tree to see its levels, costs and benefits and to plan it. The cost box adds up every planned level.": {
+   "ja": "ツリーの技術をタップすると、レベル・費用・効果が見られ、計画できます。費用欄は計画した全レベルの合計です。",
+   "th": "แตะเทคโนโลยีในสายเพื่อดูเลเวล ค่าใช้จ่าย ผล และวางแผน กล่องค่าใช้จ่ายรวมทุกเลเวลที่วางแผนไว้"
+  },
+  "This tech is newer than the cost tables in this site (client 1.44.05), so its costs are not shown.": {
+   "ja": "この技術はサイトの費用表（クライアント1.44.05）より新しいため、費用は表示されません。",
+   "th": "เทคโนโลยีนี้ใหม่กว่าตารางค่าใช้จ่ายในเว็บนี้ (ไคลเอนต์ 1.44.05) จึงไม่แสดงค่าใช้จ่าย"
+  },
+  "Current": {
+   "ja": "現在",
+   "th": "ปัจจุบัน"
+  },
+  "Current level down": {
+   "ja": "現在のレベルを下げる",
+   "th": "ลดเลเวลปัจจุบัน"
+  },
+  "Current level up": {
+   "ja": "現在のレベルを上げる",
+   "th": "เพิ่มเลเวลปัจจุบัน"
+  },
+  ", level {0} of {1}": {
+   "ja": "、レベル{0}/{1}",
+   "th": ", เลเวล {0} จาก {1}"
+  },
+  ", planned to {0}": {
+   "ja": "、{0}まで計画",
+   "th": ", วางแผนถึง {0}"
+  },
+  "Target": {
+   "ja": "目標",
+   "th": "เป้าหมาย"
+  },
+  "Target level down": {
+   "ja": "目標レベルを下げる",
+   "th": "ลดเลเวลเป้าหมาย"
+  },
+  "Target level": {
+   "th": "เลเวลเป้าหมาย"
+  },
+  "Target level up": {
+   "ja": "目標レベルを上げる",
+   "th": "เพิ่มเลเวลเป้าหมาย"
+  },
+  "Needs {0} Lv {1}": {
+   "ja": "{0} Lv {1}が必要",
+   "th": "ต้องมี {0} Lv {1}"
+  },
+  "(not planned)": {
+   "ja": "（未計画）",
+   "th": "(ยังไม่วางแผน)"
+  },
+  "Plan missing prerequisites": {
+   "ja": "足りない前提を計画に追加",
+   "th": "วางแผนเงื่อนไขที่ขาด"
+  },
+  "Max Lv {0}": {
+   "ja": "最大Lv {0}",
+   "th": "Lv สูงสุด {0}"
+  },
+  "max Lv {0}": {
+   "ja": "最大Lv {0}",
+   "th": "Lv สูงสุด {0}"
+  },
+  "Tech {0}": {
+   "ja": "技術{0}",
+   "th": "เทคโนโลยี {0}"
+  },
+  "Institute Lv {0} · Power +{1}": {
+   "ja": "研究所Lv {0}・戦力+{1}",
+   "th": "สถาบัน Lv {0} · พลังรบ +{1}"
+  },
+  "Prerequisites added to plan": {
+   "ja": "前提を計画に追加しました",
+   "th": "เพิ่มเงื่อนไขในแผนแล้ว"
+  },
+  "Whole tree planned": {
+   "ja": "ツリー全体を計画しました",
+   "th": "วางแผนทั้งสายแล้ว"
+  },
+  "Mark tree maxed": {
+   "ja": "ツリーを最大にする",
+   "th": "ทำเครื่องหมายสายเต็ม"
+  },
+  "Set every tech in this tree to its max level as already researched": {
+   "ja": "このツリーの全技術を研究済み（最大レベル）にする",
+   "th": "ตั้งทุกเทคโนโลยีในสายนี้เป็นเลเวลสูงสุดที่วิจัยแล้ว"
+  },
+  "Fully researched": {
+   "ja": "研究完了",
+   "th": "วิจัยครบแล้ว"
+  },
+  "Tree already fully researched": {
+   "ja": "このツリーはすでに研究完了です",
+   "th": "สายนี้วิจัยครบแล้ว"
+  },
+  "Mark every tech in {0} as fully researched? Current levels will be set to max.": {
+   "ja": "{0}の全技術を研究完了にしますか？現在のレベルが最大になります。",
+   "th": "ทำเครื่องหมายทุกเทคโนโลยีใน {0} ว่าวิจัยครบหรือไม่? เลเวลปัจจุบันจะเป็นสูงสุด"
+  },
+  "Tree marked as fully researched": {
+   "ja": "ツリーを研究完了にしました",
+   "th": "ทำเครื่องหมายสายว่าวิจัยครบแล้ว"
+  },
+  "Plan actions": {
+   "ja": "計画の操作",
+   "th": "จัดการแผน"
+  },
+  "Reset {0}? All current and target levels in this tree will be set to 0.": {
+   "ja": "{0}をリセットしますか？このツリーの現在と目標のレベルがすべて0になります。",
+   "th": "รีเซ็ต {0} หรือไม่? เลเวลปัจจุบันและเป้าหมายทั้งหมดในสายนี้จะเป็น 0"
+  },
+  "Tree is already empty": {
+   "ja": "ツリーはすでに空です",
+   "th": "สายนี้ว่างอยู่แล้ว"
+  },
+  "Tree reset": {
+   "ja": "ツリーをリセットしました",
+   "th": "รีเซ็ตสายแล้ว"
+  },
+  "Z Route research plan: {0}": {
+   "ja": "Z Route 研究計画：{0}",
+   "th": "แผนวิจัย Z Route: {0}"
+  },
+  "all trees": {
+   "ja": "全ツリー"
+  },
+  "• Nothing planned": {
+   "ja": "・計画なし",
+   "th": "• ยังไม่มีแผน"
+  },
+  "Plan copied": {
+   "ja": "計画をコピーしました",
+   "th": "คัดลอกแผนแล้ว"
+  },
+  "No matches": {
+   "ja": "該当なし",
+   "th": "ไม่พบผลลัพธ์"
+  },
+  "Institute Lv. {0}": {
+   "ja": "研究所Lv. {0}",
+   "th": "สถาบัน Lv. {0}"
+  },
+  "Institute Lv {0}": {
+   "ja": "研究所Lv {0}",
+   "th": "สถาบัน Lv {0}"
+  },
+  "{0} {1}% complete": {
+   "ja": "{0} {1}%完了",
+   "th": "{0} สำเร็จ {1}%"
+  },
+  "Monthly Card purchased": {
+   "ja": "月間カード購入済み",
+   "th": "ซื้อบัตรรายเดือนแล้ว"
+  },
+  "Early (HQ {0})": {
+   "ja": "序盤（基地{0}）",
+   "th": "ช่วงต้น (ฐาน {0})"
+  },
+  "Endgame (HQ {0})": {
+   "ja": "終盤（基地{0}）",
+   "th": "ช่วงท้าย (ฐาน {0})"
+  },
+  "Max (HQ {0})": {
+   "ja": "最大（基地{0}）",
+   "th": "สูงสุด (ฐาน {0})"
+  },
+  "Mid (HQ {0})": {
+   "ja": "中盤（基地{0}）",
+   "th": "ช่วงกลาง (ฐาน {0})"
+  },
+  "Active / Spend / Total Power weights = {0}": {
+   "ja": "発動／消費／合計戦力の重み = {0}"
+  },
+  "Selected producer levels only · client costs": {
+   "ja": "選んだ生産施設のレベルのみ・クライアントの費用",
+   "th": "เฉพาะเลเวลโรงผลิตที่เลือก · ค่าใช้จ่ายจากไคลเอนต์"
+  },
+  "HQ {0}": {
+   "ja": "基地{0}",
+   "th": "ฐาน {0}"
+  },
+  "HQ {0}–{1}": {
+   "ja": "基地{0}～{1}",
+   "th": "ฐาน {0}–{1}"
+  },
+  "Exclusive Weapons & Wall of Honor · ZR:Reference": {
+   "ja": "専用武器と栄誉の壁 · ZR:Reference"
+  },
+  "Hero weapon & skill cap": {
+   "ja": "英雄の武器とスキル上限",
+   "th": "อาวุธฮีโร่และเพดานสกิล"
+  },
+  "Shards / Lv (Extra)": {
+   "ja": "欠片/Lv（追加）",
+   "th": "ชิ้นส่วน / Lv (พิเศษ)"
+  },
+  "Weapon skills & unlocks": {
+   "ja": "武器スキルと解放",
+   "th": "สกิลอาวุธและการปลดล็อก"
+  },
+  "Exclusive Weapons & Honor Wall →": {
+   "ja": "専用武器と栄誉の壁 →",
+   "th": "อาวุธเฉพาะตัวและกำแพงเกียรติยศ →"
+  },
+  "Hero Gear Planner · ZR:Reference": {
+   "ja": "英雄装備プランナー · ZR:Reference"
+  },
+  "Resource requirements": {
+   "ja": "必要な資源",
+   "th": "ทรัพยากรที่ต้องใช้"
+  },
+  "Who should get this piece?": {
+   "ja": "この装備は誰に渡す？",
+   "th": "ใครควรได้ชิ้นนี้?"
+  },
+  "Choose hero · Front {0}": {
+   "ja": "英雄を選ぶ・前列{0}",
+   "th": "เลือกฮีโร่ · แถวหน้า {0}"
+  },
+  "Front {0}": {
+   "ja": "前列{0}",
+   "th": "แถวหน้า {0}"
+  },
+  "{0}% physical": {
+   "ja": "物理{0}%",
+   "th": "กายภาพ {0}%"
+  },
+  "+{0}% speed · tree": {
+   "ja": "速度+{0}%・ツリー"
+  },
+  "Lv.{0} · Active": {
+   "ja": "Lv.{0}・発動中"
+  },
+  "Research ({0} Trees)": {
+   "ja": "研究（{0}ツリー）"
+  },
+  "Tier #{0}": {
+   "ja": "第{0}段階"
+  },
+  "Buffs / Role": {
+   "ja": "バフ／役割",
+   "th": "บัฟ / บทบาท"
+  },
+  "{0} squads · Def {1}": {
+   "ja": "小隊{0}・防御{1}",
+   "th": "{0} ทีม · ป้องกัน {1}"
+  },
+  "Copied to clipboard": {
+   "th": "คัดลอกแล้ว"
+  },
+  "No promo codes found": {
+   "th": "ไม่พบโค้ด"
+  },
+  "Unused": {
+   "th": "ยังไม่ใช้"
+  },
+  "Used": {
+   "th": "ใช้แล้ว"
+  },
+  "{0} unused": {
+   "th": "ยังไม่ใช้ {0}"
+  },
+  "Doomsday Expedition ({0} Stages)": {
+   "th": "สำรวจวันสิ้นโลก ({0} ด่าน)"
+  },
+  "Stages": {
+   "th": "ด่าน"
+  },
+  "Build Time": {
+   "th": "เวลาก่อสร้าง"
+  },
+  "Hold duration (minutes)": {
+   "th": "เวลายึดครอง (นาที)"
+  },
+  "Builder Slots ({0}–{1})": {
+   "th": "ช่องก่อสร้าง ({0}–{1})"
+  },
+  "Base time": {
+   "th": "เวลาพื้นฐาน"
+  },
+  "Duration (minutes)": {
+   "th": "ระยะเวลา (นาที)"
+  },
+  "#{0} · minutes": {
+   "th": "#{0} · นาที"
+  },
+  "Added / hour": {
+   "th": "เพิ่มขึ้น / ชั่วโมง"
+  },
+  "Added output": {
+   "th": "ผลผลิตที่เพิ่ม"
+  },
+  "Additional time after all upgrades finish": {
+   "th": "เวลาเพิ่มหลังอัปเกรดครบ"
+  },
+  "Adjusted Base work": {
+   "th": "เวลาก่อสร้างที่ปรับแล้ว"
+  },
+  "Advanced: builders & speed bonuses": {
+   "th": "ขั้นสูง: ช่างก่อสร้างและโบนัสความเร็ว"
+  },
+  "Alpha Research": {
+   "th": "วิจัยอัลฟา"
+  },
+  "Any-of training gates choose the center needing the least remaining builder work.": {
+   "th": "เงื่อนไขที่เลือกศูนย์ใดก็ได้จะใช้ศูนย์ที่เหลืองานก่อสร้างน้อยที่สุด"
+  },
+  "Assault Center": {
+   "th": "ศูนย์จู่โจม"
+  },
+  "Auto follows the minimum route implied by your current Base. Override any exception.": {
+   "th": "อัตโนมัติจะใช้เส้นทางขั้นต่ำตามเลเวลฐานปัจจุบัน แก้ไขอาคารที่ต่างไปได้"
+  },
+  "Base only": {
+   "th": "เฉพาะฐาน"
+  },
+  "Base progression intelligence": {
+   "th": "ข้อมูลการพัฒนาฐาน"
+  },
+  "Build time": {
+   "th": "เวลาก่อสร้าง"
+  },
+  "Builder slots": {
+   "th": "ช่องก่อสร้าง"
+  },
+  "Building levels": {
+   "th": "เลเวลอาคาร"
+  },
+  "Calculators": {
+   "th": "เครื่องคำนวณ"
+  },
+  "Client v{0}": {
+   "th": "ไคลเอนต์ v{0}"
+  },
+  "Collection uptime": {
+   "th": "สัดส่วนเวลาที่เก็บผลผลิต"
+  },
+  "Compare construction cost against the added hourly output of Farms, Metal and Oil producers, Training Grounds, and material factories.": {
+   "th": "เทียบค่าก่อสร้างกับผลผลิตต่อชั่วโมงที่เพิ่มของฟาร์ม โรงโลหะ โรงน้ำมัน ลานฝึก และโรงงานวัสดุ"
+  },
+  "Costs and production are static Android-client values. Times apply the selected additive Building Speed and free-finish threshold; results cannot predict server overrides or alliance-help timing. Configuration files stay on your device—the planner does not upload or store account state.": {
+   "th": "ค่าใช้จ่ายและผลผลิตเป็นค่าคงที่จากไคลเอนต์ Android เวลาคิดตามความเร็วก่อสร้างและเวลาจบฟรีที่เลือก ผลลัพธ์ไม่รวมการปรับจากเซิร์ฟเวอร์หรือจังหวะช่วยเหลือของพันธมิตร ไฟล์ตั้งค่าอยู่ในเครื่องของคุณ ระบบไม่อัปโหลดหรือเก็บข้อมูลบัญชี"
+  },
+  "Current Base level": {
+   "th": "เลเวลฐานปัจจุบัน"
+  },
+  "Current building levels": {
+   "th": "เลเวลอาคารปัจจุบัน"
+  },
+  "Direct costs after relative weighting": {
+   "th": "ค่าใช้จ่ายโดยตรงหลังถ่วงน้ำหนัก"
+  },
+  "Direct upgrade costs": {
+   "th": "ค่าอัปเกรดโดยตรง"
+  },
+  "Each row evaluates that level alone against its marginal output gain.": {
+   "th": "แต่ละแถวคิดเฉพาะเลเวลนั้นเทียบกับผลผลิตที่เพิ่ม"
+  },
+  "Engineering": {
+   "th": "วิศวกรรม"
+  },
+  "Estimated elapsed": {
+   "th": "เวลาโดยประมาณ"
+  },
+  "Food required": {
+   "th": "อาหารที่ต้องใช้"
+  },
+  "Free-finish time": {
+   "th": "เวลาจบฟรี"
+  },
+  "From starting the first upgrade": {
+   "th": "นับจากเริ่มอัปเกรดครั้งแรก"
+  },
+  "How this is calculated": {
+   "th": "วิธีคำนวณ"
+  },
+  "Input detail": {
+   "th": "รายละเอียดที่กรอก"
+  },
+  "Interactive Z Route Base leveling and resource-producer return-on-investment calculators.": {
+   "th": "เครื่องคำนวณการอัปเลเวลฐานและการคืนทุนของโรงผลิตใน Z Route"
+  },
+  "Investment assumptions": {
+   "th": "สมมติฐานการลงทุน"
+  },
+  "Investment value": {
+   "th": "มูลค่าการลงทุน"
+  },
+  "Know when a producer upgrade pays you back.": {
+   "th": "รู้ว่าอัปเกรดโรงผลิตแล้วคืนทุนเมื่อไร"
+  },
+  "Levels above your target are allowed and count as already complete.": {
+   "th": "เลเวลที่สูงกว่าเป้าหมายใช้ได้และนับว่าเสร็จแล้ว"
+  },
+  "Loading verified client data…": {
+   "th": "กำลังโหลดข้อมูลไคลเอนต์…"
+  },
+  "Loading verified producer data…": {
+   "th": "กำลังโหลดข้อมูลโรงผลิต…"
+  },
+  "Metal required": {
+   "th": "โลหะที่ต้องใช้"
+  },
+  "No additional building upgrades needed.": {
+   "th": "ไม่ต้องอัปเกรดอาคารเพิ่ม"
+  },
+  "Oil required": {
+   "th": "น้ำมันที่ต้องใช้"
+  },
+  "Other speed": {
+   "th": "ความเร็วอื่น"
+  },
+  "Override inferred building levels": {
+   "th": "แก้ไขเลเวลอาคารที่ระบบประเมิน"
+  },
+  "Payback runtime": {
+   "th": "เวลาจนคืนทุน"
+  },
+  "Payback uses only the extra output gained by upgrading. Production continues at the last completed level during construction.": {
+   "th": "การคืนทุนคิดเฉพาะผลผลิตที่เพิ่มจากการอัปเกรด ระหว่างก่อสร้างยังผลิตที่เลเวลล่าสุดที่เสร็จ"
+  },
+  "Planner inputs": {
+   "th": "ข้อมูลสำหรับวางแผน"
+  },
+  "Planning totals": {
+   "th": "ยอดรวมของแผน"
+  },
+  "Prerequisite-aware builder schedule": {
+   "th": "ตารางช่างที่คำนึงถึงเงื่อนไขก่อนหน้า"
+  },
+  "Producer": {
+   "th": "โรงผลิต"
+  },
+  "Producer investment": {
+   "th": "การลงทุนในโรงผลิต"
+  },
+  "Profit after {0} days": {
+   "th": "กำไรหลัง {0} วัน"
+  },
+  "Profit at {0}d": {
+   "th": "กำไรที่ {0} วัน"
+  },
+  "Quick Construction research": {
+   "th": "วิจัยเร่งก่อสร้าง"
+  },
+  "ROI calculator inputs": {
+   "th": "ข้อมูลสำหรับคำนวณคืนทุน"
+  },
+  "Relative resource values": {
+   "th": "มูลค่าเทียบของทรัพยากร"
+  },
+  "Required buildings": {
+   "th": "อาคารที่ต้องมี"
+  },
+  "Resource investment intelligence": {
+   "th": "ข้อมูลการลงทุนทรัพยากร"
+  },
+  "Resources include the Base upgrade and all missing building prerequisites for this stage.": {
+   "th": "ทรัพยากรรวมการอัปเกรดฐานและอาคารเงื่อนไขที่ยังขาดทั้งหมดในขั้นนี้"
+  },
+  "Runtime after target": {
+   "th": "เวลาผลิตหลังถึงเป้าหมาย"
+  },
+  "Select your current Base level to see every remaining upgrade through level {0}.": {
+   "th": "เลือกเลเวลฐานปัจจุบันเพื่อดูอัปเกรดที่เหลือทั้งหมดจนถึงเลเวล {0}"
+  },
+  "Select your current Base level. Building overrides and speed settings are optional.": {
+   "th": "เลือกเลเวลฐานปัจจุบัน การแก้เลเวลอาคารและความเร็วจะกรอกหรือไม่ก็ได้"
+  },
+  "Selected producer levels only · original client costs": {
+   "th": "เฉพาะเลเวลโรงผลิตที่เลือก · ค่าใช้จ่ายเดิมจากไคลเอนต์"
+  },
+  "Soldier Camp": {
+   "th": "ค่ายทหาร"
+  },
+  "Stage resources": {
+   "th": "ทรัพยากรของขั้นนี้"
+  },
+  "Tactical Center": {
+   "th": "ศูนย์ยุทธวิธี"
+  },
+  "Total break-even": {
+   "th": "จุดคุ้มทุนรวม"
+  },
+  "Total to break even": {
+   "th": "เวลารวมจนคุ้มทุน"
+  },
+  "Upgrade details": {
+   "th": "รายละเอียดการอัปเกรด"
+  },
+  "Upgrade-by-upgrade ROI": {
+   "th": "คืนทุนทีละอัปเกรด"
+  },
+  "VIP and research add Building Speed. Survivors add free-finish time instead; enter the total shown in game. Alliance help and temporary buffs can go under Other speed.": {
+   "th": "VIP และวิจัยเพิ่มความเร็วก่อสร้าง ส่วนผู้รอดชีวิตเพิ่มเวลาจบฟรี ให้กรอกยอดรวมที่เห็นในเกม การช่วยจากพันธมิตรและบัฟชั่วคราวใส่ในช่องความเร็วอื่น"
+  },
+  "Value of one unit in a common comparison unit. Defaults treat Food, Metal, and Oil equally; set the produced resource to reflect how valuable it is to you.": {
+   "th": "มูลค่าของหนึ่งหน่วยในหน่วยเทียบเดียวกัน ค่าเริ่มต้นให้อาหาร โลหะ และน้ำมันเท่ากัน ตั้งค่าทรัพยากรที่ผลิตตามความสำคัญสำหรับคุณ"
+  },
+  "Warrior Center": {
+   "th": "ศูนย์นักรบ"
+  },
+  "Weighted net value from construction start": {
+   "th": "มูลค่าสุทธิถ่วงน้ำหนักนับจากเริ่มก่อสร้าง"
+  },
+  "Your progression": {
+   "th": "ความคืบหน้าของคุณ"
+  },
+  "Your route to Base {0}": {
+   "th": "เส้นทางสู่ฐาน {0}"
+  },
+  "Z Route Progression Planner": {
+   "th": "ตัววางแผนพัฒนาฐาน Z Route"
+  },
+  "infer prerequisites": {
+   "th": "ประเมินเงื่อนไขก่อนหน้า"
+  },
+  "minutes": {
+   "th": "นาที"
+  },
+  "{0} builder slots · +{1}% speed": {
+   "th": "{0} ช่องก่อสร้าง · ความเร็ว +{1}%"
+  },
+  "{0} skill shown": {
+   "ja": "スキル{0}件を表示",
+   "th": "แสดง {0} สกิล"
+  },
+  "{0} skills shown": {
+   "ja": "スキル{0}件を表示",
+   "th": "แสดง {0} สกิล"
+  },
+  "Filters require JavaScript. All skills and ranks are available below.": {
+   "ja": "絞り込みにはJavaScriptが必要です。全スキルと全ランクは下に載っています。",
+   "th": "ตัวกรองต้องใช้ JavaScript สกิลและแรงก์ทั้งหมดอยู่ด้านล่าง"
+  },
+  "No skills match these filters.": {
+   "ja": "条件に合うスキルはありません。",
+   "th": "ไม่มีสกิลที่ตรงกับตัวกรอง"
+  },
+  "{a}, level {0} of {1}": {
+   "ja": "{a}、レベル{0}/{1}",
+   "th": "{a}, เลเวล {0} จาก {1}"
+  },
+  "{a} · Frontline": {
+   "ja": "{a}・前列",
+   "th": "{a} · แถวหน้า"
+  },
+  "{a} · Backline": {
+   "ja": "{a}・後列",
+   "th": "{a} · แถวหลัง"
+  },
+  "Change hero: {a}": {
+   "ja": "英雄を変更：{a}",
+   "th": "เปลี่ยนฮีโร่: {a}"
+  },
+  "Back {0}": {
+   "ja": "後列{0}",
+   "th": "แถวหลัง {0}"
+  },
+  "Choose hero": {
+   "ja": "英雄を選ぶ",
+   "th": "เลือกฮีโร่"
+  },
+  "Physical damage": {
+   "ja": "物理ダメージ",
+   "th": "ความเสียหายกายภาพ"
+  },
+  "Radiation damage": {
+   "ja": "放射線ダメージ",
+   "th": "ความเสียหายรังสี"
+  },
+  "Front slot {0}, empty": {
+   "ja": "前列{0}、空き",
+   "th": "ช่องแถวหน้า {0} ว่าง"
+  },
+  "Back slot {0}, empty": {
+   "ja": "後列{0}、空き",
+   "th": "ช่องแถวหลัง {0} ว่าง"
+  },
+  "Front slot {0}, empty, selected": {
+   "ja": "前列{0}、空き、選択中",
+   "th": "ช่องแถวหน้า {0} ว่าง เลือกอยู่"
+  },
+  "Back slot {0}, empty, selected": {
+   "ja": "後列{0}、空き、選択中",
+   "th": "ช่องแถวหลัง {0} ว่าง เลือกอยู่"
+  },
+  "{a}, best for {b}": {
+   "ja": "{a}、{b}向き",
+   "th": "{a}, เหมาะกับ {b}"
+  },
+  "{a} {0}% complete": {
+   "ja": "{a} {0}%完了",
+   "th": "{a} สำเร็จ {0}%"
+  },
+  ") lists a free medal; check Season Achievements after repairing the Lab. The medal’s description lists the event opening on S{0} Day {1}.": {
+   "ja": "）が勲章の無料入手先です。ラボを修復したらシーズン実績を確認しましょう。勲章の説明では、イベント開始はS{0}の{1}日目です。"
+  },
+  "+{0} point": {
+   "ja": "+{0}ポイント"
+  },
+  ", not squad power. Cross-Warzone outposts come later.": {
+   "ja": "で、小隊の戦力ではありません。戦闘エリアをまたぐ前哨基地はそのあとです。"
+  },
+  ", up to": {
+   "ja": "、最大"
+  },
+  ", with limited stock and unlock conditions. Check again when the shop refreshes.": {
+   "ja": "で、在庫と解放条件があります。ショップ更新後にもう一度確認しましょう。"
+  },
+  ". Stealth hides your information in Intel and Battle Reports; it isn’t a shield.": {
+   "ja": "を確認しましょう。ステルスは情報と戦闘レポートで自分の情報を隠す効果で、シールドではありません。"
+  },
+  ". The first Virus Resistance achievement (": {
+   "ja": "をもらいましょう。最初のウイルス耐性実績（"
+  },
+  ". These are weapon shards, not hero shards. Weapon upgrades go up to Lv.{0}, with appearance changes at Lv.{1} and Lv.{2}.": {
+   "ja": "を集めます。英雄の欠片ではなく武器の欠片です。武器はLv.{0}まで強化でき、Lv.{1}とLv.{2}で見た目が変わります。"
+  },
+  "{0} Mutant Shards": {
+   "ja": "変異の断片{0}個"
+  },
+  "{0} skills · combat and recovery": {
+   "ja": "{0}スキル・戦闘と回復"
+  },
+  "{0} skills · growth and support": {
+   "ja": "{0}スキル・成長と支援"
+  },
+  "{0} skills · monsters and pathogen": {
+   "ja": "{0}スキル・モンスターと病原体"
+  },
+  "{0} ranks": {
+   "ja": "{0}ランク"
+  },
+  "{0} matching weapon shards": {
+   "ja": "対応する武器の欠片{0}個"
+  },
+  "; hitting the class level alone doesn’t unlock a node. Don’t plan around season-only skills during the off-season.": {
+   "ja": "でたどりましょう。職業レベルが足りるだけではスキルは解放されません。シーズン限定スキルをオフシーズンの計画に入れないように。"
+  },
+  "; skill points from items are separate. Spend points on the benefits you’ll use, not every skill as soon as it unlocks.": {
+   "ja": "まで。アイテムでもらえるスキルポイントは別枠です。解放されるたびに全部取るのではなく、使う効果に振りましょう。"
+  },
+  "A later milestone ties matchmaking to Warzone Influence. Subsequent tasks include the Capitol, the Mutant Lizard and defeating enemy troops. Follow leadership’s assignments and your live event objectives.": {
+   "ja": "後半のマイルストーンでは、戦闘エリアの影響力がマッチングに関わります。その後の目標には国会、変異トカゲ、敵部隊の撃破があります。指導部の割り当てと、開催中イベントの目標に従いましょう。"
+  },
+  "A practical Season {0} guide to Class Hall, Virus Resistance, buildings, milestones, territory and rewards.": {
+   "ja": "職業ホール、ウイルス耐性、建物、マイルストーン、領地、報酬をまとめた実用的なシーズン{0}ガイド。"
+  },
+  "A season visitor that brings rewards to your Base when it arrives. The client does not list a construction-menu image for it. Check the event panel for availability.": {
+   "ja": "基地に来ると報酬をくれるシーズン限定の訪問者です。クライアントに建設メニューの画像はありません。開催状況はイベント画面で確認しましょう。"
+  },
+  "A separate later milestone, not the opening Legion Counterattack. Check your live timer, target and resistance requirement before sending marches.": {
+   "ja": "開幕の軍団の反攻とは別の、後半のマイルストーンです。部隊を出す前に、残り時間・目標・必要耐性を確認しましょう。"
+  },
+  "Active": {
+   "ja": "発動スキル"
+  },
+  "After Expedition unlocks, R{0}/R{1} place the Alliance Outpost. Put a suitable stronghold within range and plan the next connected targets. Limit: one outpost per Warzone; up to four per alliance as slots unlock. You can’t withdraw or move a placed outpost.": {
+   "ja": "遠征が解放されたら、R{0}/R{1}がギルド前哨基地を置きます。範囲内に適した拠点を入れ、つながる次の目標も決めておきましょう。上限は戦闘エリアごとに1つ、枠の解放に応じてギルドで最大4つ。置いた前哨基地は撤去も移動もできません。"
+  },
+  "Alliance Influence matters.": {
+   "ja": "ギルドの影響力が大切です。"
+  },
+  "Alliance Influence tier requirements": {
+   "ja": "ギルド影響力ランクの条件"
+  },
+  "An alliance can disable one Battle Period to protect its own objectives and get {0} continuous hours of rest in the shipped rules. It can still attack other alliances during their valid windows. The rules say Peace Period changes are made on Mondays and take effect at the next server midnight. The Expedition help separately warns of cross-Warzone base attacks in the Dark Zone on non-war days and broader attacks on Saturday. Confirm your live settings before relocating or leaving troops exposed.": {
+   "ja": "ギルドは自分の目標を守るために交戦時間帯を1つ無効にでき、収録ルールでは連続{0}時間の休息が取れます。その間も、有効な時間帯ならほかのギルドを攻撃できます。平和時間の変更は月曜に行い、次のサーバー0時に反映されます。遠征のヘルプは、戦争日以外でも暗黒エリアでは他エリアからの基地攻撃があり、土曜はさらに広く攻撃されると警告しています。移転や部隊を残す前に、ゲーム内の設定を確認しましょう。"
+  },
+  "Aria keeps her hero level, but moves to": {
+   "ja": "アリアの英雄レベルはそのままですが、"
+  },
+  "Aria’s Hunting Day": {
+   "ja": "アリアの狩猟日"
+  },
+  "Assault Base construction-menu render": {
+   "ja": "突撃基地の建設メニュー画像"
+  },
+  "At Lv.{0}, time": {
+   "ja": "Lv.{0}になったら、"
+  },
+  "At Lv.{0}, check": {
+   "ja": "Lv.{0}では、"
+  },
+  "Avoid promoting Aria right before an important fight.": {
+   "ja": "大事な戦闘の直前にアリアを昇格させるのは避けましょう。"
+  },
+  "Basic attacks and skills apply Overload Charge. Assault teammates increase the stack limit; later effects reward attacking charged enemies.": {
+   "ja": "通常攻撃とスキルが過負荷チャージを付けます。突撃の仲間が多いほど上限が上がり、後半の効果はチャージ中の敵への攻撃を強化します。"
+  },
+  "Before launch": {
+   "ja": "開幕前"
+  },
+  "Before you promote:": {
+   "ja": "昇格の前に："
+  },
+  "Below the required resistance, your troops deal less damage and enemies deal more. After raising your resistance, return deployed troops to base and send them out again. A march already on the map does not receive the new value.": {
+   "ja": "必要耐性を下回ると、与えるダメージが減り、受けるダメージが増えます。耐性を上げたら、出撃中の部隊を基地に戻してもう一度送り出しましょう。すでにマップにいる部隊には新しい値が反映されません。"
+  },
+  "Bring it back to base. The new resistance is applied when it deploys again.": {
+   "ja": "基地に戻しましょう。次の出撃から新しい耐性が反映されます。"
+  },
+  "Browse Engineer skills →": {
+   "ja": "エンジニアのスキルを見る →"
+  },
+  "Browse War Leader skills →": {
+   "ja": "戦争の覇者のスキルを見る →"
+  },
+  "Build it during preparation when available. Choose Engineer or War Leader, then return here to spend skill points and check your active skills once the season starts.": {
+   "ja": "準備期間に建てられるようになったら建設しましょう。エンジニアか戦争の覇者を選び、シーズンが始まったらここに戻ってスキルポイントを振り、発動スキルを確認します。"
+  },
+  "Build the Class Hall during preparation when available. Pick Engineer for growth and team support or War Leader for combat, subject to your alliance’s policy. Class EXP starts when the season opens.": {
+   "ja": "準備期間に建てられるようになったら職業ホールを建てましょう。成長と支援ならエンジニア、戦闘なら戦争の覇者を、ギルドの方針に合わせて選びます。職業EXPはシーズン開始からたまります。"
+  },
+  "Can I change my class after picking?": {
+   "ja": "選んだあとで職業を変えられる？"
+  },
+  "Can I enter an opposing Warzone as soon as S{0} opens?": {
+   "ja": "S{0}が始まったらすぐ相手の戦闘エリアに入れる？"
+  },
+  "Cast on a City/Outpost/Capitol/Battery to add {0} γ Pathogen stacks to the target (up to {1}).": {
+   "ja": "都市・前哨基地・国会・砲台に使うと、対象にγ病原体を{0}スタック付与します（最大{1}）。"
+  },
+  "Chapter": {
+   "ja": "章"
+  },
+  "Check the monster before you attack": {
+   "ja": "攻撃前にモンスターを確認"
+  },
+  "Check the monster’s Resistance Required.": {
+   "ja": "モンスターの必要耐性を確認。"
+  },
+  "Check the reward preview for Radiated Zombies and Radiated Elites. Prioritize unclaimed first-kill rewards over repeat kills when your troops meet the resistance requirement.": {
+   "ja": "放射能ゾンビと放射能エリートの報酬を確認しましょう。必要耐性を満たしているなら、周回より未受取の初回撃破報酬を優先します。"
+  },
+  "Check the target announcement and reinforce the marked city. The client lists attacks on Tuesdays and Fridays while active, even against protected cities. Surviving more waves improves rewards; repeated failures can cost the city when its durability reaches zero.": {
+   "ja": "対象の告知を確認し、印のついた都市を増援しましょう。クライアントでは、開催中は火曜と金曜に攻撃があり、保護中の都市も対象です。耐えたウェーブが多いほど報酬が良くなり、失敗が続いて耐久が0になると都市を失うことがあります。"
+  },
+  "Check your Warzone’s in-game timer for the start of the season and its events.": {
+   "ja": "シーズンとイベントの開始時間は、ゲーム内の戦闘エリアのタイマーで確認しましょう。"
+  },
+  "Choose the rally leader by resistance": {
+   "ja": "集結のリーダーは耐性で選ぶ"
+  },
+  "Choose your class": {
+   "ja": "職業を選ぶ"
+  },
+  "City and outpost captures contribute to Influence. Final alliance tiers have Influence requirements; some also require rank or holding qualifying cities. The bundled reward group has different grants by alliance role. The Warzone ranking payout is a separate reward track.": {
+   "ja": "都市と前哨基地の占領で影響力がたまります。ギルドの最終ランクには影響力の条件があり、順位や対象都市の保持が必要なランクもあります。収録された報酬グループでは、ギルド内の役割で配布数が違います。戦闘エリアの順位報酬は別枠です。"
+  },
+  "Claim one free at": {
+   "ja": "無料で1枚もらえるのは"
+  },
+  "Claim resistance milestone rewards after Lab upgrades. The track includes the free Promotion Medal, reset tickets, materials and Stamina. These claims are separate from the world milestones and pass.": {
+   "ja": "ラボを強化したら、耐性マイルストーンの報酬を受け取りましょう。無料の昇格の勲章、リセット券、素材、スタミナがあります。ワールドマイルストーンやパスとは別の報酬です。"
+  },
+  "Class EXP items": {
+   "ja": "職業EXPアイテム"
+  },
+  "Class Hall construction-menu render": {
+   "ja": "職業ホールの建設メニュー画像"
+  },
+  "Class Hall: pick, level and spend": {
+   "ja": "職業ホール：選択・レベル・ポイント"
+  },
+  "Class choices and free reset items →": {
+   "ja": "職業の選択と無料リセットアイテム →"
+  },
+  "Clear filters": {
+   "ja": "絞り込みを解除"
+  },
+  "Collect Immune Protein from the refinery and put it into Lab upgrades. Use Uranium Crystals to build and upgrade refineries.": {
+   "ja": "精製所で免疫タンパク質を集め、ラボの強化に使います。ウラン結晶は精製所の建設と強化に使いましょう。"
+  },
+  "Combat and recovery buildings": {
+   "ja": "戦闘と回復の建物"
+  },
+  "Compare {0} skills and {1} rank effects. Browse by class, or open an individual skill to see effects, prerequisites and cooldowns.": {
+   "ja": "{0}のスキルと{1}のランク効果を比較。職業で絞るか、スキルを開いて効果・前提・クールダウンを確認できます。"
+  },
+  "Complete the daily Phase Quest and claim the rewards before they expire. Unclaimed rewards are not mailed. The preview unlocks even if you miss a quest.": {
+   "ja": "毎日の段階クエストを終え、期限前に報酬を受け取りましょう。受け取らなかった報酬はメールで届きません。クエストを逃してもプレビューは解放されます。"
+  },
+  "Counters Assault Heroes": {
+   "ja": "突撃英雄に有利"
+  },
+  "Counters Tactical Heroes": {
+   "ja": "戦術英雄に有利"
+  },
+  "Counters Warrior Heroes": {
+   "ja": "戦士英雄に有利"
+  },
+  "Critical basic attacks stack Barrage Amplification. Warrior teammates raise the stack cap, and the upgrade adds rockets as stacks build.": {
+   "ja": "通常攻撃のクリティカルで弾幕増幅がたまります。戦士の仲間が多いほど上限が上がり、強化するとスタックに応じてロケットが増えます。"
+  },
+  "Cross-Warzone outpost playbook": {
+   "ja": "他の戦闘エリアへの前哨基地の進め方"
+  },
+  "Decoration and visiting caravan": {
+   "ja": "装飾と訪問キャラバン"
+  },
+  "Defeat eligible zombies and Watchers to earn Immune Protein, up to the daily limit.": {
+   "ja": "対象のゾンビと監視者を倒し、1日の上限まで免疫タンパク質を集めましょう。"
+  },
+  "Distribute Alliance Loot": {
+   "ja": "ギルド戦利品を配る"
+  },
+  "Do I need the Weekly Pass to start?": {
+   "ja": "始めるのに週間パスは必要？"
+  },
+  "During settlement, rankings lock. You can’t relocate to another Warzone or declare new wars. When settlement ends, season buildings and skills are removed, and spent skill points are refunded.": {
+   "ja": "精算中は順位が固定されます。ほかの戦闘エリアへの移転や新しい宣戦はできません。精算が終わるとシーズンの建物とスキルは消え、使ったスキルポイントは返還されます。"
+  },
+  "Emergency Center construction-menu render": {
+   "ja": "救急センターの建設メニュー画像"
+  },
+  "Engineer class artwork": {
+   "ja": "職業エンジニアのイラスト"
+  },
+  "Enter Stealth mode: Your personal information is hidden in Intel and Battle Reports. Lasts {0}m.": {
+   "ja": "ステルス状態になり、情報と戦闘レポートで自分の情報が隠れます。{0}分間。"
+  },
+  "Example from reward group {0}. Check the payout screen for your Warzone, role and final standing.": {
+   "ja": "報酬グループ{0}の例です。自分の戦闘エリア・役割・最終順位の報酬は配布画面で確認しましょう。"
+  },
+  "Exclusive Weapons": {
+   "ja": "専用武器"
+  },
+  "Fighting above your resistance can infect troops. Monsters in Contaminated Zones can add stacks even when you meet the resistance requirement.": {
+   "ja": "耐性を超えた敵と戦うと部隊が感染することがあります。汚染区域のモンスターは、必要耐性を満たしていてもスタックを付けてきます。"
+  },
+  "Filter class skills": {
+   "ja": "職業スキルを絞り込む"
+  },
+  "Find a skill": {
+   "ja": "スキルを探す"
+  },
+  "First login checklist": {
+   "ja": "初回ログインのチェックリスト"
+  },
+  "Follow alliance markers.": {
+   "ja": "ギルドの印に従う。"
+  },
+  "For an eligible Elite Zombie rally, each participant uses the higher of their own resistance and the leader’s resistance. A participant’s higher number helps only that participant, not the other members.": {
+   "ja": "対象のエリートゾンビ集結では、参加者ごとに自分の耐性とリーダーの耐性の高いほうが使われます。参加者の高い耐性はその人だけに有効で、ほかのメンバーには影響しません。"
+  },
+  "For development and team support. Start with": {
+   "ja": "発展とチーム支援向き。"
+  },
+  "For fighting, rallying and recovery. At Lv.{0}, look at": {
+   "ja": "戦闘・集結・回復向き。Lv.{0}では、"
+  },
+  "For the first stronghold, confirm the route and monster requirements. Don’t spend stamina on an objective that doesn’t connect to your alliance’s plan.": {
+   "ja": "最初の拠点は、ルートとモンスターの条件を確認しましょう。ギルドの計画につながらない目標にスタミナを使わないように。"
+  },
+  "Free talent items and resets": {
+   "ja": "無料のスキルアイテムとリセット"
+  },
+  "Free talent items and where to find them": {
+   "ja": "無料のスキルアイテムと入手場所"
+  },
+  "Garrison during construction.": {
+   "ja": "建設中は駐屯を。"
+  },
+  "Have your highest-resistance player lead the rally.": {
+   "ja": "耐性が一番高い人が集結を率いる。"
+  },
+  "Heal up to {0} untreated Soldiers in the Hospital.": {
+   "ja": "病院の未治療の兵士を最大{0}人回復します。"
+  },
+  "Hero changes": {
+   "ja": "英雄の変更点"
+  },
+  "Hero changes: Aria and three Exclusive Weapons": {
+   "ja": "英雄の変更点：アリアと3つの専用武器"
+  },
+  "Home Warzone": {
+   "ja": "自分の戦闘エリア"
+  },
+  "If these events are open in your Warzone, do them in this order:": {
+   "ja": "自分の戦闘エリアでこれらのイベントが開いていたら、この順番で進めましょう："
+  },
+  "Illustration from the in-game pathogen rules": {
+   "ja": "ゲーム内の病原体ルールの図解"
+  },
+  "In this guide": {
+   "ja": "このガイドの内容"
+  },
+  "In-game effect": {
+   "ja": "ゲーム内の効果"
+  },
+  "Influence rank #{0}": {
+   "ja": "影響力ランキング{0}位"
+  },
+  "Instantly gain {0} max-tier Soldiers (cannot exceed Drill Ground capacity).": {
+   "ja": "最高ランクの兵士を{0}人すぐに獲得（ドリルグラウンドの容量まで）。"
+  },
+  "Instantly shorten all Building Queues by {0}m.": {
+   "ja": "すべての建設キューをすぐに{0}分短縮。"
+  },
+  "Instantly shorten all Research Queues by {0}m.": {
+   "ja": "すべての研究キューをすぐに{0}分短縮。"
+  },
+  "Keep γ Pathogen stacks under control": {
+   "ja": "γ病原体のスタックを抑える"
+  },
+  "Leah’s Exclusive Weapon": {
+   "ja": "リアの専用武器"
+  },
+  "Leftover season Immune Protein, Mutant Shards and Uranium Crystals convert to Class EXP. Your class level, Class EXP and Class EXP items carry over.": {
+   "ja": "残った免疫タンパク質・変異の断片・ウラン結晶は職業EXPに変わります。職業レベル、職業EXP、職業EXPアイテムは引き継がれます。"
+  },
+  "Like a base using the Gamma Terminator skin to claim its Like Reward. You can claim it once per base, up to the daily limit. You don’t need to own the skin.": {
+   "ja": "γ終結者のスキンを使う基地に「いいね」すると報酬がもらえます。基地ごとに1回、1日の上限まで。自分がスキンを持っている必要はありません。"
+  },
+  "Link to this skill": {
+   "ja": "このスキルへのリンク"
+  },
+  "Listed as a decoration in the building table. Virus Resistance comes from the Virus Lab.": {
+   "ja": "建物表では装飾扱いです。ウイルス耐性はウイルスラボで上がります。"
+  },
+  "Milestone unlocks": {
+   "ja": "マイルストーンの解放"
+  },
+  "Milestones": {
+   "ja": "マイルストーン"
+  },
+  "Military Strongholds": {
+   "ja": "軍事拠点"
+  },
+  "Monroe’s Exclusive Weapon": {
+   "ja": "モンローの専用武器"
+  },
+  "More than {0} Influence": {
+   "ja": "影響力{0}超"
+  },
+  "More than {0} Influence and Hold {1} Lv.{2} cities": {
+   "ja": "影響力{0}超、かつLv.{2}都市を{1}か所保持"
+  },
+  "More than {0} Influence and Hold {1} Lv.{2} city": {
+   "ja": "影響力{0}超、かつLv.{2}都市を{1}か所保持"
+  },
+  "Name or effect": {
+   "ja": "名前または効果"
+  },
+  "Neutral and occupied targets have different rules. Check adjacency, current protection, the target’s Battle Period and city declaration day. The shipped help lists three daily one-hour windows and Wednesday/Saturday city declarations, with cross-Warzone city and stronghold attacks restricted to windows on those days.": {
+   "ja": "中立の目標と占領済みの目標ではルールが違います。隣接、現在の保護、目標の交戦時間帯、都市への宣戦日を確認しましょう。収録ヘルプでは、1日3回の1時間枠と水曜・土曜の都市宣戦があり、他エリアの都市と拠点への攻撃はその曜日の時間枠に限られます。"
+  },
+  "No day-one access is shown. Check the Expedition milestone, outpost placement rules and live declaration windows.": {
+   "ja": "初日から入れるという記載はありません。遠征のマイルストーン、前哨基地の配置ルール、現在の宣戦時間を確認しましょう。"
+  },
+  "No pass is shown as a prerequisite for the normal Lab or the four regular refineries. The pass lists an extra refinery and a resistance bonus.": {
+   "ja": "通常のラボと4つの通常精製所に、パスが必要という記載はありません。パスで増えるのは追加の精製所と耐性ボーナスです。"
+  },
+  "Once Refinery II unlocks, repair it and raise it to Lv.{0} before pushing Refinery I higher.": {
+   "ja": "精製所IIが解放されたら、修復してLv.{0}まで上げ、それから精製所Iを進めましょう。"
+  },
+  "Once construction finishes, take a stronghold within range, then expand outward through connected territory. Use the live Battle Period and check the target rules rather than assuming home-warzone timing applies.": {
+   "ja": "建設が終わったら範囲内の拠点を取り、つながった領地から外へ広げます。自分のエリアの時間帯が通用すると思わず、現在の交戦時間帯と目標のルールを確認しましょう。"
+  },
+  "Once the weapon becomes available, raise its hero to": {
+   "ja": "武器が手に入るようになったら、その英雄を"
+  },
+  "Open the complete S{0} skill reference →": {
+   "ja": "S{0}スキル全一覧を開く →"
+  },
+  "Open the season milestone panel to see the current chapter and its conditions. These are the client’s eight world-milestone chapters for S{0}, not calendar week numbers. The separate personal task track has four chapters.": {
+   "ja": "シーズンのマイルストーン画面で、現在の章と条件を確認しましょう。これはS{0}の8つのワールドマイルストーンの章で、週番号ではありません。個人の課題は別に4章あります。"
+  },
+  "Opens a panel with season information, including the map and its points of interest. This is an information building, not a source of Virus Resistance.": {
+   "ja": "マップや注目地点などのシーズン情報を開きます。情報用の建物で、ウイルス耐性は上がりません。"
+  },
+  "Other exchange sources and the paid pass": {
+   "ja": "そのほかの交換先と有料パス"
+  },
+  "Passive · Requires": {
+   "ja": "パッシブ・必要："
+  },
+  "Peace Period, Dark Zone and base attacks": {
+   "ja": "平和時間・暗黒エリア・基地攻撃"
+  },
+  "Pick skills that match your alliance assignment. For recovery, Field Emergency Care heals untreated hospital troops; it does not revive troops already lost.": {
+   "ja": "ギルドでの役割に合うスキルを選びましょう。回復なら、戦地応急が病院の未治療の兵士を治します。すでに失った兵士は戻りません。"
+  },
+  "Pick the weapon that matches the squad you use. Open each hero’s entry for the full skill effects and upgrade costs.": {
+   "ja": "使っている小隊に合う武器を選びましょう。スキル効果と強化費用は各英雄のページで確認できます。"
+  },
+  "Place a [Battle Flag] on open ground. Allied troops within range gain Destruction +{0} (stackable up to {1} times). Lasts {2}m,": {
+   "ja": "空き地に戦闘旗を置きます。範囲内の味方部隊の破壊値+{0}（{1}回まで重複）。{2}分間、"
+  },
+  "Place a [War Flag] on the empty ground. Allied Bases within its range gain +{0}% ATK (stacks up to {1} times). Lasts {2}m.": {
+   "ja": "空き地に戦旗を置きます。範囲内の味方基地の攻撃力+{0}%（{1}回まで重複）。{2}分間。"
+  },
+  "Place a [War Flag] on the empty ground. Allied Bases within its range gain +{0}% ATK (stacks up to {1} times). Lasts {2}m. Cooldown: {3}h.": {
+   "ja": "空き地に戦旗を置きます。範囲内の味方基地の攻撃力+{0}%（{1}回まで重複）。{2}分間。クールダウン：{3}時間。"
+  },
+  "Place on the map": {
+   "ja": "マップに設置"
+  },
+  "Quick answers": {
+   "ja": "よくある質問"
+  },
+  "R{0} or the Housekeeper should distribute it before the settlement timer ends. Double-check the recipients before confirming. You can’t change or redistribute these rewards afterward.": {
+   "ja": "R{0}かハウスキーパーが精算の期限前に配りましょう。確定前に受取人をよく確認してください。あとから変更や再配布はできません。"
+  },
+  "Radiated Land adds a seasonal map, tougher zombies, new buildings and a Class Hall. Your first bottleneck is": {
+   "ja": "放射能の地では、シーズンマップ、強いゾンビ、新しい建物、職業ホールが加わります。最初の壁は"
+  },
+  "Radiation Shelter construction-menu render": {
+   "ja": "放射線避難所の建設メニュー画像"
+  },
+  "Raise SSR Aria to": {
+   "ja": "SSRアリアを"
+  },
+  "React to awards and claim from the ceremony reward panel. The shipped reward milestones are {0}, {1} and {2} reactions; do not assume unlimited gifts for each reaction.": {
+   "ja": "表彰にリアクションし、式典の報酬画面で受け取りましょう。収録された報酬の段階は{0}・{1}・{2}回です。リアクションのたびに無限にもらえるわけではありません。"
+  },
+  "Read the declaration screen": {
+   "ja": "宣戦画面を確認"
+  },
+  "Recall and redeploy after each Lab upgrade. Then look for": {
+   "ja": "ラボを強化するたびに部隊を呼び戻して再出撃しましょう。その後は、"
+  },
+  "Refinery I Lv.{0} requires Refinery II Lv.{1}.": {
+   "ja": "精製所Iの Lv.{0}には精製所IIの Lv.{1}が必要。"
+  },
+  "Refinery II needs Refinery I at Lv.{0}.": {
+   "ja": "精製所IIには精製所IのLv.{0}が必要。"
+  },
+  "Refinery III needs Refinery II at Lv.{0}.": {
+   "ja": "精製所IIIには精製所IIのLv.{0}が必要。"
+  },
+  "Refinery IV needs Refinery III at Lv.{0}.": {
+   "ja": "精製所IVには精製所IIIのLv.{0}が必要。"
+  },
+  "Repair Refinery I after the Virus Lab reaches Lv.{0}. Spend Uranium Crystals on refinery upgrades and collect the Immune Protein they produce. The four regular refineries do not require the Weekly Pass; the pass adds a fifth.": {
+   "ja": "ウイルスラボがLv.{0}になったら精製所Iを修復しましょう。ウラン結晶で精製所を強化し、作られた免疫タンパク質を集めます。4つの通常精製所に週間パスは不要で、パスがあると5つ目が増えます。"
+  },
+  "Repair first": {
+   "ja": "最初に修復"
+  },
+  "Repair if destroyed.": {
+   "ja": "壊されたら修復。"
+  },
+  "Repair second": {
+   "ja": "次に修復"
+  },
+  "Repair the Virus Lab, then Uranium Crystal Refinery I.": {
+   "ja": "ウイルスラボを修復し、次にウラン結晶精製所Iを修復。"
+  },
+  "Requirements for the other refineries": {
+   "ja": "ほかの精製所の条件"
+  },
+  "Resistance and infection": {
+   "ja": "耐性と感染"
+  },
+  "Respec without changing class. Season Achievements list free copies at": {
+   "ja": "職業を変えずに振り直せます。シーズン実績の無料分は"
+  },
+  "Returning troops bring their stacks to base. Too many stacks cause penalties. The base countdown warning says it can spread one-third of the base’s stacks to nearby commanders when it expires.": {
+   "ja": "帰還した部隊はスタックを基地に持ち帰ります。多すぎるとペナルティがあります。基地のカウントダウンの警告によると、期限が切れると基地のスタックの3分の1が近くの指揮官に広がることがあります。"
+  },
+  "Rewards and resets": {
+   "ja": "報酬とリセット"
+  },
+  "Rewards and season reset": {
+   "ja": "報酬とシーズンのリセット"
+  },
+  "Ruins can’t support nearby stronghold captures. Shipped help lists a {0}-hour repair cooldown and immediate restoration to {1}% durability; repair doesn’t grant new protection.": {
+   "ja": "廃墟になると近くの拠点の占領を支えられません。収録ヘルプでは修復のクールダウンは{0}時間、耐久はすぐに{1}%まで戻ります。修復しても新しい保護は付きません。"
+  },
+  "Scout before placing.": {
+   "ja": "置く前に偵察。"
+  },
+  "Season {0} Engineer, War Leader and shared skill trees with rank values and prerequisites.": {
+   "ja": "シーズン{0}のエンジニア、戦争の覇者、共通スキルツリー。ランクごとの数値と前提つき。"
+  },
+  "Season {0} class skill reference · ZR:Reference": {
+   "ja": "シーズン{0} 職業スキル一覧 · ZR:Reference"
+  },
+  "Season {0} class skills": {
+   "ja": "シーズン{0} 職業スキル"
+  },
+  "Season {0} field guide": {
+   "ja": "シーズン{0} フィールドガイド"
+  },
+  "Season activities": {
+   "ja": "シーズンの活動"
+  },
+  "Season activities and what to do": {
+   "ja": "シーズンの活動とやること"
+  },
+  "Season buildings": {
+   "ja": "シーズンの建物"
+  },
+  "Season buildings and their uses": {
+   "ja": "シーズンの建物と使い道"
+  },
+  "Season buildings, monsters, city captures and events give Class EXP. Each level grants one skill point. S{0} caps Class Level at": {
+   "ja": "シーズンの建物、モンスター、都市占領、イベントで職業EXPがもらえます。1レベルごとにスキルポイント1。S{0}の職業レベル上限は"
+  },
+  "Season-only skills available to both classes. Learn each linked prerequisite before moving down the tree. Battlefield Knowledge I, Lucky Hunt and Battlefield Knowledge II are useful early for monster farming.": {
+   "ja": "両方の職業で使えるシーズン限定スキルです。線でつながった前提を覚えてから下へ進みましょう。戦場知識I、ラッキーハント、戦場知識IIは序盤のモンスター狩りに役立ちます。"
+  },
+  "Secure the foothold.": {
+   "ja": "足場を固める。"
+  },
+  "Send Recon Aircraft to an ally’s base to remove stacks or grant antibodies. The PvP help says the winner’s carried stacks transfer to the loser. Losses at the Capitol or Battery can also add stacks.": {
+   "ja": "味方の基地に偵察機を送ると、スタックの除去や抗体の付与ができます。PvPヘルプによると、勝者の持つスタックは敗者に移ります。国会や砲台で負けてもスタックが増えることがあります。"
+  },
+  "Send troops to accelerate the build. The first placement has a five-hour protection period. Organize garrisons and coverage before that protection expires.": {
+   "ja": "部隊を送ると建設が早まります。最初の設置には5時間の保護があります。切れる前に駐屯と援護を手配しましょう。"
+  },
+  "Set aside shards and Skill Insignias to rebuild her stars and skills first.": {
+   "ja": "先に、★とスキルを育て直すための欠片とスキル徽章を用意しましょう。"
+  },
+  "Shared Season {0}": {
+   "ja": "シーズン{0}共通"
+  },
+  "Shared Season {0} tree": {
+   "ja": "シーズン{0}共通ツリー"
+  },
+  "Shared Season {0} tree:": {
+   "ja": "シーズン{0}共通ツリー："
+  },
+  "Shipped alliance reward conditions": {
+   "ja": "収録されたギルド報酬の条件"
+  },
+  "Shipped conditions": {
+   "ja": "収録された条件"
+  },
+  "Skip to content": {
+   "ja": "本文へ移動"
+  },
+  "Spend Class Skill Points and claim free rewards.": {
+   "ja": "職業スキルポイントを使い、無料報酬を受け取る。"
+  },
+  "Spend Immune Protein to raise your troops’ Virus Resistance.": {
+   "ja": "免疫タンパク質を使って部隊のウイルス耐性を上げましょう。"
+  },
+  "Spend Stamina to start Bonecrusher Butcher rallies when the event is open. Victories can drop Aria Shards. The help caps rewarded clears at {0} per day, not the number of rallies you may start.": {
+   "ja": "イベント開催中にスタミナを使ってボーンブッチャーの集結を始めましょう。勝つとアリアの欠片が出ることがあります。ヘルプの上限は報酬つきの勝利が1日{0}回で、集結を始める回数の上限ではありません。"
+  },
+  "Spend Uranium Crystals on refineries. Spend their Immune Protein on the Virus Lab.": {
+   "ja": "ウラン結晶は精製所に。できた免疫タンパク質はウイルスラボに。"
+  },
+  "Spend it here before fighting the bosses. Higher resistance means more damage.": {
+   "ja": "ボスと戦う前にここで使いましょう。耐性が高いほどダメージが増えます。"
+  },
+  "Start from a Level {0} Military Stronghold. Clear the surrounding zombies where the objective requires it. Hold at least one adjacent stronghold to declare war on a city. Each Lv.{1}–{2} city adds one to the stronghold limit in the shipped rules.": {
+   "ja": "レベル{0}の軍事拠点から始めます。必要なら周囲のゾンビを倒しましょう。都市に宣戦するには隣接する拠点を1つ以上持つ必要があります。収録ルールでは、Lv.{1}～{2}の都市1つにつき拠点の上限が1増えます。"
+  },
+  "Start here": {
+   "ja": "ここから"
+  },
+  "Start with Contribution Reward and Stamina Recovery if you donate, help and claim free stamina regularly. Queue long upgrades or research before using the Lv.{0} active skills.": {
+   "ja": "寄付・支援・無料スタミナの受け取りを続けるなら、貢献表彰とスタミナ満タンから始めましょう。Lv.{0}の発動スキルは、長い建設や研究をキューに入れてから使います。"
+  },
+  "Tactical Base construction-menu render": {
+   "ja": "戦術基地の建設メニュー画像"
+  },
+  "Tactical teammates feed Radiation Charge and Tactical Surge. The listed enhancement opens with a battle-skill attack on two front-row enemies.": {
+   "ja": "戦術の仲間が放射線チャージと戦術サージをためます。記載の強化では、戦闘スキルが前列の敵2人への攻撃で始まります。"
+  },
+  "Target a commander": {
+   "ja": "指揮官を対象"
+  },
+  "Target a structure": {
+   "ja": "建物を対象"
+  },
+  "Target a structure · Requires": {
+   "ja": "建物を対象・必要："
+  },
+  "Territory and outposts": {
+   "ja": "領地と前哨基地"
+  },
+  "Territory, cities and outposts": {
+   "ja": "領地・都市・前哨基地"
+  },
+  "The Lab’s base Resistance value is": {
+   "ja": "ラボの基礎耐性値は"
+  },
+  "The Unit Enhancement milestone opens the seasonal hero-type buildings. Upgrade the base that matches the hero type you use; these buildings are separate from the Class Hall.": {
+   "ja": "兵種強化のマイルストーンで、英雄の種類ごとのシーズン建物が解放されます。使っている種類の基地を強化しましょう。職業ホールとは別の建物です。"
+  },
+  "The bundled Season Shop lists extra Skill Points ({0} coins), Class Reset Tickets ({1}) and Skill Reset Tickets ({2}), subject to unlocks and stock. Check the live exchange before saving or spending currency. In the shipped S{3} pass group, the listed skill points and reset tickets are on paid tracks, not the free pass row. You do": {
+   "ja": "収録のシーズンショップには、追加のスキルポイント（{0}コイン）、職業リセット券（{1}）、スキルリセット券（{2}）があり、解放条件と在庫があります。通貨をためる・使う前にゲーム内の交換所を確認しましょう。収録のS{3}パスでは、スキルポイントとリセット券は無料枠ではなく有料枠です。Lv.10の贈り物や耐性実績の報酬に、パスは"
+  },
+  "The client lists {0}, {1} and {2} EXP items. Check your cap before using a stack: the Class Hall says only": {
+   "ja": "クライアントには{0}・{1}・{2} EXPのアイテムがあります。まとめて使う前に上限を確認しましょう。職業ホールによると、あふれたEXPのうち"
+  },
+  "The days below are S{0} entries in the shipped client, not dates for your Warzone. Confirm timers and requirements in your live event panel.": {
+   "ja": "下の日数は収録されたS{0}の項目で、あなたの戦闘エリアの日付ではありません。時間と条件はゲーム内のイベント画面で確認しましょう。"
+  },
+  "These are the building requirements. Check your milestone panel for any additional unlocks.": {
+   "ja": "建物の条件です。ほかの解放条件はマイルストーン画面で確認しましょう。"
+  },
+  "This resistance is separate from your Virus Lab. It resets after the event, and leftover Immune Protein from the warm-up becomes General Speedups.": {
+   "ja": "この耐性はウイルスラボとは別です。イベント後にリセットされ、ウォームアップで残った免疫タンパク質は汎用加速になります。"
+  },
+  "Tier": {
+   "ja": "ランク"
+  },
+  "Tree": {
+   "ja": "ツリー"
+  },
+  "Unit Type Base construction-menu render": {
+   "ja": "兵種基地の建設メニュー画像"
+  },
+  "Unlocked by": {
+   "ja": "解放元："
+  },
+  "Upgrade the Virus Lab to Lv.{0} as soon as you can.": {
+   "ja": "ウイルスラボをできるだけ早くLv.{0}に。"
+  },
+  "Uranium Crystal Refineries I–IV": {
+   "ja": "ウラン結晶精製所I～IV"
+  },
+  "Uranium Crystal Refineries I–IV construction-menu render": {
+   "ja": "ウラン結晶精製所I～IVの建設メニュー画像"
+  },
+  "Use on an ally to grant both of you +{0}% building speed (cannot stack). Lasts {1}m.": {
+   "ja": "味方に使うと、2人とも建設速度+{0}%（重複不可）。{1}分間。"
+  },
+  "Use on an ally to grant both of you +{0}% building speed (cannot stack). Lasts {1}m. Cooldown: {2}h.": {
+   "ja": "味方に使うと、2人とも建設速度+{0}%（重複不可）。{1}分間。クールダウン：{2}時間。"
+  },
+  "Use on an ally to grant both of you +{0}% hospital capacity (cannot stack). Lasts {1}m.": {
+   "ja": "味方に使うと、2人とも病院の容量+{0}%（重複不可）。{1}分間。"
+  },
+  "Use on an ally to grant both of you +{0}% hospital capacity (cannot stack). Lasts {1}m. Cooldown: {2}h.": {
+   "ja": "味方に使うと、2人とも病院の容量+{0}%（重複不可）。{1}分間。クールダウン：{2}時間。"
+  },
+  "Use on an ally to grant both of you +{0}% research speed (cannot stack). Lasts {1}m.": {
+   "ja": "味方に使うと、2人とも研究速度+{0}%（重複不可）。{1}分間。"
+  },
+  "Use on an ally to grant both of you +{0}% research speed (cannot stack). Lasts {1}m. Cooldown: {2}h.": {
+   "ja": "味方に使うと、2人とも研究速度+{0}%（重複不可）。{1}分間。クールダウン：{2}時間。"
+  },
+  "Use on yourself or an ally to grant a {0}h shield (cannot stack).": {
+   "ja": "自分か味方に使うと、{0}時間のシールドを付与（重複不可）。"
+  },
+  "Use the Class Hall, Season Achievements and the season exchange when available. See": {
+   "ja": "職業ホール、シーズン実績、シーズン交換所が使えるようになったら活用しましょう。参照："
+  },
+  "Use the item for": {
+   "ja": "このアイテムを使うと"
+  },
+  "Use these in-game construction-menu renders to recognize the new buildings. Start with the Lab and Refinery I; the other buildings serve different purposes.": {
+   "ja": "ゲーム内の建設メニュー画像で新しい建物を見分けましょう。まずはラボと精製所Iから。ほかの建物は役割が違います。"
+  },
+  "Virus Lab construction-menu render": {
+   "ja": "ウイルスラボの建設メニュー画像"
+  },
+  "Virus Resistance. Save a ticket for a deliberate rebuild; you don’t need to switch classes to change your point allocation.": {
+   "ja": "のウイルス耐性です。1枚は計画的な振り直しのために残しておきましょう。ポイントを振り直すだけなら職業を変える必要はありません。"
+  },
+  "War Leader class artwork": {
+   "ja": "職業「戦争の覇者」のイラスト"
+  },
+  "Warm-up events": {
+   "ja": "ウォームアップイベント"
+  },
+  "Warrior Base construction-menu render": {
+   "ja": "戦士基地の建設メニュー画像"
+  },
+  "Warzone Expedition preview artwork": {
+   "ja": "戦闘エリア遠征のプレビュー画像"
+  },
+  "Warzone Expedition preview.": {
+   "ja": "戦闘エリア遠征のプレビュー。"
+  },
+  "What happens when Season {0} opens?": {
+   "ja": "シーズン{0}が始まるとどうなる？"
+  },
+  "What resets": {
+   "ja": "リセットされるもの"
+  },
+  "When troops return from world-map battles, the center can take in some soldiers who would otherwise be lost. There is a capacity limit and a cooldown between rescues. Check available space before a large fight.": {
+   "ja": "ワールドマップの戦闘から部隊が戻ると、本来失う兵士の一部を収容できます。容量の上限と、救助の間のクールダウンがあります。大きな戦闘の前に空きを確認しましょう。"
+  },
+  "Why didn’t my Lab upgrade fix a march already outside?": {
+   "ja": "ラボを強化したのに、出撃中の部隊に効かないのはなぜ？"
+  },
+  "World Geographic Society construction-menu render": {
+   "ja": "世界地理協会の建設メニュー画像"
+  },
+  "World milestone chapters": {
+   "ja": "ワールドマイルストーンの章"
+  },
+  "Yana’s Exclusive Weapon": {
+   "ja": "ヤナの専用武器"
+  },
+  "Yes. A Class Reset Certificate lets you choose again and refunds spent points. The Class Hall lists a free certificate at Lv.{0}. To keep your class and only rebuild the tree, use a Skill Reset Ticket instead.": {
+   "ja": "はい。職業リセット券で選び直せ、使ったポイントも戻ります。職業ホールのLv.{0}で無料の券がもらえます。職業はそのままでツリーだけ組み直すなら、スキルリセット券を使いましょう。"
+  },
+  "You get three rewarded attacks per day across both bosses. When a boss falls, look for Reward Chests on the map. They’re first come, first served.": {
+   "ja": "報酬つきの攻撃は2体のボス合わせて1日3回です。ボスを倒すとマップに報酬の宝箱が出ます。早い者勝ちです。"
+  },
+  "Your base does not need to be Lv.{0} to do this.": {
+   "ja": "基地がLv.{0}である必要はありません。"
+  },
+  "Your first day, free class items, hero upgrades, and the path from your first stronghold to cross-Warzone play.": {
+   "ja": "初日の動き、無料の職業アイテム、英雄の強化、最初の拠点から他エリアへの進出まで。"
+  },
+  "and": {
+   "ja": "と"
+  },
+  "and claim a": {
+   "ja": "にして、"
+  },
+  "and collect": {
+   "ja": "にして、"
+  },
+  "and skill Lv.{0}. The SSR Wall of Honor goes away. Spent Skill Insignias and Wall of Honor shards are refunded by mail; shards spent getting SSR Aria to {1}★ are not. UR evolution accepts original Aria Shards or SSR Omni Hero Shards and costs twice as many.": {
+   "ja": "・スキルLv.{0}になります。SSRの栄誉の壁はなくなります。使ったスキル徽章と栄誉の壁の欠片はメールで返還されますが、SSRアリアを{1}★にするのに使った欠片は戻りません。URの進化にはアリアの欠片かSSR英雄の欠片・汎用を使い、必要数は2倍です。"
+  },
+  "are map objectives (the preview also calls them Military Outposts). An": {
+   "ja": "はマップ上の目標です（プレビューでは軍事前哨基地とも呼ばれます）。"
+  },
+  "around real queues. At Lv.{0}, coordinate": {
+   "ja": "を実際のキューに合わせて使いましょう。Lv.{0}では、"
+  },
+  "at Lv.{0},": {
+   "ja": "（Lv.{0}）、"
+  },
+  "at Lv.{0}, and": {
+   "ja": "（Lv.{0}）、"
+  },
+  "at Lv.{0} in this build. Use your troop’s current resistance in battle.": {
+   "ja": "（Lv.{0}）です（このビルドの値）。戦闘では部隊の現在の耐性が使われます。"
+  },
+  "at Lv.{0} before claiming daily free Stamina; it boosts that claim, not passive regeneration.": {
+   "ja": "をLv.{0}で取ってから、毎日の無料スタミナを受け取りましょう。増えるのはその受取量で、自然回復ではありません。"
+  },
+  "before repeating fights.": {
+   "ja": "を取ってから周回しましょう。"
+  },
+  "for eligible wounded troops. Save active effects for when the alliance can use them.": {
+   "ja": "は対象の負傷兵に。発動効果はギルドが活かせるときまで取っておきましょう。"
+  },
+  "for planned fights and": {
+   "ja": "は計画した戦闘に、"
+  },
+  "helps if you’ll be farming monsters early. Follow the linked prerequisites through": {
+   "ja": "は早くからモンスターを狩るなら役立ちます。前提は"
+  },
+  "if you help and donate regularly. Take": {
+   "ja": "から始めましょう（支援と寄付をよくするなら）。続いて"
+  },
+  "in the Class Hall (also called a Class Reset Certificate). It lets you change class and refunds all spent points. Season Achievements also list tickets at": {
+   "ja": "になったときの職業ホールです（職業リセット証明書とも呼ばれます）。職業を変えられ、使ったポイントもすべて戻ります。シーズン実績でも"
+  },
+  "instead. The": {
+   "ja": "に変わります。"
+  },
+  "is the structure your officers place to start an expedition. They are not the same thing.": {
+   "ja": "は、遠征を始めるために幹部が置く建物です。この2つは別物です。"
+  },
+  "lists one per entry for": {
+   "ja": "では1項目につき1個、価格は"
+  },
+  "need the pass for the Lv.{0} gift or the listed Resistance achievement rewards.": {
+   "ja": "（Lv.{0}の贈り物と耐性実績の報酬は無料です）。"
+  },
+  "not": {
+   "ja": "不要です"
+  },
+  "of overflow EXP is banked and mailed after the next season starts.": {
+   "ja": "だけが保管され、次のシーズン開始後にメールで届きます。"
+  },
+  "or": {
+   "ja": "か"
+  },
+  "the shared tree": {
+   "ja": "共通ツリー"
+  },
+  "uses. The item description says additional copies convert to": {
+   "ja": "回まで使えます。説明によると、それ以上は"
+  },
+  "which items are free": {
+   "ja": "無料でもらえるアイテム"
+  },
+  "with an ally.": {
+   "ja": "を味方と合わせて使いましょう。"
+  },
+  "· Class Lv.{0} cap · {1} skill point per class level": {
+   "ja": "・職業レベル上限{0}・職業レベルごとにスキルポイント{1}"
+  },
+  "γ Pathogen artwork from the game’s help panel.": {
+   "ja": "ゲーム内ヘルプのγ病原体の画像。"
+  },
+  "“Protein Refinery” in the rules is another name for the Uranium Crystal Refinery.": {
+   "ja": "ルールにある「タンパク質精製所」は、ウラン結晶精製所の別名です。"
+  },
+  "← Season {0} guide": {
+   "ja": "← シーズン{0}ガイド"
+  },
+  "Instantly gain Food/Metal/oil equal to {0}h of base production.": {
+   "ja": "基地の生産{0}時間分の食糧・金属・石油をすぐに獲得。"
+  },
+  "Resistance damage scaling": {
+   "ja": "耐性によるダメージ補正"
+  },
+  "When your Virus Resistance is below the monster’s requirement, your troops deal reduced damage based on the percentage of required resistance met:": {
+   "ja": "ウイルス耐性がモンスターの必要値より低いと、満たした割合に応じて部隊のダメージが下がります："
+  },
+  "Virus Resistance damage modifier": {
+   "ja": "ウイルス耐性のダメージ補正"
+  },
+  "Resistance met": {
+   "ja": "満たした耐性"
+  },
+  "Player damage": {
+   "ja": "プレイヤーのダメージ"
+  },
+  "γ Pathogen and antibody tiers": {
+   "ja": "γ病原体と抗体の段階"
+  },
+  "Negative pathogen stacks and positive antibody stacks apply these base-wide effects:": {
+   "ja": "病原体（マイナス）と抗体（プラス）のスタックは、基地全体に次の効果を与えます："
+  },
+  "Gamma pathogen and antibody tiers": {
+   "ja": "γ病原体と抗体の段階表"
+  },
+  "Stack range": {
+   "ja": "スタックの範囲"
+  },
+  "Base effect": {
+   "ja": "基地への効果"
+  },
+  "Sources: {0}. {1}. {2}.": {
+   "ja": "出典：{0}。{1}。{2}。",
+   "th": "ที่มา: {0} · {1} · {2}"
+  }
+ }
+}

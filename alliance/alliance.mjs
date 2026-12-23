@@ -111,7 +111,7 @@ function renderTechTree() {
   ).join('');
 
   if (!tree.techs.length) {
-    $('ut-list').innerHTML = '<p class="subtle">This category is present in <code>UnionTechType</code> but has 0 technologies configured in build 362.</p>';
+    $('ut-list').innerHTML = '<p class="subtle">No technologies in this category yet.</p>';
     $('ut-detail').innerHTML = '';
     return;
   }
@@ -307,7 +307,7 @@ async function init() {
     $('status').hidden = true;
     $('app').hidden = false;
   } catch (err) {
-    $('status').textContent = `Could not load alliance data: ${err.message}`;
+    $('status').textContent = 'This page could not load its data. Try again.';
   }
 }
 

@@ -1,0 +1,69 @@
+{
+  "catalog": "V202612221423",
+  "count": 7,
+  "sprites": {
+    "hq_01": {
+      "source": "UI_Sprite/CityMap/Castle/K3_City_Castle_Hq01.png",
+      "bundle": "8034419db52c8aecdce1b1aa98c8aee6",
+      "size": [
+        380,
+        286
+      ],
+      "webp_sha256": "33dc34910e6a71ab1d55024c72987ed8abeabbfa11eff53e9b80048c10c284ba"
+    },
+    "hq_06": {
+      "source": "UI_Sprite/CityMap/Castle/K3_City_Castle_Hq06.png",
+      "bundle": "aef0b97e1f1f916cd321c42f449a5a10",
+      "size": [
+        380,
+        284
+      ],
+      "webp_sha256": "138f334af8a220d3efe53a20c4039e1c89493dbc9ff89bc85684a560f4900b33"
+    },
+    "hq_11": {
+      "source": "UI_Sprite/CityMap/Castle/K3_City_Castle_Hq11.png",
+      "bundle": "c7f9b9f57693b4159bae90cefe356c12",
+      "size": [
+        380,
+        278
+      ],
+      "webp_sha256": "5f634301ef16b3469c6bf7be3d9e67123d6ee0bbb6e4f04d8eaeef1ecd86a77a"
+    },
+    "hq_16": {
+      "source": "UI_Sprite/CityMap/Castle/K3_City_Castle_Hq16.png",
+      "bundle": "e865e73d084f4cbcaf0e295dc9bf6811",
+      "size": [
+        380,
+        294
+      ],
+      "webp_sha256": "71192b5b8292b075b5bcc96369e82e85f5bcc5e48ff6bb11ceb547519b3ed9e9"
+    },
+    "hq_21": {
+      "source": "UI_Sprite/CityMap/Castle/K3_City_Castle_Hq21.png",
+      "bundle": "75db54bf421e226915c2b3726ecaa382",
+      "size": [
+        380,
+        341
+      ],
+      "webp_sha256": "8a2cbeb0dc4c8ac2bfe8af8044a331fc133aaf06324f421d755afe952b99b28a"
+    },
+    "hq_26": {
+      "source": "UI_Sprite/CityMap/Castle/K3_City_Castle_Hq26.png",
+      "bundle": "0033e82a994189d0dfdcdef8b7466bce",
+      "size": [
+        380,
+        336
+      ],
+      "webp_sha256": "0eb5eb0bad8452a8c31a78139b93be077f841f860c54cc16ff0d438f9d5f5d68"
+    },
+    "hq_30": {
+      "source": "UI_Sprite/CityMap/Castle/K3_City_Castle_Hq30.png",
+      "bundle": "a092360cf29f2bfcf15e2ce587639b7b",
+      "size": [
+        380,
+        312
+      ],
+      "webp_sha256": "f542a471ae37972e0c1d3cddd1e1a3e169b44fc4ad83e79722d1bdf4bed91078"
+    }
+  }
+}

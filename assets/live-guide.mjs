@@ -30,8 +30,7 @@ export async function mountGuide(render) {
   const draw = async () => {
     const mine = ++turn;
     const lang = getLang();
-    // The client has no Simplified Chinese for these rows, so zh keeps the English text.
-    const own = lang === 'en' || lang === 'zh' ? {} : await load(`data/live_guide_text/${lang}.json`).catch(() => ({}));
+    const own = lang === 'en' ? {} : await load(`data/live_guide_text/${lang}.json`).catch(() => ({}));
     if (mine !== turn) return;
     const raw = key => own[key] || english[key] || '';
     const tx = key => esc(raw(key)).replace(/\n/g, '<br>');

@@ -1,0 +1,321 @@
+{
+  "catalog": "V202612221423",
+  "count": 35,
+  "sprites": {
+    "frame_5001": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/Icon_UI_Player_HeadFrame9.png",
+      "bundle": "7f26c2fca6ede73f56116162080c7c52",
+      "size": [
+        240,
+        240
+      ],
+      "webp_sha256": "089405c3b0c9ebe80f19a3e79b592261f562e1833affd0bc8dcf6cf52b851c6d"
+    },
+    "frame_5005": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_general.png",
+      "bundle": "8d495599446498bf6d968453954450ef",
+      "size": [
+        240,
+        237
+      ],
+      "webp_sha256": "45e1c0cf4bcec01905567f430c45356bdd9f2f66fdd16fa7423fa7ab8789e171"
+    },
+    "frame_5006": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_lieutenantGeneral.png",
+      "bundle": "e651afac96f643d21c8c5f5d783a247d",
+      "size": [
+        235,
+        240
+      ],
+      "webp_sha256": "709d4b3838cdb1054066e9eabea71321a2616256c8d9dd9bf280c33a3edabba8"
+    },
+    "frame_5007": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_majorGeneral.png",
+      "bundle": "5ef1741dedf11069eaacfe5eb84be933",
+      "size": [
+        236,
+        240
+      ],
+      "webp_sha256": "b5c41ac0284dfcecb637c76cc79c9a0fae7f3df7363e8ca22e49c55fe3575de3"
+    },
+    "frame_5008": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_colonel.png",
+      "bundle": "fe81821b1762ec7b5ef14ad8ffb0e21c",
+      "size": [
+        240,
+        239
+      ],
+      "webp_sha256": "95510222b332e615a29c81225f1208b0faad378783d6acb236c4f7983e878453"
+    },
+    "frame_5009": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_lieutenantColonel.png",
+      "bundle": "33ab4a1da51484592c94430dde69a0b6",
+      "size": [
+        239,
+        240
+      ],
+      "webp_sha256": "a5229c93cb063a42852f24caab99a7b369423da83f6d107460f6c41f2d1e638a"
+    },
+    "frame_5010": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_monthCard.png",
+      "bundle": "75ed75347a50d2a55fb8354b691dad33",
+      "size": [
+        239,
+        240
+      ],
+      "webp_sha256": "ca4d010b3009e713c6615967e9608f4466b41ab484618e42776cfe5d1fb3c5d0"
+    },
+    "frame_5011": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_dawnBreak1.png",
+      "bundle": "c9a6987888413afc64fe5a311516ad06",
+      "size": [
+        240,
+        236
+      ],
+      "webp_sha256": "0c1cb03b6d4782ff577569a0b6ffc6125a8f9c30380a4b44df364511c0696ac5"
+    },
+    "frame_5021": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_dawnBreak2.png",
+      "bundle": "c7521e30b81b0f21aab4f961058cc70a",
+      "size": [
+        228,
+        240
+      ],
+      "webp_sha256": "de490205e25547a7dd22a57a3ce3b0956f8172b6a6ae1a19ce17d0d020257ba2"
+    },
+    "frame_5024": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_christmas.png",
+      "bundle": "64cf796b98660a2d1131acf2e478ffd5",
+      "size": [
+        240,
+        237
+      ],
+      "webp_sha256": "d503a57a5160519e6f80bbfa7c635574e62d2f870ed072e504f383e4f9de6099"
+    },
+    "frame_5025": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_newyear.png",
+      "bundle": "63bbc4e5ff5e39e1c343443ffbfac66f",
+      "size": [
+        240,
+        240
+      ],
+      "webp_sha256": "44db3a75354be83eb214586c18c85ef37255472eb361d235d4d64e918528dd2e"
+    },
+    "frame_5026": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_stateduleking.png",
+      "bundle": "b7f7c6e1cf1b3b752ed78d4e58f9dd68",
+      "size": [
+        239,
+        240
+      ],
+      "webp_sha256": "deb870373925c3f169fe2b7fcbbbe7c0f82656a446aad3eec8fd6be4e15b8847"
+    },
+    "frame_5027": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_stateduleconqueror.png",
+      "bundle": "06a8cc2c44cb9cb8f66cc35e0d78e1e5",
+      "size": [
+        240,
+        240
+      ],
+      "webp_sha256": "d33d9d724c1f3265eebea9759c6f90169f56af59dc560deeda06d3a285f3f661"
+    },
+    "frame_5028": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_contests.png",
+      "bundle": "e7c15feb373b430f3ca3e8b05c9beec0",
+      "size": [
+        240,
+        236
+      ],
+      "webp_sha256": "958bc984869291aab7ecd8ffa984c91273b8be41ccef09acefe19be115494feb"
+    },
+    "frame_5029": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_forum02.png",
+      "bundle": "f6d2a0a4b06869241d4d7cc2d1bf6feb",
+      "size": [
+        240,
+        236
+      ],
+      "webp_sha256": "f627a85ef5aa213234d6206360a3ad0b80a4a7c4669583f8ac3ac3350491d133"
+    },
+    "frame_5030": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_forum01.png",
+      "bundle": "c1d5ca598c29f9e50f2d1c8460189624",
+      "size": [
+        240,
+        237
+      ],
+      "webp_sha256": "46cc26a60eb2a87244fce2d5bfd2336dc784c399e7702760ce50be6deb4a39a5"
+    },
+    "frame_5031": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_virus.png",
+      "bundle": "b060d608464ff456211d92aa62543548",
+      "size": [
+        240,
+        237
+      ],
+      "webp_sha256": "7f7fa59b5d3c2a30d32352dde6ab4253b1c72b66458f0009b6fc0353351df34b"
+    },
+    "frame_5032": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_S1Store.png",
+      "bundle": "233dfa4cd70bc655e39f31d66f50f8b8",
+      "size": [
+        232,
+        240
+      ],
+      "webp_sha256": "45c2976354991d5b255e1186e86328770b7809e7f58abc0e931908aa79f81aeb"
+    },
+    "frame_5033": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_commander.png",
+      "bundle": "0396be493342ae4cca308ce16199008f",
+      "size": [
+        240,
+        240
+      ],
+      "webp_sha256": "a770213da386f648ddc2246891547be8b51233dfaed2d8ffc9a5b7685d275c37"
+    },
+    "frame_5034": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_titanfortress.png",
+      "bundle": "884b0db3d9aeba581cdda7edba8ffb1e",
+      "size": [
+        240,
+        229
+      ],
+      "webp_sha256": "6cc8915efd5c40f6f5593fa200eb7b178ae282a56479e71d68d9b3d1c5146e2e"
+    },
+    "frame_5035": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_alliancedue.png",
+      "bundle": "0901909f56bbb6143616f08d950aea9e",
+      "size": [
+        240,
+        233
+      ],
+      "webp_sha256": "6607f3e43d1c5c46b125eb4030ea948ebeca6ea6d9eaa432765276587d8088d9"
+    },
+    "frame_5036": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_showdown01.png",
+      "bundle": "3b13b4bd6de1c8e5cf6e184ecd849d1c",
+      "size": [
+        240,
+        240
+      ],
+      "webp_sha256": "b25a7d5e2f68c4823ea5e3a9c0cc1217553b1dc0035c75d09f1ce450948d6be3"
+    },
+    "frame_5037": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_showdown02.png",
+      "bundle": "aa5bc19e870deec86ffd3b464e3fd763",
+      "size": [
+        240,
+        239
+      ],
+      "webp_sha256": "01d82c5334ccb3e11bb8e26e113bd5fe48c7a1b0f49a6b808c7dd3e58135361a"
+    },
+    "frame_5038": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_showdown03.png",
+      "bundle": "16ba340665162d5986301a3de82f80eb",
+      "size": [
+        237,
+        240
+      ],
+      "webp_sha256": "fe524a48540f6229caadbcbd0f7d562bc79515b7cb0a0c5ae43fb0d41083c82a"
+    },
+    "frame_5039": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_doomsdayExpedition.png",
+      "bundle": "007fb1948bce83f122a3f80e7a6527d4",
+      "size": [
+        240,
+        227
+      ],
+      "webp_sha256": "b79ca1b679c51d9fb7a51f8f01cb804792556f8daf22576478bd853449f35900"
+    },
+    "frame_5040": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_aircombat.png",
+      "bundle": "93a2d95e434e34f25287aa099bf7a8e6",
+      "size": [
+        240,
+        237
+      ],
+      "webp_sha256": "33127f3538944eebda3be086421eee120e6f65748101485ad3661ee72217bdc4"
+    },
+    "frame_5041": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_halloweenCarniva.png",
+      "bundle": "12ed9491b348bbe54ce6f54335e3868a",
+      "size": [
+        237,
+        240
+      ],
+      "webp_sha256": "8016458877afa14de206890f7cf4cc4dccaeb87739a98d2bc1e857ada3a85009"
+    },
+    "frame_5042": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_DailyLoginBouns.png",
+      "bundle": "41ce9c59a32f6b1023b7f23ae8ab938d",
+      "size": [
+        240,
+        240
+      ],
+      "webp_sha256": "5b25359a1a1056659c645720f404456fd482aea00f5df5053d422057a131551a"
+    },
+    "frame_5043": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_Thanksgivingday.png",
+      "bundle": "d3208df627c0c2e1c93cfb384a2ff21f",
+      "size": [
+        240,
+        240
+      ],
+      "webp_sha256": "cd27fec5743badae2dee0bcd9074ace85205a1e550ac38a80572ee931ca3a6bd"
+    },
+    "frame_5044": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_royalchest.png",
+      "bundle": "3c069d9fbdc098e71549fa99e7157b4f",
+      "size": [
+        240,
+        240
+      ],
+      "webp_sha256": "bf4c5248b47fc3779ddfa7678319d14f243f1dbbfd9332ed60cbdcb516cf363b"
+    },
+    "frame_5045": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_DailyLoginBouns02.png",
+      "bundle": "219f8319e6bea28c3d2682d83eea69d7",
+      "size": [
+        240,
+        237
+      ],
+      "webp_sha256": "fde39213c94389965d69956edb6c37c06c439d787d452a2dcbf921eee5f7c0fa"
+    },
+    "frame_5046": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_S2Store.png",
+      "bundle": "51041a500ba77a674451764ec3ebae17",
+      "size": [
+        239,
+        240
+      ],
+      "webp_sha256": "0049fbbde96a031ab794a7670c9d9daa4b4563f83bbc7c6f8220050a913374a1"
+    },
+    "frame_5047": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_ChristmasRevelry.png",
+      "bundle": "96e1ac42852bb450e2485c8634aa05a6",
+      "size": [
+        240,
+        239
+      ],
+      "webp_sha256": "64096398f20fe97121ee6ed3aab73d2f5fca23eebac6b1bc911e574d9c2d581d"
+    },
+    "frame_5048": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_NewYearsEve.png",
+      "bundle": "3f8c881782489dd5cee24f1ee4298424",
+      "size": [
+        240,
+        240
+      ],
+      "webp_sha256": "6abd098bab0cd45f1c42c2bfb37d3834c9e8d26a18ae3b8cf5289763ba2f098d"
+    },
+    "frame_5049": {
+      "source": "UI_Sprite/Others/PlayerHead/Frame/icon_item_headframe_DailyLoginBouns03.png",
+      "bundle": "19d36afab5a90ca9eadb82e7bf6ee7e3",
+      "size": [
+        239,
+        240
+      ],
+      "webp_sha256": "a00345d38a23bdd47dfffa3eb9907af2c60ce2d6595511a0dfee86183779b76f"
+    }
+  }
+}

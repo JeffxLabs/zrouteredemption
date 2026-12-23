@@ -1,10 +1,10 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>Codex, Field Guides &amp; Formulas · ZR:Reference</title><meta name="description" content="20 illustrated in-game field guides, cosmetics with authentic icons and permanent owned-bonus stacking, 26 War Duel Badges, march skins, fireworks, client formulas, and profession card pools."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><link rel="stylesheet" href="../assets/site-shell.css"><style>.guide-grid{display:grid;gap:14px;grid-template-columns:1fr}@media(min-width:760px){.guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}.guide-card{border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--s2);display:flex;flex-direction:column;gap:8px}.guide-card img{width:100%;height:auto;border-radius:8px;display:block;background:var(--s1)}.guide-card h3,.guide-card p{margin:0}.guide-card p{font-size:13.5px;color:var(--muted);line-height:1.45}.table-scroll{overflow-x:auto;max-height:420px;overflow-y:auto}.table-scroll th{position:sticky;top:0;background:var(--s1)}.fieldmain td:last-child,.fieldmain th:last-child{text-align:left}</style></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>Codex, Field Guides &amp; Formulas · ZR:Reference</title><meta name="description" content="What each HQ level unlocks, 20 picture guides, War Duel badges and all 50 game formulas with calculators."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><link rel="stylesheet" href="../assets/site-shell.css"><style>.guide-grid{display:grid;gap:14px;grid-template-columns:1fr}@media(min-width:760px){.guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}.guide-card{border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--s2);display:flex;flex-direction:column;gap:8px}.guide-card img{width:100%;height:auto;border-radius:8px;display:block;background:var(--s1)}.guide-card h3,.guide-card p{margin:0}.guide-card p{font-size:13.5px;color:var(--muted);line-height:1.45}.table-scroll{overflow-x:auto;max-height:420px;overflow-y:auto}.table-scroll th{position:sticky;top:0;background:var(--s1)}.fieldmain td:last-child,.fieldmain th:last-child{text-align:left}</style></head><body>
 <header class="fieldbar"><a class="brand" href="../"><img src="../assets/ui/chips.webp" width="22" height="22" alt="">ZR:Reference</a><nav aria-label="Related tools"><a href="../svs/">SvS Events</a><a href="../world/">World &amp; Odds</a><a href="../events/">Events &amp; Shops</a><a href="../pve/">PvE &amp; Rallies</a></nav><button id="theme-toggle" class="icon-btn" aria-label="Switch theme"></button></header>
-<main class="fieldmain"><header class="cover art-cover" style="--focus:50% 40%"><img class="cover-art" src="../assets/covers/codex.webp" width="960" height="455" alt=""><div><p class="kicker">Visual guides, HQ roadmap &amp; client math · Build 362</p><h1>Codex, Guides &amp; Formulas</h1><p>Explore the HQ 1–30 Unlock Roadmap, 20 illustrated guides, cosmetics, all 63 client formulas with live calculators, and earlier patch notes.</p></div></header>
-<nav class="jump" aria-label="Page sections"><a href="#hq-roadmap">HQ Roadmap (1–30)</a><a href="#faq-guides">Field Guides (20)</a><a href="#cosmetics">Cosmetics</a><a href="#badges">Badges (26)</a><a href="#formulas">All 63 Formulas</a><a href="#patch-diff">Patch Diff &amp; A/B Tests</a><a href="#profession-pools">Profession Card Pools</a></nav>
-<p id="status" role="status">Loading V202612221423 guides, cosmetics, badges, roadmap, and formula tables…</p><noscript>This interactive reference requires JavaScript.</noscript>
+<main class="fieldmain"><header class="cover art-cover" style="--focus:50% 40%"><img class="cover-art" src="../assets/covers/codex.webp" width="960" height="455" alt=""><div><h1>Codex, Guides &amp; Formulas</h1><p>What each HQ level unlocks, 20 picture guides, War Duel badges and all 50 game formulas with calculators.</p></div></header>
+<nav class="jump" aria-label="Page sections"><a href="#hq-roadmap">HQ Roadmap (1–30)</a><a href="#faq-guides">Field Guides (20)</a><a href="#cosmetics">Cosmetics</a><a href="#badges">Badges (26)</a><a href="#formulas">All 50 formulas</a><a href="#patch-diff">Patch notes</a><a href="#profession-pools">Profession Card Pools</a></nav>
+<p id="status" role="status">Loading…</p><noscript>This interactive reference requires JavaScript.</noscript>
 <div id="app" hidden>
-<section id="hq-roadmap" class="panel"><p class="kicker">00 / Progression Milestones (BFCastleBase + FunctionUnlock)</p><h2>HQ 1–30 Feature &amp; Building Unlock Roadmap</h2>
+<section id="hq-roadmap" class="panel"><h2>What each HQ level unlocks</h2>
 <div class="pill-tabs" id="hq-filter-tabs">
   <button type="button" class="seg-btn" data-hqf="all" aria-pressed="true">All HQ 1–30</button>
   <button type="button" class="seg-btn" data-hqf="unlocked" aria-pressed="false">Unlocked at My HQ</button>
@@ -12,40 +12,26 @@
 </div>
 <div id="hq-summary" class="kpi-grid"></div>
 <div id="hq-timeline" class="roadmap-grid" style="max-height:460px;overflow-y:auto"></div>
-<details style="margin-top:12px"><summary>Server-Day Unlock Timeline (Day 0 → Day 120+)</summary>
+<details style="margin-top:12px"><summary>What unlocks on each server day</summary>
   <div id="server-day-rows" class="diff-grid" style="margin-top:10px"></div>
 </details>
 </section>
-<section id="faq-guides" class="panel"><p class="kicker">01 / Visual Field Guides (FAQInformationStep)</p><h2>20 in-game illustrated guides</h2>
+<section id="faq-guides" class="panel"><h2>20 in-game illustrated guides</h2>
 <div class="fields"><label>Guide topic<select id="faq-select"></select></label></div>
 <div id="faq-steps" class="guide-grid"></div>
 </section>
 
-<section id="cosmetics" class="panel"><p class="kicker">02 / Cosmetics &amp; Permanent Owned-Bonus Calculator</p><h2>116 Map skins, frames &amp; march cosmetics</h2>
-<div id="cosmetic-totals" style="margin-bottom:12px"></div>
-<div class="fields">
-  <label>Category<select id="cos-cat"><option value="all">All categories (99)</option></select></label>
-  <label>Search cosmetic or buff<input id="cos-q" type="search" placeholder="e.g. Harvest Night, Attack, Monster"></label>
-</div>
-<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:10px">
-  <label style="display:inline-flex;align-items:center;gap:6px;margin:0"><input id="cos-owned-only" type="checkbox"> Owned only</label>
-  <button type="button" id="cos-select-all">Select all visible</button>
-  <button type="button" id="cos-clear">Clear owned selection</button>
-</div>
-<div class="table-scroll"><table aria-label="Cosmetics and permanent skin bonuses"><thead><tr><th>Owned</th><th>Cosmetic</th><th>Category</th><th>Quality</th><th>Owned Bonus</th><th>Equipped Bonus</th></tr></thead><tbody id="cos-rows"></tbody></table></div>
-<details style="margin-top:14px"><summary>March Skins (6) &amp; Fireworks (3)</summary>
-  <div class="workgrid">
-    <div style="overflow-x:auto"><table aria-label="March skins"><thead><tr><th>ID</th><th>Name</th><th>Attack Offset</th><th>World Skill ID</th></tr></thead><tbody id="march-rows"></tbody></table></div>
-    <div style="overflow-x:auto"><table aria-label="Fireworks"><thead><tr><th>ID</th><th>Name</th><th>Duration</th><th>Max Gifts</th><th>Valid For</th></tr></thead><tbody id="firework-rows"></tbody></table></div>
-  </div>
-</details>
+<section id="cosmetics" class="panel"><h2>Skins and cosmetics</h2><p>Base skins, march skins, frames, nameplates and chat bubbles now have their own page, with pictures, bonuses and where to get each one.</p>
+<p><a class="seg-btn" style="text-decoration:none;display:inline-block" href="../cosmetics/">Open the cosmetics gallery</a></p>
+<h3>Fireworks</h3>
+<div class="table-scroll"><table><thead><tr><th>ID</th><th>Name</th><th>Duration</th><th>Max Gifts</th><th>Valid For</th></tr></thead><tbody id="firework-rows"></tbody></table></div>
 </section>
 
-<section id="badges" class="panel"><p class="kicker">02b / War Duel Badges (26)</p><h2>Collectible War Duel emblems</h2>
+<section id="badges" class="panel"><h2>War Duel badges</h2>
 <div id="badge-grid" class="art-grid"></div>
 </section>
 
-<section id="formulas" class="panel"><p class="kicker">03 / Client Game Formulas &amp; Calculators</p><h2>Interactive calculators from GameFormula</h2>
+<section id="formulas" class="panel"><h2>Formula calculators</h2>
 <div class="workgrid">
   <div class="stat" style="display:block;padding:12px">
     <h3>Speedup → Diamonds</h3>
@@ -69,7 +55,7 @@
     <p><strong id="f-res-out"></strong></p>
   </div>
   <div class="stat" style="display:block;padding:12px">
-    <h3>Multi-Fortress, Alliance, VIP &amp; Instance Math</h3>
+    <h3>Other formulas</h3>
     <div class="fields">
       <label>Base fortress buff (%)<input id="f-fort-base" type="number" min="0" max="100" step="0.5" value="10"></label>
       <label>Fortresses held<input id="f-fort-cnt" type="number" min="0" max="20" step="1" value="3"></label>
@@ -83,15 +69,15 @@
     </div>
     <p class="subtle" id="f-misc-out"></p>
     <div class="fields" style="margin-top:10px">
-      <label>Instance Stat Lead (player − enemy)<input id="f-inst-diff" type="number" min="-100" max="100" step="1" value="10"></label>
+      <label>Your stat lead<input id="f-inst-diff" type="number" min="-100" max="100" step="1" value="10"></label>
       <div style="align-self:end;padding-bottom:8px"><strong id="f-inst-out"></strong></div>
     </div>
   </div>
 </div>
-<h3 style="margin-top:14px">Hero Power (<code>1001001</code>), Arena Elo (<code>1008001</code>) &amp; Soft-Cap (<code>129001</code>) Calculators</h3>
+<h3 style="margin-top:14px">Hero power, arena points and damage score</h3>
 <div class="formula-grid">
   <div class="formula-card">
-    <h3>Hero Power Scaling (5★+ Exponential)</h3>
+    <h3>Hero power</h3>
     <div class="fields">
       <label>Hero Level<input id="fc-hp-lv" type="number" min="1" max="175" value="150"></label>
       <label>Stars (0–10)<input id="fc-hp-stars" type="number" min="0" max="10" step="1" value="5"></label>
@@ -113,25 +99,25 @@
   </div>
 </div>
 
-<h3 style="margin-top:16px">Complete Client Formulas Explorer (All 63 <code>Formula.lua</code> Equations)</h3>
+<h3 style="margin-top:16px">All 50 formulas</h3>
 <div class="fields">
-  <label>Category<select id="formula-cat"><option value="all">All categories (63)</option></select></label>
+  <label>Category<select id="formula-cat"><option value="all">All categories</option></select></label>
   <label>Search formulas<input id="formula-q" type="search" placeholder="Search hero, arena, dragon, match-3, id…"></label>
 </div>
-<div class="table-scroll"><table aria-label="All client game formulas"><thead><tr><th>ID</th><th>Category</th><th>Title &amp; Summary</th><th>Expression</th></tr></thead><tbody id="formula-rows"></tbody></table></div>
+<div class="table-scroll"><table><thead><tr><th>ID</th><th>Category</th><th>Title &amp; Summary</th><th>Expression</th></tr></thead><tbody id="formula-rows"></tbody></table></div>
 </section>
 
-<section id="patch-diff" class="panel"><p class="kicker">03b / Live Hotfix Diff &amp; Active A/B Experiments</p><h2>Patch Diff: V202612130146 → V202612161817</h2><p>Newer changes, including the 22 December 2026 data, are on <a href="../updates/">What’s new</a>.</p>
+<section id="patch-diff" class="panel"><h2>Earlier patch notes</h2><p>Newer changes are on <a href="../updates/">What’s new</a>.</p>
 <div id="diff-cards" class="diff-grid"></div>
-<details style="margin-top:12px"><summary>8 Nerfed Mech Cities &amp; Active Geo A/B Tests (<code>ABTestGroup</code>)</summary>
+<details style="margin-top:12px"><summary>8 weaker Mech Cities</summary>
   <div id="diff-details" style="margin-top:10px"></div>
 </details>
 </section>
 
-<section id="profession-pools" class="panel"><p class="kicker">04 / Survivor Profession Card Pools</p><h2>ProfessionCardsPool drop weights</h2>
+<section id="profession-pools" class="panel"><h2>Survivor profession card odds</h2>
 <div id="prof-summary"></div>
 <div class="fields" style="margin-top:10px"><label>Pool<select id="prof-pool"></select></label></div>
-<div class="table-scroll"><table aria-label="Profession card pool top entries"><thead><tr><th>Entry ID</th><th>Survivor</th><th>Quality</th><th>Weight</th><th>Share %</th></tr></thead><tbody id="prof-rows"></tbody></table></div>
+<div class="table-scroll"><table><thead><tr><th>Entry ID</th><th>Survivor</th><th>Quality</th><th>Weight</th><th>Share %</th></tr></thead><tbody id="prof-rows"></tbody></table></div>
 </section>
 </div>
 <footer>Global 1.44.05 / 362 · Live catalog V202612221423 · <a href="../docs/post-launch-download-analysis.md">Post-launch analysis</a> · <a href="../">All tools</a></footer></main><script src="../assets/app.js"></script><script src="../assets/field-offline.js"></script><script type="module" src="../assets/site-shell.mjs"></script><script type="module" src="./codex.mjs"></script></body></html>
