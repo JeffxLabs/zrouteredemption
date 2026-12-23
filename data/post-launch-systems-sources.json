@@ -3,13 +3,13 @@
     "package": "com.zroute.global",
     "app_version": "1.44.05",
     "version_code": 362,
-    "catalog_version": "V202612161817",
+    "catalog_version": "V202612221423",
     "split_sha256": {
       "base.apk": "bbb6bed4a4c840cd01bf6db37d3b7a81340af5d9ecd199a1126a7d79d07431a4",
       "base_assets.apk": "537bf41d095ac9fea730688b7b84c3463efff4df23490df1b137bb12d5115dd8",
       "config.arm64_v8a.apk": "326c6a7bb016873734fb99aa9716ad931f1649145c423674b2bc8b3bd303392e"
     },
-    "catalog_sha256": "ec133de31356180d18dc6a382f1d2b5e91069071b1232c6f9e8afdbdeb1adc3e",
+    "catalog_sha256": "287dfb80031ddca215bc384def85d8db2393e98bdf7a0458a64b431264bd0e8a",
     "bundled_catalog_version": "V202611261500",
     "bundled_catalog_sha256": "b7446e40a5dbe601d2cc3a03f2afea2f4522348a5001cca3d64114053bf70574",
     "catalog_origin": "post_launch_download"
@@ -142,18 +142,18 @@
     },
     "HeroInfo.lua": {
       "address": "Lua/Ability/Config/HeroInfo.lua.txt",
-      "bundle_guid": "59880a06e8b41071e9b1a07d444ba82d",
-      "sha256": "cda985ee41f723089adf2a7cb69c01c74541eef5f03ea05f7f23bf9e38eadfac"
+      "bundle_guid": "cc553d6ba97c9d4e25ad4164547e24fd",
+      "sha256": "11596b1b4b55fcdbd65643fe2d6c39c84b04e4dafc3b0e54a7da7eb19bb44331"
     },
     "Item.lua": {
       "address": "Lua/Ability/Config/Item.lua.txt",
-      "bundle_guid": "f5ab4f72cc04c473063dde9571dfa28f",
-      "sha256": "448904a0928b5f324fc48a457ab0e228dc85582464b8c03e461b73823d967370"
+      "bundle_guid": "d331a622f0003d30afd4fab00df8b7e7",
+      "sha256": "feb15727015173cf2895f4c5bedb6831f6f4c1af19a5bea1648e95e5653e079a"
     },
     "MapSkinInfo.lua": {
       "address": "Lua/Ability/Config/MapSkinInfo.lua.txt",
-      "bundle_guid": "1bb4c26f47c98b6dd55cd6c9b8d1780b",
-      "sha256": "22a564876a5255d3fa2b2bd7d94d07fd59a143368c7a9f5a3528ec289374990e"
+      "bundle_guid": "c5f0009f1b862aee9b8ed7064dfb9dfd",
+      "sha256": "b00d9737ac02d74452bbbf574de36cbd79fc4b9861466a7aaf686fca8b67984d"
     },
     "MarchSkin.lua": {
       "address": "Lua/Ability/Config/MarchSkin.lua.txt",
@@ -162,8 +162,8 @@
     },
     "ModelConfigBase.lua": {
       "address": "Lua/Ability/Config/ModelConfigBase.lua.txt",
-      "bundle_guid": "3cb1fcb8d754142f3606ed829642ad77",
-      "sha256": "b9ac607e7c5429ba9a5801a2222a5b9977e3e24e11606f14ec5cf600c4cb198b"
+      "bundle_guid": "2ffb5940ee04578c37907e6d292df12a",
+      "sha256": "730815909f8406d43a899ccdfcfc923859166ac36433f2c7b357372d31f058be"
     },
     "ProfessionCardsPool.lua": {
       "address": "Lua/Ability/Config/ProfessionCardsPool.lua.txt",
@@ -202,8 +202,8 @@
     },
     "SlgRallyInfo.lua": {
       "address": "Lua/Ability/Config/SlgRallyInfo.lua.txt",
-      "bundle_guid": "c20ad00f09646675ea2ef82c118f7dd9",
-      "sha256": "03d30248fb25fe38cf16dad179db043014ce0305a91fb7180a1f230738f1e05e"
+      "bundle_guid": "59c1b3d954bbf7ee8329dd3352ddd676",
+      "sha256": "3fc83d3078f7f69723d3d02231c22df8669e55dff4bf968c23d9b2be2e2e1139"
     },
     "WorldSeason.lua": {
       "address": "Lua/Ability/Config/WorldSeason.lua.txt",
@@ -282,8 +282,8 @@
     },
     "lang_hotUpdate_en.json": {
       "address": "Json/lang_hotUpdate_en.json",
-      "bundle_guid": "6070dcd03137a523beb502cca65de221",
-      "sha256": "66b46b8b72b66f0da8e43c4f512738b18e8f72509b075166da2501ef2e2b22c4"
+      "bundle_guid": "c1cb5d0ad7fcfd05672913ea049b1a6c",
+      "sha256": "9fc5f7b4ee426e5be2889294220ec405fb4c1394f705771c7667f9ac20ad415d"
     },
     "lang_item_en.json": {
       "address": "Json/lang_item_en.json",

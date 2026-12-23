@@ -210,7 +210,7 @@ def main():
             target_u, sk["icon"], 4, f"career class skill {sk['tree']} s1 s2"
         )
 
-    # 10b. Season 2 Polar Storm Systems (V202612161817)
+    # 10b. Season 2 Polar Storm systems
     polar = load_json("season2_polar.json")
     add_item(items, seen, "Season 2", "High-Temperature Furnace (Lv.1-30)",
              "Titanium Alloy build costs, +°C warmth, Combustible Ice burn & resistance",
@@ -227,6 +227,19 @@ def main():
     add_item(items, seen, "Season 2", "Camp Contest & S2 Radar Survival",
              f"Camp Contest scoring/achievements & {polar.get('radar_survival', {}).get('total_events', 467)} S2 Radar survival events",
              "season-2/index.html#polar-systems", "assets/season-2/geographic-s2.webp", 5, "camp contest radar survival s2")
+
+    # 10c. Season 2 guide sections and What's New
+    guide, text = load_json("live_guide.json"), load_json("live_guide_text/en.json")
+    for rule in guide["season2"]["rules"][:-1]:
+        add_item(items, seen, "Season 2", f"Season rule: {text[rule['name']]}", text[rule["desc"]][:110],
+                 "season-2/index.html#rules", f"assets/season-2/polar/{rule['art']}.webp", 5, "s2 polar rules " + " ".join(text[p["title"]] for p in rule["points"]))
+    add_item(items, seen, "Season 2", "Temperature manual", "What warms or cools your base, and the burn and freeze limits",
+             "season-2/index.html#manual", "", 5, "burn freeze 50 -20 temperature s2")
+    for event in guide["new_year"]["events"]:
+        add_item(items, seen, "What's New", text[event["name"]], "New Year 2027 event", "updates/index.html#new-year", f"assets/updates/{event['art']}.webp", 5, "new year 2027 event")
+    add_item(items, seen, "What's New", text[guide["decoration"]["name"]], "New base decoration: 152 copies to Lv.5", "updates/index.html#decoration",
+             "assets/updates/cryo-conductor.webp", 5, "cryo conductor decoration")
+    add_item(items, seen, "What's New", "Changed values, 22 December 2026", "Rally joiner drops, UR Aria, Clash of Eight Nations and more", "updates/index.html#changes", "", 5, "patch notes changelog update hotfix")
 
     # 11. Pet Dog & Nora Awakening & Patch Diff
     add_item(items, seen, "Preview", "Camp Pet Dog: Dinki", "10h Rest / 6h Wild Supply Search (-30m per interaction)", "gear/exclusive.html#unreleased-intel", "", 5, "petdog dinki")

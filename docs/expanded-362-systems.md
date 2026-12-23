@@ -1,6 +1,6 @@
 # Expanded Build 362 Systems
 
-All six expanded datasets and five interactive tools come from the verified global Android client **1.44.05 (build 362)** and its live post-launch downloaded catalog `P1_V202612161817` (base bundled catalog `P1_V202611261500`; pinned in [`data/build-362-expanded-sources.json`](../data/build-362-expanded-sources.json)). Play Store later listed `1.45.01`, which was not retrieved locally; all values here reflect build `362` + `V202612161817` and may differ from server-side switches or later APK releases.
+All six expanded datasets and five interactive tools come from the verified global Android client **1.44.05 (build 362)** and its live post-launch downloaded catalog `P1_V202612221423` (base bundled catalog `P1_V202611261500`; pinned in [`data/build-362-expanded-sources.json`](../data/build-362-expanded-sources.json)). Play Store later listed `1.45.01`, which was not retrieved locally; all values here reflect build `362` + `V202612221423` and may differ from server-side switches or later APK releases.
 
 ## Datasets & Generators
 

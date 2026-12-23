@@ -11,7 +11,7 @@ sys.path.insert(0, str(TOOLS))
 
 import lua54_tables as L
 
-LIVE_ROOT = Path("/home/jeff/backups/zroute-post-launch-V202612161817/extracted-live")
+LIVE_ROOT = Path("/home/jeff/backups/zroute-post-launch-V202612221423/extracted-live")
 CFG_DIR = LIVE_ROOT / "Lua" / "Ability" / "Config"
 LANG_HMI = LIVE_ROOT / "Json" / "lang_hmi_en.json"
 OUT_PATH = ROOT / "data" / "career_skills.json"
@@ -130,7 +130,7 @@ def main():
     ]
 
     doc = {
-        "source": "V202612161817",
+        "source": "V202612221423",
         "season_caps": {"S1": s1_cap, "S2": s2_cap},
         "classes": [
             {"id": "engineer", "name": "Engineer", "icon": "assets/season-1/icons/class-engineer.webp"},

@@ -1,10 +1,10 @@
 {
-  "catalog": "V202612161817",
+  "catalog": "V202612221423",
   "count": 26,
   "sprites": {
     "badge_1": {
       "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_whitehouse_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
       "size": [
         89,
         96
@@ -13,7 +13,7 @@
     },
     "badge_101": {
       "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_pyramid_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
       "size": [
         96,
         72
@@ -22,7 +22,7 @@
     },
     "badge_102": {
       "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_pyramid_gold_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
       "size": [
         96,
         72
@@ -31,7 +31,7 @@
     },
     "badge_103": {
       "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_bigben_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
       "size": [
         65,
         96
@@ -40,7 +40,7 @@
     },
     "badge_104": {
       "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_bigben_gold_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
       "size": [
         65,
         96
@@ -49,7 +49,7 @@
     },
     "badge_105": {
       "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_obelisk_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
       "size": [
         82,
         96
@@ -58,7 +58,7 @@
     },
     "badge_106": {
       "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_obelisk_gold_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
       "size": [
         82,
         96
@@ -67,7 +67,7 @@
     },
     "badge_107": {
       "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_church_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
       "size": [
         95,
         96
@@ -76,7 +76,7 @@
     },
     "badge_108": {
       "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_church_gold_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
       "size": [
         96,
         96
@@ -85,7 +85,7 @@
     },
     "badge_109": {
       "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_torii_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
       "size": [
         86,
         96
@@ -94,7 +94,7 @@
     },
     "badge_110": {
       "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_torii_gold_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
       "size": [
         85,
         96
@@ -103,7 +103,7 @@
     },
     "badge_111": {
       "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_duletemple_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
       "size": [
         95,
         96
@@ -112,7 +112,7 @@
     },
     "badge_112": {
       "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_duletemple_gold_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
       "size": [
         95,
         96
@@ -121,7 +121,7 @@
     },
     "badge_113": {
       "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_himejicity_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
       "size": [
         96,
         92
@@ -130,7 +130,7 @@
     },
     "badge_114": {
       "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_himejicity_gold_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
       "size": [
         96,
         90
@@ -139,7 +139,7 @@
     },
     "badge_2": {
       "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_tajmahal_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
       "size": [
         93,
         96
@@ -148,7 +148,7 @@
     },
     "badge_201": {
       "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_pisata_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
       "size": [
         60,
         96
@@ -157,66 +157,12 @@
     },
     "badge_3": {
       "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_colosseum_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
       "size": [
         96,
         80
       ],
       "webp_sha256": "b60d684bb70e2726f59cdbff13031cd74c298b290882048b6926c95874b7db56"
-    },
-    "badge_4": {
-      "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_eiffeltower_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
-      "size": [
-        78,
-        96
-      ],
-      "webp_sha256": "8d7f8f622492801821d0d3a3057e1b26fbe96673c8d6d3e9ec746e9b768b6ce3"
-    },
-    "badge_5": {
-      "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_temple_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
-      "size": [
-        92,
-        96
-      ],
-      "webp_sha256": "ac7568f25904182f66fde92461aef939d0af6d91d23d7fb386ccaf9488ed7285"
-    },
-    "badge_6": {
-      "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_triumphalarch_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
-      "size": [
-        83,
-        96
-      ],
-      "webp_sha256": "775f2864e60dc2a16e542acebcde88ac12f7672c2ba92b92f33543408635f691"
-    },
-    "badge_7": {
-      "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_colosseum_gold_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
-      "size": [
-        96,
-        80
-      ],
-      "webp_sha256": "81779e3c9c4954bb669f3ef36642d486d6747331cb897e62bf4c6338199b7bb7"
-    },
-    "badge_8": {
-      "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_temple_gold_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
-      "size": [
-        91,
-        96
-      ],
-      "webp_sha256": "514cf34deded73c62cb980f40b39399356fddce857f2e98d277efba875e8dfd9"
-    },
-    "badge_9": {
-      "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_eiffeltower_gold_big",
-      "bundle": "08a8b4ee1dfec3b9f0c869c82c357e42+5342cff74c1142aa246a6f987d0d27ab",
-      "size": [
-        78,
-        96
-      ],
-      "webp_sha256": "f9f24d9e4105e1127e8f4fde66bbf134a3ecdfd139d54822a774cf15d5bc15ec"
     },
     "badge_301": {
       "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_fort_big",
@@ -235,6 +181,60 @@
         96
       ],
       "webp_sha256": "607da77ae368723e04570ad126fd9f979020727cf436698ed3ac02923918997b"
+    },
+    "badge_4": {
+      "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_eiffeltower_big",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
+      "size": [
+        78,
+        96
+      ],
+      "webp_sha256": "8d7f8f622492801821d0d3a3057e1b26fbe96673c8d6d3e9ec746e9b768b6ce3"
+    },
+    "badge_5": {
+      "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_temple_big",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
+      "size": [
+        92,
+        96
+      ],
+      "webp_sha256": "ac7568f25904182f66fde92461aef939d0af6d91d23d7fb386ccaf9488ed7285"
+    },
+    "badge_6": {
+      "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_triumphalarch_big",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
+      "size": [
+        83,
+        96
+      ],
+      "webp_sha256": "775f2864e60dc2a16e542acebcde88ac12f7672c2ba92b92f33543408635f691"
+    },
+    "badge_7": {
+      "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_colosseum_gold_big",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
+      "size": [
+        96,
+        80
+      ],
+      "webp_sha256": "81779e3c9c4954bb669f3ef36642d486d6747331cb897e62bf4c6338199b7bb7"
+    },
+    "badge_8": {
+      "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_temple_gold_big",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
+      "size": [
+        91,
+        96
+      ],
+      "webp_sha256": "514cf34deded73c62cb980f40b39399356fddce857f2e98d277efba875e8dfd9"
+    },
+    "badge_9": {
+      "source": "SpriteAtlas/UI_WarDuel.spriteatlas#WarDuel_congress_eiffeltower_gold_big",
+      "bundle": "d172a727b302fc5e7856169f35de76ae+fba11ac5cf838a164ca255c7b7d28baf",
+      "size": [
+        78,
+        96
+      ],
+      "webp_sha256": "f9f24d9e4105e1127e8f4fde66bbf134a3ecdfd139d54822a774cf15d5bc15ec"
     }
   }
 }

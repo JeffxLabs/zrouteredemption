@@ -840,18 +840,6 @@
       "zh": "常规装备预算、1–30级专属武器、荣誉墙及编队分配方案。",
       "th": "งบอุปกรณ์ทั่วไป อาวุธเฉพาะ Lv 1–30 กำแพงเกียรติยศ และการจัดสรรให้ทีม"
     },
-    "T1–T10 soldier costs, VS training targets, VIP 1–18 perks and all 46 base decorations.": {
-      "fr": "Coûts des soldats T1–T10, objectifs d’entraînement VS, avantages VIP 1–18 et 46 décorations.",
-      "ru": "Стоимость солдат T1–T10, цели тренировки VS, бонусы VIP 1–18 и 46 украшений базы.",
-      "tr": "T1–T10 asker maliyetleri, VS eğitim hedefleri, VIP 1–18 avantajları ve 46 üs dekorasyonu.",
-      "pl": "Koszty żołnierzy T1–T10, cele treningu VS, przywileje VIP 1–18 i 46 dekoracji bazy.",
-      "es": "Costes de soldados T1–T10, objetivos de entrenamiento VS, ventajas VIP 1–18 y 46 decoraciones.",
-      "pt": "Custos de soldados T1–T10, metas de treino VS, vantagens VIP 1–18 e 46 decorações.",
-      "de": "T1–T10 Soldatenkosten, VS-Trainingsziele, VIP 1–18 Vorteile und alle 46 Basisdekorationen.",
-      "ko": "T1–T10 병사 비용, VS 훈련 목표, VIP 1–18 혜택 및 기지 장식 46종.",
-      "zh": "T1–T10 士兵成本、对决训练目标、VIP 1–18 特权与全部 46 种基地装饰。",
-      "th": "ต้นทุนทหาร T1–T10 เป้าหมายฝึก VS สิทธิ์ VIP 1–18 และของตกแต่งฐานทั้ง 46 ชิ้น"
-    },
     "383 survivors, star-level buffs, VIP radar workers and Producer ROI totals.": {
       "fr": "383 survivants, bonus d’étoiles, ouvriers radar VIP et totaux de rentabilité.",
       "ru": "383 выживших, бонусы звёзд, VIP-работники радара и итоги окупаемости добычи.",
@@ -863,42 +851,6 @@
       "ko": "383명의 생존자, 성급 버프, VIP 레이더 일꾼 및 생산 효율 합계.",
       "zh": "383 名幸存者、星级加成、VIP 雷达工人及生产设施回本统计。",
       "th": "ผู้รอดชีวิต 383 คน บัฟระดับดาว คนงานเรดาร์ VIP และผลรวมความคุ้มค่าการผลิต"
-    },
-    "62 Battle Passes, Black Market EV, Slot and FlipCard odds, 42 shops and Escort Trucks.": {
-      "fr": "62 Passes de combat, EV du Marché noir, cotes Casino et Cartes, 42 boutiques et camions d’escorte.",
-      "ru": "62 боевых пропуска, матожидание Чёрного рынка, шансы слотов и карт, 42 магазина и грузовики.",
-      "tr": "62 Savaş Bileti, Kara Borsa beklenen değer, Slot ve Kart oranları, 42 dükkan ve Eskort Kamyonları.",
-      "pl": "62 Przepustki bojowe, EV Czarnego Rynku, szanse slotów i kart, 42 sklepy i ciężarówki eskorty.",
-      "es": "62 Pases de batalla, EV del Mercado Negro, probabilidades de tragaperras y cartas, 42 tiendas y camiones.",
-      "pt": "62 Passes de batalha, EV do Mercado Negro, chances de slots e cartas, 42 lojas e caminhões.",
-      "de": "62 Kampfpässe, Schwarzmarkt-EV, Slot- & Kartenchancen, 42 Shops und Begleit-Trucks.",
-      "ko": "배틀패스 62종, 암시장 기댓값, 슬롯·카드 확률, 교환 상점 42개 및 호송 트럭.",
-      "zh": "62 期战令通行证、黑市收益期望、老虎机与翻牌概率、42 个商店及护送卡车。",
-      "th": "แบทเทิลพาส 62 พาส ค่าคาดหวังตลาดมืด อัตราสล็อตและพลิกการ์ด 42 ร้านค้า และรถคุ้มกัน"
-    },
-    "1,081 monsters, 1,002 rallies, Doomsday 360 curve, AFK HangUp and Frostforge 180 waves.": {
-      "fr": "1 081 monstres, 1 002 ralliements, courbe Apocalypse 360, butin AFK et 180 vagues Forgegivre.",
-      "ru": "1 081 монстр, 1 002 сбора, кривая Судного дня 360, АФК-добыча и 180 волн Морозной Кузни.",
-      "tr": "1.081 canavar, 1.002 toplanma, Kıyamet 360 eğrisi, AFK ganimet ve Buzocağı 180 dalga.",
-      "pl": "1 081 potworów, 1 002 rajdy, krzywa Zagłady 360, łupy AFK i 180 fal Mroźnej Kuźni.",
-      "es": "1.081 monstruos, 1.002 mítines, curva Juicio 360, botín AFK y 180 oleadas Forjaescarcha.",
-      "pt": "1.081 monstros, 1.002 rallies, curva Juízo 360, saque AFK e 180 ondas Forja Gélida.",
-      "de": "1.081 Monster, 1.002 Rallys, Weltuntergang-360-Kurve, AFK-Beute & 180 Frostschmiede-Wellen.",
-      "ko": "1,081개 몬스터, 1,002개 집결, 종말 360 곡선, 방치 보상 및 서리대장간 180웨이브.",
-      "zh": "1,081 种怪物、1,002 种集结、末日 360 关曲线、挂机收益与冰霜熔炉 180 波。",
-      "th": "มอนสเตอร์ 1,081 ตัว รวมพล 1,002 เป้า โค้งวันสิ้นโลก 360 รางวัล AFK และหลอมเยือกแข็ง 180 เวฟ"
-    },
-    "HQ 1–30 unlock roadmap, 16 visual guides, 99 cosmetics, 63 formulas and live patch diff.": {
-      "fr": "Feuille de route QG 1–30, 16 guides visuels, 99 cosmétiques, 63 formules et diff en direct.",
-      "ru": "Дорожная карта штаба 1–30, 16 гайдов, 99 обликов, 63 формулы и патч-дифф.",
-      "tr": "Karargah 1–30 yol haritası, 16 görsel rehber, 99 kozmetik, 63 formül ve yama farkları.",
-      "pl": "Plan Bazy 1–30, 16 poradników, 99 kosmetyków, 63 wzory i zmiany łatki na żywo.",
-      "es": "Hoja de ruta Cuartel 1–30, 16 guías visuales, 99 cosméticos, 63 fórmulas y notas del parche.",
-      "pt": "Roteiro QG 1–30, 16 guias visuais, 99 cosméticos, 63 fórmulas e notas do patch.",
-      "de": "HQ 1–30 Roadmap, 16 Bildguides, 99 Kosmetika, 63 Formeln und Live-Patch-Diff.",
-      "ko": "본부 1–30 로드맵, 시각 가이드 16종, 코스메틱 99종, 공식 63개 및 패치 변경 내역.",
-      "zh": "总部 1–30 解锁路线图、16 篇图文指南、99 种装扮、63 个公式与热更新差异。",
-      "th": "แผนผังปลดล็อกฐาน 1–30 คู่มือภาพ 16 หมวด คอสตูม 99 รายการ 63 สูตร และแพตช์ดิฟฟ์สด"
     },
     "Account Sync & Scanner": {
       "fr": "Synchro & Scanner de compte",
@@ -935,6 +887,138 @@
       "ko": "변조 APK 불필요",
       "zh": "无需修改客户端",
       "th": "ไม่ต้องใช้ APK ดัดแปลง"
+    },
+    "T1–T10 soldier costs, VS training targets, VIP 1–18 perks and all 47 base decorations.": {
+      "fr": "Coûts des soldats T1–T10, objectifs d’entraînement VS, avantages VIP 1–18 et 47 décorations.",
+      "ru": "Стоимость солдат T1–T10, цели тренировки VS, бонусы VIP 1–18 и 47 украшений базы.",
+      "tr": "T1–T10 asker maliyetleri, VS eğitim hedefleri, VIP 1–18 avantajları ve 47 üs dekorasyonu.",
+      "pl": "Koszty żołnierzy T1–T10, cele treningu VS, przywileje VIP 1–18 i 47 dekoracji bazy.",
+      "es": "Costes de soldados T1–T10, objetivos de entrenamiento VS, ventajas VIP 1–18 y 47 decoraciones.",
+      "pt": "Custos de soldados T1–T10, metas de treino VS, vantagens VIP 1–18 e 47 decorações.",
+      "de": "T1–T10 Soldatenkosten, VS-Trainingsziele, VIP 1–18 Vorteile und alle 47 Basisdekorationen.",
+      "ko": "T1–T10 병사 비용, VS 훈련 목표, VIP 1–18 혜택 및 기지 장식 47종.",
+      "zh": "T1–T10 士兵成本、对决训练目标、VIP 1–18 特权与全部 47 种基地装饰。",
+      "th": "ต้นทุนทหาร T1–T10 เป้าหมายฝึก VS สิทธิ์ VIP 1–18 และของตกแต่งฐานทั้ง 47 ชิ้น"
+    },
+    "67 Battle Passes, Black Market EV, Slot and FlipCard odds, 47 shops and Escort Trucks.": {
+      "fr": "67 Passes de combat, EV du Marché noir, cotes Casino et Cartes, 47 boutiques et camions d’escorte.",
+      "ru": "67 боевых пропуска, матожидание Чёрного рынка, шансы слотов и карт, 47 магазина и грузовики.",
+      "tr": "67 Savaş Bileti, Kara Borsa beklenen değer, Slot ve Kart oranları, 47 dükkan ve Eskort Kamyonları.",
+      "pl": "67 Przepustki bojowe, EV Czarnego Rynku, szanse slotów i kart, 47 sklepy i ciężarówki eskorty.",
+      "es": "67 Pases de batalla, EV del Mercado Negro, probabilidades de tragaperras y cartas, 47 tiendas y camiones.",
+      "pt": "67 Passes de batalha, EV do Mercado Negro, chances de slots e cartas, 47 lojas e caminhões.",
+      "de": "67 Kampfpässe, Schwarzmarkt-EV, Slot- & Kartenchancen, 47 Shops und Begleit-Trucks.",
+      "ko": "배틀패스 67종, 암시장 기댓값, 슬롯·카드 확률, 교환 상점 47개 및 호송 트럭.",
+      "zh": "67 期战令通行证、黑市收益期望、老虎机与翻牌概率、47 个商店及护送卡车。",
+      "th": "แบทเทิลพาส 67 พาส ค่าคาดหวังตลาดมืด อัตราสล็อตและพลิกการ์ด 47 ร้านค้า และรถคุ้มกัน"
+    },
+    "1,091 monsters, 1,034 rallies, Doomsday 360 curve, AFK HangUp and Frostforge 180 waves.": {
+      "fr": "1 091 monstres, 1 034 ralliements, courbe Apocalypse 360, butin AFK et 180 vagues Forgegivre.",
+      "ru": "1 091 монстр, 1 034 сбора, кривая Судного дня 360, АФК-добыча и 180 волн Морозной Кузни.",
+      "tr": "1.091 canavar, 1.034 toplanma, Kıyamet 360 eğrisi, AFK ganimet ve Buzocağı 180 dalga.",
+      "pl": "1 091 potworów, 1 034 rajdy, krzywa Zagłady 360, łupy AFK i 180 fal Mroźnej Kuźni.",
+      "es": "1.091 monstruos, 1.034 mítines, curva Juicio 360, botín AFK y 180 oleadas Forjaescarcha.",
+      "pt": "1.091 monstros, 1.034 rallies, curva Juízo 360, saque AFK e 180 ondas Forja Gélida.",
+      "de": "1.091 Monster, 1.034 Rallys, Weltuntergang-360-Kurve, AFK-Beute & 180 Frostschmiede-Wellen.",
+      "ko": "1,091개 몬스터, 1,034개 집결, 종말 360 곡선, 방치 보상 및 서리대장간 180웨이브.",
+      "zh": "1,091 种怪物、1,034 种集结、末日 360 关曲线、挂机收益与冰霜熔炉 180 波。",
+      "th": "มอนสเตอร์ 1,091 ตัว รวมพล 1,034 เป้า โค้งวันสิ้นโลก 360 รางวัล AFK และหลอมเยือกแข็ง 180 เวฟ"
+    },
+    "HQ 1–30 unlock roadmap, 20 visual guides, 116 cosmetics, 63 formulas and live patch diff.": {
+      "fr": "Feuille de route QG 1–30, 20 guides visuels, 116 cosmétiques, 63 formules et diff en direct.",
+      "ru": "Дорожная карта штаба 1–30, 20 гайдов, 116 обликов, 63 формулы и патч-дифф.",
+      "tr": "Karargah 1–30 yol haritası, 20 görsel rehber, 116 kozmetik, 63 formül ve yama farkları.",
+      "pl": "Plan Bazy 1–30, 20 poradników, 116 kosmetyków, 63 wzory i zmiany łatki na żywo.",
+      "es": "Hoja de ruta Cuartel 1–30, 20 guías visuales, 116 cosméticos, 63 fórmulas y notas del parche.",
+      "pt": "Roteiro QG 1–30, 20 guias visuais, 116 cosméticos, 63 fórmulas e notas do patch.",
+      "de": "HQ 1–30 Roadmap, 20 Bildguides, 116 Kosmetika, 63 Formeln und Live-Patch-Diff.",
+      "ko": "본부 1–30 로드맵, 시각 가이드 20종, 코스메틱 116종, 공식 63개 및 패치 변경 내역.",
+      "zh": "总部 1–30 解锁路线图、20 篇图文指南、116 种装扮、63 个公式与热更新差异。",
+      "th": "แผนผังปลดล็อกฐาน 1–30 คู่มือภาพ 20 หมวด คอสตูม 116 รายการ 63 สูตร และแพตช์ดิฟฟ์สด"
+    },
+    "Featured guides": {
+      "fr": "Guides à la une",
+      "ru": "Избранные гайды",
+      "tr": "Öne çıkan rehberler",
+      "pl": "Polecane poradniki",
+      "es": "Guías destacadas",
+      "pt": "Guias em destaque",
+      "de": "Empfohlene Guides",
+      "ko": "추천 가이드",
+      "zh": "精选指南",
+      "th": "คู่มือแนะนำ"
+    },
+    "New in the game files": {
+      "fr": "Nouveau dans les fichiers du jeu",
+      "ru": "Новое в файлах игры",
+      "tr": "Oyun dosyalarında yeni",
+      "pl": "Nowości w plikach gry",
+      "es": "Novedades en los archivos del juego",
+      "pt": "Novidades nos arquivos do jogo",
+      "de": "Neu in den Spieldateien",
+      "ko": "게임 파일의 새 소식",
+      "zh": "游戏文件新内容",
+      "th": "ใหม่ในไฟล์เกม"
+    },
+    "New Year 2027": {
+      "fr": "Nouvel An 2027",
+      "ru": "Новый год 2027",
+      "tr": "Yeni Yıl 2027",
+      "pl": "Nowy Rok 2027",
+      "es": "Año Nuevo 2027",
+      "pt": "Ano-Novo 2027",
+      "de": "Neujahr 2027",
+      "ko": "2027 새해",
+      "zh": "2027新年",
+      "th": "ปีใหม่ 2027"
+    },
+    "Lucky Street and six more events, a new base decoration, rally joiner drops and changed values.": {
+      "fr": "Rue porte-bonheur du Nouvel An et six autres événements, une nouvelle décoration de base, le butin des participants aux ralliements et les valeurs modifiées.",
+      "ru": "Улица новогодней удачи и ещё шесть событий, новое украшение базы, добыча для участников сборов и изменённые значения.",
+      "tr": "Yeni Yıl Şans Sokağı ve altı etkinlik daha, yeni bir üs dekorasyonu, akına katılanların ganimetleri ve değişen değerler.",
+      "pl": "Noworoczna ulica szczęścia i sześć innych wydarzeń, nowa dekoracja bazy, łupy dla dołączających do rajdów i zmienione wartości.",
+      "es": "Calle de la suerte de Año Nuevo y seis eventos más, una nueva decoración de base, botín para quienes se unen a asaltos y valores modificados.",
+      "pt": "Rua da sorte de Ano Novo e mais seis eventos, uma nova decoração de base, itens para quem entra em ralis e valores alterados.",
+      "de": "Neujahrs-Glücksstraße und sechs weitere Events, eine neue Basisdekoration, Beute für Rally-Teilnehmer und geänderte Werte.",
+      "ko": "새해 행운 거리와 이벤트 6종, 새 기지 장식, 집결 참가자 드롭, 변경된 수치.",
+      "zh": "Lucky Street 等七个活动、新的基地装饰、集结参与者掉落以及数值改动。",
+      "th": "ถนนโชคดีปีใหม่ และอีกหกกิจกรรม ของตกแต่งฐานใหม่ ไอเทมสำหรับผู้เข้าร่วมแรลลี่ และค่าที่เปลี่ยนไป"
+    },
+    "Season 2 guide": {
+      "fr": "Guide de la saison 2",
+      "ru": "Гайд по 2-му сезону",
+      "tr": "2. Sezon rehberi",
+      "pl": "Poradnik sezonu 2",
+      "es": "Guía de la temporada 2",
+      "pt": "Guia da temporada 2",
+      "de": "Guide zu Saison 2",
+      "ko": "시즌 2 가이드",
+      "zh": "第2赛季指南",
+      "th": "คู่มือซีซัน 2"
+    },
+    "Polar Storm": {
+      "fr": "Tempête polaire",
+      "ru": "Полярная буря",
+      "tr": "Kutup Fırtınası",
+      "pl": "Burza polarna",
+      "es": "Tormenta polar",
+      "pt": "Tempestade polar",
+      "de": "Polarsturm",
+      "ko": "극지 폭풍",
+      "zh": "极地风暴",
+      "th": "พายุขั้วโลก"
+    },
+    "The 7-day countdown, illustrated rules, furnaces, blizzards and how to keep your base warm.": {
+      "fr": "Le compte à rebours de 7 jours, les règles illustrées, les fourneaux, les blizzards et comment garder votre base au chaud.",
+      "ru": "Семидневный отсчёт, правила с иллюстрациями, печи, метели и как не дать базе замёрзнуть.",
+      "tr": "7 günlük geri sayım, resimli kurallar, ocaklar, kar fırtınaları ve üssünü sıcak tutmanın yolları.",
+      "pl": "7-dniowe odliczanie, ilustrowane zasady, piece, zamiecie i sposoby na utrzymanie ciepła w bazie.",
+      "es": "La cuenta atrás de 7 días, reglas ilustradas, hornos, ventiscas y cómo mantener caliente tu base.",
+      "pt": "A contagem regressiva de 7 dias, regras ilustradas, fornalhas, nevascas e como manter sua base aquecida.",
+      "de": "Der 7-Tage-Countdown, bebilderte Regeln, Öfen, Schneestürme und wie deine Basis warm bleibt.",
+      "ko": "7일 카운트다운, 그림으로 보는 규칙, 용광로, 눈보라, 기지를 따뜻하게 유지하는 방법.",
+      "zh": "七天倒计时、图解规则、熔炉、暴风雪，以及如何让基地保持温暖。",
+      "th": "นับถอยหลัง 7 วัน กฎพร้อมภาพประกอบ เตาหลอม พายุหิมะ และวิธีทำให้ฐานอบอุ่น"
     }
   }
 }

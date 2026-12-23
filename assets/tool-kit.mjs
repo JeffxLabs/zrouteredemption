@@ -73,7 +73,7 @@ export function rewardChipsHtml(rewards, icons = {}, basePath = '../', maxItems 
     const q = Math.min(6, Math.max(0, Number(r.quality) || 0));
     const url = itemIconUrl(r.id, icons, basePath);
     const img = url ? `<img src="${esc(url)}" width="22" height="22" alt="" loading="lazy">` : '';
-    return `<span class="reward-chip q${q}">${img}<span>${esc(r.name)}</span><strong>×${fmtNum(r.count)}</strong></span>`;
+    return `<span class="reward-chip q${q}">${img}<span>${esc(r.name)}</span><strong>×${fmtNum(r.count)}</strong>${r.chance == null ? '' : ` <em>${r.chance}%</em>`}</span>`;
   }).join('');
   const extra = list.length > maxItems ? `<span class="subtle">+${list.length - maxItems} more</span>` : '';
   return `<div class="reward-chips">${chips}${extra}</div>`;

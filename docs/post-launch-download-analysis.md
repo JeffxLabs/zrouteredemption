@@ -94,3 +94,14 @@ All Tier 1–3 post-launch artwork exports, existing-page upgrades, and new inte
 
 - **Snapshot JSON**: [`data/post-launch-catalog-V202612161817.json`](../data/post-launch-catalog-V202612161817.json) (`10,356` bundles, `21,181` assets, `800` Lua config tables: `+43` added tables, `206` table updates vs `V202612130146`).
 - **Key Additions**: UR Toxina (`HeroInfo[31001]`), 3 new Season 2 Exclusive Weapons (`Arnold`, `Bekka`, `Victor`), Season 2 Polar Storm tables (`BFPersonalFurnace`, `BFTitaniumAlloyFactory`, `SeasonSnowActivity`, `RestartNuclearFurnaceTask`, `CampContest*`, `RadarEventSurvive`/`Chest`/`New`, buildings `20016`–`20025`), Career Skills expanded (`53 -> 80`), and Capitol Fort badges `301`/`302`.
+
+## 7. Live Catalog `P1_V202612221423` Update (2026-12-22)
+
+- **Snapshot JSON**: [`data/post-launch-catalog-V202612221423.json`](../data/post-launch-catalog-V202612221423.json) (`10,356` bundles, `21,181` assets, `800` Lua tables). `82` bundles changed since `V202612161817`; no asset address was added or removed.
+- **App**: Google Play serves `1.47.09` (build `377`, updated 2026-12-21). Its bundled catalog is `V202612191231`, older than the live one, so all data on the site is pinned to the live catalog. The APK was read offline only.
+- **Values**: decoration building `10050`; `SlgRallyInfo.joinDrop` filled for `665` rallies (resolved through `DropInfo.dropNo`; a pool with a `DropOpen.activityId` only pays out during that event); UR Aria `HeroInfo[31003].levelBenefit` `0.0025 -> 0.005`; `ZoneContestRewardGroup` lost row `1003` and servers `97-160`; `MapSkinInfo[11004]` has its own castle model.
+- **Text**: `lang_hotUpdate_*` replaces same-ID rows in the other language files, so it must load last. It carries the New Year 2027 strings and the revised Season 2 wording.
+- **Built from it**: `tools/build_live_guide.py` writes [`data/live_guide.json`](../data/live_guide.json) and `data/live_guide_text/` for the What’s New and Season 2 pages. `tools/export_live_art.py` writes `assets/covers`, `assets/updates` and `assets/season-2/polar`, each with a `sources.json` receipt.
+- **Not available**: `469` bundles in this catalog are neither in the APK nor downloaded by the game yet. Most are Season 2 art, including the `S2_UI_HeatLevel` atlas with the temperature icons, so the temperature manual has no icons.
+
+To move the pins to a later catalog, extract it and run `python3 tools/repin_live_inputs.py ARCHIVE_DIR CATALOG_VERSION MANIFEST_SHA256`, then `tools/prepare_live_inputs.py` for each mode, which re-derives every payload from the bundles.

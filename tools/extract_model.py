@@ -606,7 +606,7 @@ def check(out_dir):
     manifest = json.loads((out_dir / "model-manifest.json").read_text(encoding="utf-8"))
     modern = manifest['source'].get('version_code') == 362
     counts = tuple(len(progression[k]) for k in ('buildings', 'research', 'benefits'))
-    assert counts == ((126, 332, 392) if modern else (99, 328, 359)), counts
+    assert counts == ((127, 332, 392) if modern else (99, 328, 359)), counts
     assert progression["construction_modifiers"]["vip_building_speed_percent_by_level"] == [0, 0, 0, 10, 10, 20, 20, 30, 30, 40, 40, 50, 50, 50, 50, 50, 50, 50, 50]
     assert len(resources["world_resource_nodes"]) == (226 if modern else 190) and len(resources["world_search_categories"]) == (31 if modern else 20)
     assert len(resources["producer_buildings"]) == 6 and len(resources["speedups"]) == 40

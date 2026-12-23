@@ -53931,6 +53931,122 @@
       "levels": []
     },
     {
+      "id": 10050,
+      "name": "Afterglow of the Frost Tower",
+      "class": 40,
+      "type": 3,
+      "place_type": 0,
+      "initial_level": 0,
+      "max_level": 5,
+      "available_max_level": 5,
+      "level_rows_complete": true,
+      "show_conditions": [],
+      "count_limits": [
+        {
+          "base_level": 1,
+          "count": 1
+        }
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "ability": 600,
+          "ability_2": 600,
+          "prerequisites": [],
+          "base_time_seconds": null,
+          "costs": [],
+          "special_costs": [],
+          "client_reward": [],
+          "static_optimizer_supported": false,
+          "requires_external_state": false
+        },
+        {
+          "level": 2,
+          "ability": 1200,
+          "ability_2": 1200,
+          "prerequisites": [
+            {
+              "id": 10050,
+              "param1": "1001",
+              "param2": "1",
+              "param3": "",
+              "param4": "",
+              "kind": "unmapped"
+            }
+          ],
+          "base_time_seconds": null,
+          "costs": [],
+          "special_costs": [],
+          "client_reward": [],
+          "static_optimizer_supported": false,
+          "requires_external_state": true
+        },
+        {
+          "level": 3,
+          "ability": 1800,
+          "ability_2": 1800,
+          "prerequisites": [
+            {
+              "id": 10050,
+              "param1": "1001",
+              "param2": "2",
+              "param3": "",
+              "param4": "",
+              "kind": "unmapped"
+            }
+          ],
+          "base_time_seconds": null,
+          "costs": [],
+          "special_costs": [],
+          "client_reward": [],
+          "static_optimizer_supported": false,
+          "requires_external_state": true
+        },
+        {
+          "level": 4,
+          "ability": 2400,
+          "ability_2": 2400,
+          "prerequisites": [
+            {
+              "id": 10050,
+              "param1": "1001",
+              "param2": "3",
+              "param3": "",
+              "param4": "",
+              "kind": "unmapped"
+            }
+          ],
+          "base_time_seconds": null,
+          "costs": [],
+          "special_costs": [],
+          "client_reward": [],
+          "static_optimizer_supported": false,
+          "requires_external_state": true
+        },
+        {
+          "level": 5,
+          "ability": 3000,
+          "ability_2": 3000,
+          "prerequisites": [
+            {
+              "id": 10050,
+              "param1": "1001",
+              "param2": "4",
+              "param3": "",
+              "param4": "",
+              "kind": "unmapped"
+            }
+          ],
+          "base_time_seconds": null,
+          "costs": [],
+          "special_costs": [],
+          "client_reward": [],
+          "static_optimizer_supported": false,
+          "requires_external_state": true
+        }
+      ]
+    },
+    {
       "id": 20001,
       "name": "BuildingName_Profession",
       "class": 96,

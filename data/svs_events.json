@@ -3,13 +3,13 @@
     "package": "com.zroute.global",
     "app_version": "1.44.05",
     "version_code": 362,
-    "catalog_version": "V202612161817",
+    "catalog_version": "V202612221423",
     "split_sha256": {
       "base.apk": "bbb6bed4a4c840cd01bf6db37d3b7a81340af5d9ecd199a1126a7d79d07431a4",
       "base_assets.apk": "537bf41d095ac9fea730688b7b84c3463efff4df23490df1b137bb12d5115dd8",
       "config.arm64_v8a.apk": "326c6a7bb016873734fb99aa9716ad931f1649145c423674b2bc8b3bd303392e"
     },
-    "catalog_sha256": "ec133de31356180d18dc6a382f1d2b5e91069071b1232c6f9e8afdbdeb1adc3e",
+    "catalog_sha256": "287dfb80031ddca215bc384def85d8db2393e98bdf7a0458a64b431264bd0e8a",
     "bundled_catalog_version": "V202611261500",
     "bundled_catalog_sha256": "b7446e40a5dbe601d2cc3a03f2afea2f4522348a5001cca3d64114053bf70574",
     "catalog_origin": "post_launch_download"
@@ -4824,18 +4824,13 @@
       "reward_groups": [
         {
           "id": 1001,
-          "servers": "146,150,154,158,163,161,167,165,169,171,175,173",
+          "servers": "163,161,167,165,169,171,175,173",
           "server_type": 3
         },
         {
           "id": 1002,
-          "servers": "1-7,12,17-96,145,151,156,159,148,152,155,157,147,149,153,160,164,168,162,166,170,172,176,174,177-7999",
+          "servers": "1-7,12,17-96,164,168,162,166,170,172,176,174,177-7999",
           "server_type": 2
-        },
-        {
-          "id": 1003,
-          "servers": "97-144",
-          "server_type": 3
         },
         {
           "id": 2001,

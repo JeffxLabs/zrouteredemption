@@ -60,6 +60,7 @@
     .tools { display: grid; gap: 12px; grid-template-columns: 1fr; }
     @media (min-width: 620px) { .tools { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (min-width: 1000px) { .tools { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (min-width: 1000px) { .tools.pairs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     .tool { --glow: var(--accent); position: relative; isolation: isolate; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) 118px; gap: 12px; min-height: 168px;
       padding: 18px 16px 16px 18px; border: 1px solid var(--line); border-radius: 18px; text-decoration: none; color: var(--text);
       background: linear-gradient(155deg, var(--s2), var(--s1) 55%, var(--bg)); transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease; }
@@ -88,27 +89,24 @@
     .tool.roi .art .res { position: absolute; bottom: 4px; left: 50%; translate: -50% 0; display: flex; gap: 2px; }
     .tool.roi .art .res img { width: 26px; height: 26px; filter: drop-shadow(0 3px 5px rgba(0,0,0,.7)); }
     .tool.exp .art .chest { position: absolute; right: -6px; bottom: 2px; width: 62px; }
-    .tool.season-feature { grid-column: 1 / -1; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px;
-      min-height: 154px; padding: 16px clamp(16px, 3vw, 34px); --glow: #a9d790; color: #f6f4ea;
-      background: #111b18; border-color: #4b5b4c; }
+    .features { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); margin: 14px 0 12px; }
+    @media (min-width: 860px) { .features { grid-template-columns: repeat(2, minmax(0, 1fr)); } .features .wide { grid-column: 1 / -1; } }
+    .tool.season-feature { --plate: 17 27 24; --glow: #a9d790; --lead: #d8e6af; --edge: #4b5b4c; --focus: 60% 32%;
+      grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 12px; min-height: 212px; padding: 18px clamp(16px, 2.4vw, 26px);
+      color: #f6f4ea; background: rgb(var(--plate)); border-color: var(--edge); }
+    .tool.season-feature.polar { --plate: 14 27 42; --glow: #7fc8ee; --lead: #b5e0f6; --edge: #3d566b; --focus: 50% 30%; }
+    .tool.season-feature.news { --plate: 23 20 46; --glow: #ffc46b; --lead: #ffd99a; --edge: #55497e; --focus: 50% 44%; }
+    .tool.season-feature.wide { min-height: 236px; }
     .tool.season-feature .txt { gap: 4px; }
-    .tool.season-feature .eyebrow { color: #d8e6af; font-size: .72rem; font-weight: 750; }
-    .tool.season-feature h3 { font: 650 clamp(1.85rem, 4.5vw, 3rem)/1.1 var(--display-face); letter-spacing: -.035em; text-wrap: balance; }
-    .tool.season-feature::before { inset: 0; width: auto; height: auto; border-radius: 0; opacity: 1;
-      background: linear-gradient(90deg, #111b18 0%, #111b18 39%, rgb(17 27 24 / 70%) 56%, rgb(17 27 24 / 16%) 80%, transparent 100%),
-        linear-gradient(0deg, rgb(17 27 24 / 60%), transparent 65%),
-        url("assets/season-1/home-banner.webp") right 32% / max(355px, min(72%, 710px)) auto no-repeat; }
-    .tool.season-feature p { color: #e1e9dc; max-width: 40ch; font-size: .9rem; text-wrap: pretty; }
-    .tool.season-feature .go { width: 44px; height: 44px; color: #f4f7ea; background: #243a32; border: 1px solid #a9c68a; }
-    .tool.season-feature:focus-visible { outline-color: #c9e2a5; outline-offset: -4px; }
-    @media (max-width: 619px) {
-      .tool.season-feature { min-height: 166px; align-items: end; }
-      .tool.season-feature::before {
-        background: linear-gradient(90deg, rgb(17 27 24 / 99%) 0%, rgb(17 27 24 / 94%) 29%, rgb(17 27 24 / 77%) 60%, rgb(17 27 24 / 34%) 100%),
-          linear-gradient(0deg, rgb(17 27 24 / 75%), transparent 75%),
-          url("assets/season-1/home-banner.webp") 42% center / cover no-repeat;
-      }
-    }
+    .tool.season-feature .eyebrow { color: var(--lead); font-size: .8rem; font-weight: 700; }
+    .tool.season-feature h3 { font: 650 clamp(1.85rem, 4.5vw, 2.7rem)/1.1 var(--display-face); letter-spacing: -.035em; text-wrap: balance; }
+    .tool.season-feature > .bg { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--focus); }
+    .tool.season-feature::before { z-index: -1; inset: 0; width: auto; height: auto; border-radius: 0; opacity: 1;
+      background: linear-gradient(90deg, rgb(var(--plate) / 92%) 0%, rgb(var(--plate) / 70%) 45%, rgb(var(--plate) / 5%) 85%),
+        linear-gradient(0deg, rgb(var(--plate) / 88%), rgb(var(--plate) / 0%) 70%); }
+    .tool.season-feature p { color: #e6ebe8; max-width: 44ch; font-size: .9rem; text-wrap: pretty; }
+    .tool.season-feature .go { width: 44px; height: 44px; color: #fff; background: rgb(var(--plate) / 80%); border: 1px solid var(--glow); }
+    .tool.season-feature:focus-visible { outline-color: var(--glow); outline-offset: -4px; }
     .base { --glow: #5ab4ff; } .roi { --glow: var(--food); } .heroes { --glow: var(--ur); }
     .exp { --glow: var(--ssr); } .research { --glow: #49c6ff; } .fighter { --glow: #3fd3a2; }
 
@@ -152,20 +150,33 @@
       </div>
     </section>
 
-    <div class="section-head"><h2 id="war-title">War, SvS &amp; World</h2></div>
-    <nav class="tools" aria-labelledby="war-title">
+    <nav class="features" aria-label="Featured guides">
+      <a class="tool season-feature news wide" href="updates/">
+        <img class="bg" src="assets/covers/updates.webp" alt="">
+        <div class="txt"><span class="eyebrow">New in the game files</span><h3>New Year 2027</h3><p>Lucky Street and six more events, a new base decoration, rally joiner drops and changed values.</p></div>
+        <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="tool season-feature polar" href="season-2/">
+        <img class="bg" src="assets/covers/season-2.webp" alt="" loading="lazy">
+        <div class="txt"><span class="eyebrow">Season 2 guide</span><h3>Polar Storm</h3><p>The 7-day countdown, illustrated rules, furnaces, blizzards and how to keep your base warm.</p></div>
+        <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
       <a class="tool season-feature" href="season-1/">
+        <img class="bg" src="assets/season-1/home-banner.webp" alt="" loading="lazy">
         <div class="txt"><span class="eyebrow">Season 1 guide</span><h3>Radiated Land</h3><p>Start Radiated Land: build Virus Resistance, pick class skills, and plan your first outpost.</p></div>
         <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
-      <a class="tool research" href="season-2/"><div class="txt"><h3>Season 2: Polar Storm</h3><p>Alliance Furnace, Combustible Ice, Furnace Batteries and 400 spawn coordinates.</p></div><div class="art"><img src="assets/season-2/class-exp.webp" alt="" loading="lazy"></div></a>
+    </nav>
+
+    <div class="section-head"><h2 id="war-title">War, SvS &amp; World</h2></div>
+    <nav class="tools" aria-labelledby="war-title">
       <a class="tool heroes" href="svs/"><div class="txt"><h3>SvS &amp; Cross-State Wars</h3><p>Interactive Mad Vein, Pandora 30v30 and Rust City 5v5 maps, Capitol, Gold League and Champion Duel.</p></div><div class="art"><img src="assets/svs/volcano-explosion.webp" alt="" loading="lazy"></div></a>
       <a class="tool research" href="world/"><div class="txt"><h3>World, Capitol &amp; Odds</h3><p>Interactive 486 Mech Cities map, Capitol buffs, Radar Lv 1–15 and recruitment odds.</p></div><div class="art"><img src="assets/season-1/field-guide/world-geographic.webp" alt="" loading="lazy"></div></a>
       <a class="tool exp" href="alliance/"><div class="txt"><h3>VS Duel &amp; Alliance Tech</h3><p>6-day VS scoring, matchmaking intel, Alliance Tech, Gift chest odds and Ambush Lv 1–12.</p></div><div class="art"><img src="assets/ui/duel.webp" alt="" loading="lazy"></div></a>
     </nav>
 
     <div class="section-head"><h2 id="heroes-gear-title">Heroes, Gear &amp; Combat</h2></div>
-    <nav class="tools" aria-labelledby="heroes-gear-title">
+    <nav class="tools pairs" aria-labelledby="heroes-gear-title">
       <a class="tool heroes" href="heroes/">
         <div class="txt"><h3>Heroes</h3><p>Portraits, skills at every star, stats and squad planning.</p><div class="foot"><span class="tag"><img src="assets/heroes/ui/star.webp" alt="">Skills · Stars · Squads</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
         <div class="art"><img src="assets/heroes/cards/50009.webp" alt="" loading="lazy"></div>
@@ -195,7 +206,7 @@
         <div class="txt"><h3>Research</h3><p>Every Institute tree as in the game, with a level planner and costs.</p><div class="foot"><span class="tag"><img src="assets/ui/research_data.webp" alt="">15 trees</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
         <div class="art"><img src="assets/ui/research_data.webp" alt="" loading="lazy"></div>
       </a>
-      <a class="tool roi" href="troops/"><div class="txt"><h3>Troops, VIP &amp; Decorations</h3><p>T1–T10 soldier costs, VS training targets, VIP 1–18 perks and all 46 base decorations.</p></div><div class="art"><img src="assets/troops/T10.webp" alt="" loading="lazy"></div></a>
+      <a class="tool roi" href="troops/"><div class="txt"><h3>Troops, VIP &amp; Decorations</h3><p>T1–T10 soldier costs, VS training targets, VIP 1–18 perks and all 47 base decorations.</p></div><div class="art"><img src="assets/troops/T10.webp" alt="" loading="lazy"></div></a>
       <a class="tool base" href="survivors/"><div class="txt"><h3>Survivors</h3><p>383 survivors, star-level buffs, VIP radar workers and Producer ROI totals.</p></div><div class="art"><img src="assets/survivors/Pic_WorkerHalf_01.webp" alt="" loading="lazy"></div></a>
       <a class="tool research" href="sync/">
         <div class="txt"><h3>Account Sync &amp; Scanner</h3><p>Import heroes, research, career skills, fighter and base from screenshots or JSON.</p><div class="foot"><span class="tag">No mod APK</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
@@ -205,9 +216,9 @@
 
     <div class="section-head"><h2 id="events-codex-title">Events, PvE &amp; Client Codex</h2></div>
     <nav class="tools" aria-labelledby="events-codex-title">
-      <a class="tool exp" href="events/"><div class="txt"><h3>Events, Odds &amp; Shops</h3><p>62 Battle Passes, Black Market EV, Slot and FlipCard odds, 42 shops and Escort Trucks.</p></div><div class="art"><img src="assets/events/black-market-key.webp" alt="" loading="lazy"></div></a>
-      <a class="tool fighter" href="pve/"><div class="txt"><h3>PvE, Monsters &amp; Rallies</h3><p>1,081 monsters, 1,002 rallies, Doomsday 360 curve, AFK HangUp and Frostforge 180 waves.</p></div><div class="art"><img src="assets/pve/Pic_zombie_01.webp" alt="" loading="lazy"></div></a>
-      <a class="tool research" href="codex/"><div class="txt"><h3>Codex, Guides &amp; Formulas</h3><p>HQ 1–30 unlock roadmap, 16 visual guides, 99 cosmetics, 63 formulas and live patch diff.</p></div><div class="art"><img src="assets/world/city-warfare.webp" alt="" loading="lazy"></div></a>
+      <a class="tool exp" href="events/"><div class="txt"><h3>Events, Odds &amp; Shops</h3><p>67 Battle Passes, Black Market EV, Slot and FlipCard odds, 47 shops and Escort Trucks.</p></div><div class="art"><img src="assets/events/black-market-key.webp" alt="" loading="lazy"></div></a>
+      <a class="tool fighter" href="pve/"><div class="txt"><h3>PvE, Monsters &amp; Rallies</h3><p>1,091 monsters, 1,034 rallies, Doomsday 360 curve, AFK HangUp and Frostforge 180 waves.</p></div><div class="art"><img src="assets/pve/Pic_zombie_01.webp" alt="" loading="lazy"></div></a>
+      <a class="tool research" href="codex/"><div class="txt"><h3>Codex, Guides &amp; Formulas</h3><p>HQ 1–30 unlock roadmap, 20 visual guides, 116 cosmetics, 63 formulas and live patch diff.</p></div><div class="art"><img src="assets/world/city-warfare.webp" alt="" loading="lazy"></div></a>
     </nav>
 
     <div class="why">

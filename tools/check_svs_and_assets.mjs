@@ -158,7 +158,7 @@ for (const folder of ['svs', 'troops', 'world/capitol', 'events', 'codex/cosmeti
     totalNewSprites++;
   }
 }
-assert.equal(totalNewSprites, 471);
+assert.equal(totalNewSprites, 517);
 
 // 4. Verify all icon references in data/item_icons.json & datasets resolve on disk
 for (const [iid, rel] of Object.entries(itemIcons)) {

@@ -1,0 +1,186 @@
+{
+  "catalog": "V202612221423",
+  "count": 20,
+  "sprites": {
+    "Icon_Item_NewYearsEve": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_NewYearsEve",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        112,
+        58
+      ],
+      "webp_sha256": "06ca186193812168d5d2ff72a1a269b9245ade36c8106bb6c4dca2d0d17c9148"
+    },
+    "Icon_Item_NewYearsEve_01": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_NewYearsEve_01",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        108,
+        112
+      ],
+      "webp_sha256": "b8f9095e128f2ecfe721c980e8c7dd65057f64f29944872c6af57863d96ca4b2"
+    },
+    "Icon_Item_NewYearsEve_coupon": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_NewYearsEve_coupon",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        112,
+        75
+      ],
+      "webp_sha256": "f31a049732b4d9f56c8dc7a3a9e042bce9f33a605a6f9e819219950ae7bf966b"
+    },
+    "Icon_Item_Thanksgiving_SupplyVoucher00": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Thanksgiving_SupplyVoucher00",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        112,
+        91
+      ],
+      "webp_sha256": "fa44c6bba34a642fcf901be71fc700e7b05572f205df51696f8a6419ec58285b"
+    },
+    "Icon_Item_Thanksgiving_SupplyVoucher01": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Thanksgiving_SupplyVoucher01",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        112,
+        89
+      ],
+      "webp_sha256": "63de6cc1bd889046d1fb294be33ac0c084a466096bc4d5dbf9ff9c73ada76403"
+    },
+    "Icon_Item_Thanksgiving_SupplyVoucher02": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Thanksgiving_SupplyVoucher02",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        112,
+        89
+      ],
+      "webp_sha256": "ea7da2b340a5ac00d131da3148c276bd55386afe165fc6ce3296450c6d887598"
+    },
+    "Icon_Item_Thanksgiving_SupplyVoucher03": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Thanksgiving_SupplyVoucher03",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        112,
+        86
+      ],
+      "webp_sha256": "256624f090799a7c97d338f2eaa5f0cfc1fa610f3c60d2e912ef220dd2023ba7"
+    },
+    "Icon_Item_supply": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_supply",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        111,
+        112
+      ],
+      "webp_sha256": "a8abf22754455ee0705a6bb9a571e3eb6f1002aa766d82f5c4c3090f00a0b610"
+    },
+    "Icon_item_chat_NewYearsEve": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_item_chat_NewYearsEve",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        112,
+        74
+      ],
+      "webp_sha256": "d5a4383bec25cf0aab3577f7c457013ffb5bc5034ad184a9ca34ddaef9bf95f9"
+    },
+    "cryo-conductor": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Decoration_Daohan_Tower",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        119,
+        154
+      ],
+      "webp_sha256": "46770715ac85d6ece5d0219f5ebc8264418b904372d9d393a717a7968985c705"
+    },
+    "frostbound": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Skin_Castle15",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        126,
+        149
+      ],
+      "webp_sha256": "74e29fc27b860cee0a9295d4b0b8f7de8bc2ee4a5e9b6659df7de3d3cadc9975"
+    },
+    "icon_item_headframe_NewYearsEve": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_headframe_NewYearsEve",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        110,
+        112
+      ],
+      "webp_sha256": "775f97e61906b02715dde5d951ffd50119ae5e55e0de4123be4079fb88c4be8a"
+    },
+    "ny-board": {
+      "source": "UI_Sprite/Others/Event/ThemeEvent/NewYear/NewYearsEve_monopoly_htp03.png",
+      "bundle": "1ea631b42125e04071df2f48a6fba9ac",
+      "size": [
+        640,
+        345
+      ],
+      "webp_sha256": "a7d42142081f069f0c005236d4dad6e8889c5c5b88af2c492122f39644664869"
+    },
+    "ny-collect": {
+      "source": "UI_Sprite/Others/Event/ThemeEvent/NewYear/Thanksgiving_banner_Obtain.png (crop 0,0,1080,560)",
+      "bundle": "4fc2b782150acfee6c03b15beef04824",
+      "size": [
+        640,
+        332
+      ],
+      "webp_sha256": "019af77ea43324d02690f0f45af3c0ba40016c9cdd92681ece0de922ff276103"
+    },
+    "ny-globe": {
+      "source": "UI_Sprite/Others/Event/ThemeEvent/NewYear/NewYearsEve_monopoly_random_img02.png",
+      "bundle": "3b9532724030b8576b04b0c44937f074",
+      "size": [
+        239,
+        260
+      ],
+      "webp_sha256": "1c98e66134506b3a6868bb23e5e89f21f36d4efcba8a8747bdbb2550346a1249"
+    },
+    "ny-letter": {
+      "source": "UI_Sprite/Others/Event/ThemeEvent/NewYear/NewYearsEve_banner_loginBP.png (crop 0,0,1080,500)",
+      "bundle": "bbd280c0fa45005b3899f43eef28c01e",
+      "size": [
+        640,
+        296
+      ],
+      "webp_sha256": "52f0f1e61659e760510b626e4d2d95cf7e37378ab17c78415240ec8b551231d9"
+    },
+    "ny-party": {
+      "source": "UI_Sprite/Others/Event/ThemeEvent/NewYear/NewYearsEve_banner_5DayMissions.png (crop 0,0,1080,540)",
+      "bundle": "578eea85a6a7a8c1b812d5f2e162d22c",
+      "size": [
+        640,
+        320
+      ],
+      "webp_sha256": "e5178495a56f900e603fa5d8446c2f3df2594eee88005c05ffb8733d4861e1aa"
+    },
+    "ny-shop": {
+      "source": "UI_Sprite/Others/Event/ThemeEvent/NewYear/NewYearsEve_banner_shop.png (crop 0,0,1000,520)",
+      "bundle": "e96349c95bb15dee179ec0a574ea6a15",
+      "size": [
+        640,
+        333
+      ],
+      "webp_sha256": "cf535279e43347e550da42b786f7f22faffe534517c5775260465795be064239"
+    },
+    "ny-street": {
+      "source": "UI_Sprite/Others/Event/ThemeEvent/NewYear/NewYearsEve_banner_normolbp.png (crop 0,0,1080,540)",
+      "bundle": "bf2347f09203afde6ae470c5586f9af9",
+      "size": [
+        640,
+        320
+      ],
+      "webp_sha256": "64f0f95efb4bbc4c55c8102df4e975758bb71a8f5cfac0ece1e6cb0893d9ee06"
+    },
+    "ny-treasure": {
+      "source": "UI_Sprite/Others/Event/ThemeEvent/NewYear/NewYearsEve_banner_TotalRecharge.png (crop 0,0,1080,540)",
+      "bundle": "cfc211b20ed04aba6603d5e00feda636",
+      "size": [
+        640,
+        320
+      ],
+      "webp_sha256": "ffc3b354d905396dd1e185565489bc6d2bf3dfb3eff903b2ab3b0d445d328555"
+    }
+  }
+}

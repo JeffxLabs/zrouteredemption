@@ -1,0 +1,393 @@
+{
+  "schema_version": 1,
+  "source": {
+    "package": "com.zroute.global",
+    "app_version": "1.44.05",
+    "version_code": 362,
+    "bundled_catalog_version": "V202611261500",
+    "bundled_stock_catalog_sha256": "b7446e40a5dbe601d2cc3a03f2afea2f4522348a5001cca3d64114053bf70574",
+    "previous_live_catalog_version": "V202612161817",
+    "live_catalog_version": "V202612221423",
+    "live_pristine_manifest_sha256": "287dfb80031ddca215bc384def85d8db2393e98bdf7a0458a64b431264bd0e8a",
+    "live_pristine_manifest_crc32_le": "51fbb8d5",
+    "live_pristine_manifest_size": 924033,
+    "total_bundles": 10356,
+    "total_assets": 21181
+  },
+  "latest_play_store_release": {
+    "app_version": "1.47.09",
+    "version_code": 377,
+    "play_updated": "2026-12-21",
+    "bundled_catalog_version": "V202612191231",
+    "bundled_catalog_sha256": "bf023eb0e1b331ba4fb974a075ebff745b0d17b585a6e6101834d6396377bcf4",
+    "bundles_in_apk": 5699,
+    "signer_sha256": "ca6a10b0e3833c9154efae6c5f0304cc6c036e0f7215915d703232a34420cbc3"
+  },
+  "historical_manifests_observed": [
+    {
+      "version": "V202611261500",
+      "bytes_size": 818456,
+      "origin": "apk_bundled"
+    },
+    {
+      "version": "V202612011651",
+      "bytes_size": 835811,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612021529",
+      "bytes_size": 839429,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612021743",
+      "bytes_size": 839454,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612031800",
+      "bytes_size": 838926,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612041433",
+      "bytes_size": 839456,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612051532",
+      "bytes_size": 838901,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612071849",
+      "bytes_size": 838904,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612081142",
+      "bytes_size": 838937,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612091455",
+      "bytes_size": 845040,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612091734",
+      "bytes_size": 845039,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612092137",
+      "bytes_size": 845026,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612101447",
+      "bytes_size": 845031,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612111900",
+      "bytes_size": 845032,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612121858",
+      "bytes_size": 845019,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612130146",
+      "bytes_size": 845023,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612011651.zrdg-7bae38298b47fce1",
+      "bytes_size": 835811,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612021743.zrdg-02fcfd14f676a64e",
+      "bytes_size": 839454,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612031800.zrdg-487e8a36df6637ba",
+      "bytes_size": 838928,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612031800.zrdg-4a8100abcdcbf069",
+      "bytes_size": 838927,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612031800.zrdg-51c7336c6e7dee0f",
+      "bytes_size": 838927,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612031800.zrdg-7edc16188f8ba0f9",
+      "bytes_size": 838925,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612031800.zrdg-90d45bdacdeb743e",
+      "bytes_size": 838928,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612031800.zrdg-ddbce7ae2fcd5356",
+      "bytes_size": 839465,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612031800.zrdg-ee6f1d607e488a0d",
+      "bytes_size": 838926,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612041433.zrdg-8074b87d3c23e607",
+      "bytes_size": 839456,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612051532.zrdg-15c42acee87a2f57",
+      "bytes_size": 839442,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612051532.zrdg-43fd6650e90e40fa",
+      "bytes_size": 838903,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612071849.zrdg-40ecd36d48823312",
+      "bytes_size": 838904,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612071849.zrdg-98031ad1ecd0ec45",
+      "bytes_size": 839444,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612071849.zrdg-a30b73a466fcaac9",
+      "bytes_size": 838913,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612081142.zrdg-da28fe7e7e3047a1",
+      "bytes_size": 839465,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612091455.zrdg-3c16e7f3f7d45c63",
+      "bytes_size": 845630,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612091734.zrdg-ce5851c36e570054",
+      "bytes_size": 845633,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612092137.zrdg-27345bf263c13fc0",
+      "bytes_size": 845619,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612101447.zrdg-5ea0fc53e09f8013",
+      "bytes_size": 845630,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612111900.zrdg-cfbf9768ec1316a1",
+      "bytes_size": 845626,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612121858.zrdg-446fa02bd32b4e7d",
+      "bytes_size": 845627,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612121858.zrdg-ddfa323e4257eb8e",
+      "bytes_size": 845022,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612130146.zrdg-4951504ed3a52c36",
+      "bytes_size": 845019,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612130146.zrdg-9cf748878f05b63e",
+      "bytes_size": 845021,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612130146.zrdg-e22c081fa21ff73f",
+      "bytes_size": 845625,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612152058",
+      "bytes_size": 845024,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612152058.zrdg-01829248a065fd05",
+      "bytes_size": 845639,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612161817",
+      "bytes_size": 923997,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612161817.zrdg-26a6795fd76ce658",
+      "bytes_size": 923338,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612161817.zrdg-bac752c03b168416",
+      "bytes_size": 923328,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612161817.zrdg-ec133de31356180d",
+      "bytes_size": 923997,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612171142",
+      "bytes_size": 923992,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612191231",
+      "bytes_size": 924020,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612191908",
+      "bytes_size": 924019,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612211524",
+      "bytes_size": 924032,
+      "origin": "post_launch_cdn"
+    },
+    {
+      "version": "V202612221423",
+      "bytes_size": 924033,
+      "origin": "post_launch_cdn"
+    }
+  ],
+  "diff_vs_V202612161817": {
+    "changed_bundles": 82,
+    "added_or_removed_addresses": 0,
+    "lua_configs_live": 800,
+    "added_tables": [],
+    "changed_tables": [
+      {
+        "table": "ActivityBase",
+        "changed_rows": 3
+      },
+      {
+        "table": "Building",
+        "changed_rows": 1
+      },
+      {
+        "table": "BuildingCountLimit",
+        "changed_rows": 1
+      },
+      {
+        "table": "BuildingLevel",
+        "changed_rows": 5
+      },
+      {
+        "table": "ConstructionLevelReward",
+        "changed_rows": 2
+      },
+      {
+        "table": "DecorateUpgrade",
+        "changed_rows": 11
+      },
+      {
+        "table": "Dialog",
+        "changed_rows": 5
+      },
+      {
+        "table": "GiftBase",
+        "changed_rows": 4
+      },
+      {
+        "table": "GoToTarget",
+        "changed_rows": 1
+      },
+      {
+        "table": "HeroInfo",
+        "changed_rows": 1
+      },
+      {
+        "table": "Item",
+        "changed_rows": 2
+      },
+      {
+        "table": "MapSkinInfo",
+        "changed_rows": 2
+      },
+      {
+        "table": "ModelConfigBase",
+        "changed_rows": 4
+      },
+      {
+        "table": "ModelConfigLv1",
+        "changed_rows": 1
+      },
+      {
+        "table": "PopUpDisplay",
+        "changed_rows": 2
+      },
+      {
+        "table": "SlgRallyInfo",
+        "changed_rows": 1034
+      },
+      {
+        "table": "TriggerGift",
+        "changed_rows": 4
+      },
+      {
+        "table": "ZoneContestRewardGroup",
+        "changed_rows": 3
+      }
+    ],
+    "changed_unparsed": [
+      "SlgArmyAttr",
+      "SlgMonsterAttr"
+    ],
+    "changed_text": [
+      "lang_hotUpdate"
+    ]
+  },
+  "notable_live_changes": {
+    "new_decoration_building": 10050,
+    "rallies_with_joiner_drops": 665,
+    "rallies_with_always_on_joiner_drop": 375,
+    "ur_aria_level_benefit": {
+      "hero_id": 31003,
+      "benefit": 10015,
+      "old": 0.0025,
+      "new": 0.005
+    },
+    "clash_of_eight_nations_servers_dropped": "97-160",
+    "frostbound_winter_city_skin": 11004
+  }
+}

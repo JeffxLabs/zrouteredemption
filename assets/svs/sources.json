@@ -1,5 +1,5 @@
 {
-  "catalog": "V202612130146",
+  "catalog": "V202612221423",
   "count": 46,
   "sprites": {
     "alliance-boss": {
@@ -67,7 +67,7 @@
     },
     "champion-banner": {
       "source": "UI_Sprite/Others/ChampionsDuel/Champion_banner_01.png",
-      "bundle": "2577acaf6873596ac5e90ea702aaa7ce",
+      "bundle": "a7cf1617ce282e1c406ff7f1944c96b3",
       "size": [
         640,
         227
@@ -76,7 +76,7 @@
     },
     "champion-icon": {
       "source": "SpriteAtlas/S1_UI_ChampionDuelIcon.spriteatlas#Champion_icon_contest",
-      "bundle": "de53713e4f23e79d8ab50f8794c323b0+1f765be8488467c536ed5938c3dfd02f",
+      "bundle": "cc1a61436b56c44d10bda8c83412c892+fa660fcc7f60cf7f0f5b90123fd3814d",
       "size": [
         128,
         124

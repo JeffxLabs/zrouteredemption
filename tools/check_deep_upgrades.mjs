@@ -126,7 +126,7 @@ const htmlRoutes = [
   'fighter/index.html', 'season-1/index.html', 'season-1/skills/index.html', 'season-2/index.html',
   'gear/index.html', 'gear/squad.html', 'gear/exclusive.html', 'survivors/index.html', 'troops/index.html',
   'alliance/index.html', 'world/index.html', 'svs/index.html', 'events/index.html', 'pve/index.html',
-  'codex/index.html', 'promo-codes/index.html', 'sync/index.html',
+  'codex/index.html', 'promo-codes/index.html', 'sync/index.html', 'updates/index.html',
 ];
 for (const rel of htmlRoutes) {
   const txt = read(rel);

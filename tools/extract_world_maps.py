@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import lua54_tables as lt  # noqa: E402
 
-BACKUP = Path("/home/jeff/backups/zroute-post-launch-V202612161817")
+BACKUP = Path("/home/jeff/backups/zroute-post-launch-V202612221423")
 LIVE = BACKUP / "extracted-live"
 CFG = LIVE / "Lua" / "Ability" / "Config"
 JSON_DIR = LIVE / "Json"

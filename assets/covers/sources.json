@@ -1,0 +1,105 @@
+{
+  "catalog": "V202612221423",
+  "count": 11,
+  "sprites": {
+    "alliance": {
+      "source": "UI_Sprite/Banner/Activity/AllianceConfrontate_banner01.png (crop 0,0,995,640)",
+      "bundle": "d62f5ebc7c1d5ce74d42f81413f7353a",
+      "size": [
+        860,
+        553
+      ],
+      "webp_sha256": "f42b33f2b84eac54a3f33493e376db3a7b713d263d0659e03eeda29cae78169d"
+    },
+    "codex": {
+      "source": "UI_Sprite/Banner/Activity/Hunt_banner_1.png",
+      "bundle": "ec6da9df01447c1acab5c42436868a01",
+      "size": [
+        960,
+        455
+      ],
+      "webp_sha256": "8dd1cf1c367da02a639bb331e7a7f28a31c1a37108be2fdeeefcf666628ed78c"
+    },
+    "events": {
+      "source": "UI_Sprite/Banner/Activity/shop_bg_market_01.png (crop 0,0,1080,640)",
+      "bundle": "22dbe294b3ce379f36978283cc46d45d",
+      "size": [
+        900,
+        533
+      ],
+      "webp_sha256": "54b44cc878414cef4886014a42d0328a761faa1156d5c8d4cfc8d66659c56f2d"
+    },
+    "gear": {
+      "source": "UI_Sprite/Banner/Mall/Activity_banner_pic_value_equipment.png",
+      "bundle": "340564fef57c23852f77c1ba8fface1e",
+      "size": [
+        800,
+        687
+      ],
+      "webp_sha256": "240a5e59246281f08b29c907ab55d3089d6592d76e47d025d85af1f9d7f0bc15"
+    },
+    "pve": {
+      "source": "UI_Sprite/Bg_Act/BloodyLegion_bg.png (crop 0,130,922,830)",
+      "bundle": "75105ce797a0c90b9a18fc354b0729f4",
+      "size": [
+        860,
+        653
+      ],
+      "webp_sha256": "e220fee4489ac95930c4110fbf96fbc065e5d205c40c031e70a4202943fe3c21"
+    },
+    "season-2": {
+      "source": "UI_Sprite/Banner/Season/ActEntry/season_banner_s2_main.png (crop 14,14,1024,528)",
+      "bundle": "e17c60ff5dbc79df7015dac0a33ea89f",
+      "size": [
+        1010,
+        514
+      ],
+      "webp_sha256": "98cbb53ab7238e8769b63809108e1deacec41ef5f8500167d0093718a437b91e"
+    },
+    "survivors": {
+      "source": "UI_Sprite/Banner/Mall/Activity_banner_pic_value_building01.png",
+      "bundle": "d0004ebec19ccb0b3c38afd83ffe9fea",
+      "size": [
+        860,
+        608
+      ],
+      "webp_sha256": "adee5176e20717a8ade60e0937978154ab0a0839fca35332c7a9d5b253008b46"
+    },
+    "svs": {
+      "source": "UI_Sprite/Bg_Act/WarzoneExpedition_window_bj01.png (crop 0,40,1080,860)",
+      "bundle": "e5c6bf96af7c5798d1dace761ae817ab",
+      "size": [
+        900,
+        683
+      ],
+      "webp_sha256": "9aae5098f9677a8b168ccb30ab08127421288358a6a54d814d4172019bbcf845"
+    },
+    "troops": {
+      "source": "UI_Sprite/Banner/Activity/activity_banner_popup_equipment.png (crop 0,250,808,860)",
+      "bundle": "9e5eaed3fc3a1e6bafbb10e755d3c22b",
+      "size": [
+        808,
+        610
+      ],
+      "webp_sha256": "85aabe20bb159177ff58fbbf112c938cf42581414ca129bfd849ef7fef28da1c"
+    },
+    "updates": {
+      "source": "UI_Sprite/Others/Event/ThemeEvent/NewYear/NewYearsEve_banner_RankingBP.png + UI_Sprite/Others/Event/ThemeEvent/NewYear/NewYearsEve_banner_RankingBP_02.png",
+      "bundle": "02208c6778c63ee3ea8768f717b6d172+efa139b50fee28ebb33b87a0c60fc4b5",
+      "size": [
+        1080,
+        543
+      ],
+      "webp_sha256": "3e107c183db1e910d372b8d80eaa59648b32db2b6368cd9bbd0ef30966540599"
+    },
+    "world": {
+      "source": "UI_Sprite/Bg_Act/WarzoneExpedition_banner01.png",
+      "bundle": "27b9ae0e1dce1241becbfc7a3da5d0b3",
+      "size": [
+        944,
+        368
+      ],
+      "webp_sha256": "9f7fb38bb71e1921d776d002e1e7613d8a680abc76331561015c6a612726be04"
+    }
+  }
+}

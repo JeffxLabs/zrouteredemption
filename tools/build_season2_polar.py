@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build data/season2_polar.json from verified V202612161817 Polar Storm tables."""
+"""Build data/season2_polar.json from verified V202612221423 Polar Storm tables."""
 import collections
 import json
 import re
@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import lua54_tables as lt  # noqa: E402
 
-BACKUP = Path("/home/jeff/backups/zroute-post-launch-V202612161817")
+BACKUP = Path("/home/jeff/backups/zroute-post-launch-V202612221423")
 LIVE = BACKUP / "extracted-live"
 CFG = LIVE / "Lua" / "Ability" / "Config"
 JSON_DIR = LIVE / "Json"

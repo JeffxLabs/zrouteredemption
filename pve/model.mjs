@@ -15,7 +15,7 @@ export function filterMonsters(monsters, { category = 'all', minLevel = 0, maxLe
   });
 }
 
-export function filterRallies(rallies, { category = 'all', maxHq = 999, minLevel = 0, maxLevel = 999, query = '' } = {}) {
+export function filterRallies(rallies, { pools = {}, category = 'all', maxHq = 999, minLevel = 0, maxLevel = 999, query = '' } = {}) {
   const hqCap = Number.isFinite(Number(maxHq)) && Number(maxHq) > 0 ? Number(maxHq) : 999;
   const minLv = Number(minLevel) || 0;
   const maxLv = Number.isFinite(Number(maxLevel)) && Number(maxLevel) > 0 ? Number(maxLevel) : 999;
@@ -27,7 +27,8 @@ export function filterRallies(rallies, { category = 'all', maxHq = 999, minLevel
     if (q) {
       const rw = (r.rewards || []).map(x => x.name).join(' ');
       const jw = (r.join_rewards || []).map(x => x.name).join(' ');
-      const hay = `${r.name} ${r.category} ${rw} ${jw}`.toLowerCase();
+      const jd = (r.join_drops || []).flatMap(id => pools[id]?.entries || []).map(x => x.name).join(' ');
+      const hay = `${r.name} ${r.category} ${rw} ${jw} ${jd}`.toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;

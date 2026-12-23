@@ -59,7 +59,7 @@ class SeasonOne(unittest.TestCase):
     def test_home_banner_uses_cached_official_season_art(self):
         asset = 'assets/season-1/home-banner.webp'
         html = (ROOT / 'index.html').read_text()
-        self.assertIn(f'url("{asset}")', html)
+        self.assertIn(f'<img class="bg" src="{asset}"', html)
         artwork = ROOT / asset
         self.assertTrue(artwork.is_file())
         self.assertIn('"./' + asset + '"', (ROOT / 'sw.js').read_text())

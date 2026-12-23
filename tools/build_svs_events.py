@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build data/svs_events.json from verified V202612130146 SvS & event inputs."""
+"""Build data/svs_events.json from verified live-catalog SvS & event inputs."""
 import argparse
 import json
 import re

@@ -1,6 +1,6 @@
 {
-  "catalog": "V202612130146",
-  "count": 56,
+  "catalog": "V202612221423",
+  "count": 57,
   "sprites": {
     "T1": {
       "source": "SpriteAtlas/UI_SoldierIcon.spriteatlas#Icon_Soldier_Head_T1",
@@ -94,7 +94,7 @@
     },
     "deco_10001": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_DoodleFarm",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         119
@@ -103,7 +103,7 @@
     },
     "deco_10002": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_McQueen",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         97
@@ -112,7 +112,7 @@
     },
     "deco_10003": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Builder",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         122
@@ -121,7 +121,7 @@
     },
     "deco_10005": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_StrategistLight",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         102,
         128
@@ -130,7 +130,7 @@
     },
     "deco_10009": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_AssaultLight_Delicate",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         104
@@ -139,7 +139,7 @@
     },
     "deco_10010": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Bronze_Lion",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         99
@@ -148,7 +148,7 @@
     },
     "deco_10011": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Bronze_Wolf",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         98
@@ -157,7 +157,7 @@
     },
     "deco_10012": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Bronze_Eagle",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         106
@@ -166,7 +166,7 @@
     },
     "deco_10013": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Silver_Lion",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         104
@@ -175,7 +175,7 @@
     },
     "deco_10014": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Silver_Wolf",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         107
@@ -184,7 +184,7 @@
     },
     "deco_10015": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Silver_Eagle",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         111
@@ -193,7 +193,7 @@
     },
     "deco_10016": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Golden_Lion",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         108
@@ -202,7 +202,7 @@
     },
     "deco_10017": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Golden_Wolf",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         105
@@ -211,7 +211,7 @@
     },
     "deco_10018": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Golden_Eagle",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         113,
         128
@@ -220,7 +220,7 @@
     },
     "deco_10019": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Arcade_Memorial_Wall",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         113
@@ -229,7 +229,7 @@
     },
     "deco_10020": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_AssaultLight",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         109,
         128
@@ -238,7 +238,7 @@
     },
     "deco_10021": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Statue_Liberty",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         103,
         128
@@ -247,7 +247,7 @@
     },
     "deco_10022": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_HankStatue",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         121,
         128
@@ -256,7 +256,7 @@
     },
     "deco_10024": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Car_Statue",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         112
@@ -265,7 +265,7 @@
     },
     "deco_10025": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_statue_reindeer",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         115
@@ -274,7 +274,7 @@
     },
     "deco_10026": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_statue_glory",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         76,
         128
@@ -283,7 +283,7 @@
     },
     "deco_10027": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_horseshoe_trophy",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         127
@@ -292,7 +292,7 @@
     },
     "deco_10028": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_icebucket_champagne",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         118,
         128
@@ -301,7 +301,7 @@
     },
     "deco_10029": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_fireworks_launcher",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         103
@@ -310,7 +310,7 @@
     },
     "deco_10030": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_2026",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         120
@@ -319,7 +319,7 @@
     },
     "deco_10031": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Mobile_Fortress",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         128
@@ -328,7 +328,7 @@
     },
     "deco_10032": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Beat_Tin",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         120
@@ -337,7 +337,7 @@
     },
     "deco_10033": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Rhythm_Bot",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         116
@@ -346,7 +346,7 @@
     },
     "deco_10034": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Doghouse",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         111
@@ -355,7 +355,7 @@
     },
     "deco_10035": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Wasteland_Falcon",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         121,
         128
@@ -364,7 +364,7 @@
     },
     "deco_10036": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_SkyGuard",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         126,
         128
@@ -373,7 +373,7 @@
     },
     "deco_10037": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_AirGround_Support",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         124,
         128
@@ -382,7 +382,7 @@
     },
     "deco_10038": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Halloween3",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         113,
         128
@@ -391,7 +391,7 @@
     },
     "deco_10039": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Halloween2",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         95,
         128
@@ -400,7 +400,7 @@
     },
     "deco_10040": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Halloween1",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         115,
         128
@@ -409,7 +409,7 @@
     },
     "deco_10041": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Thanksgiving2",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         106,
         128
@@ -418,7 +418,7 @@
     },
     "deco_10042": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Thanksgiving3",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         85,
         128
@@ -427,7 +427,7 @@
     },
     "deco_10043": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Thanksgiving1",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         99,
         128
@@ -435,35 +435,35 @@
       "webp_sha256": "f19d6e13c7042578fed65bc63ab74aaf324c2cb54e7cc9921931847e008a9042"
     },
     "deco_10044": {
-      "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Halloween3",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Christmas_Snowman",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
-        113,
+        108,
         128
       ],
-      "webp_sha256": "586f510482cfb466642c094e48942acbb9c3f7e9c87ac22e5f616ff6f258570a"
+      "webp_sha256": "79b89c6e724a64e925cfcf4670441def221edaad1f53dc166b028294ce761dea"
     },
     "deco_10045": {
-      "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Halloween2",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Christmas_Tree",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
-        95,
+        87,
         128
       ],
-      "webp_sha256": "7b57625c10624c5733d2f95326cd9e744564f221c427e91370c36642e8c12d6a"
+      "webp_sha256": "8433d282bdef5d5acae56114715c9f92ee69e81a5fbce78f41d182d6ac0e9327"
     },
     "deco_10046": {
-      "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Halloween1",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Christmas_GiftTower",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
-        115,
+        103,
         128
       ],
-      "webp_sha256": "ed13fb39279951430d822af44e944b7dbfe035d51c0190bf1e412f911ea714ea"
+      "webp_sha256": "1da77432c3b4bbd312b8f5c37081278c63f337f1688b86a350b4a474401820bb"
     },
     "deco_10047": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Halloween3",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         113,
         128
@@ -472,7 +472,7 @@
     },
     "deco_10048": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Halloween2",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         95,
         128
@@ -481,16 +481,25 @@
     },
     "deco_10049": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Halloween1",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         115,
         128
       ],
       "webp_sha256": "ed13fb39279951430d822af44e944b7dbfe035d51c0190bf1e412f911ea714ea"
     },
+    "deco_10050": {
+      "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Daohan_Tower",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
+      "size": [
+        98,
+        128
+      ],
+      "webp_sha256": "a8808c2775a5ca5feb387a288961996cebe29249ff5f0ed7aca5a1135e394d09"
+    },
     "deco_20002": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Refuge",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         128,
         95
@@ -499,7 +508,7 @@
     },
     "deco_20014": {
       "source": "SpriteAtlas/UI_BuildingIcon.spriteatlas#Icon_Decoration_Tower_Victory",
-      "bundle": "a35d2aec7f6400be937dbf2eb35b503e+abe455022b0a38fce0c4a7ae2cfd5ed3",
+      "bundle": "998a680d74ea8301eb5f8f88c394cf42+9e49612d6f1b0421ac3d4294fceae375",
       "size": [
         97,
         128

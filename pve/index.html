@@ -1,8 +1,8 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>PvE, Monsters &amp; Rallies · ZR:Reference</title><meta name="description" content="All 1,081 world monsters and 1,002 alliance rallies with stamina efficiency, squad power comparisons, item drops, Dawn Break, Abyss Boss, Zombie Siege, and Queen's Revenge."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><link rel="stylesheet" href="../assets/site-shell.css"><style>.table-scroll{overflow-x:auto;max-height:420px;overflow-y:auto}.table-scroll th{position:sticky;top:0;background:var(--s1)}.mob-cell{display:inline-flex;align-items:center;gap:8px}.mob-thumb{width:36px;height:36px;border-radius:6px;object-fit:cover;object-position:top;background:var(--s2);flex:none}.fieldmain td:last-child,.fieldmain th:last-child{text-align:left}</style></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c26"><title>PvE, Monsters &amp; Rallies · ZR:Reference</title><meta name="description" content="All 1,091 world monsters and 1,034 alliance rallies with stamina efficiency, squad power comparisons, item drops, Dawn Break, Abyss Boss, Zombie Siege, and Queen's Revenge."><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../assets/app.css"><link rel="stylesheet" href="../assets/field-tools.css"><link rel="stylesheet" href="../assets/site-shell.css"><style>.table-scroll{overflow-x:auto;max-height:420px;overflow-y:auto}.table-scroll th{position:sticky;top:0;background:var(--s1)}.mob-cell{display:inline-flex;align-items:center;gap:8px}.mob-thumb{width:36px;height:36px;border-radius:6px;object-fit:cover;object-position:top;background:var(--s2);flex:none}.fieldmain td:last-child,.fieldmain th:last-child{text-align:left}</style></head><body>
 <header class="fieldbar"><a class="brand" href="../"><img src="../assets/ui/chips.webp" width="22" height="22" alt="">ZR:Reference</a><nav aria-label="Related tools"><a href="../svs/">SvS Events</a><a href="../heroes/">Heroes</a><a href="../events/">Events &amp; Shops</a><a href="../world/">World &amp; Odds</a></nav><button id="theme-toggle" class="icon-btn" aria-label="Switch theme"></button></header>
-<main class="fieldmain"><header class="cover gear-cover"><div><p class="kicker">Combat &amp; PvE encyclopedia · Build 362</p><h1>PvE, Monsters &amp; Rallies</h1><p>Filter and sort 1,081 world monsters and 1,002 alliance rallies by stamina efficiency and squad power, plus Dawn Break, Abyss Boss, Zombie Siege, and Queen’s Revenge.</p></div><img src="../assets/pve/Pic_zombie_01.webp" width="146" height="146" alt="Zombie boss portrait"></header>
+<main class="fieldmain"><header class="cover art-cover" style="--focus:50% 25%"><img class="cover-art" src="../assets/covers/pve.webp" width="860" height="653" alt=""><div><p class="kicker">Combat &amp; PvE encyclopedia · Build 362</p><h1>PvE, Monsters &amp; Rallies</h1><p>Filter and sort 1,091 world monsters and 1,034 alliance rallies by stamina efficiency and squad power, plus Dawn Break, Abyss Boss, Zombie Siege, and Queen’s Revenge.</p></div></header>
 <nav class="jump" aria-label="Page sections"><a href="#monsters">World Monsters</a><a href="#rallies">Alliance Rallies</a><a href="#doomsday-curve">Doomsday 360 &amp; AFK</a><a href="#frostforge">Frostforge 180 &amp; Radar</a><a href="#dawn-abyss">Dawn Break &amp; Abyss Boss</a><a href="#siege-queen">Zombie Siege &amp; Queen’s Revenge</a></nav>
-<p id="status" role="status">Loading V202612161817 PvE monster, rally, siege, and boss tables…</p><noscript>This interactive reference requires JavaScript.</noscript>
+<p id="status" role="status">Loading V202612221423 PvE monster, rally, siege, and boss tables…</p><noscript>This interactive reference requires JavaScript.</noscript>
 <div id="app" hidden>
 <section class="panel"><p class="kicker">Squad Readiness &amp; Global Sort</p>
 <div class="fields">
@@ -12,7 +12,7 @@
 <p class="subtle">Power legend: <span class="pwr-ok">Green ≤ 100%</span> · <span class="pwr-near">Amber 100–125%</span> · <span class="pwr-hard">Red &gt; 125%</span></p>
 </section>
 
-<section id="monsters" class="panel"><p class="kicker">01 / World Monsters (SlgMonsterInfo)</p><h2>Filter 1,081 world monsters</h2>
+<section id="monsters" class="panel"><p class="kicker">01 / World Monsters (SlgMonsterInfo)</p><h2>Filter 1,091 world monsters</h2>
 <div class="fields">
   <label>Category<select id="mon-cat"><option value="all">All categories</option></select></label>
   <label>Search monster or reward<input id="mon-q" type="search" placeholder="e.g. Mutant, Giant Invader, Recruit Card"></label>
@@ -24,7 +24,7 @@
 <p id="mon-cap" class="subtle" hidden>Showing the first 120 matching monsters. Narrow category, level range, or search to view others.</p>
 </section>
 
-<section id="rallies" class="panel"><p class="kicker">02 / Alliance Rallies &amp; Elites (SlgRallyInfo)</p><h2>Filter 1,002 rally targets</h2>
+<section id="rallies" class="panel"><p class="kicker">02 / Alliance Rallies &amp; Elites (SlgRallyInfo)</p><h2>Filter 1,034 rally targets</h2><p class="subtle">Joiner drops show the chance of each result from one roll. Event drops only pay out while that event is running.</p>
 <div class="fields">
   <label>Category<select id="ral-cat"><option value="all">All categories</option></select></label>
   <label>Search target or drop<input id="ral-q" type="search" placeholder="e.g. Mutant, Dominator, Combat Chip"></label>
@@ -32,13 +32,13 @@
   <label>Min / Max level<span style="display:flex;gap:6px"><input id="ral-min" type="number" min="0" max="999" step="1" value="0" aria-label="Minimum rally level"><input id="ral-max" type="number" min="0" max="999" step="1" value="999" aria-label="Maximum rally level"></span></label>
 </div>
 <p id="ral-count" class="subtle"></p>
-<div class="table-scroll"><table aria-label="Alliance rallies directory"><thead><tr><th>Rally Target</th><th>Category</th><th>Lv</th><th>Req HQ</th><th>Stamina</th><th>Rec. Power</th><th>Rally &amp; Joiner Rewards</th></tr></thead><tbody id="ral-rows"></tbody></table></div>
+<div class="table-scroll"><table aria-label="Alliance rallies directory"><thead><tr><th>Rally Target</th><th>Category</th><th>Lv</th><th>Req HQ</th><th>Stamina</th><th>Rec. Power</th><th>Rally Rewards, Joiner Rewards &amp; Drops</th></tr></thead><tbody id="ral-rows"></tbody></table></div>
 <p id="ral-cap" class="subtle" hidden>Showing the first 120 matching rallies. Narrow category, level range, or search to view others.</p>
 </section>
 
 <div id="dawn-abyss" class="workgrid">
   <section class="panel"><p class="kicker">03 / Dawn Break (15 tiers)</p><h2>Reinforcement time windows</h2>
-  <div class="banner-strip"><img src="../assets/svs/dawn-break.webp" alt="Dawn Break" loading="lazy"><div class="cap">Live <code>V202612161817</code> tables set <code>one_time_soldier</code> to <strong>99</strong> across all 15 tiers.</div></div>
+  <div class="banner-strip"><img src="../assets/svs/dawn-break.webp" alt="Dawn Break" loading="lazy"><div class="cap">Live <code>V202612221423</code> tables set <code>one_time_soldier</code> to <strong>99</strong> across all 15 tiers.</div></div>
   <div class="table-scroll"><table aria-label="Dawn Break tiers"><thead><tr><th>Tier ID</th><th>Min–Max Time</th><th>Max Soldiers</th><th>Per-Dispatch Cap</th></tr></thead><tbody id="dawn-rows"></tbody></table></div>
   </section>
   <section class="panel"><p class="kicker">03b / Abyss Boss (18 tiers)</p><h2>Damage tier rewards</h2>
@@ -98,4 +98,4 @@
 </div>
 </section>
 </div>
-<footer>Global 1.44.05 / 362 · Live catalog V202612161817 · <a href="../docs/post-launch-download-analysis.md">Post-launch analysis</a> · <a href="../">All tools</a></footer></main><script src="../assets/app.js"></script><script src="../assets/field-offline.js"></script><script type="module" src="../assets/site-shell.mjs"></script><script type="module" src="./pve.mjs"></script></body></html>
+<footer>Global 1.44.05 / 362 · Live catalog V202612221423 · <a href="../docs/post-launch-download-analysis.md">Post-launch analysis</a> · <a href="../">All tools</a></footer></main><script src="../assets/app.js"></script><script src="../assets/field-offline.js"></script><script type="module" src="../assets/site-shell.mjs"></script><script type="module" src="./pve.mjs"></script></body></html>

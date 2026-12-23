@@ -1,5 +1,5 @@
 {
-  "catalog": "V202612130146",
+  "catalog": "V202612221423",
   "count": 17,
   "sprites": {
     "black-market-banner": {
@@ -31,7 +31,7 @@
     },
     "symbol_1": {
       "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_WastelandBazaar_01",
-      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
       "size": [
         96,
         95
@@ -40,7 +40,7 @@
     },
     "symbol_2": {
       "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_WastelandBazaar_02",
-      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
       "size": [
         96,
         91
@@ -49,7 +49,7 @@
     },
     "symbol_3": {
       "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_WastelandBazaar_03",
-      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
       "size": [
         77,
         96
@@ -58,7 +58,7 @@
     },
     "symbol_4": {
       "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_WastelandBazaar_04",
-      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
       "size": [
         96,
         92
@@ -67,7 +67,7 @@
     },
     "symbol_5": {
       "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_WastelandBazaar_05",
-      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
       "size": [
         96,
         91
@@ -76,7 +76,7 @@
     },
     "symbol_6": {
       "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_WastelandBazaar_06",
-      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
       "size": [
         84,
         96
@@ -85,7 +85,7 @@
     },
     "symbol_7": {
       "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_WastelandBazaar_07",
-      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
       "size": [
         96,
         95
@@ -94,7 +94,7 @@
     },
     "symbol_8": {
       "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_WastelandBazaar_08",
-      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
       "size": [
         96,
         92
@@ -103,7 +103,7 @@
     },
     "symbol_9": {
       "source": "SpriteAtlas/UI_Icon.spriteatlas#icon_item_WastelandBazaar_09",
-      "bundle": "5096d306cd0a248ccbfc866b2a954e05+22cbc4b2262aa4658d14f26c83095ef2",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
       "size": [
         96,
         93

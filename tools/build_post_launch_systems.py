@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build 5 post-launch reference JSON datasets from verified V202612130146 inputs."""
+"""Build 5 post-launch reference JSON datasets from verified live-catalog inputs."""
 import argparse
 import collections
 import hashlib
@@ -612,6 +612,23 @@ def build_pve_systems(t, en):
             'first_rewards': fmt_entries(r.get('first'), items, en),
         })
 
+    # Joiner drop pools (SlgRallyInfo.joinDrop -> DropInfo.dropNo). DropOpen ties most pools to an
+    # event, so those only pay out while that event runs.
+    pool_rows = collections.defaultdict(list)
+    for d in sorted(t['DropInfo'].values(), key=lambda x: x['id']):
+        pool_rows[d['dropNo']].append(d)
+    join_pools = {}
+
+    def join_pool(drop_no):
+        if drop_no not in join_pools and pool_rows[drop_no]:
+            gate = t['DropOpen'].get(drop_no, {}).get('activityId')
+            entries = []
+            for d in pool_rows[drop_no]:
+                for e in fmt_entries(d['reward'], items, en):
+                    entries.append({**e, 'chance': round(d['rate'] / d['totalRate'] * 100, 2)})
+            join_pools[drop_no] = {'event_only': bool(gate), 'entries': entries}
+        return drop_no in join_pools
+
     rallies = []
     for r in sorted(t['SlgRallyInfo'].values(), key=lambda x: (x['type'], x['level'], x['id'])):
         nm = clean_monster_name(r.get('name2') or r.get('name') or '', r.get('level', 0))
@@ -629,6 +646,7 @@ def build_pve_systems(t, en):
             'portrait': portrait_for_model(r.get('modelId')),
             'rewards': fmt_entries(r.get('reward'), items, en),
             'join_rewards': fmt_entries(r.get('joinReward'), items, en),
+            'join_drops': [d['id'] for d in as_list(r.get('joinDrop')) if join_pool(d['id'])],
         })
 
     dawn_break = [
@@ -694,6 +712,7 @@ def build_pve_systems(t, en):
         'source': SOURCE,
         'monsters': monsters,
         'rallies': rallies,
+        'join_drop_pools': {str(k): v for k, v in sorted(join_pools.items())},
         'dawn_break': dawn_break,
         'abyss_boss': abyss_boss,
         'zombie_siege': {

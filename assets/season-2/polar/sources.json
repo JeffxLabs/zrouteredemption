@@ -1,0 +1,159 @@
+{
+  "catalog": "V202612221423",
+  "count": 17,
+  "sprites": {
+    "Icon_Item_Coal": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Coal",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        94,
+        96
+      ],
+      "webp_sha256": "321dd55327d197766b7530272cfd35dc999cc9996c9aa279e814211c1a219cc6"
+    },
+    "Icon_Item_Rareearth": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Rareearth",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        76
+      ],
+      "webp_sha256": "3b5e037168f8dbe0ae1ebc473614cdcdc5a4313d7914ed2e9533e46ee5272283"
+    },
+    "Icon_Item_Ti": {
+      "source": "SpriteAtlas/UI_Icon.spriteatlas#Icon_Item_Ti",
+      "bundle": "997638642ebffceee1c1e523204bc7b4+22cbc4b2262aa4658d14f26c83095ef2",
+      "size": [
+        96,
+        75
+      ],
+      "webp_sha256": "6f8f864ad5e766b9c56227a95cbd5e09535f2bb648234c304f3284060dadbba6"
+    },
+    "behemoth": {
+      "source": "UI_Sprite/Banner/Season/ActEntry/season_banner_s2_big002.png",
+      "bundle": "d51113e5214fd1212cb9fb3a7cbba098",
+      "size": [
+        514,
+        502
+      ],
+      "webp_sha256": "ca20f6052e37e3bf8fceace0fcf9fd4ab6f6fe16bd21b0dac31eeaf44789a175"
+    },
+    "countdown-01": {
+      "source": "UI_Sprite/Bg/Season/foresight_bg_s2_01.png (crop 0,300,922,1220)",
+      "bundle": "59a274eb8bc0791e3dd1a6cef76e5265",
+      "size": [
+        560,
+        559
+      ],
+      "webp_sha256": "e7b73d069f6361c836f4a4e4467368a5436b6a7ad15164e6a568db1cb328112f"
+    },
+    "countdown-02": {
+      "source": "UI_Sprite/Bg/Season/foresight_bg_s2_02.png (crop 0,300,922,1220)",
+      "bundle": "413d49df50ff9c90262700fe5ad9b990",
+      "size": [
+        560,
+        559
+      ],
+      "webp_sha256": "ae54b9a6da941d4a2af1e1575e1765da58c1fdf0713221bd244e02c521cabbe4"
+    },
+    "countdown-03": {
+      "source": "UI_Sprite/Bg/Season/foresight_bg_s2_03.png (crop 0,300,922,1220)",
+      "bundle": "e99cb7b172cc5bff9f50701e6c289697",
+      "size": [
+        560,
+        559
+      ],
+      "webp_sha256": "9d903af9d1e7f1ed29f91a57b40699005cd945b454d093cf285a6375eedee6b8"
+    },
+    "countdown-04": {
+      "source": "UI_Sprite/Bg/Season/foresight_bg_s2_04.png (crop 0,300,922,1220)",
+      "bundle": "f2662b91665672b752c10352965737c2",
+      "size": [
+        560,
+        559
+      ],
+      "webp_sha256": "5cccee8bab4f31edb022733c266ab0b9a687bcb2f29722c495c6652d4a98137b"
+    },
+    "countdown-05": {
+      "source": "UI_Sprite/Bg/Season/foresight_bg_s2_05.png (crop 0,300,922,1220)",
+      "bundle": "0b57ea7227492971d2c84596c18c3478",
+      "size": [
+        560,
+        559
+      ],
+      "webp_sha256": "55119b44454a0dc4c4227200b930c74b904dfd860d363bd348a33a6c3d88e00d"
+    },
+    "countdown-06": {
+      "source": "UI_Sprite/Bg/Season/foresight_bg_s2_06.png (crop 0,300,922,1220)",
+      "bundle": "4d6ce1e2bcadde0e6ea45cd17ad02639",
+      "size": [
+        560,
+        559
+      ],
+      "webp_sha256": "dda38ad01fc56a1d979a22b9d077ddcda90b7afa59e5a4fd2201bff64d14c8a9"
+    },
+    "countdown-07": {
+      "source": "UI_Sprite/Bg/Season/foresight_bg_s2_07.png (crop 0,300,922,1220)",
+      "bundle": "ac448937949c283708c41298d906f087",
+      "size": [
+        560,
+        559
+      ],
+      "webp_sha256": "71fb2353d1cc433c704e89e37f8238bc7438138d26aeeb67d212e2f4e4be825c"
+    },
+    "rule-1": {
+      "source": "UI_Sprite/Banner/Explanation/Rule_banner_S2_001.png",
+      "bundle": "b5ef9b1f0c4398c4bb1a88eeaa45a2e4",
+      "size": [
+        720,
+        376
+      ],
+      "webp_sha256": "6d51972eccea070f975fa5e1a320e8dbdc76a8f538d701446801013d2a6f66fa"
+    },
+    "rule-2": {
+      "source": "UI_Sprite/Banner/Explanation/Rule_banner_S2_002.png",
+      "bundle": "a6fb34ec1a1b400cfc09d5f0bcb0600f",
+      "size": [
+        720,
+        376
+      ],
+      "webp_sha256": "62f93055aace56501f2c9db17a184d4195c60019ea0e775cdba78b2e4fa3cb2a"
+    },
+    "rule-3": {
+      "source": "UI_Sprite/Banner/Explanation/Rule_banner_S2_003.png",
+      "bundle": "ea58330f5d78a66d9f1081fe5d3ab83e",
+      "size": [
+        720,
+        376
+      ],
+      "webp_sha256": "cb82c12d29f8d770557cd970be706e97c4c8aa9d1e8a2c3737b60bdb9f825385"
+    },
+    "rule-4": {
+      "source": "UI_Sprite/Banner/Explanation/Rule_banner_S2_004.png",
+      "bundle": "a73dd0ed235e8d043dc72697635945df",
+      "size": [
+        720,
+        376
+      ],
+      "webp_sha256": "3ad9cf2a92297b02c82793c20b1ceeb4b9519e131832eb5eac12917483f5d036"
+    },
+    "rule-5": {
+      "source": "UI_Sprite/Banner/Explanation/Rule_banner_S2_005.png",
+      "bundle": "fa1b915cce43bb5c5c4cbb3e7d28d0f4",
+      "size": [
+        720,
+        376
+      ],
+      "webp_sha256": "f50815bad4b633eeb1bccf0c27bc6db2af8032f2bd750f51bc285eda2aae12a1"
+    },
+    "rule-6": {
+      "source": "UI_Sprite/Banner/Explanation/Rule_banner_S2_006.png",
+      "bundle": "4bb316d4583404de8b85c360f342bc29",
+      "size": [
+        720,
+        376
+      ],
+      "webp_sha256": "b8a2cf8d96cc90838f0a3e58063c08f7cded3ba30eb02edb625452bc382b60fa"
+    }
+  }
+}

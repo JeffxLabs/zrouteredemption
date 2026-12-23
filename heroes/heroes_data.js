@@ -7557,7 +7557,7 @@ const HEROES_DATA = [
         "source": 705,
         "type": 10015,
         "name": "Warrior Hero ATK +",
-        "value": 0.0025
+        "value": 0.005
       }
     ],
     "max_level": 150,
@@ -16027,8 +16027,8 @@ const HEROES_DATA = [
 ];
 const HEROES_META = {
   "sources": {
-    "tables": "client 1.44.05 (catalog V202612161817): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; skill values, icons and squad rules from HeroSkillDes, HeroInfo, HeroCamp and HeroCampAttr of catalog V202612161817",
-    "text": "lang_hero_en.json from client catalog V202612161817",
+    "tables": "client 1.44.05 (catalog V202612221423): HeroInfo, HeroLevel, HeroStar, NewHeroSkill, HeroExclusive*; skill values, icons and squad rules from HeroSkillDes, HeroInfo, HeroCamp and HeroCampAttr of catalog V202612221423",
+    "text": "lang_hero_en.json from client catalog V202612221423",
     "sprites": "UI_HeroSkill, UI_HeroIcon and UI_Hero sprite atlases from client catalog V202610032200"
   },
   "level_curves": {

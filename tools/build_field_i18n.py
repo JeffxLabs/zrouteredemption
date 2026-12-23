@@ -5,7 +5,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LIVE_JSON = Path("/home/jeff/backups/zroute-post-launch-V202612161817/extracted-live/Json")
+LIVE_JSON = Path("/home/jeff/backups/zroute-post-launch-V202612221423/extracted-live/Json")
 OUT_DIR = ROOT / "data" / "i18n_field"
 
 LOCALE_MAP = {

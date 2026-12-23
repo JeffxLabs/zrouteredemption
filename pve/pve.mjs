@@ -23,7 +23,9 @@ function savePveState() {
 }
 
 function sortTargets(list, mode, myPower) {
-  const arr = [...list];
+  // Table order, but placeholder rows without any reward go last instead of filling the first page.
+  const hasReward = t => Boolean(t.rewards?.length || t.join_rewards?.length || t.first_rewards?.length);
+  const arr = [...list].sort((a, b) => hasReward(b) - hasReward(a));
   if (mode === 'level-asc') arr.sort((a, b) => a.level - b.level || a.rec_power - b.rec_power);
   else if (mode === 'level-desc') arr.sort((a, b) => b.level - a.level || b.rec_power - a.rec_power);
   else if (mode === 'exp-stam') arr.sort((a, b) => scorePveEfficiency(b, myPower).expPerStam - scorePveEfficiency(a, myPower).expPerStam);
@@ -69,6 +71,15 @@ function renderMonsters() {
   $('mon-cap').hidden = matches.length <= 120;
 }
 
+/** One always-on pool with its odds, then the names of pools that need a running event. */
+function joinDropsHtml(rally) {
+  const pools = (rally.join_drops || []).map(id => DATA.join_drop_pools[id]).filter(Boolean);
+  const always = pools.filter(p => !p.event_only).flatMap(p => [...p.entries].sort((a, b) => b.chance - a.chance));
+  const event = [...new Set(pools.filter(p => p.event_only).flatMap(p => p.entries.map(e => e.name)))];
+  return (always.length ? `<div><small>Joiner drop:</small>${rewardChipsHtml(always, ICONS, '../', 10)}</div>` : '')
+    + (event.length ? `<div><small>During events: ${event.map(esc).join(', ')}</small></div>` : '');
+}
+
 function renderRallies() {
   const category = $('ral-cat').value;
   const maxHq = Number($('ral-hq').value) || 999;
@@ -79,7 +90,7 @@ function renderRallies() {
   const sortMode = $('pve-sort').value;
 
   const matches = sortTargets(
-    filterRallies(DATA.rallies, { category, maxHq, minLevel, maxLevel, query }),
+    filterRallies(DATA.rallies, { pools: DATA.join_drop_pools, category, maxHq, minLevel, maxLevel, query }),
     sortMode,
     myPower
   );
@@ -89,6 +100,7 @@ function renderRallies() {
     const eff = scorePveEfficiency(r, myPower);
     const rwHtml = r.rewards?.length ? rewardChipsHtml(r.rewards, ICONS, '../', 6) : '';
     const jwHtml = r.join_rewards?.length ? `<div><small>Joiner:</small>${rewardChipsHtml(r.join_rewards, ICONS, '../', 4)}</div>` : '';
+    const jdHtml = joinDropsHtml(r);
     return `<tr>
       <th scope="row"><span class="mob-cell">${thumb}<span>${esc(r.name)}</span></span></th>
       <td>${esc(r.category)}</td>
@@ -96,7 +108,7 @@ function renderRallies() {
       <td>${r.need_hq ? `HQ ${r.need_hq}` : '—'}</td>
       <td>${r.stamina}</td>
       <td>${powerCellHtml(r.rec_power, eff.powerStatus)}</td>
-      <td>${rwHtml || jwHtml ? `${rwHtml}${jwHtml}` : '—'}</td>
+      <td>${rwHtml || jwHtml || jdHtml ? `${rwHtml}${jwHtml}${jdHtml}` : '—'}</td>
     </tr>`;
   }).join('') || '<tr><td colspan="7">No rallies match these filters.</td></tr>';
   $('ral-cap').hidden = matches.length <= 120;

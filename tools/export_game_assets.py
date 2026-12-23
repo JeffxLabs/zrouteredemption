@@ -2,14 +2,16 @@
 """Export expanded WebP game assets from SpriteAtlases and UI_Sprite with SHA-256 provenance.
 
 Usage:
-  uv run --with UnityPy==1.25.4 --with Pillow python3 tools/export_game_assets.py /path/to/archive
+  uv run --with UnityPy==1.25.4 --with Pillow python3 tools/export_game_assets.py /path/to/archive [--group troops]
+
+Each --group writes its own folder, so separate groups can run in parallel.
 """
 import argparse
 import collections
 import hashlib
 import json
 from pathlib import Path
-from PIL import Image
+from PIL import Image, ImageChops, ImageStat
 import UnityPy
 
 from lua54_tables import parse, restore, rows
@@ -24,6 +26,8 @@ from prepare_live_inputs import (
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = json.loads((ROOT / 'data/post-launch-systems-sources.json').read_text())['source']
+
+GROUPS = ('svs', 'troops', 'capitol', 'events', 'cosmetics', 'badges', 'items')
 
 SVS_DIRECT_SPRITES = {
     'volcano-explosion': ('UI_Sprite/Bg/Activity/Volcano_bg_explosion.png', 640),
@@ -162,6 +166,20 @@ def _resize(img, max_dim):
     return img
 
 
+def _same_picture(path, image):
+    # Encoder versions differ, so compare pixels: an unchanged sprite keeps its committed bytes.
+    if not path.is_file():
+        return False
+    with Image.open(path) as old:
+        if old.size != image.size:
+            return False
+        old_pixels = old.convert('RGBA')
+    background = Image.new('RGBA', image.size, (64, 64, 64, 255))
+    a = Image.alpha_composite(background, old_pixels).convert('RGB')
+    b = Image.alpha_composite(background, image.convert('RGBA')).convert('RGB')
+    return max(ImageStat.Stat(ImageChops.difference(a, b)).mean) < 12
+
+
 def _save_group(out_rel, entries, quality=82):
     out_dir = ROOT / out_rel
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -169,7 +187,8 @@ def _save_group(out_rel, entries, quality=82):
     for key, src_desc, bhash, img, max_dim in sorted(entries, key=lambda x: x[0]):
         resized = _resize(img, max_dim)
         out_path = out_dir / f'{key}.webp'
-        resized.save(out_path, 'WEBP', quality=quality, method=6)
+        if not _same_picture(out_path, resized):
+            resized.save(out_path, 'WEBP', quality=quality, method=6)
         receipt['sprites'][key] = {
             'source': src_desc,
             'bundle': bhash,
@@ -189,7 +208,9 @@ def _load_lua(inp_dir, name):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('archive_dir', type=Path)
+    parser.add_argument('--group', choices=GROUPS, action='append')
     args = parser.parse_args()
+    groups = set(args.group or GROUPS)
 
     arch = args.archive_dir.resolve()
     p1_root = _find_p1_root(arch)
@@ -212,149 +233,156 @@ def main():
         reader = BundleReader(p1_root, apk_zip, apk_idx, manifest)
 
         # 1. assets/svs/
-        svs_entries = []
-        for key, (addr, max_dim) in SVS_DIRECT_SPRITES.items():
-            bhash, img = reader.get_direct_sprite(addr)
-            svs_entries.append((key, addr, bhash, img, max_dim))
-        for key, (atlas, sname, max_dim) in SVS_ATLAS_SPRITES.items():
-            bhash, used_atlas, img = reader.get_atlas_sprite([atlas], sname)
-            assert img is not None, f'Missing {sname} in {atlas}'
-            svs_entries.append((key, f'{used_atlas}#{sname}', bhash, img, max_dim))
-        _save_group('assets/svs', svs_entries)
+        if 'svs' in groups:
+            svs_entries = []
+            for key, (addr, max_dim) in SVS_DIRECT_SPRITES.items():
+                bhash, img = reader.get_direct_sprite(addr)
+                svs_entries.append((key, addr, bhash, img, max_dim))
+            for key, (atlas, sname, max_dim) in SVS_ATLAS_SPRITES.items():
+                bhash, used_atlas, img = reader.get_atlas_sprite([atlas], sname)
+                assert img is not None, f'Missing {sname} in {atlas}'
+                svs_entries.append((key, f'{used_atlas}#{sname}', bhash, img, max_dim))
+            _save_group('assets/svs', svs_entries)
 
-        # 2. assets/troops/ (T1-T10 soldiers + 46 decorations)
-        troop_entries = []
-        for r in [x for x in sol_tbl.values() if x['type'] == 1]:
-            key = f'T{r["level"]}'
-            bhash, used_atlas, img = reader.get_atlas_sprite(['SpriteAtlas/UI_SoldierIcon.spriteatlas'], r['icon'])
-            assert img is not None, f'Missing soldier sprite {r["icon"]}'
-            troop_entries.append((key, f'{used_atlas}#{r["icon"]}', bhash, img, 128))
-        base_sys = json.loads((ROOT / 'data/base_systems.json').read_text())
-        for d in base_sys['decorations']['items']:
-            bid = d['id']
-            menu_icon = bld_tbl.get(bid, {}).get('buildMenuIcon', '')
-            if not menu_icon:
-                continue
-            bhash, used_atlas, img = reader.get_atlas_sprite([
-                'SpriteAtlas/UI_BuildingIcon.spriteatlas',
-                'SpriteAtlas/UI_Icon.spriteatlas',
-                'SpriteAtlas/UI_Decoration.spriteatlas',
-            ], menu_icon)
-            if img is not None:
-                troop_entries.append((f'deco_{bid}', f'{used_atlas}#{menu_icon}', bhash, img, 128))
-        _save_group('assets/troops', troop_entries)
+        # 2. assets/troops/ (T1-T10 soldiers + 47 decorations)
+        if 'troops' in groups:
+            troop_entries = []
+            for r in [x for x in sol_tbl.values() if x['type'] == 1]:
+                key = f'T{r["level"]}'
+                bhash, used_atlas, img = reader.get_atlas_sprite(['SpriteAtlas/UI_SoldierIcon.spriteatlas'], r['icon'])
+                assert img is not None, f'Missing soldier sprite {r["icon"]}'
+                troop_entries.append((key, f'{used_atlas}#{r["icon"]}', bhash, img, 128))
+            base_sys = json.loads((ROOT / 'data/base_systems.json').read_text())
+            for d in base_sys['decorations']['items']:
+                bid = d['id']
+                menu_icon = bld_tbl.get(bid, {}).get('buildMenuIcon', '')
+                if not menu_icon:
+                    continue
+                bhash, used_atlas, img = reader.get_atlas_sprite([
+                    'SpriteAtlas/UI_BuildingIcon.spriteatlas',
+                    'SpriteAtlas/UI_Icon.spriteatlas',
+                    'SpriteAtlas/UI_Decoration.spriteatlas',
+                ], menu_icon)
+                if img is not None:
+                    troop_entries.append((f'deco_{bid}', f'{used_atlas}#{menu_icon}', bhash, img, 128))
+            _save_group('assets/troops', troop_entries)
 
         # 3. assets/world/capitol/
-        cap_entries = []
-        for r in title_tbl.values():
-            sname = r.get('icon') or r.get('titleIcon')
-            if not sname:
-                continue
-            bhash, used_atlas, img = reader.get_atlas_sprite(['SpriteAtlas/UI_Temple.spriteatlas'], sname)
-            if img is not None:
-                cap_entries.append((f'title_{r["id"]}', f'{used_atlas}#{sname}', bhash, img, 96))
-        for r in dec_tbl.values():
-            sname = r.get('image')
-            if not sname:
-                continue
-            bhash, used_atlas, img = reader.get_atlas_sprite(['SpriteAtlas/UI_Temple.spriteatlas'], sname)
-            if img is not None:
-                cap_entries.append((f'decree_{r["id"]}', f'{used_atlas}#{sname}', bhash, img, 96))
-        _save_group('assets/world/capitol', cap_entries)
+        if 'capitol' in groups:
+            cap_entries = []
+            for r in title_tbl.values():
+                sname = r.get('icon') or r.get('titleIcon')
+                if not sname:
+                    continue
+                bhash, used_atlas, img = reader.get_atlas_sprite(['SpriteAtlas/UI_Temple.spriteatlas'], sname)
+                if img is not None:
+                    cap_entries.append((f'title_{r["id"]}', f'{used_atlas}#{sname}', bhash, img, 96))
+            for r in dec_tbl.values():
+                sname = r.get('image')
+                if not sname:
+                    continue
+                bhash, used_atlas, img = reader.get_atlas_sprite(['SpriteAtlas/UI_Temple.spriteatlas'], sname)
+                if img is not None:
+                    cap_entries.append((f'decree_{r["id"]}', f'{used_atlas}#{sname}', bhash, img, 96))
+            _save_group('assets/world/capitol', cap_entries)
 
         # 4. assets/events/
-        evt_entries = []
-        for key, (addr, max_dim) in {
-            'black-market-banner': ('UI_Sprite/Banner/Activity/activity_banner_popup_WastelandBazaar.png', 640),
-            'black-market-key': ('UI_Sprite/GiftIcon/Activity/Shop_icon_WastelandBazaar_key1.png', 160),
-            'escort-train': ('UI_Sprite/Others/Escort/activity_window_escort_train02.png', 240),
-        }.items():
-            bhash, img = reader.get_direct_sprite(addr)
-            evt_entries.append((key, addr, bhash, img, max_dim))
-        for r in bm_tbl.values():
-            sname = r['iconResource']
-            bhash, used_atlas, img = reader.get_atlas_sprite(['SpriteAtlas/UI_Icon.spriteatlas'], sname)
-            assert img is not None, f'Missing BM symbol {sname}'
-            evt_entries.append((f'symbol_{r["id"]}', f'{used_atlas}#{sname}', bhash, img, 96))
-        for rarity in range(2, 7):
-            sname = f'Escort_icon_truck_0{rarity}'
-            bhash, used_atlas, img = reader.get_atlas_sprite(['SpriteAtlas/UI_Escort.spriteatlas'], sname)
-            if img is not None:
-                evt_entries.append((f'truck_{rarity}', f'{used_atlas}#{sname}', bhash, img, 128))
-        _save_group('assets/events', evt_entries)
+        if 'events' in groups:
+            evt_entries = []
+            for key, (addr, max_dim) in {
+                'black-market-banner': ('UI_Sprite/Banner/Activity/activity_banner_popup_WastelandBazaar.png', 640),
+                'black-market-key': ('UI_Sprite/GiftIcon/Activity/Shop_icon_WastelandBazaar_key1.png', 160),
+                'escort-train': ('UI_Sprite/Others/Escort/activity_window_escort_train02.png', 240),
+            }.items():
+                bhash, img = reader.get_direct_sprite(addr)
+                evt_entries.append((key, addr, bhash, img, max_dim))
+            for r in bm_tbl.values():
+                sname = r['iconResource']
+                bhash, used_atlas, img = reader.get_atlas_sprite(['SpriteAtlas/UI_Icon.spriteatlas'], sname)
+                assert img is not None, f'Missing BM symbol {sname}'
+                evt_entries.append((f'symbol_{r["id"]}', f'{used_atlas}#{sname}', bhash, img, 96))
+            for rarity in range(2, 7):
+                sname = f'Escort_icon_truck_0{rarity}'
+                bhash, used_atlas, img = reader.get_atlas_sprite(['SpriteAtlas/UI_Escort.spriteatlas'], sname)
+                if img is not None:
+                    evt_entries.append((f'truck_{rarity}', f'{used_atlas}#{sname}', bhash, img, 128))
+            _save_group('assets/events', evt_entries)
 
         # 5. assets/codex/cosmetics/
-        cos_entries = []
-        cos_icon_by_id = {}
-        codex_data = json.loads((ROOT / 'data/codex_systems.json').read_text())
-        for c in codex_data['cosmetics']:
-            row = skin_tbl.get(c['id'], {})
-            pic = row.get('pic', '')
-            if not pic:
-                continue
-            bhash, used_atlas, img = reader.get_atlas_sprite([
-                'SpriteAtlas/UI_Icon.spriteatlas',
-                'SpriteAtlas/UI_Common.spriteatlas',
-                'SpriteAtlas/UI_Main.spriteatlas',
-            ], pic)
-            if img is not None:
-                cos_entries.append((f'skin_{c["id"]}', f'{used_atlas}#{pic}', bhash, img, 96))
-                cos_icon_by_id[c['id']] = f'skin_{c["id"]}.webp'
-        _save_group('assets/codex/cosmetics', cos_entries)
+        if 'cosmetics' in groups:
+            cos_entries = []
+            cos_icon_by_id = {}
+            codex_data = json.loads((ROOT / 'data/codex_systems.json').read_text())
+            for c in codex_data['cosmetics']:
+                row = skin_tbl.get(c['id'], {})
+                pic = row.get('pic', '')
+                if not pic:
+                    continue
+                bhash, used_atlas, img = reader.get_atlas_sprite([
+                    'SpriteAtlas/UI_Icon.spriteatlas',
+                    'SpriteAtlas/UI_Common.spriteatlas',
+                    'SpriteAtlas/UI_Main.spriteatlas',
+                ], pic)
+                if img is not None:
+                    cos_entries.append((f'skin_{c["id"]}', f'{used_atlas}#{pic}', bhash, img, 96))
+                    cos_icon_by_id[c['id']] = f'skin_{c["id"]}.webp'
+            _save_group('assets/codex/cosmetics', cos_entries)
 
         # 6. assets/codex/badges/
-        badge_entries = []
-        for r in badge_tbl.values():
-            sname = r.get('iconName')
-            if not sname:
-                continue
-            bhash, used_atlas, img = reader.get_atlas_sprite(['SpriteAtlas/UI_WarDuel.spriteatlas'], sname)
-            if img is not None:
-                badge_entries.append((f'badge_{r["id"]}', f'{used_atlas}#{sname}', bhash, img, 96))
-        _save_group('assets/codex/badges', badge_entries)
+        if 'badges' in groups:
+            badge_entries = []
+            for r in badge_tbl.values():
+                sname = r.get('iconName')
+                if not sname:
+                    continue
+                bhash, used_atlas, img = reader.get_atlas_sprite(['SpriteAtlas/UI_WarDuel.spriteatlas'], sname)
+                if img is not None:
+                    badge_entries.append((f'badge_{r["id"]}', f'{used_atlas}#{sname}', bhash, img, 96))
+            _save_group('assets/codex/badges', badge_entries)
 
         # 7. assets/items/ + data/item_icons.json
-        item_freq = collections.Counter()
-        for fn in ['svs_events.json', 'events_shops.json', 'pve_systems.json', 'alliance_systems.json', 'world_matchmaking.json', 'codex_systems.json']:
-            obj = json.loads((ROOT / 'data' / fn).read_text())
-            def walk(x):
-                if isinstance(x, dict):
-                    iid = x.get('id')
-                    if isinstance(iid, str) and iid.startswith('item_'):
-                        item_freq[iid] += 1
-                    for v in x.values():
-                        walk(v)
-                elif isinstance(x, list):
-                    for v in x:
-                        walk(v)
-            walk(obj)
+        if 'items' in groups:
+            item_freq = collections.Counter()
+            for fn in ['svs_events.json', 'events_shops.json', 'pve_systems.json', 'alliance_systems.json', 'world_matchmaking.json', 'codex_systems.json']:
+                obj = json.loads((ROOT / 'data' / fn).read_text())
+                def walk(x):
+                    if isinstance(x, dict):
+                        iid = x.get('id')
+                        if isinstance(iid, str) and iid.startswith('item_'):
+                            item_freq[iid] += 1
+                        for v in x.values():
+                            walk(v)
+                    elif isinstance(x, list):
+                        for v in x:
+                            walk(v)
+                walk(obj)
 
-        item_entries = []
-        exported_sprite_keys = set()
-        item_icons_map = {
-            'res_1': 'assets/ui/food.webp',
-            'res_2': 'assets/ui/metal.webp',
-            'res_3': 'assets/ui/oil.webp',
-            'res_5': 'assets/ui/hero_exp.webp',
-            'res_9': 'assets/ui/duel.webp',
-            'res_11': 'assets/ui/chips.webp',
-        }
-        for iid, _count in item_freq.most_common():
-            sprite_name = item_tbl.get(iid, {}).get('icon', '')
-            if not sprite_name:
-                continue
-            safe_key = sprite_name.lower().replace(' ', '_')
-            if safe_key in exported_sprite_keys:
-                item_icons_map[iid] = f'assets/items/{safe_key}.webp'
-                continue
-            bhash, used_atlas, img = reader.get_atlas_sprite(['SpriteAtlas/UI_Icon.spriteatlas'], sprite_name)
-            if img is not None:
-                item_entries.append((safe_key, f'{used_atlas}#{sprite_name}', bhash, img, 64))
-                exported_sprite_keys.add(safe_key)
-                item_icons_map[iid] = f'assets/items/{safe_key}.webp'
-        _save_group('assets/items', item_entries, quality=80)
-        (ROOT / 'data/item_icons.json').write_text(json.dumps(item_icons_map, indent=2, sort_keys=True) + '\n')
-        print(f'Wrote data/item_icons.json ({len(item_icons_map)} mappings)')
+            item_entries = []
+            exported_sprite_keys = set()
+            item_icons_map = {
+                'res_1': 'assets/ui/food.webp',
+                'res_2': 'assets/ui/metal.webp',
+                'res_3': 'assets/ui/oil.webp',
+                'res_5': 'assets/ui/hero_exp.webp',
+                'res_9': 'assets/ui/duel.webp',
+                'res_11': 'assets/ui/chips.webp',
+            }
+            for iid, _count in item_freq.most_common():
+                sprite_name = item_tbl.get(iid, {}).get('icon', '')
+                if not sprite_name:
+                    continue
+                safe_key = sprite_name.lower().replace(' ', '_')
+                if safe_key in exported_sprite_keys:
+                    item_icons_map[iid] = f'assets/items/{safe_key}.webp'
+                    continue
+                bhash, used_atlas, img = reader.get_atlas_sprite(['SpriteAtlas/UI_Icon.spriteatlas'], sprite_name)
+                if img is not None:
+                    item_entries.append((safe_key, f'{used_atlas}#{sprite_name}', bhash, img, 64))
+                    exported_sprite_keys.add(safe_key)
+                    item_icons_map[iid] = f'assets/items/{safe_key}.webp'
+            _save_group('assets/items', item_entries, quality=80)
+            (ROOT / 'data/item_icons.json').write_text(json.dumps(item_icons_map, indent=2, sort_keys=True) + '\n')
+            print(f'Wrote data/item_icons.json ({len(item_icons_map)} mappings)')
     finally:
         if apk_zip is not None:
             apk_zip.close()

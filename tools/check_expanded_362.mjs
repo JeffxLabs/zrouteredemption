@@ -102,7 +102,7 @@ assert.equal(t10Batch.boostedSec, 110000);
 assert.equal(t10Batch.vsTrainPoints, 120000);
 assert.equal(baseSystems.vip.levels.length, 18);
 assert.equal(vipDelta(baseSystems.vip, 1, 18).expNeeded, 50000000);
-assert.equal(baseSystems.decorations.items.length, 46);
+assert.equal(baseSystems.decorations.items.length, 47);
 const tesla = baseSystems.decorations.items.find(d => d.id === 10001);
 const teslaMax = decoUpgradeCost(tesla, 0, tesla.levels.length - 1);
 assert.ok(teslaMax.totalCost > 0 && teslaMax.toB[20005] === 0.45);

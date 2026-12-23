@@ -616,16 +616,16 @@
       "ko": "전체",
       "zh": "全部"
     },
-    "Sources: HeroLevel (EXP per level), BFCastleBase (hero level cap per HQ), CastleBox (Hero EXP chest contents), Item, PointSource and ActivityTarget (Alliance Competition) from client catalog V202612161817.": {
-      "fr": "Sources : HeroLevel (EXP par niveau), BFCastleBase (limite du niveau de héros par HQ), CastleBox (contenu des coffres d'EXP), Item, PointSource et ActivityTarget (Concours d'alliance), catalogue client V202612161817.",
-      "ru": "Источники: HeroLevel (опыт за уровень), BFCastleBase (предел уровня героя для HQ), CastleBox (содержимое сундуков опыта), Item, PointSource и ActivityTarget (Соревнование альянсов), каталог клиента V202612161817.",
-      "tr": "Kaynaklar: HeroLevel (seviye başına EXP), BFCastleBase (HQ başına kahraman seviye sınırı), CastleBox (Hero EXP sandığı içeriği), Item, PointSource ve ActivityTarget (İttifak Yarışması), istemci kataloğu V202612161817.",
-      "pl": "Źródła: HeroLevel (EXP za poziom), BFCastleBase (limit poziomu bohatera dla HQ), CastleBox (zawartość skrzyń EXP), Item, PointSource i ActivityTarget (Rywalizacja sojuszy), katalog klienta V202612161817.",
-      "es": "Fuentes: HeroLevel (EXP por nivel), BFCastleBase (límite de nivel de héroe por HQ), CastleBox (contenido de cofres de EXP), Item, PointSource y ActivityTarget (Competición de alianza), catálogo del cliente V202612161817.",
-      "pt": "Fontes: HeroLevel (EXP por nível), BFCastleBase (limite de nível do herói por QG), CastleBox (conteúdo dos baús de EXP), Item, PointSource e ActivityTarget (Competição da aliança), catálogo do cliente V202612161817.",
-      "de": "Quellen: HeroLevel (EXP pro Level), BFCastleBase (Helden-Levelgrenze je HQ), CastleBox (Inhalt der Helden-EXP-Truhen), Item, PointSource und ActivityTarget (Allianz-Wettkampf), Clientkatalog V202612161817.",
-      "ko": "출처: HeroLevel(레벨별 EXP), BFCastleBase(HQ별 영웅 레벨 상한), CastleBox(Hero EXP 상자 내용물), Item, PointSource, ActivityTarget(연맹 경쟁), 클라이언트 카탈로그 V202612161817.",
-      "zh": "数据来源：HeroLevel（每级经验）、BFCastleBase（各HQ的英雄等级上限）、CastleBox（英雄经验宝箱内容）、Item、PointSource和ActivityTarget（联盟竞赛），客户端目录 V202612161817。"
+    "Sources: HeroLevel (EXP per level), BFCastleBase (hero level cap per HQ), CastleBox (Hero EXP chest contents), Item, PointSource and ActivityTarget (Alliance Competition) from client catalog V202612221423.": {
+      "fr": "Sources : HeroLevel (EXP par niveau), BFCastleBase (limite du niveau de héros par HQ), CastleBox (contenu des coffres d'EXP), Item, PointSource et ActivityTarget (Concours d'alliance), catalogue client V202612221423.",
+      "ru": "Источники: HeroLevel (опыт за уровень), BFCastleBase (предел уровня героя для HQ), CastleBox (содержимое сундуков опыта), Item, PointSource и ActivityTarget (Соревнование альянсов), каталог клиента V202612221423.",
+      "tr": "Kaynaklar: HeroLevel (seviye başına EXP), BFCastleBase (HQ başına kahraman seviye sınırı), CastleBox (Hero EXP sandığı içeriği), Item, PointSource ve ActivityTarget (İttifak Yarışması), istemci kataloğu V202612221423.",
+      "pl": "Źródła: HeroLevel (EXP za poziom), BFCastleBase (limit poziomu bohatera dla HQ), CastleBox (zawartość skrzyń EXP), Item, PointSource i ActivityTarget (Rywalizacja sojuszy), katalog klienta V202612221423.",
+      "es": "Fuentes: HeroLevel (EXP por nivel), BFCastleBase (límite de nivel de héroe por HQ), CastleBox (contenido de cofres de EXP), Item, PointSource y ActivityTarget (Competición de alianza), catálogo del cliente V202612221423.",
+      "pt": "Fontes: HeroLevel (EXP por nível), BFCastleBase (limite de nível do herói por QG), CastleBox (conteúdo dos baús de EXP), Item, PointSource e ActivityTarget (Competição da aliança), catálogo do cliente V202612221423.",
+      "de": "Quellen: HeroLevel (EXP pro Level), BFCastleBase (Helden-Levelgrenze je HQ), CastleBox (Inhalt der Helden-EXP-Truhen), Item, PointSource und ActivityTarget (Allianz-Wettkampf), Clientkatalog V202612221423.",
+      "ko": "출처: HeroLevel(레벨별 EXP), BFCastleBase(HQ별 영웅 레벨 상한), CastleBox(Hero EXP 상자 내용물), Item, PointSource, ActivityTarget(연맹 경쟁), 클라이언트 카탈로그 V202612221423.",
+      "zh": "数据来源：HeroLevel（每级经验）、BFCastleBase（各HQ的英雄等级上限）、CastleBox（英雄经验宝箱内容）、Item、PointSource和ActivityTarget（联盟竞赛），客户端目录 V202612221423。"
     },
     "The EXP table goes to Lv 175, but HQ currently stops at 30, which caps heroes at Lv 150.": {
       "fr": "Le tableau d'EXP va jusqu'au niv. 175, mais le HQ s'arrête actuellement au niveau 30, ce qui limite les héros au niv. 150.",
