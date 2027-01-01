@@ -566,27 +566,48 @@
 
   <script>
     const codes = [
+      'ZRNYE2027',
+      'DC135KPLR',
+      'VK150KMWT',
+      'XMAS26ZR',
+      'DC130KBDV',
+      'DC125KZMS',
       'DC120KHNW',
       'ZRKBRN12',
       'ZRX1KFGB',
       'DC115KRFQ',
       'ZRTHNK26',
       'VK140KRBZS',
-      'DC105KGLT','DC100KPVNF','VK130KOHJH','VK130KQHJH','DC90KVSM','WFD2026ZR','DC85KBRTY','DC80KVSN','DC75KJDR','ZRTSML09','VK110KQBR','OKTOBER26','DC70KMFT','DC65KZPW','26SCHOOL','DC60KHAX','ZRRUSG26',
+      'DC110KYXB','DC105KGLT','ZRDKGL10','DC100KPVNF','VK130KOHJH','VK130KQHJH','DC90KVSM','WFD2026ZR','DC85KBRTY','DC80KVSN','DC75KJDR','ZRTSML09','VK110KQBR','OKTOBER26','DC70KMFT','DC65KZPW','26SCHOOL','DC60KHAX','ZRRUSG26',
       'DC50KURM','ZRDAD26','ZRRLW2AC','ZRSURV26','ZRR2NX6Q','ZRR999',
       'ZRRFT9BM','ZRRC7WES','VK90KPJD','ZRYOUTH26','DC45KIGS','DC38KQEU',
       'DC40KHAX','ZRRVJ4YD','DC32KJBV','DC28KRCG','DC30KMWZ','DC35KNZH',
-      'DC55KQEU'
+      'DC55KQEU','26CHOCO','LOUNGE619','WELCOME26','ZR26ALLY','ZR26PLAY','ZRR6666','ZRRKR617'
     ];
 
+    // Codes that no longer work, checked 2027-01-01: reported as ended by at least two code lists, or past the end
+    // date in the official post (WFD2026ZR). A visitor can still clear the mark on a code.
+    const endedCodes = new Set([
+      'DC100KPVNF','VK130KQHJH','DC90KVSM','WFD2026ZR','DC85KBRTY','DC80KVSN','DC75KJDR','ZRTSML09','VK110KQBR','OKTOBER26',
+      'DC70KMFT','DC65KZPW','26SCHOOL','DC60KHAX','ZRRUSG26','DC50KURM','VK90KPJD','ZRYOUTH26','DC45KIGS','DC38KQEU',
+      'DC40KHAX','DC32KJBV','DC28KRCG','DC30KMWZ','DC35KNZH','DC55KQEU'
+    ]);
+
     const codeDates = {
+      'ZRNYE2027': '2027-01-01',
+      'DC135KPLR': '2026-12-28',
+      'XMAS26ZR': '2026-12-25',
+      'DC130KBDV': '2026-12-23',
+      'DC125KZMS': '2026-12-16',
       'DC120KHNW': '2026-12-10',
       'ZRKBRN12': '2026-12-08',
       'ZRX1KFGB': '2026-11-30',
       'DC115KRFQ': '2026-11-30',
       'ZRTHNK26': '2026-11-26',
       'VK140KRBZS': '2026-11-23',
+      'DC110KYXB': '2026-11-17',
       'DC105KGLT': '2026-11-10',
+      'ZRDKGL10': '2026-11-02',
       'DC100KPVNF': '2026-10-31',
       'VK130KOHJH': '2026-10-31',
       'VK130KQHJH': '2026-10-31',
@@ -626,6 +647,7 @@
 
     const usedKey = 'zroute-used';
     const expiredKey = 'zroute-expired';
+    const notExpiredKey = 'zroute-not-expired';
     const customKey = 'zroute-custom-codes';
     const autoMarkKey = 'zroute-codes-automark';
 
@@ -638,7 +660,8 @@
     }
 
     const used = new Set(loadJson(usedKey, []));
-    const expired = new Set(loadJson(expiredKey, []));
+    const notExpired = new Set(loadJson(notExpiredKey, []));
+    const expired = new Set([...loadJson(expiredKey, []), ...[...endedCodes].filter(c => !notExpired.has(c))]);
     let customCodes = loadJson(customKey, []).filter(c => typeof c === 'string' && c.trim());
     let autoMark = localStorage.getItem(autoMarkKey) !== '0';
 
@@ -731,9 +754,14 @@
       }
     }
 
+    function hasMarks() {
+      return used.size > 0 || notExpired.size > 0 || [...expired].some(c => !endedCodes.has(c));
+    }
+
     function persistState() {
       saveJson(usedKey, [...used]);
-      saveJson(expiredKey, [...expired]);
+      saveJson(expiredKey, [...expired].filter(c => !endedCodes.has(c)));
+      saveJson(notExpiredKey, [...notExpired]);
       saveJson(customKey, customCodes);
     }
 
@@ -758,7 +786,7 @@
         used.delete(code);
       } else {
         used.add(code);
-        expired.delete(code);
+        if (!endedCodes.has(code)) expired.delete(code);
       }
       persistState();
       render();
@@ -769,8 +797,10 @@
       const wasUsed = used.has(code);
       if (wasExpired) {
         expired.delete(code);
+        if (endedCodes.has(code)) notExpired.add(code);
       } else {
         expired.add(code);
+        notExpired.delete(code);
         used.delete(code);
       }
       persistState();
@@ -778,6 +808,7 @@
       if (!wasExpired) {
         showToast(`${code} marked expired`, () => {
           expired.delete(code);
+          if (endedCodes.has(code)) notExpired.add(code);
           if (wasUsed) used.add(code);
           persistState();
           render();
@@ -815,7 +846,7 @@
       copyNextBtn.replaceChildren(nextUnused ? 'Copy next: ' : 'All codes redeemed');
       if (nextUnused) copyNextBtn.insertAdjacentHTML('beforeend', `<span data-no-i18n>${nextUnused}</span>`);
       copyAllBtn.disabled = unusedList.length === 0;
-      resetBtn.disabled = usedList.length === 0 && expiredList.length === 0;
+      resetBtn.disabled = !hasMarks();
 
       const q = searchQuery.toLowerCase();
       let filtered = list.filter(code => {
@@ -909,10 +940,12 @@
     });
 
     resetBtn.addEventListener('click', () => {
-      if (!used.size && !expired.size) return;
+      if (!hasMarks()) return;
       if (!confirm('Clear all Used and Expired marks on this device?')) return;
       used.clear();
+      notExpired.clear();
       expired.clear();
+      endedCodes.forEach(c => expired.add(c));
       persistState();
       render();
       showToast('Marks cleared');
