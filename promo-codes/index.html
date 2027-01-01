@@ -565,37 +565,18 @@
 
 
   <script>
+    // Only codes that still work: remove a code when it expires.
     const codes = [
       'ZRNYE2027',
       'DC135KPLR',
-      'VK150KMWT',
       'XMAS26ZR',
       'DC130KBDV',
       'DC125KZMS',
-      'DC120KHNW',
       'ZRKBRN12',
       'ZRX1KFGB',
-      'DC115KRFQ',
       'ZRTHNK26',
-      'VK140KRBZS',
-      'DC110KYXB','DC105KGLT','ZRDKGL10','DC100KPVNF','VK130KQHJH','DC90KVSM','WFD2026ZR','DC85KBRTY','DC80KVSN','DC75KJDR','ZRTSML09','VK110KQBR','OKTOBER26','DC70KMFT','DC65KZPW','26SCHOOL','DC60KHAX','ZRRUSG26',
-      'DC50KURM','ZRDAD26','ZRRLW2AC','ZRSURV26','ZRR2NX6Q','ZRR999',
-      'ZRRFT9BM','ZRRC7WES','VK90KPJD','ZRYOUTH26','DC45KIGS','DC38KQEU',
-      'DC40KHAX','ZRRVJ4YD','DC32KJBV','DC28KRCG','DC30KMWZ','DC35KNZH',
-      'DC55KQEU','26CHOCO','LOUNGE619','WELCOME26','ZR26ALLY','ZR26PLAY','ZRR6666','ZRRKR617'
+      'ZRR6666'
     ];
-
-    // Codes that no longer work. The first three rows: the game answered "Redeem code expired" on 2027-01-01. The rest:
-    // reported as ended by at least two code lists, or past the end date in the official post (WFD2026ZR).
-    // A visitor can still clear the mark on a code.
-    const endedCodes = new Set([
-      'VK150KMWT','DC120KHNW','DC115KRFQ','VK140KRBZS','DC110KYXB','DC105KGLT','ZRDKGL10',
-      'ZRDAD26','ZRRLW2AC','ZRSURV26','ZRR2NX6Q','ZRR999','ZRRFT9BM','ZRRC7WES','ZRRVJ4YD',
-      '26CHOCO','LOUNGE619','WELCOME26','ZR26ALLY','ZR26PLAY','ZRRKR617',
-      'DC100KPVNF','VK130KQHJH','DC90KVSM','WFD2026ZR','DC85KBRTY','DC80KVSN','DC75KJDR','ZRTSML09','VK110KQBR','OKTOBER26',
-      'DC70KMFT','DC65KZPW','26SCHOOL','DC60KHAX','ZRRUSG26','DC50KURM','VK90KPJD','ZRYOUTH26','DC45KIGS','DC38KQEU',
-      'DC40KHAX','DC32KJBV','DC28KRCG','DC30KMWZ','DC35KNZH','DC55KQEU'
-    ]);
 
     const codeDates = {
       'ZRNYE2027': '2027-01-01',
@@ -603,54 +584,13 @@
       'XMAS26ZR': '2026-12-25',
       'DC130KBDV': '2026-12-23',
       'DC125KZMS': '2026-12-16',
-      'DC120KHNW': '2026-12-10',
       'ZRKBRN12': '2026-12-08',
       'ZRX1KFGB': '2026-11-30',
-      'DC115KRFQ': '2026-11-30',
-      'ZRTHNK26': '2026-11-26',
-      'VK140KRBZS': '2026-11-23',
-      'DC110KYXB': '2026-11-17',
-      'DC105KGLT': '2026-11-10',
-      'ZRDKGL10': '2026-11-02',
-      'DC100KPVNF': '2026-10-31',
-      'VK130KQHJH': '2026-10-31',
-      'DC90KVSM': '2026-10-18',
-      'WFD2026ZR': '2026-10-16',
-      'DC85KBRTY': '2026-10-10',
-      'DC80KVSN': '2026-10-10',
-      'DC75KJDR': '2026-09-29',
-      'ZRTSML09': '2026-09-23',
-      'VK110KQBR': '2026-09-23',
-      'OKTOBER26': '2026-09-20',
-      'DC70KMFT': '2026-09-17',
-      'DC65KZPW': '2026-09-10',
-      '26SCHOOL': '2026-08-31',
-      'DC60KHAX': '2026-08-31',
-      'DC55KQEU': '2026-08-30',
-      'ZRRUSG26': '2026-08-27',
-      'DC50KURM': '2026-08-27',
-      'ZRDAD26': '2026-08-27',
-      'ZRRLW2AC': '2026-08-27',
-      'ZRSURV26': '2026-08-27',
-      'ZRR2NX6Q': '2026-08-27',
-      'ZRR999': '2026-08-27',
-      'ZRRFT9BM': '2026-08-27',
-      'ZRRC7WES': '2026-08-27',
-      'VK90KPJD': '2026-08-27',
-      'ZRYOUTH26': '2026-08-27',
-      'DC45KIGS': '2026-08-27',
-      'DC38KQEU': '2026-08-27',
-      'DC40KHAX': '2026-08-27',
-      'ZRRVJ4YD': '2026-08-27',
-      'DC32KJBV': '2026-08-27',
-      'DC28KRCG': '2026-08-27',
-      'DC30KMWZ': '2026-08-27',
-      'DC35KNZH': '2026-08-27'
+      'ZRTHNK26': '2026-11-26'
     };
 
     const usedKey = 'zroute-used';
     const expiredKey = 'zroute-expired';
-    const notExpiredKey = 'zroute-not-expired';
     const customKey = 'zroute-custom-codes';
     const autoMarkKey = 'zroute-codes-automark';
 
@@ -663,8 +603,7 @@
     }
 
     const used = new Set(loadJson(usedKey, []));
-    const notExpired = new Set(loadJson(notExpiredKey, []));
-    const expired = new Set([...loadJson(expiredKey, []), ...[...endedCodes].filter(c => !notExpired.has(c))]);
+    const expired = new Set(loadJson(expiredKey, []));
     let customCodes = loadJson(customKey, []).filter(c => typeof c === 'string' && c.trim());
     let autoMark = localStorage.getItem(autoMarkKey) !== '0';
 
@@ -757,14 +696,9 @@
       }
     }
 
-    function hasMarks() {
-      return used.size > 0 || notExpired.size > 0 || [...expired].some(c => !endedCodes.has(c));
-    }
-
     function persistState() {
       saveJson(usedKey, [...used]);
-      saveJson(expiredKey, [...expired].filter(c => !endedCodes.has(c)));
-      saveJson(notExpiredKey, [...notExpired]);
+      saveJson(expiredKey, [...expired]);
       saveJson(customKey, customCodes);
     }
 
@@ -789,7 +723,7 @@
         used.delete(code);
       } else {
         used.add(code);
-        if (!endedCodes.has(code)) expired.delete(code);
+        expired.delete(code);
       }
       persistState();
       render();
@@ -800,10 +734,8 @@
       const wasUsed = used.has(code);
       if (wasExpired) {
         expired.delete(code);
-        if (endedCodes.has(code)) notExpired.add(code);
       } else {
         expired.add(code);
-        notExpired.delete(code);
         used.delete(code);
       }
       persistState();
@@ -811,7 +743,6 @@
       if (!wasExpired) {
         showToast(`${code} marked expired`, () => {
           expired.delete(code);
-          if (endedCodes.has(code)) notExpired.add(code);
           if (wasUsed) used.add(code);
           persistState();
           render();
@@ -849,7 +780,7 @@
       copyNextBtn.replaceChildren(nextUnused ? 'Copy next: ' : 'All codes redeemed');
       if (nextUnused) copyNextBtn.insertAdjacentHTML('beforeend', `<span data-no-i18n>${nextUnused}</span>`);
       copyAllBtn.disabled = unusedList.length === 0;
-      resetBtn.disabled = !hasMarks();
+      resetBtn.disabled = usedList.length === 0 && expiredList.length === 0;
 
       const q = searchQuery.toLowerCase();
       let filtered = list.filter(code => {
@@ -943,12 +874,10 @@
     });
 
     resetBtn.addEventListener('click', () => {
-      if (!hasMarks()) return;
+      if (!used.size && !expired.size) return;
       if (!confirm('Clear all Used and Expired marks on this device?')) return;
       used.clear();
-      notExpired.clear();
       expired.clear();
-      endedCodes.forEach(c => expired.add(c));
       persistState();
       render();
       showToast('Marks cleared');
